@@ -1,0 +1,40 @@
+/* The food and its bottle share one photograph. Leave the plate in the scene. */
+.serving {
+  max-width: 109rem; margin: clamp(5.5rem,10vw,11.5rem) auto;
+  padding-right: var(--edge);
+}
+[data-taste-scene="pairing"] {
+  display: grid; align-items: center;
+  grid-template-columns: 1.5fr 1fr;
+  grid-template-areas: "art ." "art title" "art name" "art text" "art .";
+  grid-template-rows: 1fr auto auto auto 1fr; column-gap: 6.5%; isolation: isolate;
+}
+.tp-pair { display: contents; }
+.tp-stage { grid-area: art; aspect-ratio: 1.35; align-self: stretch; min-height: 100%; overflow: hidden; }
+.tp-stage img { width: 100%; height: 100%; object-fit: cover; object-position: 51% 50%; }
+[data-taste-scene] h2 { grid-area: title; max-width: 11ch; }
+.tp-choose { grid-area: name; display: flex; align-items: center; gap: 1.75rem; margin-block: 1.85rem; }
+.tp-choose button { position: relative; font-size: clamp(1rem,1.3vw,1.35rem); min-height: 44px; padding: .5em 0; font-weight: 510; color: var(--muted); }
+.tp-choose button[aria-pressed="true"] { color: var(--ink); font-weight: 610; }
+.tp-choose button::after { content:""; position: absolute; height: 2px; bottom: 0; inset-inline: 0; transform: scaleX(0); transform-origin: left; background-color: currentColor; transition: transform .3s var(--ease); }
+.tp-choose button:hover::after { transform: scaleX(.45); }
+.tp-choose button[aria-pressed="true"]::after { transform: scaleX(1); }
+.tp-text { grid-area: text; }
+.tp-text h3 { display: flex; gap: .58em; align-items: center; font-weight: 555; font-size: clamp(1.28rem,1.86vw,2rem); }
+.tp-text p,.tc-copy p { font-size: clamp(1.1rem,1.4vw,1.42rem); line-height: 1.46; max-width: 36ch; margin-block: .73rem 1.2rem; text-wrap: pretty; color: var(--muted); }
+.tp-text a { font-size: 1.06rem; }
+@media (width > 47.5em) and (width <= 65em) {
+  [data-taste-scene="pairing"] { grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); }
+  .tp-stage { aspect-ratio: auto; }
+  .tp-stage img { object-position: 57% center; }
+  .tp-choose { gap: 1.55rem; margin-block: 1.4rem; }
+}
+@media (width <= 47.5em) {
+  .serving { margin-block: 5rem 4.75rem; padding: 0; }
+  [data-taste-scene="pairing"] { grid-template-columns: minmax(0,1fr); grid-template-areas: "title" "name" "art" "text"; grid-template-rows: auto; }
+  [data-taste-scene] h2 { max-width: 100%; padding-inline: var(--edge); justify-self: center; text-align: center; }
+  .tp-choose { margin: 1.1rem 0 1.6rem; justify-content: center; }
+  .tp-stage { aspect-ratio: 1.45; }
+  .tp-text { padding: 1.4rem var(--edge) 0; max-width: 34rem; justify-self: center; }
+  .tp-text p { margin-bottom: .63rem; max-width: none; }
+}

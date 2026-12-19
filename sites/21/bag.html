@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f0">
+  <meta name="description" content="Check your bottles, quantities and delivery total. Free delivery on €60 or more of Oria Sicilian olive oil.">
+  <title>Your bag | Oria</title>
+  <link rel="icon" type="image/svg+xml" href="images/olive.svg">
+  <link rel="stylesheet" href="css/font.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/bag.css">
+  <link rel="stylesheet" href="css/reflow.css">
+  <script defer src="js/catalogue.js"></script>
+  <script defer src="js/shop.js"></script>
+  
+</head>
+<body class="bag-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <noscript>Turn on JavaScript to change quantities and build your bag.</noscript>
+  <nav aria-label="Main" class="shop-nav menu">
+      <a class="brand" href="index.html" rel="home" aria-label="Oria home"><img src="images/oria.svg" width="300" height="111" alt="Oria"></a>
+      <div class="routes">
+        <a href="index.html#oils">Our oils</a>
+        <a href="index.html#pairings">Pairings</a>
+        <a href="index.html#delivery">Delivery</a>
+      </div>
+      <a class="bag-link" href="bag.html" aria-current="page"><svg class="icon icon-bag" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4.4 7.5h15.2l1.25 12.4a1.65 1.65 0 0 1-1.65 1.8H4.8a1.65 1.65 0 0 1-1.65-1.8L4.4 7.5Z"/><path d="M8.1 9V6.2a3.9 3.9 0 1 1 7.8 0V9"/></svg><span>Bag (<span data-bag-count>0</span>)</span></a>
+    </nav>
+  <main id="main" data-cart>
+    <h1 class="ts-title" tabindex="-1">Your bag</h1>
+    <section data-empty class="empty" hidden aria-labelledby="empty-heading">
+      <div class="empty-art" aria-hidden="true"><img class="bottle" src="images/biancolilla-bottle.webp" width="336" height="1272" alt=""><img class="bottle" src="images/tonda-iblea-bottle.webp" width="336" height="1272" alt=""></div>
+      <h2 class="ts-title" id="empty-heading">Your bag is empty</h2>
+      <p>Choose a mild oil, a peppery one or both.</p>
+      <a class="ts-button" href="index.html#oils">Compare oils</a>
+    </section>
+    <div class="bag-grid" data-full hidden>
+      <section class="contents" aria-label="Bottles in your bag">
+        <h2 class="sr-only">Your oils</h2>
+        <ul class="bag-items">
+          <li class="bag-row" data-row="biancolilla" hidden>
+            <a href="biancolilla.html" class="bag-photo" aria-label="View Biancolilla"><img class="bottle" src="images/biancolilla-mini.webp" width="104" height="394" alt=""></a>
+            <div class="row-name">
+              <h3 class="ts-title"><a href="biancolilla.html">Biancolilla</a></h3>
+              <p class="facts"><span class="swatch biancolilla" aria-hidden="true"></span>Mild<span class="separator"></span>500 ml</p>
+              <p class="per-bottle">€24 each</p>
+            </div>
+            <span class="row-price" data-line-price>€24</span>
+            <div class="row-controls">
+              <div class="stepper" role="group" aria-label="Biancolilla quantity">
+      <button type="button" data-step="-1" aria-label="Decrease Biancolilla quantity"><svg class="icon icon-minus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+      <input type="number" min="1" step="1" required value="1" inputmode="numeric" aria-label="Number of Biancolilla bottles" autocomplete="off">
+      <button type="button" data-step="1" aria-label="Increase Biancolilla quantity"><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+    </div>
+              <button class="text-link" type="button" data-remove="biancolilla">Remove<span class="sr-only"> Biancolilla</span></button>
+            </div>
+          </li>
+          <li class="bag-row" data-row="tonda-iblea" hidden>
+            <a href="tonda-iblea.html" class="bag-photo" aria-label="View Tonda Iblea"><img class="bottle" src="images/tonda-iblea-mini.webp" width="104" height="394" alt=""></a>
+            <div class="row-name">
+              <h3 class="ts-title"><a href="tonda-iblea.html">Tonda Iblea</a></h3>
+              <p class="facts"><span class="swatch tonda-iblea" aria-hidden="true"></span>Peppery<span class="separator"></span>500 ml</p>
+              <p class="per-bottle">€29 each</p>
+            </div>
+            <span class="row-price" data-line-price>€29</span>
+            <div class="row-controls">
+              <div class="stepper" role="group" aria-label="Tonda Iblea quantity">
+      <button type="button" data-step="-1" aria-label="Decrease Tonda Iblea quantity"><svg class="icon icon-minus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+      <input type="number" min="1" step="1" required value="1" inputmode="numeric" aria-label="Number of Tonda Iblea bottles" autocomplete="off">
+      <button type="button" data-step="1" aria-label="Increase Tonda Iblea quantity"><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+    </div>
+              <button class="text-link" type="button" data-remove="tonda-iblea">Remove<span class="sr-only"> Tonda Iblea</span></button>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title" class="ts-title">Order summary</h2>
+        <dl class="totals">
+          <div><dt>Subtotal</dt><dd data-subtotal>€0</dd></div>
+          <div><dt>Delivery</dt><dd data-delivery>€0</dd></div>
+          <div class="grand-total"><dt>Total</dt><dd data-total>€0</dd></div>
+        </dl>
+        <div class="delivery-info">
+          <svg class="icon icon-van" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 18V5h12v13H9m-4 0H2m12 0h2m4 0h2v-7l-4-3h-4m0 5h8"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          <div>
+            <p class="shipping-condition">Delivery is €5 per order, free from €60.</p>
+            <p data-shipping-text></p>
+          </div>
+        </div>
+        <button class="ts-button" type="button" data-review>Review order</button>
+        <p class="demo">This is a demo. No payment or order will be taken.</p>
+      </section>
+      <a href="index.html#oils" class="compare-link"><svg class="icon icon-back" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg> Continue shopping</a>
+    </div>
+    <dialog aria-labelledby="review-title" class="review">
+      <div class="review-inner">
+        <div class="review-top">
+          <h2 class="ts-title" id="review-title">Your order</h2>
+          <button type="button" data-close aria-label="Close order review"><svg class="icon icon-cross" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+        </div>
+        <p class="review-count" data-order-count></p>
+        <ul class="review-list">
+          <li data-review-row="biancolilla"><span class="swatch biancolilla" aria-hidden="true"></span><span data-review-name>Biancolilla</span> <span data-line-price></span></li>
+          <li data-review-row="tonda-iblea"><span class="swatch tonda-iblea" aria-hidden="true"></span><span data-review-name>Tonda Iblea</span> <span data-line-price></span></li>
+        </ul>
+        <dl class="totals">
+          <div><dt>Subtotal</dt><dd data-subtotal>€0</dd></div>
+          <div><dt>Delivery</dt><dd data-delivery>€0</dd></div>
+          <div class="grand-total"><dt>Total</dt><dd data-total>€0</dd></div>
+        </dl>
+        <p class="review-note">This is a preview of your bag. No order has been sent and no payment has been made.</p>
+        <button class="ts-button" type="button" data-close>Back to bag</button>
+      </div>
+    </dialog>
+  </main>
+  <footer class="ts-end dark">
+    <div class="ts-identity">
+      <a class="brand" href="index.html" rel="home" aria-label="Oria home"><img src="images/oria.svg" width="300" height="111" alt="Oria"></a>
+      <p>Sicilian olive oil</p>
+    </div>
+    <nav class="ts-routes" aria-label="Olive oils">
+      <a href="biancolilla.html"><span class="swatch biancolilla" aria-hidden="true"></span>Biancolilla</a>
+      <a href="tonda-iblea.html"><span class="swatch tonda-iblea" aria-hidden="true"></span>Tonda Iblea</a>
+    </nav>
+    <nav class="ts-service" aria-label="Shopping links">
+      <a href="index.html#oils">Compare oils</a>
+      <a href="index.html#delivery">Delivery</a>
+      <a href="bag.html">Bag (<span data-bag-count>0</span>)</a>
+    </nav>
+    <img class="branch" src="images/branch.svg" width="482" height="422" alt="">
+  </footer>
+  <aside class="notice" data-notice hidden aria-label="Bag update">
+    <span data-notice-text></span>
+    <a href="bag.html" data-view-bag>View bag</a>
+    <button type="button" data-undo hidden>Undo</button>
+    <button type="button" data-dismiss aria-label="Dismiss"><svg class="icon icon-cross" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </aside>
+  <p class="sr-only" role="status" aria-atomic="true" data-status></p>
+</body>
+</html>

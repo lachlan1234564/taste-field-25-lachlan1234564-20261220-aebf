@@ -44,10 +44,10 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 18 | complete | [Open](sites/18/index.html) | [Source](source/18/) | [Evidence](proof/18/) |
 | 19 | complete | [Open](sites/19/index.html) | [Source](source/19/) | [Evidence](proof/19/) |
 | 20 | incomplete | — | — | — |
-| 21 | incomplete | — | — | — |
+| 21 | incomplete | [Open](sites/21/index.html) | [Source](source/21/) | — |
 | 22 | incomplete | — | — | — |
 | 23 | incomplete | — | — | — |
-| 24 | unstarted | — | — | — |
+| 24 | incomplete | — | — | — |
 | 25 | unstarted | — | — | — |
 
 ## Per-site observations
@@ -75,6 +75,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 17 | Painting, Prints and Sculpture each changed the highlighted room, route line and instructions together. All six station states opened. At both widths the downloaded brief showed the revised Room 7 destination, visitor maps and both projects. | The red 2 connects the folded guide in the middle to the gallery wall on the museum page. Watching the line change from Painting to Prints explains the turn. The footer brings both case studies back within reach of the brief. |
 | 18 | A renewal moved one loan from 15 to 29 June. Overdue loans fell from two to one, then returned to two on undo. The hold and the renewal limit both prevented renewal. Counts derived from all twelve due dates matched the report, with seven loans in Mitte and five in Nordstadt. | Keeping each title, date, block reason and action together helps on a phone. The brief highlight after renewal points to the new due date. The final row still links to the branch report. |
 | 19 | All six artist previews played. The timetable warnings matched the two calculated overlaps of 20 and 30 minutes at both widths. Cancel restored both conflicts. The saved alternative retained four acts in chronological order after reload and undo. | The stage photographs and timings sit together in the middle. The three-minute walk helps plan a switch. The phone stacks the two stages, which makes clashes harder to spot before the warning. The footer links back to the saved plan. |
+| 21 | No task result recorded. | — |
 
 ## Method and rights
 

@@ -1,0 +1,9 @@
+[
+  ["scroll","#pairings"],
+  ["tap","[data-dish='0']"],
+  ["see","#dish-0 a","Shop Biancolilla"],
+  ["tap","[data-dish='1']"],
+  ["see","#dish-1 a","Shop Tonda Iblea"],
+  ["tap","[data-dish='0']"],
+  ["see","#dish-0 a","Shop Biancolilla"]
+]

@@ -29,8 +29,8 @@
  },
  "status": "Fieldwork is in progress.",
  "counts": {
-  "unstarted": 2,
-  "incomplete": 4,
+  "unstarted": 1,
+  "incomplete": 5,
   "failed": 0,
   "complete": 19
  },
@@ -21159,8 +21159,8 @@
    "briefSHA256": "26530fbb88e52b2f5000e32e862745d1408774d570ba37e352c483a8338596d3",
    "prescribedCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"olive oil shop, two bottles, compare flavour, quantity and bag\" --from auto --start --type --story --media photo --scene auto --views 4 --seed 59071",
    "prescribedSeed": 59071,
-   "startingCommand": null,
-   "seed": null,
+   "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"olive oil shop, two bottles, compare flavour, quantity and bag\" --from auto --start --type --story --media photo --scene auto --views 4 --seed 59071",
+   "seed": 59071,
    "inputs": {
     "CREDITS.md": "e443886d36bda3384921d4e4d086c971070f3c9e07fc562702e3c2bae227c58c",
     "biancolilla-serving.png": "907e2b9ca5905d5d656ccb30aef3bd608f74f72426ac0d594bcc7f2f2b170b91",
@@ -21168,13 +21168,26 @@
     "tonda-iblea-serving.png": "82bb835c06be0f7a8252e5572882457caf940508c0e7275359510d5c78d7005d",
     "tonda-iblea.png": "c0e4b2cad8bd6d1dd7539df6aad6d5f13e67b07e44ebd86f8c230c95d8a72d29"
    },
-   "sources": [],
-   "links": {},
-   "subpages": [],
-   "checks": {},
-   "errors": [
-    "First handoff and independent verification pending."
+   "sources": [
+    "source/21/CREDITS.md",
+    "source/21/input-prompts.md",
+    "source/21/inputs/CREDITS.md"
    ],
+   "links": {
+    "sites": "sites/21/",
+    "source": "source/21/",
+    "website": "sites/21/index.html",
+    "brief": "source/21/brief.txt"
+   },
+   "subpages": [
+    "sites/21/bag.html",
+    "sites/21/biancolilla.html",
+    "sites/21/tonda-iblea.html"
+   ],
+   "checks": {
+    "independentReview": "pending"
+   },
+   "errors": [],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -21184,8 +21197,85 @@
     "inside",
     "interaction"
    ],
-   "hashes": {},
-   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+   "hashes": {
+    "sites/21/CREDITS.md": "3129364b106a3c4b3f4752b9edbffafeaa9dfcd84afe0170a0cad5371b80ba9f",
+    "sites/21/bag.html": "ff43b810bfaaf334f891d23cf3532e26f94f2da455ef786045fef5c7c883b452",
+    "sites/21/biancolilla.html": "f813ea4a7366b18249927b115becd44862dcf511e8d20ef2ebe8889362986a80",
+    "sites/21/css/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+    "sites/21/css/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
+    "sites/21/css/bag.css": "d744e300e90344bb60b6e5c0c10964920eb9abdb5ba8028e519408f222768dee",
+    "sites/21/css/base.css": "437de075af17da251fc5d6eb11ccde86154cd5e898409c5abea8172fba1532ae",
+    "sites/21/css/body.css": "7486ee9df86cc3f7314b03afddd17901b4f8b63ac351fb1ae66762df5481ee2a",
+    "sites/21/css/chapter.css": "998ef54420878dd48dae2a96dce91df0a63d99441be5f9b0f64e78e98552c047",
+    "sites/21/css/font.css": "02d57a55c09ce3cec16200f39ec91d8c233f2100e0f2f7b1a616265a6fe5f485",
+    "sites/21/css/oil.css": "bca6ca010d24b2b54dcd56ace73b90926bb375cd88ccf8b404ac243205da2ccc",
+    "sites/21/css/opening.css": "2d6155c762d2fda2696b868e5c2f894937d6f3c8c7eb13b4274997f8773e6621",
+    "sites/21/css/reflow.css": "ca1d17d9bda9260f5411e448b9d6ca3e15e935bdb7f04f6d98230953c9da7c61",
+    "sites/21/css/scene.css": "b6dc9c09d99d21c2637d1fd0cff9d995206c3254855cc4e126e2d69ffa58830a",
+    "sites/21/css/surface-far.svg": "fddbde67c570920d010c3a8dda4edf7c41454e49c532e156f7909f9710262a9e",
+    "sites/21/css/surface-near.svg": "2ff8483f8bcbb3695678a51adf96b3025c841248c13311f66ef1b986e182bb0a",
+    "sites/21/css/surface.css": "5733c74f440e16b99b726b68471d7e0e5d8c3584b80593d0851571b9504325ad",
+    "sites/21/images/biancolilla-1122.webp": "ef01d0574cc48a58780521966286df8dc3870418777b578e96b1a3cb1d3eaff4",
+    "sites/21/images/biancolilla-488.webp": "d1f5b9655a5c19efe564fd1a7ff63c7a1ed502e113c98ec2e9195a2c1f5fdfe5",
+    "sites/21/images/biancolilla-800.webp": "c8e048645507d0e5246e6c414c4b7e438f9f9050a82bb310e47e6f2f45b70ed5",
+    "sites/21/images/biancolilla-bottle.webp": "b06a45705967879a3afc8e2ba95089528bff0e7912f24552e8dcf9df14d70f61",
+    "sites/21/images/biancolilla-mini.webp": "8eba3c1007cd6b4ba171c5627f2c956a22c572a1840e2583604a727dcc48537c",
+    "sites/21/images/biancolilla-serving-1008.webp": "350d728f911e2ebc0c0a22d542d56298063cf2aaded3f085aca4e4123b654f52",
+    "sites/21/images/biancolilla-serving-1536.webp": "3f098d2dca804e2cc19387cec81ec77c774b96843f3063efa07f4028aa915a41",
+    "sites/21/images/biancolilla-serving-640.webp": "ff8c9697129b16ad490de4068beb76d5ab0bc2e8c1321e5f5d2fc08111b31d14",
+    "sites/21/images/branch.svg": "83a12a59f71555ca39471139d4a16273b1f9878a23fabcd4c5acf74c30ab8669",
+    "sites/21/images/olive.svg": "8ded7109085a03049aef3550a4268dc0bfb3154974c38b890c09eab845ea7d84",
+    "sites/21/images/oria.svg": "0c844fe78db4c98a9e7faa28585aa0d173b9cd1a0311f23ce84eebe6ea18f8ba",
+    "sites/21/images/tonda-iblea-1122.webp": "718c516e273b87d696c25fb3882258cfdd6db3c6d552c686004678c080741ce7",
+    "sites/21/images/tonda-iblea-488.webp": "76b8976ef1f0b16417a1affbef830719881b478fa58481c494da5a23f3f3542b",
+    "sites/21/images/tonda-iblea-800.webp": "a0c31ba21d6d7e6b835b0ee349e6e203d22f9142276289e129501854b69f9aa5",
+    "sites/21/images/tonda-iblea-bottle.webp": "2e22a149c45f69ddebef2c964952462e20e23b5473c51358e49bacfbea7a15ec",
+    "sites/21/images/tonda-iblea-mini.webp": "76321d0d7b4e37356d290eefc8a6d77e0f8834687f2ecc5555ecd178181647a4",
+    "sites/21/images/tonda-iblea-serving-1008.webp": "83b35fdebe2b914821ef70172fff4c71e5c483bcba1a1eef93c808a5344cb36c",
+    "sites/21/images/tonda-iblea-serving-1536.webp": "9bec130b752c9aec862eafeba62329d1309e8bb61c2da13440f76ffcdae96832",
+    "sites/21/images/tonda-iblea-serving-640.webp": "ed6a198dfb70808e60ff39587ed1119fe94f38e0f2343a761de88f4243d5560a",
+    "sites/21/index.html": "499bece4c6cc429bc46870045d2016b002dbb38e45f60f2e2ff045ec5792e707",
+    "sites/21/js/catalogue.js": "820ddfef8456b54db668bd24586aa1a93071732444cf626e752000bc15d33eef",
+    "sites/21/js/chapter.js": "1b72726a149d8e96218e3c22464ffcd3cea5c4b69f56361adc9595c7dda28b2b",
+    "sites/21/js/scene.js": "3db37cfd8199f01ed15d58ec3c86cac2dc8372373e1a7bac006d7f933e72c456",
+    "sites/21/js/shop.js": "93e0057321a4ce686b644262baaf64f523ac914547b8d26c295885cffb47b3f7",
+    "sites/21/tonda-iblea.html": "7fd70ba569512d9e6cd7591aa49f3a62ecf317e6b3229a9aa94046a5c9318d0e",
+    "source/21/CREDITS.md": "581bfc2dc05e4ad9c02357f676ff3b4ee6af48b6881ac9e1591810ca5368057c",
+    "source/21/NOTES.md": "a053e2956a0637320dbb6e307ad534fd36a3fbaa2fe36511163a36d92bdfcec9",
+    "source/21/brief.txt": "26530fbb88e52b2f5000e32e862745d1408774d570ba37e352c483a8338596d3",
+    "source/21/checks/compare.json": "0b8f8d42d2f6db895c6d04601ab60c99a66ea73558cb3203c9599674b06f5602",
+    "source/21/checks/pairing.json": "5504e95a2d1ff1fd715eabce12dd2cb64254170a374304f1de05d3d3944f1d00",
+    "source/21/checks/product.json": "44880f37b8f157c86211550c22157b5c305bee05cc9d8aa10cdfb32cbe903f9d",
+    "source/21/input-prompts.md": "0df8af5d12192a7600ba6d068c071cd21b7b414d3263ff7236c5b52d2bacbbb4",
+    "source/21/inputs/CREDITS.md": "e443886d36bda3384921d4e4d086c971070f3c9e07fc562702e3c2bae227c58c",
+    "source/21/inputs/biancolilla-serving.png": "907e2b9ca5905d5d656ccb30aef3bd608f74f72426ac0d594bcc7f2f2b170b91",
+    "source/21/inputs/biancolilla.png": "e410a676c54e5ddcfa556b7ee23365bb98434844b2ccc108297fbfc514824950",
+    "source/21/inputs/tonda-iblea-serving.png": "82bb835c06be0f7a8252e5572882457caf940508c0e7275359510d5c78d7005d",
+    "source/21/inputs/tonda-iblea.png": "c0e4b2cad8bd6d1dd7539df6aad6d5f13e67b07e44ebd86f8c230c95d8a72d29",
+    "source/21/tools/branch.mjs": "0c8cc63583458e4501806de9759a0674537f9572adb628eb119577151777e683",
+    "source/21/tools/inspect.mjs": "9d83076658229d4c809d8fb7191cb02c88e273590c45c48f76600dcba6d0078d",
+    "source/21/tools/layout.mjs": "ba35690bf36e7a66a46f22a633e12ea8543497e0034e35ea94d67abeac64b8b9",
+    "source/21/tools/pages.mjs": "7585741d76d505211a39d196e5600c0004f48db5214e3d71615c7454326cf580",
+    "source/21/tools/prepare.mjs": "7aa6b743c5a748b18edd70563f4a89fcadfb622bc7e0a91328df6f6f76da8767",
+    "source/21/tools/verify.mjs": "20243ec964a836f97c04f8fd8f88bd8d184ce570c5c88fe00007a1c7f5408ec6"
+   },
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+   "frozenAt": "2026-12-19T18:13:30+00:00",
+   "handoff": "first",
+   "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+   "direction": "Light",
+   "prescribedDrawVerified": true,
+   "prescribedDrawRecorded": true,
+   "rawHandoffFiles": 58,
+   "siteBytesPreserved": true,
+   "linkAudit": {
+    "sourceFiles": 42,
+    "htmlFiles": 4,
+    "localReferences": 193,
+    "unresolvedLocalPaths": [],
+    "possibleMissingFragments": [],
+    "externalReferencesNotFollowed": 0
+   }
   },
   {
    "id": "22",
@@ -21259,7 +21349,7 @@
   },
   {
    "id": "24",
-   "status": "unstarted",
+   "status": "incomplete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -21272,10 +21362,10 @@
    "sources": [],
    "links": {},
    "subpages": [],
-   "checks": {
-    "independentReview": "Skipped — builder not started."
-   },
-   "errors": [],
+   "checks": {},
+   "errors": [
+    "First handoff and independent verification pending."
+   ],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -21285,7 +21375,8 @@
     "inside",
     "interaction"
    ],
-   "hashes": {}
+   "hashes": {},
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
   },
   {
    "id": "25",

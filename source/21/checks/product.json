@@ -1,0 +1,15 @@
+[
+  ["tap","[data-photo='1']"],
+  ["see","[data-photo='1'][aria-pressed='true']"],
+  ["tap","[data-photo='0']"],
+  ["see","[data-photo='0'][aria-pressed='true']"],
+  ["tap","[data-step='1']"],
+  ["see","[data-value]","€48"],
+  ["tap","[data-add]"],
+  ["see","[data-notice-text]","Added 2 × Biancolilla"],
+  ["tap","[data-dismiss]"],
+  ["tap","details:last-child summary"],
+  ["see","details:last-child p","focaccia"],
+  ["reopen"],
+  ["see",".shop-nav [data-bag-count]","2"]
+]

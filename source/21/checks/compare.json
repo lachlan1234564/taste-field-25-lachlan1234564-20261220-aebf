@@ -1,0 +1,13 @@
+[
+  ["tap",".opening .ts-button"],
+  ["see",".compare h2","Compare the oils"],
+  ["tap","[data-buy='biancolilla'] [data-step='1']"],
+  ["tap","[data-add='biancolilla']"],
+  ["see","[data-notice-text]","Added 2 × Biancolilla"],
+  ["tap","[data-dismiss]"],
+  ["tap","[data-add='tonda-iblea']"],
+  ["see","[data-notice-text]","Added 1 × Tonda Iblea"],
+  ["tap","[data-dismiss]"],
+  ["scroll","#delivery"],
+  ["see","[data-bag-line]","3 bottles · €77 including delivery"]
+]

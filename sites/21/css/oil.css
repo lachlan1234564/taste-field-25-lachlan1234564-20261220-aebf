@@ -1,0 +1,103 @@
+.product {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  grid-template-areas: "back back" "photo details"; align-items: start;
+  column-gap: clamp(2.5rem,6.5vw,7.5rem); width: min(calc(100% - var(--edge)*2),83rem);
+  margin: 0 auto; padding-top: 1.1rem;
+}
+.product .compare-link { grid-area: back; margin-bottom: 1.05rem; justify-self: start; }
+.gallery { grid-area: photo; }
+.photos {
+  position: relative; overflow: hidden; background: #ead9c6;
+  height: clamp(32rem, min(47vw, 70svh), 52rem); touch-action: pan-y pinch-zoom;
+}
+.photos > div { position: absolute; inset: 0; }
+.photos .studio {
+  display: flex; justify-content: center; container-type: size;
+  --wall: url(../images/biancolilla-800.webp);
+}
+.photos .studio.tonda-iblea { --wall: url(../images/tonda-iblea-800.webp); }
+.photos .studio img { height: 100%; width: auto; max-width: none; }
+/* Preserve the diameter of the bottle at every aspect ratio. Only the
+   unoccupied left and right margins of the studio wall extend. */
+@supports (height: 1cqh) {
+  .studio::before, .studio::after {
+    content: ""; position: absolute; inset-block: 0; width: calc(50% - 15cqh);
+    background: var(--wall) left center / 320% 100% no-repeat;
+  }
+  .studio::before { left: 0; }
+  .studio::after { right: 0; background-position: right center; }
+}
+.table-view img { height: 100%; width: 100%; object-fit: cover; object-position: 55% 50%; }
+.photo-picker { display: flex; justify-content: center; gap: .95rem; margin-top: 1.18rem; }
+.photo-picker button {
+  width: 4.6rem; height: 4rem; position: relative; padding: .2rem;
+  border: 1px solid transparent; transition: border-color .22s;
+}
+.photo-picker button[aria-pressed="true"] { border-color: currentColor; }
+.photo-picker button:hover { border-color: #192f23a6; }
+.photo-picker img { width: 100%; height: 100%; object-fit: cover; object-position: 54% 57%; }
+.product-copy { grid-area: details; align-self: center; max-width: 33rem; margin-bottom: 4rem; }
+.product-copy h1 { font-size: clamp(3.25rem,5.2vw,5.65rem); }
+.product-facts { display: flex; justify-content: space-between; align-items: center; margin: 1rem 0 1.4rem; }
+.product-facts .facts { font-size: clamp(1.1rem,1.65vw,1.5rem); }
+.product-facts .unit-price { font-size: clamp(1.75rem,2.25vw,2.1rem); font-weight: 545; line-height: 1.2; }
+.description { font-size: clamp(1.15rem,1.42vw,1.45rem); max-width: 39ch; text-wrap: pretty; color: var(--muted); }
+.buy { margin-top: 2.35rem; }
+.buy .ts-button { justify-content: space-between; }
+.delivery-note { display: flex; align-items: center; gap: .7rem; margin: 1.35rem 0 2.25rem; color: var(--muted); }
+.delivery-note .icon { width: 1.42rem; height: 1.42rem; }
+.attributes { border-bottom: 1px solid var(--line); }
+details { border-top: 1px solid var(--line); }
+summary {
+  display: flex; justify-content: space-between; align-items: center;
+  cursor: pointer; padding: 1.12rem 0; list-style-type: none; font-size: 1.125rem; font-weight: 545;
+}
+summary::-webkit-details-marker { display: none; }
+summary .icon { width: 1.21rem; height: 1.21rem; transition: transform .24s var(--ease); }
+details[open] summary .icon { transform: rotate(45deg); }
+details p { padding: 0 1rem 1.15rem 0; line-height: 1.5; max-width: 47ch; color: var(--muted); font-size: 1.055rem; }
+.alternative { display: grid; place-items: center; margin: clamp(4rem,7vw,7rem) var(--edge); }
+.alternative a { display: flex; align-items: center; gap: 2.2rem; font-size: clamp(1.05rem,1.42vw,1.45rem); }
+.alternative .bottle { height: 9.3rem; width: auto; transform: rotate(-9deg); filter: drop-shadow(6px 4px 4px #37251425); transition: transform .43s var(--ease); }
+.alternative .alt-name { display: block; font-size: clamp(1.8rem, 2.8vw, 3rem); margin-top: .38rem; }
+.alternative .icon { width: 1.63em; height: 1.63em; transition: transform .3s var(--ease); }
+@media (hover:hover) {
+  .alternative a:hover .bottle { transform: rotate(-4deg); }
+  .alternative a:hover .icon { transform: translateX(.23em); }
+}
+@media (width > 47.5em) and (width <= 65em) {
+  .product { grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 4.1vw; }
+  .product-copy h1 { font-size: clamp(2.65rem,5.5vw,3.6rem); }
+  .product .ts-button { padding-inline: 1.1rem; gap: .6rem; }
+  .product .buy { gap: .65rem; grid-template-columns: auto 1fr; }
+  .product .stepper input { max-width: 2.12rem; }
+  .photos { height: 30rem; }
+  .product-copy { margin-bottom: 0; }
+  .delivery-note { font-size: .95rem; }
+}
+@media (width <= 47.5em) {
+  .product { display: flex; flex-direction: column; padding-top: .25rem; width: min(100%,33rem); align-items: stretch; }
+  .product .compare-link { align-self: start; margin: .08rem var(--edge) .34rem; font-size: .965rem; }
+  .gallery { position: relative; }
+  .photos { height: clamp(17rem,min(43svh,96vw),28rem); }
+  .photo-picker { position: absolute; margin: 0; gap: .32rem; bottom: .9rem; left: .94rem; flex-direction: column; }
+  .photo-picker button { border: 1px solid transparent; width: 3.15rem; height: 3.15rem; padding: .13rem; background: var(--paper); }
+  .product-copy { margin: 1.7rem var(--edge) 0; align-self: stretch; }
+  .product-copy h1 { font-size: clamp(2.65rem,11.5vw,3.9rem); }
+  .product-facts { margin: .7rem 0 .88rem; }
+  .product-facts .unit-price { font-size: 1.5rem; }
+  .description { font-size: 1.08rem; }
+  .product .buy { margin-top: 1.4rem; gap: .65rem; grid-template-columns: auto 1fr; }
+  .buy .ts-button { padding-inline: 1.18rem; gap: .66rem; min-height: 3.15rem; }
+  .stepper input { max-width: 2.38rem; }
+  .delivery-note { margin: .96rem 0 1.55rem; font-size: .92rem; gap: .52rem; }
+  .alternative a { gap: 1.5rem; font-size: 1rem; }
+  .alternative .alt-name { font-size: clamp(1.38rem,6vw,1.9rem); }
+  .alternative .bottle { height: 6.5rem; }
+  .alternative .icon { width: 1.36rem; height: 1.36rem; }
+}
+@media (width <= 22.5em) {
+  .buy .ts-button { padding-inline: .88rem; font-size: .95rem; gap: .3rem; }
+  .stepper input { max-width: 2rem; }
+  .alternative a { gap: 1rem; }
+}

@@ -1,0 +1,149 @@
+/* A diagonal shaft of Sicilian light between the navigation and the offer. */
+.opening {
+  --margin: clamp(1.75rem, 3.55vw, 5.25rem);
+  position: relative; display: grid; align-items: center;
+  isolation: isolate; overflow: hidden;
+  min-height: clamp(max(40rem,53vw),100svh,68vw);
+  grid-template-columns: 65% 1fr;
+}
+.opening .menu {
+  display: flex; flex-direction: column; align-items: flex-start;
+  position: absolute; top: var(--margin); left: var(--edge); right: var(--edge); z-index: 2;
+  pointer-events: none;
+}
+.opening .menu a { pointer-events: auto; }
+.opening .brand { width: clamp(7rem, 10.15vw, 12rem); }
+.opening .routes { flex-direction: column; align-items: flex-start; gap: 0; margin-top: clamp(1.6rem, 3.14vw, 4.5rem); }
+.opening .routes a { font-size: clamp(1.05rem,1.25vw,1.4rem); min-height: 2.44em; }
+.opening .bag-link { position: absolute; right: 0; top: 0; font-size: clamp(1.07rem,1.26vw,1.4rem); }
+.opening .branch { position: absolute; width: 16.3vw; bottom: 3%; left: -2.9%; transform: rotate(-12deg); opacity: .72; z-index: -2; }
+.opening .work {
+  position: absolute; inset: 0 28.3% 0 8.6%; overflow: clip; z-index: -1;
+  clip-path: polygon(28% 0, 100% 0, 72% 100%, 0 100%);
+  background: #e4caa3;
+}
+.sunlit {
+  position: absolute; height: 90%; bottom: 0; left: 50%;
+  aspect-ratio: 1.5; transform: translateX(-45.2%);
+  --stone: url(../images/biancolilla-serving-1536.webp);
+  --leaves: url(../images/tonda-iblea-serving-1536.webp);
+}
+.table-photo { width: 100%; height: 100%; max-width: none; }
+/* Continue the stone and the overhanging branch into the upper margin. */
+.sunlit::before, .sunlit::after {
+  content: ""; position: absolute; top: -12%; left: 0; width: 100%; height: 48%;
+  pointer-events: none; background: var(--stone) right top / 157% auto no-repeat;
+  mask-image: linear-gradient(black 0 25.5%, transparent 28%),
+    radial-gradient(ellipse 20% 56% at 33% 0%,black 42%,transparent 99%),
+    radial-gradient(ellipse 33% 66% at 90% 0%,black 45%,transparent 100%);
+}
+.sunlit::after {
+  width: 55%; height: 55%; background: var(--leaves) left top / 192% auto no-repeat;
+  mask-image: radial-gradient(ellipse 86% 97% at 3% 0%, black 0 84%, transparent 100%);
+}
+.second-bottle {
+  position: absolute; height: 65.8%; aspect-ratio: 336/1272;
+  left: 32.3%; bottom: 33.9%; transform: scaleX(1.065); transform-origin: bottom; z-index: 1;
+}
+.second-bottle::before {
+  content: ""; position: absolute; left: 33%; bottom: 1.45%; width: 91%; height: 11.8%;
+  background: #3c210872; transform: skewY(-11deg); transform-origin: 0 100%; filter: blur(1px);
+}
+.second-bottle::after {
+  content: ""; position: absolute; inset: 95% .4% .24% 5%; border-radius: 50%; z-index: -1;
+  background: #361e07e3; filter: blur(.21vw);
+}
+.second-bottle img { width: 100%; height: 100%; max-width: none; position: relative; }
+/* Align the yellow label and shoulder with the table light. The studio
+   bottle supplies its foot where the serving still has a plate. */
+@supports (mask-image: linear-gradient(black,transparent)) {
+  .second-bottle .facing {
+    position: absolute; inset: .5% 2.6% .3% 2.25%; pointer-events: none;
+    background: var(--leaves) 67.26% 13.76% / 684% 124.24% no-repeat;
+    clip-path:polygon(
+     25.1% 0.9%,28% .47%,35% .18%,50% 0,65% .21%,73% .47%,75% .9%,75% 4.85%,74% 5.9%,74.65% 7.2%,74% 8.8%,72.45% 9.2%,72.55% 17.8%,73.4% 19%,74.6% 19.68%,78.8% 20.64%,88% 22.21%,93% 23.6%,97% 25.47%,99% 27.1%,99.8% 29.9%,100% 32.1%,100% 100%,0 100%,0 29%,1.3% 27%,3.8% 25.2%,6.5% 24.1%,10.65% 22.5%,16.4% 21.5%,23.3% 20.44%,28% 19.2%,29% 18.37%,29.4% 9.25%,24.47% 8.9%,24.66% 7.13%,25.4% 6%,24.45% 4.71%
+    );
+    mask-image:linear-gradient(#000 0 82.1%,transparent 85%);
+  }
+  .second-bottle .bottle {mask-image:linear-gradient(transparent 79%,#000 80%);}
+}
+.front-bottle { position: absolute; left: 47%; top: 1.8%; width: 14.4%; height: 74.5%; z-index: 1; }
+.opening .sunlit a:focus-visible { border-radius: 45% 45% 10% 10%; box-shadow: 0 0 0 6px var(--ink); outline-offset: 1px; }
+.opening:has(.front-bottle:is(:hover,:focus-visible)) .context a:first-child span:nth-child(2),
+.opening:has(.second-bottle:is(:hover,:focus-visible)) .context a:last-child span:nth-child(2) { text-decoration: underline; }
+.offer {
+  position: relative; z-index: 1; grid-column: 2; justify-self: center;
+  width: max(21.65vw, 18rem); max-width: calc(100% - var(--edge) * 1.6);
+  padding: max(8.5rem,10vw) 0 clamp(7.25rem,8.3vw,10rem);
+}
+.opening .title { font-size: clamp(4.25rem, 6.4vw, 8rem); line-height: .99; letter-spacing: -.015em; }
+.opening .context {
+  margin-top: clamp(1.95rem, 3vw, 3.9rem);
+  font-size: clamp(1rem,1.35vw,1.5rem); font-weight: 495;
+}
+.context a {
+  display: grid; grid-template-columns: auto 1.28fr 1fr auto; gap: .65em;
+  align-items: center; min-height: max(2.15em, 44px); text-wrap: nowrap;
+}
+.context .taste-name { color: #e2e1d4; font-weight: 415; }
+.context a:hover span:nth-child(2) { text-decoration: underline; }
+.offer p { font-size: clamp(.95rem,1.12vw,1.3rem); color: #d2d4c7; margin-top: .72rem; }
+.opening .action { margin-top: clamp(1.9rem, 3.1vw, 3.7rem); }
+.opening .ts-button {
+  min-height: 3.26em; font-size: clamp(1.055rem,1.3vw,1.5rem);
+  font-weight: 580; padding: .95em 1.66em; gap: 1.8em;
+}
+@media (width > 47.5em) and (width <= 71.25em) {
+  .opening { grid-template-columns: 64.5% 1fr; min-height: min(100svh, 79vw); }
+  .opening .title { font-size: 6.4vw; }
+  .offer { max-width: calc(100% - var(--edge) * 1.35); width: min(26vw,17.5rem); }
+  .opening .context { font-size: clamp(.96rem,1.52vw,1.1rem); }
+}
+@media (width > 47.5em) and (width <= 60.3125em) {
+  .opening { grid-template-columns: 61% 1fr; min-height: 40rem; }
+  .opening .work { inset-inline: 7.8% 34.6%; clip-path: polygon(24% 0,100% 0,82% 100%,0 100%); }
+  .opening .brand { width: 5.9rem; }
+  .opening .routes a { font-size: 1rem; }
+  .opening .title { font-size: clamp(3.2rem, 6.4vw, 3.95rem); }
+  .offer { width: 30.5vw; }
+  .opening .context { font-size: .944rem; }
+  .opening .branch { width: 16vw; }
+  .opening .ts-button { gap: 1.3rem; }
+}
+@media (width <= 47.5em) {
+  .opening { display: flex; flex-direction: column; min-height: min(100svh,225vw); }
+  .opening .menu { position: static; width: 100%; min-height: var(--nav-height); padding: .87rem var(--edge); display: grid; grid-template-columns: auto 1fr auto; align-items: center; }
+  .opening .brand { width: clamp(4.7rem,19vw,5.85rem); }
+  .opening .bag-link { position: static; font-size: inherit; }
+  .opening .routes { flex-direction: row; gap: clamp(.9rem, 4.6vw, 1.8rem); margin: 0; }
+  .opening .routes a { font-size: inherit; }
+  .opening .work { position: relative; inset: auto; width: 100%; height: clamp(84vw, calc(100svh - 24.45rem), 116vw); clip-path: polygon(15% 0,100% 0,85% 100%,0 100%); }
+  .opening .branch { display: none; }
+  .sunlit {
+    --stone: url(../images/biancolilla-serving-1008.webp);
+    --leaves: url(../images/tonda-iblea-serving-1008.webp);
+  }
+  .offer { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: none; margin-block: auto; padding: 2.05rem var(--edge) 2.6rem; }
+  .opening .title { font-size: clamp(2.45rem, 11.5vw, 4.55rem); text-align: center; }
+  .opening .title br { display: none; }
+  .opening .context { width: min(100% - 2rem, 18.75rem); margin-top: 1.06rem; font-size: 1rem; }
+  .context a { min-height: 2.42rem; }
+  .offer p { font-size: .95rem; margin-top: .52rem; }
+  .opening .action { margin-top: 1.47rem; }
+  .opening .ts-button { min-height: 3.18rem; padding-block: .7rem; }
+}
+@media (width <= 23.4375em) {
+  .opening .brand { width: 4.1rem; }
+  .opening .work { height: clamp(83vw, calc(100svh - 22.5rem), 114vw); }
+  .opening .context { width: min(100%, 17rem); }
+  .opening .offer { padding-block: 1.65rem 2rem; }
+}
+@media (width <= 24em) and (height < 38.5em) {
+  .opening .menu { min-height: 3.75rem; padding-block: .4rem; }
+  .opening .offer { padding-block: 1.12rem; }
+  .opening .context { margin-top: .46rem; }
+  .context a { min-height: 2.18rem; }
+  .offer p { margin-top: .18rem; }
+  .opening .action { margin-top: .78rem; }
+  .opening .ts-button { min-height: 2.88rem; }
+}

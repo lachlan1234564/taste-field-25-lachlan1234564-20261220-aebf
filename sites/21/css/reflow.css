@@ -1,0 +1,76 @@
+/* At high browser text magnification, reflow the controls rather than putting
+   a minimum width on the page. 20em is below the ordinary phone layout. */
+@media (width < 20em) {
+  :root { --edge: max(.5rem,5vw); }
+  html { scroll-padding-top: 0; }
+  .menu.shop-nav,.opening .menu {
+    grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "mark bag" "links links";
+    position: static; min-height: auto; padding-block: .55rem; row-gap: .4rem;
+  }
+  .menu .brand,.opening .menu .brand { grid-area: mark; width: min(30vw,5rem); }
+  .menu .routes,.opening .menu .routes { grid-area: links; justify-content: space-between; gap: .3rem; flex-wrap: wrap; }
+  .menu .bag-link { grid-area: bag; gap: .25em; }
+  .menu .bag-link, .opening .menu .bag-link, .menu .routes a, .opening .menu .routes a { font-size: .875rem; }
+  .opening .work { height: 96vw; }
+  .opening .offer { padding-block: 1.5rem; }
+  .opening .title { font-size: min(16vw,2.6rem); }
+  .opening .context { width: 100%; font-size: .92rem; }
+  .opening .context a { grid-template-columns: auto minmax(0,1fr) auto; gap: .13em .45em; padding-block: .28em; }
+  .context a .taste-name { grid-column: 2; grid-row: 2; font-size: .9em; }
+  .context a > span:nth-child(2) { text-wrap: wrap; overflow-wrap: anywhere; }
+  .ts-button,.opening .ts-button { padding: .8em 1em; font-size: .93rem; gap: .56em; min-height: 2.7rem; }
+  .ts-button .icon { width: 1em; }
+  .compare > h2,.ts-title, .tc-copy h2, [data-cart] h1 { font-size: min(11vw,1.85rem); }
+  .comparison,.ts-end { grid-template-columns: minmax(0,1fr); }
+  .comparison { gap: 2rem; }
+  .choice-photo { aspect-ratio: 1; }
+  .choice .facts,.product-facts .facts { font-size: .87rem; flex-wrap: wrap; }
+  .tp-choose { justify-content: center; flex-wrap: wrap; gap: .65rem; }
+  .tp-choose button { font-size: .93rem; }
+  .together .bottle { width: 28vw; }
+  .together .ts-button { gap: .53rem; flex-wrap: wrap; }
+  .ts-end .brand { width: 39vw; }
+  .ts-end .branch { width: 35vw; }
+  .ts-end .ts-identity p { font-size: .89rem; }
+  .ts-end .ts-service,.ts-end .ts-routes { min-width: 0; }
+  .ts-end nav a { padding-block: .25rem; }
+  .product-copy h1,.empty h2 { font-size: min(12.4vw,2rem); }
+  .product-facts { flex-wrap: wrap; gap: .5rem; }
+  .product .buy { grid-template-columns: 1fr; }
+  .stepper, .bag-row .stepper { grid-template-columns: minmax(44px,1fr) minmax(2rem,auto) minmax(44px,1fr); justify-self: stretch; }
+  .product .stepper input { margin-inline: auto; max-width: 2.25rem; }
+  .product .buy-button { padding-inline: 1rem; flex-wrap: wrap; }
+  .product .photos { height: 105vw; }
+  .photo-picker { left: 3vw; bottom: 3vw; }
+  .photo-picker button { width: max(44px,16vw); height: max(44px,16vw); }
+  .alternative a { gap: .85rem; font-size: .86rem; }
+  .alternative .bottle { height: 4rem; }
+  .alternative .alt-name { font-size: 1.05rem; }
+  .alternative .icon { display: none; }
+  .bag-row { grid-template-columns: 21vw 1fr; grid-template-areas: "image name" "image price" "controls controls"; gap: .6rem; }
+  .row-name h3 { font-size: min(9.6vw,1.26rem); }
+  .row-name .facts { flex-wrap: wrap; }
+  .row-controls { flex-wrap: wrap; gap: .31rem; justify-content: space-between; }
+  .bag-photo .bottle { height: 4rem; }
+  .empty-art .bottle { height: 8rem; }
+  .totals > div,.review-list li { font-size: 1rem; flex-wrap: wrap; gap: .42rem; }
+  .review-inner { padding: .73rem; }
+  .review h2,.summary h2 { font-size: 1.25rem; }
+  .notice { flex-wrap: wrap; width: calc(100% - 1rem); padding: .45rem; gap: .25rem; }
+  .notice > span { width: 100%; }
+  .notice [data-dismiss] { margin-left: auto; }
+  .notice:not([hidden]) { top: 1rem; bottom: auto; }
+}
+@media (min-width: 20em) and (max-width: 23em) {
+  .bag-row { column-gap: .72rem; }
+  .row-controls { gap: .7rem; }
+  .buy { grid-template-columns: minmax(0,auto) 1fr; }
+}
+@media (max-height: 750px) and (width <= 47.5em) {
+  [data-cart] { padding-top: 1.5rem; }
+  [data-cart] h1 { margin-bottom: 1rem; }
+  .bag-grid { gap: 1.35rem; }
+  .bag-row { padding-block: 1rem; }
+  .summary h2 { font-size: 1.45rem; margin-bottom: .9rem; }
+  .totals .grand-total { margin-top: .85rem; padding-top: .9rem; }
+}
