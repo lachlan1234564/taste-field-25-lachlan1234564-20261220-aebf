@@ -1,0 +1,75 @@
+/* Leave room for longer words and a larger browser text setting. */
+:where(h1, h2, p, label, button, a, li, dd, dt, .sum) { overflow-wrap:break-word; hyphens:manual; }
+@media (max-width:19.99em) {
+  :root { --side:5.2vw; --space:2.6rem; --h1:1.7rem; --h2:1.52rem; }
+  .site-header, .site-header:not(.index-nav) { padding-block:.8rem .65rem; flex-wrap:wrap; gap:.45rem 1rem; }
+  .wordmark { font-size: min(12.4vw,1.58rem); min-width:0; }
+  .site-header .wordmark { width:100%; }
+  .enquire-link { margin:0; }
+  .menu-trigger { margin:0 0 0 auto; }
+  .main-nav { max-height:66dvh; overflow:auto; }
+  .ts-salon { grid-template-columns:1fr 1fr; grid-template-areas:"menu menu" "intro intro" "other lake" "work work"; }
+  .ts-salon .index-nav { margin-bottom:1.25rem; }
+  .ts-salon > .intro { padding:0; }
+  .ts-salon .title { font-size:min(1.9rem,13vw); }
+  .ts-salon .context { margin-top:1rem; }
+  .ts-salon .other { margin-top:1.4rem; width:84%; }
+  .ts-salon .lake-art { width:95%; }
+  .ts-salon > .work { margin-top:1rem; }
+  .ts-salon .button { width:100%; padding-inline:.45rem; }
+  .ts-salon .button .icon { display:none; }
+  .picture-tools { flex-direction:column; margin-top:.65rem; gap:.25rem; }
+  .room-option { grid-template-columns:auto 1fr; gap:.5rem; }
+  .room-option-price { grid-column:2; }
+  .room-option-name,.room-option-price { font-size:1.23rem; }
+  .room-option-name small { line-height:1.4; font-size:1rem; }
+  .room-option small,.room-actions,.room-option-name { min-width:0; }
+  .room-actions { flex-direction:column; align-items:stretch; }
+  .room-actions .button { width:100%; }
+  .room-actions .text-link { align-self:center; }
+  .room-actions .icon,.room-actions .button .icon { display:none; }
+  .tc-copy h2,.detail-second h2,.example h2,.credits h2,.request h1,.room-intro h1 { font-size:min(12.6vw,1.7rem); }
+  .room-highlights { display:grid; }
+  .button { font-size:1rem; padding-inline:.7em; gap:.51em; }
+  .text-link,.room-highlights li,.enquire-link { min-width:0; }
+  .figures { flex-wrap:wrap; }
+  .figures dd { font-size:1.22rem; }
+  .piece-8 { grid-template-columns:1fr; }
+  .sum-top { flex-direction:column; align-items:flex-start; }
+  .miniature { width:100%; }
+  .miniature img { aspect-ratio: 1.5; }
+  .pair,.choice-fields { grid-template-columns:minmax(0,1fr); row-gap:1rem; }
+  .request .summary { display:block; }
+  .summary-photo { aspect-ratio:1.5; margin-bottom:.65rem; }
+  .summary h2 { font-size:1.3rem; }
+  .summary-inner { display:block; padding:0; }
+  .summary .sum-top { flex-wrap:wrap; }
+  .field { font-size:1rem; }
+  .date-display { font-size:.95rem; }
+  .calendar { width:calc(100% - 8px); max-height:calc(100dvh - 8px); }
+  .calendar-body { padding:.55rem .4rem; }
+  .calendar-top h2 { font-size:1.18rem; }
+  .calendar-top .plain { margin-right:0; }
+  .calendar-selection { gap:.25rem; }
+  .calendar-selection button { padding:.3rem; font-size:min(6.2vw,.9rem); }
+  .calendar-selection strong { font-size:min(5.8vw,.935rem); }
+  .week,.days button { font-size: min(7.2vw,.94rem); }
+  .days button { min-height: max(42px,1.66em); }
+  .month-picker { font-size:min(6vw,1.05rem); gap:.2rem; }
+  .calendar-actions { flex-direction:column-reverse; }
+  .calendar-actions .button { min-height:2.1rem; padding:.6rem .85rem; }
+  .footer-wrap { grid-template-columns:1fr; gap:1rem; }
+  .to-top { grid-area:auto; width:2.4rem; height:2.4rem; }
+  .ts-end nav a,.colophon a { max-width:100%; }
+  .gallery-wrap { padding:12px; }
+  .gallery-stage { gap:0; }
+  .gallery-top { font-size:1rem; }
+  .thumbs { gap:.25rem; }
+  .attribution { font-size:.82rem; }
+  h1,h2,p,.button,.text-link,.sum,.figures,li,nav a, .colophon, .field,.attribution,.gallery-top { hyphens:auto; overflow-wrap:anywhere; }
+}
+@media (forced-colors: active) {
+  .radio-mark::after,.days [aria-current="date"]::after { background-color:CanvasText; }
+  .button, .zoom, .control { border:1px solid ButtonText; }
+  .calendar-selection [aria-pressed=true], .days [aria-pressed=true] { border:2px solid Highlight; }
+}
