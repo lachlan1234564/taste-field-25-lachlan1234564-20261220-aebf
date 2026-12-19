@@ -29,17 +29,17 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 19,
+    "unstarted": 18,
     "incomplete": 5,
     "failed": 0,
-    "complete": 1
+    "complete": 2
   },
-  "completeSubpages": 3,
-  "views": 5,
+  "completeSubpages": 8,
+  "views": 10,
   "sites": [
     {
       "id": "01",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -64,29 +64,948 @@
       "links": {
         "sites": "sites/01/",
         "source": "source/01/",
+        "proof": "proof/01/",
         "website": "sites/01/index.html",
-        "brief": "source/01/brief.txt"
+        "brief": "source/01/brief.txt",
+        "home": "proof/01/home.jpg",
+        "middle": "proof/01/middle.jpg",
+        "end": "proof/01/end.jpg",
+        "phone": "proof/01/phone.jpg",
+        "inside": "proof/01/inside.jpg",
+        "interaction": [
+          "proof/01/interaction-1.jpg",
+          "proof/01/interaction-2.jpg",
+          "proof/01/interaction-3.jpg"
+        ]
       },
       "subpages": [
-        "sites/01/anfrage.html",
-        "sites/01/bildnachweise.html",
-        "sites/01/dach.html",
         "sites/01/garten.html",
-        "sites/01/see.html"
+        "sites/01/see.html",
+        "sites/01/dach.html",
+        "sites/01/anfrage.html",
+        "sites/01/bildnachweise.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "01",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T14:30:55.407Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/01/index.html",
+            "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 2771,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.712,
+            "activeAnimations": 2,
+            "sha256": "e95ee086ed61bbf6f12b844aba715f02063d88395a6c25de0d1a3b6582e319d1"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/01/index.html",
+            "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2771,
+            "maxScroll": 2771,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.712,
+            "activeAnimations": 2,
+            "sha256": "fd1d958736f35b4e5cb1a219eb5f770f274c6fff3a7d10a2735f659714c484f3"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/01/index.html",
+            "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1386,
+            "maxScroll": 2771,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.712,
+            "activeAnimations": 2,
+            "sha256": "b71505ac88825d2f062b9c15bf52bcf862149fd0a87e88d3579fc2f72f4e5be3"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/01/garten.html",
+            "title": "Zimmer Garten · Haus Ufer in Gmunden",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 696,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.712,
+            "activeAnimations": 0,
+            "sha256": "9cd510e5afd6db2ed023de0dbe758f32f1734e83acb49fcde13c3cfbc543134f"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/01/index.html",
+            "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1519,
+            "maxScroll": 3038,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.04,
+            "activeAnimations": 2,
+            "sha256": "48a98994d1cbdbf9eaf7de882ee17b334da73939e976b17b2d863efd6718037c"
+          }
+        },
+        "interaction": {
+          "label": "Switch the three-night enquiry from Garten to See",
+          "from": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "to": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open step-free Garten with rate",
+                "evidence": "Garten, €118",
+                "url": "/sites/01/garten.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/01/garten.html",
+                  "after": "/sites/01/index.html?zimmer=garten",
+                  "ok": true
+                },
+                "url": "/sites/01/index.html?zimmer=garten"
+              },
+              {
+                "action": "Read See",
+                "evidence": "see.html",
+                "url": "/sites/01/see.html"
+              },
+              {
+                "action": "Read Dach",
+                "evidence": "dach.html",
+                "url": "/sites/01/dach.html"
+              },
+              {
+                "action": "Read Bildnachweise",
+                "evidence": "bildnachweise.html?zimmer=dach",
+                "url": "/sites/01/bildnachweise.html?zimmer=dach"
+              },
+              {
+                "action": "Three nights in Garten",
+                "evidence": "354 €",
+                "url": "/sites/01/garten.html?anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Dates and room carry over",
+                "evidence": [
+                  "2027-05-13",
+                  "2027-05-16",
+                  "garten"
+                ],
+                "url": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Switch the three-night enquiry from Garten to See",
+                "evidence": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16",
+                "url": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Recalculate for See",
+                "evidence": "438 €",
+                "url": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Recalculate for Dach",
+                "evidence": "276 €",
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Prepare local enquiry",
+                "evidence": "Guten Tag,\n\nist das Zimmer Dach im Haus Ufer in Gmunden vom 13. Mai 2027 bis zum 16. Mai 2027 für eine Person frei?\n\nKönnen Sie mir den Gesamtpreis von 276 € für 3 Nächte inklusive Frühstück bestätigen?\n\nIst eine frühe Anreise möglich?\n\nFreundliche Grüße",
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Revise retains the question",
+                "evidence": true,
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/01/index.html",
+                "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2771,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 2
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/01/index.html",
+                "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1386,
+                "maxScroll": 2771,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 2
+              },
+              {
+                "label": "inside",
+                "url": "/sites/01/garten.html",
+                "title": "Zimmer Garten · Haus Ufer in Gmunden",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 696,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 0
+              },
+              {
+                "label": "See",
+                "url": "/sites/01/see.html",
+                "title": "Zimmer See · Haus Ufer in Gmunden",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 696,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Dach",
+                "url": "/sites/01/dach.html",
+                "title": "Zimmer Dach · Haus Ufer in Gmunden",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 696,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Bildnachweise",
+                "url": "/sites/01/bildnachweise.html?zimmer=dach",
+                "title": "Bildnachweise · Haus Ufer",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2042,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.6,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Enquiry page",
+                "url": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+                "title": "Anfrage vorbereiten · Haus Ufer",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 397,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+                "title": "Anfrage vorbereiten · Haus Ufer",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 397,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.712,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/01/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/garten.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/see.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/dach.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/bildnachweise.html?zimmer=dach",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/01/garten.html",
+              "after": "/sites/01/index.html?zimmer=garten",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+            },
+            "changedChoice": {
+              "garten": "354 €",
+              "see": "438 €",
+              "dach": "276 €"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Haus Ufer, Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Das Haus",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Zimmer",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                }
+              ],
+              "reverse": "Das Haus"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open step-free Garten with rate",
+                "evidence": "Garten, €118",
+                "url": "/sites/01/garten.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/01/garten.html",
+                  "after": "/sites/01/index.html?zimmer=garten",
+                  "ok": true
+                },
+                "url": "/sites/01/index.html?zimmer=garten"
+              },
+              {
+                "action": "Read See",
+                "evidence": "see.html",
+                "url": "/sites/01/see.html"
+              },
+              {
+                "action": "Read Dach",
+                "evidence": "dach.html",
+                "url": "/sites/01/dach.html"
+              },
+              {
+                "action": "Read Bildnachweise",
+                "evidence": "bildnachweise.html?zimmer=dach",
+                "url": "/sites/01/bildnachweise.html?zimmer=dach"
+              },
+              {
+                "action": "Three nights in Garten",
+                "evidence": "354 €",
+                "url": "/sites/01/garten.html?anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Dates and room carry over",
+                "evidence": [
+                  "2027-05-13",
+                  "2027-05-16",
+                  "garten"
+                ],
+                "url": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Switch the three-night enquiry from Garten to See",
+                "evidence": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16",
+                "url": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Recalculate for See",
+                "evidence": "438 €",
+                "url": "/sites/01/anfrage.html?zimmer=see&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Recalculate for Dach",
+                "evidence": "276 €",
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Prepare local enquiry",
+                "evidence": "Guten Tag,\n\nist das Zimmer Dach im Haus Ufer in Gmunden vom 13. Mai 2027 bis zum 16. Mai 2027 für eine Person frei?\n\nKönnen Sie mir den Gesamtpreis von 276 € für 3 Nächte inklusive Frühstück bestätigen?\n\nIst eine frühe Anreise möglich?\n\nFreundliche Grüße",
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+              },
+              {
+                "action": "Revise retains the question",
+                "evidence": true,
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/01/index.html",
+                "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 3038,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 2
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/01/index.html",
+                "title": "Haus Ufer · Gästehaus in Gmunden am Traunsee",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1519,
+                "maxScroll": 3038,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 2
+              },
+              {
+                "label": "inside",
+                "url": "/sites/01/garten.html",
+                "title": "Zimmer Garten · Haus Ufer in Gmunden",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1078,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "See",
+                "url": "/sites/01/see.html",
+                "title": "Zimmer See · Haus Ufer in Gmunden",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1046,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Dach",
+                "url": "/sites/01/dach.html",
+                "title": "Zimmer Dach · Haus Ufer in Gmunden",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1046,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Bildnachweise",
+                "url": "/sites/01/bildnachweise.html?zimmer=dach",
+                "title": "Bildnachweise · Haus Ufer",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 3145,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.6,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Enquiry page",
+                "url": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+                "title": "Anfrage vorbereiten · Haus Ufer",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1079,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/01/anfrage.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+                "title": "Anfrage vorbereiten · Haus Ufer",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1079,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/01/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/garten.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/see.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/dach.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/bildnachweise.html?zimmer=dach",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/01/garten.html",
+              "after": "/sites/01/index.html?zimmer=garten",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/01/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+            },
+            "changedChoice": {
+              "garten": "354 €",
+              "see": "438 €",
+              "dach": "276 €"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Haus Ufer, Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Haus",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Zimmer",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                }
+              ],
+              "reverse": "Haus"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/01/anfrage.html": "5199eb22f6f5eca04de414281fd8bbc9cab27cf1c6b70d6836959a11adcc8bb6",
         "sites/01/assets/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
@@ -152,7 +1071,16 @@
         "source/01/inputs/zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf",
         "source/01/source/build.mjs": "8e54830cdc52a2b59cb7dc45d791def34a5230ee8dcf87ff6f98aeb9ec5bc7a9",
         "source/01/source/check.mjs": "be8f3b581d18677eb7cd91de242ec8bc7b09a0d1b1398c9aaff6e0ee0311d681",
-        "source/01/source/content.mjs": "7678e4ed27bb67cb32a5951660a2f7cb4dd40852a348934ef633e996f77d6d89"
+        "source/01/source/content.mjs": "7678e4ed27bb67cb32a5951660a2f7cb4dd40852a348934ef633e996f77d6d89",
+        "proof/01/checks.json": "f06fdd9e867833d73c8e8f8757ace3da88f8afcbc2a37b97332a3dbec35e512f",
+        "proof/01/end.jpg": "fd1d958736f35b4e5cb1a219eb5f770f274c6fff3a7d10a2735f659714c484f3",
+        "proof/01/home.jpg": "e95ee086ed61bbf6f12b844aba715f02063d88395a6c25de0d1a3b6582e319d1",
+        "proof/01/inside.jpg": "9cd510e5afd6db2ed023de0dbe758f32f1734e83acb49fcde13c3cfbc543134f",
+        "proof/01/interaction-1.jpg": "ea374a925ca5c9c2a60d0a4c2b567a029fa60c53feb5fcf023f78c1235077005",
+        "proof/01/interaction-2.jpg": "63c02810db423e0a4c52cb31c5b91ccb323d1d5b9f0e7285380bdb3608dca981",
+        "proof/01/interaction-3.jpg": "9cf8bf8eedfccc018226341e966cc0f5d5d0e38dbfb9ac3bc286198c39fe8e7d",
+        "proof/01/middle.jpg": "b71505ac88825d2f062b9c15bf52bcf862149fd0a87e88d3579fc2f72f4e5be3",
+        "proof/01/phone.jpg": "48a98994d1cbdbf9eaf7de882ee17b334da73939e976b17b2d863efd6718037c"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. No command targeting the extra folder was found in the available early log. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
@@ -160,7 +1088,21 @@
       "handoff": "first",
       "prescribedDrawRecorded": true,
       "rawHandoffFiles": 64,
-      "siteBytesPreserved": true
+      "siteBytesPreserved": true,
+      "direction": "Salon",
+      "reviewNotes": [
+        "No horizontal page overflow or unreadable text was observed. The supplied set contains two bedroom images. The site labels the third room’s exterior view as illustrative.",
+        "After checks and captures completed, the coordinator closed a lingering local server process."
+      ],
+      "measured": "On both widths, the same three-night stay carried over to the enquiry. Rates recalculated to €354 for Garten, €438 for See and €276 for Dach. The draft named Dach, one guest and the new total.",
+      "reviewerImpression": "The middle connects the kitchen photograph directly to breakfast for two. The room selector and date inputs at the end make the next step clear.",
+      "verifiedPages": [
+        "sites/01/garten.html",
+        "sites/01/see.html",
+        "sites/01/dach.html",
+        "sites/01/anfrage.html",
+        "sites/01/bildnachweise.html"
+      ]
     },
     {
       "id": "02",
@@ -1374,7 +2316,7 @@
     },
     {
       "id": "07",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -1383,14 +2325,20 @@
       "prescribedSeed": 59071,
       "startingCommand": null,
       "seed": null,
-      "inputs": {},
+      "inputs": {
+        "CREDITS.md": "e443886d36bda3384921d4e4d086c971070f3c9e07fc562702e3c2bae227c58c",
+        "biancolilla-serving.png": "907e2b9ca5905d5d656ccb30aef3bd608f74f72426ac0d594bcc7f2f2b170b91",
+        "biancolilla.png": "e410a676c54e5ddcfa556b7ee23365bb98434844b2ccc108297fbfc514824950",
+        "tonda-iblea-serving.png": "82bb835c06be0f7a8252e5572882457caf940508c0e7275359510d5c78d7005d",
+        "tonda-iblea.png": "c0e4b2cad8bd6d1dd7539df6aad6d5f13e67b07e44ebd86f8c230c95d8a72d29"
+      },
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -1400,7 +2348,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "08",

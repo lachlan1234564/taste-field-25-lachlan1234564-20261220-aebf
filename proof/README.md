@@ -2,11 +2,11 @@
 
 The opening comparison from the [HTML gallery](../index.html), rendered here for GitHub. [Run locally](../README.md#open-the-gallery-locally) to switch views or use the websites. Missing evidence stays blank.
 
-## 01 · incomplete
+## 01 · complete
 
-Middle view unavailable.
+[![Site 01, middle section](01/middle.jpg)](01/middle.jpg)
 
-[Files](../sites/01/) · [Brief](../source/01/brief.txt)
+[Middle](01/middle.jpg) · [Home](01/home.jpg) · [End](01/end.jpg) · [Inside](01/inside.jpg) · [Phone](01/phone.jpg) · Frames [1](01/interaction-1.jpg) / [2](01/interaction-2.jpg) / [3](01/interaction-3.jpg) · [Checks](01/checks.json) · [Files](../sites/01/) · [Brief](../source/01/brief.txt)
 
 ## 02 · incomplete
 
@@ -32,7 +32,7 @@ Middle view unavailable.
 
 Middle view unavailable.
 
-## 07 · unstarted
+## 07 · incomplete
 
 Middle view unavailable.
 

@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**1 of 25 complete** · 3 linked subpages in complete sites · 5 of 125 requested views.
+**2 of 25 complete** · 8 linked subpages in complete sites · 10 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -24,13 +24,13 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 
 | ID | Status | Website | Materials | Captures and checks |
 | --- | --- | --- | --- | --- |
-| 01 | incomplete | [Open](sites/01/index.html) | [Source](source/01/) | — |
+| 01 | complete | [Open](sites/01/index.html) | [Source](source/01/) | [Evidence](proof/01/) |
 | 02 | incomplete | — | — | — |
 | 03 | incomplete | [Open](sites/03/index.html) | [Source](source/03/) | — |
 | 04 | complete | [Open](sites/04/index.html) | [Source](source/04/) | [Evidence](proof/04/) |
 | 05 | incomplete | — | — | — |
 | 06 | incomplete | — | — | — |
-| 07 | unstarted | — | — | — |
+| 07 | incomplete | — | — | — |
 | 08 | unstarted | — | — | — |
 | 09 | unstarted | — | — | — |
 | 10 | unstarted | — | — | — |
