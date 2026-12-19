@@ -1,0 +1,12 @@
+[
+  ["tap","[data-room='painting']"],
+  ["see","[data-room='painting'][aria-pressed='true']"],
+  ["scroll","#guide"],
+  ["see","[data-instruction]","marked 1"],
+  ["tap","[data-room='prints']"],
+  ["scroll","#guide"],
+  ["see","[data-instruction]","entrance to Prints"],
+  ["tap","[data-room='sculpture']"],
+  ["scroll","#guide"],
+  ["see","[data-instruction]","Gallery 2, Sculpture"]
+]

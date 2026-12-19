@@ -1,0 +1,125 @@
+.north-quay-museum { --red: #cd3206; }
+.north-quay-museum .project-intro h1 { font-size: clamp(2.7rem, 4.94vw, 6rem); }
+.north-quay-museum .handoff .signs { color: var(--red); }
+.directory {
+  display: grid;
+  grid-template-columns: .9fr 1fr;
+  align-items: center;
+  margin-block: var(--section);
+  padding-inline: min(7vw, 10rem);
+  gap: min(10vw, 13rem);
+}
+.directory h2 { max-width: 13ch; }
+.directory .passage > p { max-width: 36ch; }
+.directory a { margin-top: 1.5em; }
+.waymap {
+  display: grid;
+  grid-template-columns: .84fr 1.4fr;
+  gap: clamp(2rem, 3vw, 4.5rem) clamp(3rem, 7vw, 8.5rem);
+  grid-template-areas: "title paper" "choice paper";
+  align-items: center;
+}
+.map-heading { grid-area: title; align-self: end; }
+.map-heading p { max-width: 33ch; }
+.choices {
+  grid-area: choice;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+}
+.choices button {
+  border-top: 1px solid var(--line);
+  padding: .6em .1em;
+  display: flex;
+  justify-content: flex-start;
+  gap: .55em;
+  font-size: clamp(1.4rem, 2.1vw, 2.8rem);
+  font-weight: 490;
+  line-height: 1;
+  letter-spacing: -.02em;
+  min-height: 54px;
+}
+.choices button:last-child { border-bottom: 1px solid var(--line); }
+.choices span { font-weight: 580; font-size: 1.35em; width: 1.1em; color: var(--red); text-align: left; }
+.choices .icon { margin-left: auto; }
+.choices button:first-child .icon { transform: rotate(180deg); }
+.choices button[aria-pressed="true"] { color: var(--red); }
+.choices button[aria-pressed="true"] .icon { stroke-width: 1.3; }
+.choices button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .17em; text-decoration-thickness: .06em; }
+.choices button[aria-pressed="true"] span { display: inline-block; }
+.map-paper {
+  grid-area: paper;
+  min-width: 0;
+  background: #f4f2ed;
+  padding: clamp(1.3rem, 3vw, 4.25rem);
+}
+.gallery-map { width: 100%; overflow: visible; }
+.gallery-map text { font-family: "Instrument Sans", Arial, sans-serif; text-anchor: middle; font-weight: 550; fill: var(--ink); }
+.gallery-map .number text { font-size: 75px; font-weight: 650; fill: var(--red); }
+.gallery-map .room-names text { font-size: 31px; }
+.map-area { fill: #e3e1db; }
+.map-area.selected { fill: #ffdaca; }
+.wall { stroke: #393833; stroke-width: 4; fill: none; stroke-linejoin: round; }
+.steps { stroke-width: 2; stroke: #75746f; }
+.map-lines { fill: none; stroke: #d53706; stroke-width: 8; stroke-linecap: round; }
+.map-lines path:not(.selected) { display: none; }
+.map-paper figcaption {
+  margin-top: 1.65em;
+  font-size: clamp(1.05rem, 1.3vw, 1.4rem);
+  max-width: 54ch;
+  min-height: 4.35em;
+  margin-inline: auto;
+  padding-inline: 1em;
+  text-align: center;
+}
+.map-detail { max-width: var(--outer); }
+.map-detail .ts-window img { aspect-ratio: 1.8; object-fit: cover; }
+@media (prefers-reduced-motion: no-preference) {
+  .map-area { transition: fill .28s; }
+}
+@media (hover: hover) {
+  .choices button:hover { color: var(--red); }
+}
+@media (max-width: 1060px) {
+  .directory { padding-inline: 3.4vw; gap: 7vw; }
+  .waymap { gap: 1.6rem 5vw; }
+  .map-paper { padding: 1.5rem; }
+}
+@media (max-width: 800px) {
+  .north-quay-museum .project-intro h1 { font-size: 8.6vw; }
+  .directory { grid-template-columns: 1fr; gap: 2.35rem; padding-inline: 0; }
+  .directory img { width: 80%; max-width: 25rem; justify-self: end; }
+  .directory h2 { max-width: none; }
+  .directory .passage > p { max-width: 45ch; }
+  .directory a { margin-top: 1em; }
+  .waymap {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "title" "choice" "paper";
+    gap: 1.25rem;
+  }
+  .map-heading p { max-width: 42ch; }
+  .choices { flex-direction: row; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+  .choices button { border: 0; padding: 0; gap: .36em; font-size: clamp(1rem, 3.7vw, 1.3rem); min-height: 44px; }
+  .choices button:last-child { border: 0; }
+  .choices button span { width: auto; font-size: 1.23em; }
+  .choices .icon { display: none; }
+  .map-paper { padding: clamp(.8rem, 4vw, 1.5rem); }
+  .map-paper figcaption { margin-top: 1.1em; padding: 0 0 .25em; }
+  .map-detail .ts-window img { aspect-ratio: 1.5; }
+}
+@media (max-width: 640px) {
+  .museum-lead img { aspect-ratio: 1.12; object-fit: cover; object-position: 50% 49%; }
+}
+@media (max-width: 480px) {
+  .museum-lead img { aspect-ratio: 4/5; }
+  .gallery-map .room-names text { font-size: 34px; }
+  .map-paper figcaption { font-size: 1rem; }
+  .north-quay-museum .project-intro h1 { font-size: 8.85vw; }
+}
+@media (max-width: 22em) {
+  .choices { gap: .25rem; }
+  .choices button { font-size: min(1rem, 4.8vw); }
+}
+@media (forced-colors: active) {
+  .gallery-map { forced-color-adjust: none; }
+}

@@ -1,0 +1,112 @@
+<header class="project-intro wrap">
+  <h1>North Quay Museum</h1>
+  <p>A red 2 on a pocket map becomes a landmark at the gallery door. The name beside it stays the same all the way from the entrance.</p>
+</header>
+
+<div class="museum-lead wrap">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/images/quay-tall.webp">
+    <img src="assets/images/quay-sculpture.webp" srcset="assets/images/quay-sculpture-sm.webp 900w, assets/images/quay-sculpture.webp 1942w" width="1942" height="809" sizes="94vw" alt="A tall red 2 stands out from the plaster wall. The word Sculpture and an arrow point through to a bronze loop." fetchpriority="high">
+  </picture>
+</div>
+
+<div class="project-meta wrap">
+  <p>Museum wayfinding concept, 2026</p>
+  <p>Gallery naming, signage and map design by Pilot House.</p>
+</div>
+
+<section class="directory wrap" aria-labelledby="directory-title">
+  <img src="assets/images/quay-directory.webp" width="1122" height="1402" loading="lazy" alt="A freestanding directory lists 1 Painting to the left, 2 Sculpture and 3 Prints to the right.">
+  <div class="passage">
+    <h2 id="directory-title">“Where’s Sculpture?”</h2>
+    <p>That’s a question a visitor can ask without knowing a gallery number. The entrance directory gives them both the name and the number they’ll see again at the door.</p>
+    <p>There are only two ways out of the foyer. I kept the first instruction just as simple. Left for Painting, right for Sculpture and Prints.</p>
+    <a class="text-link" href="#guide">Try the visitor map</a>
+  </div>
+</section>
+
+<section class="waymap wrap" id="guide" aria-labelledby="guide-title" data-guide>
+  <div class="map-heading passage">
+    <h2 id="guide-title">From desk to doorway</h2>
+    <p data-prompt hidden>Choose a gallery to trace the walk from the welcome desk.</p>
+    <noscript><p>The red line leads from the welcome desk to Sculpture. Painting is on the left. For Prints, turn right and follow the side of the courtyard to the end.</p></noscript>
+  </div>
+
+  <div class="choices" role="group" aria-label="Gallery destination" hidden>
+    <button type="button" data-room="painting" aria-pressed="false"><span>1</span> Painting {{i:arrow}}</button>
+    <button type="button" data-room="sculpture" aria-pressed="true"><span>2</span> Sculpture {{i:arrow}}</button>
+    <button type="button" data-room="prints" aria-pressed="false"><span>3</span> Prints {{i:arrow}}</button>
+  </div>
+
+  <figure class="map-paper">
+    <svg class="gallery-map" viewBox="0 0 740 528" role="img" aria-labelledby="map-title map-desc">
+      <title id="map-title">North Quay Museum gallery guide</title>
+      <desc id="map-desc">From the welcome desk, turn right. Take the first left by the courtyard and then turn right into Gallery 2, Sculpture.</desc>
+      <defs>
+        <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <path d="M0 0V10" stroke="#c4c3be" stroke-width="3"/>
+        </pattern>
+        <marker id="map-arrow" viewBox="0 0 14 14" refX="9" refY="7" markerWidth="3" markerHeight="3" orient="auto-start-reverse">
+          <path d="M1 0h5l7 7-7 7H1l7-7z" fill="#d53706"/>
+        </marker>
+      </defs>
+      <path d="M24 35H598q118 0 118 116V446H424v31H316v-31H24z" fill="#fdfcf7"/>
+      <path class="map-area" data-area="painting" d="M24 35H218v315H24Z"/>
+      <path class="map-area" data-area="prints" d="M245 35H598q118 0 118 116H245Z"/>
+      <path class="map-area selected" data-area="sculpture" d="M541 195H716V446H541Z"/>
+      <path d="M270 197H478V350H270Z" fill="url(#hatch)"/>
+      <path class="wall" d="M316 477v-31H24V35H598q118 0 118 116V446H424v31M218 35v209m0 55v51H24M245 35v116H464m55 0h197M716 195H541v49m0 55v147M270 197h208v153H270Z"/>
+      <path class="steps" d="M327 453h86m-86 8h86m-86 8h86"/>
+      <g class="number">
+        <text x="121" y="168">1</text>
+        <text x="625" y="320">2</text>
+        <text x="400" y="111">3</text>
+      </g>
+      <g class="room-names">
+        <text x="121" y="209">Painting</text>
+        <text x="625" y="359">Sculpture</text>
+        <text x="481" y="105">Prints</text>
+        <text x="371" y="518">Desk</text>
+      </g>
+      <g class="map-lines">
+        <path data-line="painting" d="M370 417V397Q370 384 357 384H257Q244 384 244 371V284Q244 271 231 271H187" marker-end="url(#map-arrow)"/>
+        <path data-line="sculpture" class="selected" d="M370 417V397Q370 384 383 384H497Q510 384 510 371V284Q510 271 523 271H570" marker-end="url(#map-arrow)"/>
+        <path data-line="prints" d="M370 417V397Q370 384 383 384H497Q510 384 510 371V188Q510 174 497 174Q491 174 491 163V130" marker-end="url(#map-arrow)"/>
+      </g>
+      <circle cx="370" cy="417" r="12" fill="#d53706"/>
+    </svg>
+    <figcaption aria-live="polite" aria-atomic="true" data-instruction>From the welcome desk, turn right. Take the first left by the courtyard and then turn right into Gallery 2, Sculpture.</figcaption>
+  </figure>
+</section>
+
+<section class="feature-story" aria-labelledby="paper-title">
+  <div class="wrap story-text">
+    <h2 id="paper-title">One route, one fold at a time</h2>
+    <p>The desk hands out a guide for each gallery. Open the first fold and you can see which way to leave the foyer. Unfold the rest to follow the line to the door.</p>
+  </div>
+  <figure class="material map-detail" data-taste-scene="expand" data-focus="65 52">
+    <div class="ts-window">
+      <img src="assets/images/quay-guide.webp" srcset="assets/images/quay-guide-sm.webp 900w, assets/images/quay-guide.webp 1536w" width="1536" height="1024" sizes="90vw" loading="lazy" alt="North Quay Museum’s folded red guide opens out to reveal a red route ending at 2 Sculpture.">
+    </div>
+  </figure>
+</section>
+
+<section class="handoff wrap" aria-labelledby="museum-brief">
+  <div class="signs" aria-hidden="true">{{i:walk}}{{i:museum}}{{i:turn}}</div>
+  <div>
+    <h2 id="museum-brief">Planning a visitor guide?</h2>
+    <p>Include North Quay Museum as a reference in your brief. You can change it at any time.</p>
+    <a class="ts-button" href="brief.html?reference=quay">Prepare a brief {{i:up-right}}</a>
+  </div>
+</section>
+
+<nav class="next-case wrap" aria-label="Next case study">
+  <a href="eastbank-station.html">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/images/eastbank-tall.webp">
+      <img src="assets/images/eastbank-wide.webp" srcset="assets/images/eastbank-wide-sm.webp 900w, assets/images/eastbank-wide.webp 1983w" sizes="92vw" width="1983" height="793" loading="lazy" alt="">
+    </picture>
+    <span class="next-name">Eastbank Station {{i:up-right}}</span>
+    <span class="next-type">Station signage, 2025</span>
+  </a>
+</nav>

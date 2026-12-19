@@ -1,0 +1,89 @@
+.project-intro, .story-text, .handoff {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: var(--gap);
+  align-items: end;
+}
+.project-intro {
+  margin-block: clamp(2.75rem, 4.5vw, 6rem) clamp(2rem, 3.4vw, 4rem);
+}
+.project-intro h1 { font-size: clamp(2.8rem, 5.8vw, 7rem); }
+.project-intro p, .story-text p, .handoff p {
+  max-width: 43ch;
+  font-size: clamp(1.2rem, 1.55vw, 1.75rem);
+  line-height: 1.37;
+  letter-spacing: -.017em;
+}
+.project-intro p { padding-block-end: .25rem; }
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  color: var(--secondary);
+  margin-block-start: clamp(1rem, 1.5vw, 1.8rem);
+  gap: .4em 2em;
+  font-size: var(--small);
+}
+.feature-story { margin-top: var(--section); }
+.story-text {
+  align-items: start;
+  padding-inline: min(4vw, 5rem);
+  margin-bottom: clamp(2.65rem, 5vw, 6rem);
+  grid-template-columns: 1fr 1fr;
+}
+.story-text h2 { max-width: 15ch; }
+.story-text p { max-width: 42ch; }
+.handoff {
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  margin-block: var(--section);
+}
+.handoff .signs { font-size: clamp(5rem, 8.2vw, 10rem); justify-self: center; }
+.handoff p { margin-block: 1em 1.25em; font-size: var(--copy); }
+.next-case a {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.15rem 1.7rem;
+  text-decoration: none;
+}
+.next-case picture { width: 100%; flex: none; overflow: clip; }
+.next-case img { object-fit: cover; aspect-ratio: 2.55; }
+.next-name {
+  display: inline-flex;
+  font-size: clamp(1.6rem, 2.5vw, 3rem);
+  gap: .35em;
+  line-height: 1.15;
+  font-weight: 540;
+  letter-spacing: -.032em;
+}
+.next-name .icon { width: .87em; height: .87em; align-self: center; }
+.next-type { font-size: var(--small); color: var(--secondary); }
+@media (hover: hover) {
+  .next-case a:hover .next-name { color: var(--blue); }
+}
+@media (max-width: 940px) {
+  .project-intro { grid-template-columns: 1.1fr 1fr; }
+  .story-text { padding-inline: 0; }
+}
+@media (max-width: 800px) {
+  .project-intro, .story-text, .handoff { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
+  .project-intro h1 { font-size: clamp(2.25rem, 9.6vw, 4.5rem); }
+  .project-intro p { font-size: clamp(1.1rem, 3vw, 1.4rem); }
+  .project-intro { margin-block: 2.35rem 1.75rem; }
+  .project-meta { flex-direction: column; font-size: .975rem; }
+  .handoff .signs { font-size: min(3.25rem, 13.5vw); justify-self: start; }
+  .story-text p { font-size: var(--copy); }
+  .story-text h2 { max-width: 22ch; }
+  .next-case a { gap: .45rem 1.25rem; }
+  .next-case picture { margin-bottom: .55rem; }
+}
+@media (max-width: 640px) {
+  .next-case img { aspect-ratio: 1.42; object-position: 50% 54%; }
+  .next-case a { flex-direction: column; align-items: start; }
+  .project-intro { gap: .95rem; }
+}
+@media (max-width: 400px) {
+  .project-intro h1 { font-size: 10.4vw; }
+  .next-name { font-size: min(1.55rem, 7.2vw); }
+}

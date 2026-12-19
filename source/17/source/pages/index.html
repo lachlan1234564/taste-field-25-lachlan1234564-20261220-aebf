@@ -1,0 +1,134 @@
+<section class="ts-script wrap" id="projects" aria-labelledby="intro" data-gallery>
+  <div class="opening">
+    <h1 id="intro">Wayfinding for <span>public spaces.</span></h1>
+    <a class="signs" data-gallery-link href="eastbank-station.html" aria-label="Explore Eastbank Station">
+      {{i:walk}}
+      <span data-gallery-symbol>{{i:train}}</span>
+      {{i:turn}}
+    </a>
+  </div>
+  <div role="region" aria-roledescription="carousel" aria-label="Featured projects" class="featured">
+    <div class="slides" data-slides>
+      <a href="eastbank-station.html" class="slide" data-project="eastbank" aria-label="View Eastbank Station case study">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/images/eastbank-tall.webp">
+          <img src="assets/images/eastbank-wide.webp" srcset="assets/images/eastbank-wide-sm.webp 900w, assets/images/eastbank-wide.webp 1983w" sizes="94vw" width="1983" height="793" alt="A blue sign points right to Platforms 3–4 above passengers crossing a sunlit station hall." fetchpriority="high">
+        </picture>
+      </a>
+      <a href="north-quay-museum.html" class="slide" data-project="quay" aria-label="View North Quay Museum case study" hidden>
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/images/quay-tall.webp">
+          <img src="assets/images/quay-sculpture.webp" srcset="assets/images/quay-sculpture-sm.webp 900w, assets/images/quay-sculpture.webp 1942w" sizes="94vw" width="1942" height="809" alt="A large red 2 and the word Sculpture point towards an open gallery at North Quay Museum." fetchpriority="low">
+        </picture>
+      </a>
+    </div>
+    <div class="gallery-bar">
+      <div class="gallery-caption" aria-live="polite" aria-atomic="true">
+        <div data-caption="eastbank">
+          <a class="case-name" href="eastbank-station.html">Eastbank Station {{i:up-right}}</a>
+          <span>Station signage, 2025</span>
+        </div>
+        <div data-caption="quay" hidden>
+          <a class="case-name" href="north-quay-museum.html">North Quay Museum {{i:up-right}}</a>
+          <span>Gallery signs and maps, 2026</span>
+        </div>
+      </div>
+      <div class="paging" hidden>
+        <span class="count" aria-hidden="true"><span data-counter>1</span><span class="divider">/</span>2</span>
+        <button type="button" class="round previous" aria-label="Previous project" data-shift="-1">{{i:arrow}}</button>
+        <button type="button" class="round" aria-label="Next project" data-shift="1">{{i:arrow}}</button>
+      </div>
+    </div>
+    <p class="load-error" role="status"></p>
+  </div>
+</section>
+
+<div class="ts-flow">
+  <section class="piece-3 assignment wrap" aria-labelledby="walk-title">
+    <div class="passage">
+      <h2 id="walk-title">Which way to Platform 4?</h2>
+      <p>At Eastbank Station, the old sign pointed both ways for trains. I put the platform numbers before the turn and carried them through to the lift.</p>
+    </div>
+    <nav class="journey" aria-label="Compare signs along the station route">
+      <a href="eastbank-station.html?stop=hall#route"><span>{{i:train}}</span>Ticket hall</a>
+      <a href="eastbank-station.html?stop=lift#route"><span>{{i:lift}}</span>Lift</a>
+      <a href="eastbank-station.html?stop=platform#route"><span class="numeral ts-title">4</span>Platform 4</a>
+    </nav>
+  </section>
+</div>
+
+<div class="chapter wrap" data-taste-chapter="drift">
+  <section class="station-entry" aria-labelledby="station-title">
+    <a class="tc-art" href="eastbank-station.html" aria-label="Explore Eastbank Station">
+      <img src="assets/images/eastbank-four.webp" srcset="assets/images/eastbank-four-sm.webp 900w, assets/images/eastbank-four.webp 1536w" sizes="(max-width: 800px) 90vw, 60vw" width="1536" height="1024" loading="lazy" alt="A white number 4 projects from the column beside a passing train.">
+    </a>
+    <div class="tc-copy">
+      <h2 id="station-title"><a href="eastbank-station.html">Eastbank Station {{i:up-right}}</a></h2>
+      <p>The last sign has just one job. A large 4 faces you as you step out of the lift, even when a train is pulling in.</p>
+      <a class="text-link" href="eastbank-station.html#route">Compare the signs</a>
+    </div>
+  </section>
+
+  <section class="museum-entry" aria-labelledby="museum-title">
+    <a class="tc-art" href="north-quay-museum.html" aria-label="Explore North Quay Museum">
+      <img src="assets/images/quay-directory.webp" width="1122" height="1402" loading="lazy" alt="The entrance directory pairs each red gallery number with a name and an arrow.">
+    </a>
+    <div class="tc-copy">
+      <h2 id="museum-title"><a href="north-quay-museum.html">North Quay Museum {{i:up-right}}</a></h2>
+      <p>From the entrance you can see two corridors and none of the galleries. I paired each collection with a number visitors can look for along the way.</p>
+      <a class="text-link" href="north-quay-museum.html">View the museum project</a>
+    </div>
+  </section>
+
+  <section class="guide-entry" aria-labelledby="guide-title">
+    <a class="tc-art" href="north-quay-museum.html#guide" aria-label="Explore the guide to the sculpture gallery">
+      <img src="assets/images/quay-guide.webp" srcset="assets/images/quay-guide-sm.webp 900w, assets/images/quay-guide.webp 1536w" sizes="(max-width: 800px) 92vw, 65vw" width="1536" height="1024" loading="lazy" alt="A red accordion-fold guide opens to a map with a route to Gallery 2.">
+    </a>
+    <div class="tc-copy">
+      <h2 id="guide-title">A route that fits in a pocket</h2>
+      <p>The folded map leaves out rooms you won’t pass. A single red line leads from the desk to Sculpture.</p>
+      <a class="text-link" href="north-quay-museum.html#guide">Trace the gallery route</a>
+    </div>
+  </section>
+</div>
+
+<div class="ts-flow studio wrap" id="about">
+  <section class="about" aria-labelledby="about-title">
+    <div class="passage">
+      <h2 id="about-title">About Pilot House</h2>
+      <p>I’m Robin Lee, the wayfinding designer behind Pilot House. I work with the people who run public buildings to plan routes, write signs and draw maps.</p>
+      <p>I start with the trip visitors ask about most. I walk it with staff, mark where the view changes and try paper signs at full size before drawing up the final set.</p>
+    </div>
+    <img src="assets/images/studio.webp" srcset="assets/images/studio-sm.webp 900w, assets/images/studio.webp 1536w" sizes="(max-width: 760px) 92vw, 46vw" width="1536" height="1024" loading="lazy" alt="Blue enamel sign samples and a cut red number on top of route sketches in the studio.">
+  </section>
+
+  <section class="piece-7 services" aria-labelledby="services-title">
+    <h2 id="services-title">What I can help with</h2>
+    <div class="records">
+      <details>
+        <summary>Route review {{i:plus}}</summary>
+        <p>I trace the route from a visitor’s point of view. You get a marked floor plan and a list of places where a sign is missing, too late or hard to see.</p>
+        <a class="text-link" href="brief.html?service=review">Include a route review in my brief</a>
+      </details>
+      <details>
+        <summary>Signage design {{i:plus}}</summary>
+        <p>I write the messages and design the lettering, arrows and symbols. You get full-size proofs to test on site, artwork and a schedule showing where each sign goes.</p>
+        <a class="text-link" href="brief.html?service=signs">Include signage design in my brief</a>
+      </details>
+      <details>
+        <summary>Visitor maps {{i:plus}}</summary>
+        <p>I turn building plans into maps that face the same way as the person reading them. You get artwork for the wall, a printed guide or both.</p>
+        <a class="text-link" href="brief.html?service=maps">Include visitor maps in my brief</a>
+      </details>
+    </div>
+  </section>
+
+  <section class="piece-8 invitation" aria-labelledby="brief-title">
+    <div class="signs" aria-hidden="true">{{i:walk}}{{i:guide}}{{i:turn}}</div>
+    <div>
+      <h2 id="brief-title">Where do your visitors get stuck?</h2>
+      <p>Start with one route. You can prepare a brief and keep a copy for your team.</p>
+      <a class="ts-button" href="brief.html">Prepare a brief {{i:up-right}}</a>
+    </div>
+  </section>
+</div>

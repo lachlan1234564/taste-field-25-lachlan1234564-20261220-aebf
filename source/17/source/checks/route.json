@@ -1,0 +1,19 @@
+[
+  ["tap","[data-view='before']"],
+  ["see","[data-scene='hall-before'] h2","Trains in both directions"],
+  ["tap","[data-view='after']"],
+  ["see","[data-scene='hall-after'] h2","Turn right for 3 and 4"],
+  ["tap","[data-next]"],
+  ["see","[data-scene='lift-after'] h2","Spot the lift from the side"],
+  ["tap","[data-view='before']"],
+  ["see","[data-scene='lift-before'] h2","A lift to where?"],
+  ["tap","[data-stop='platform']"],
+  ["scroll","[data-scene='platform-before'] h2"],
+  ["see","[data-scene='platform-before'] h2","A number easy to miss"],
+  ["tap","[data-view='after']"],
+  ["see","[data-scene='platform-after'] h2","You’re on Platform 4"],
+  ["tap","[data-previous]"],
+  ["see","[data-scene='lift-after'] h2","Spot the lift from the side"],
+  ["tap","[data-stop='hall']"],
+  ["see","[data-stop='hall'][aria-current='step']"]
+]

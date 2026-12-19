@@ -1,0 +1,47 @@
+/* A change of scale from platform to lobby to paper. */
+.chapter > section {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+}
+.tc-copy { min-width: 0; }
+.tc-copy h2 a { text-decoration: none; }
+.tc-copy h2 .icon { color: var(--blue); height: .77em; width: .77em; }
+.tc-copy p { margin: 1.15em 0; font-size: var(--copy); max-width: 36ch; line-height: 1.45; }
+.tc-art { position: relative; display: block; overflow: clip; }
+.tc-art img {
+  position: absolute;
+  inset: -3% 0;
+  height: 106%;
+  object-fit: cover;
+  transform: translateY(var(--tc-y, 0%));
+}
+.station-entry .tc-art { grid-column: 1 / 8; aspect-ratio: 1.44; }
+.station-entry .tc-copy { grid-column: 9 / 13; padding-bottom: 10vw; }
+.museum-entry { margin-top: -5vw; position: relative; }
+.museum-entry .tc-art { grid-column: 7 / 12; grid-row: 1; aspect-ratio: .8; }
+.museum-entry .tc-copy { grid-column: 1 / 6; grid-row: 1; padding: 7vw 0 0 min(4vw, 5rem); }
+.guide-entry { margin-top: var(--section); }
+.guide-entry .tc-art { grid-column: 1 / 8; aspect-ratio: 1.5; }
+.guide-entry .tc-copy { grid-column: 9 / -1; }
+@media (hover: hover) {
+  .tc-copy h2 a:hover, .chapter section:has(.tc-art:hover) h2 a { color: var(--blue); }
+}
+@media (max-width: 1100px) {
+  .tc-copy h2 { font-size: clamp(2.1rem, 3.65vw, 3rem); }
+  .station-entry .tc-copy { padding-bottom: 8vw; }
+  .station-entry .tc-art { aspect-ratio: 1.22; }
+  .station-entry img { object-position: 82% 50%; }
+  .museum-entry .tc-copy { padding-left: 0; }
+  .museum-entry .tc-art { grid-column-end: 13; }
+  .guide-entry .tc-art { aspect-ratio: 1.32; }
+}
+@media (max-width: 800px) {
+  .chapter > section { display: flex; flex-direction: column; align-items: stretch; }
+  .chapter .tc-copy { padding: 1.75rem 0 0; }
+  .tc-copy p { margin-block: .85em; max-width: 46ch; }
+  .chapter .station-entry .tc-art { aspect-ratio: 1.45; }
+  .museum-entry, .guide-entry { margin-top: 4.7rem; }
+  .museum-entry .tc-art { width: 82%; align-self: end; }
+  .guide-entry .tc-art { aspect-ratio: 1.45; }
+}

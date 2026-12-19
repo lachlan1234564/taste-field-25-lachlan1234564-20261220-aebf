@@ -1,0 +1,14 @@
+[
+  ["tap","#sample"],
+  ["tap","button[data-step='3']"],
+  ["scroll","#out-name"],
+  ["see","#out-name","Hill Street Library"],
+  ["tap","#edit"],
+  ["tap","#reset"],
+  ["see","dialog[open]","Clear this brief?"],
+  ["key","Escape"],
+  ["see","#reset:focus"],
+  ["tap","#reset"],
+  ["tap","#confirm-clear"],
+  ["see","#name:focus"]
+]

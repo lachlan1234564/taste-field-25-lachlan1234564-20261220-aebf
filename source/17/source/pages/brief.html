@@ -1,0 +1,210 @@
+<header class="brief-intro wrap">
+  <h1 tabindex="-1" id="brief-title">Prepare a brief</h1>
+  <p id="intro-note">Start with a place and one visitor route. You can copy or download the finished brief. Nothing is sent.</p>
+</header>
+
+<noscript>
+  <div class="wrap">
+    <h2>Wayfinding brief outline</h2>
+    <p>Enable JavaScript for the editor, or copy these questions into your notes.</p>
+    <ol>
+      <li>What’s the name and location of your project?</li>
+      <li>Who is visiting and where are they going?</li>
+      <li>Where do they lose their way?</li>
+      <li>What work, budget and timing do you have in mind?</li>
+    </ol>
+  </div>
+</noscript>
+
+<div class="brief-layout wrap" id="editor" hidden>
+  <div class="edit-column">
+    <nav class="brief-steps" aria-label="Brief steps">
+      <button type="button" data-step="0" aria-current="step">Place</button>
+      <button type="button" data-step="1">Route</button>
+      <button type="button" data-step="2">Scope</button>
+      <button type="button" data-step="3">Review</button>
+    </nav>
+    <div class="editor-form" role="form" aria-label="Prepare a wayfinding brief">
+      <section class="step" data-pane="0" aria-labelledby="place-title">
+        <h2 id="place-title" tabindex="-1">Your place</h2>
+        <div class="field">
+          <label for="name">Site or project name</label>
+          <input id="name" type="text" maxlength="100" autocomplete="off" placeholder="e.g. Hill Street Library" required aria-describedby="name-error">
+          <p class="field-error" id="name-error" hidden>Enter a site or project name.</p>
+        </div>
+        <div class="fields">
+          <div class="field">
+            <label for="type">Type of place <span>(optional)</span></label>
+            <div class="select-field">
+              <select id="type">
+                <option value="">Choose a type</option>
+                <option>Station or interchange</option>
+                <option>Museum or gallery</option>
+                <option>Library</option>
+                <option>School or campus</option>
+                <option>Hospital or clinic</option>
+                <option>Civic building</option>
+                <option>Park or public space</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="location">Location <span>(optional)</span></label>
+            <input type="text" id="location" maxlength="120" placeholder="Town or city" autocomplete="off">
+          </div>
+        </div>
+        <div class="field">
+          <label for="team">Client or team <span>(optional)</span></label>
+          <input type="text" id="team" maxlength="120" autocomplete="off" placeholder="e.g. Library services team">
+        </div>
+      </section>
+
+      <section class="step" data-pane="1" aria-labelledby="route-title" hidden>
+        <h2 id="route-title" tabindex="-1">The visitor route</h2>
+        <div class="fields" id="endpoints">
+          <div class="field">
+            <label for="from">Starting point</label>
+            <input id="from" type="text" maxlength="100" autocomplete="off" placeholder="e.g. Main entrance" required aria-describedby="from-error">
+            <p id="from-error" class="field-error" hidden>Enter a starting point or choose help with the route.</p>
+          </div>
+          <div class="field">
+            <label for="to">Destination</label>
+            <input id="to" type="text" maxlength="100" autocomplete="off" placeholder="e.g. Children’s room" required aria-describedby="to-error">
+            <p id="to-error" class="field-error" hidden>Enter a destination or choose help with the route.</p>
+          </div>
+        </div>
+        <label class="checkbox unsure">
+          <input type="checkbox" id="unsure">
+          <span>I need help choosing a route</span>
+        </label>
+        <div class="field">
+          <label for="people">Who uses this route? <span>(optional)</span></label>
+          <input id="people" type="text" maxlength="200" placeholder="e.g. Families with prams" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="problem">What needs to change? <span>(optional)</span></label>
+          <textarea id="problem" rows="3" maxlength="1200" placeholder="Where do people get stuck? Include any access or language needs."></textarea>
+        </div>
+      </section>
+
+      <section class="step" data-pane="2" aria-labelledby="scope-title" hidden>
+        <h2 id="scope-title" tabindex="-1">Scope and timing</h2>
+        <fieldset class="field">
+          <legend>What do you need? <span>(optional)</span></legend>
+          <div class="option-list">
+            <label class="checkbox"><input type="checkbox" data-service value="review"><span>Route review</span></label>
+            <label class="checkbox"><input type="checkbox" data-service value="signs"><span>Signage design</span></label>
+            <label class="checkbox"><input type="checkbox" data-service value="maps"><span>Visitor maps</span></label>
+          </div>
+        </fieldset>
+        <div class="fields">
+          <div class="field">
+            <label for="timing">Timing <span>(optional)</span></label>
+            <input type="text" id="timing" maxlength="100" autocomplete="off" placeholder="e.g. By September 2027">
+          </div>
+          <div class="field">
+            <label for="budget">Budget <span>(optional)</span></label>
+            <input type="text" id="budget" maxlength="100" autocomplete="off" placeholder="Amount or range, with currency">
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>Reference projects <span>(optional)</span></legend>
+          <div class="option-list">
+            <label class="checkbox"><input type="checkbox" value="eastbank" data-reference><span>Eastbank Station</span></label>
+            <label class="checkbox"><input type="checkbox" value="quay" data-reference><span>North Quay Museum</span></label>
+          </div>
+        </fieldset>
+      </section>
+
+      <div class="edit-actions">
+        <button class="back aux-button" type="button" id="back" hidden>Back</button>
+        <button class="next ts-button" type="button" id="continue"><span>Continue to route</span> {{i:arrow}}</button>
+        <button class="sample-button text-link" type="button" id="sample">Use a sample brief</button>
+      </div>
+    </div>
+
+    <section class="review-actions" hidden aria-labelledby="keep-title">
+      <h2 id="keep-title" tabindex="-1">Keep a copy</h2>
+      <p>Check the route and scope before sharing the brief with your team. You can return to any step to make changes.</p>
+      <div class="output-controls">
+        <button type="button" class="ts-button" id="copy">{{i:copy}} Copy brief</button>
+        <a id="download" class="aux-button" download="wayfinding-brief.txt">{{i:download}} Download .txt</a>
+        <button type="button" class="aux-button" id="print">{{i:print}} Print</button>
+      </div>
+      <p id="output-notice" role="status"></p>
+      <div class="field" id="manual" hidden>
+        <label for="copy-text">Copy the selected text</label>
+        <textarea id="copy-text" readonly rows="8"></textarea>
+      </div>
+      <button id="edit" type="button" class="text-link">Edit brief</button>
+    </section>
+    <div class="draft-actions">
+      <span id="storage">Draft kept in this tab.</span>
+      <button id="reset" type="button" hidden>Clear brief</button>
+    </div>
+    <p class="sr-only" id="editor-status" role="status"></p>
+  </div>
+
+  <article class="paper" aria-label="Brief preview">
+    <div class="paper-head">
+      <span class="wordmark">{{i:pilot}}Pilot House</span>
+      <span class="preview-label">Brief preview</span>
+    </div>
+    <div class="document">
+      <p id="sample-label" hidden>Sample brief</p>
+      <div class="project-data">
+        <h2 id="out-name">Your project</h2>
+        <p id="out-type"></p>
+        <p id="out-team"></p>
+      </div>
+      <div class="route-data">
+        <h3>Visitor route</h3>
+        <div class="preview-path">
+          <p id="out-from">Starting point</p>
+          <p id="out-to">Destination</p>
+        </div>
+        <p id="out-unsure" hidden>Help needed to choose a route.</p>
+      </div>
+      <div class="document-block" id="visitor-data" hidden>
+        <h3>Visitors</h3>
+        <p id="out-people"></p>
+      </div>
+      <div class="document-block" id="issue-data" hidden>
+        <h3>What needs to change</h3>
+        <p id="out-problem"></p>
+      </div>
+      <div class="document-block">
+        <h3>Design work</h3>
+        <p id="out-services">To be decided</p>
+      </div>
+      <div class="document-block" id="time-data" hidden>
+        <h3>Timing</h3>
+        <p id="out-timing"></p>
+      </div>
+      <div class="document-block" id="budget-data" hidden>
+        <h3>Budget</h3>
+        <p id="out-budget"></p>
+      </div>
+      <div class="document-block" id="reference-data" hidden>
+        <h3>References</h3>
+        <p class="ref" data-ref="eastbank" hidden>
+          <img src="assets/images/eastbank-four-sm.webp" alt="" width="900" height="600">Eastbank Station
+        </p>
+        <p class="ref" data-ref="quay" hidden>
+          <img src="assets/images/quay-sculpture-sm.webp" alt="" width="900" height="375">North Quay Museum
+        </p>
+        <button type="button" data-edit-scope class="change-scope">Change references</button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<dialog id="confirm-reset" aria-labelledby="reset-title" aria-describedby="reset-info">
+  <h2 id="reset-title">Clear this brief?</h2>
+  <p id="reset-info">This removes the draft from this tab. Copies you’ve downloaded will stay on your device.</p>
+  <div>
+    <button type="button" class="aux-button" id="cancel-reset" autofocus>Keep editing</button>
+    <button type="button" class="ts-button" id="confirm-clear">Clear brief</button>
+  </div>
+</dialog>

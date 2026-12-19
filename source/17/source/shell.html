@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="no-referrer">
+  <title>{{title}}</title>
+  <link rel="icon" href="assets/pilot.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="css/body.css">
+  <link rel="stylesheet" href="css/menu.css">
+  {{styles}}
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/site.js"></script>
+  {{scripts}}
+</head>
+<body class="{{page}}" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  {{symbols}}
+  <header class="site-head wrap">
+    <nav class="menu" aria-label="Main navigation" data-ts-menu="Menu">
+      <a class="brand" href="index.html" rel="home">{{i:pilot}}Pilot House</a>
+      <button class="ts-fold" type="button" hidden aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <details class="project-choices">
+          <summary>Projects</summary>
+          <div class="nav-projects">
+            <a href="eastbank-station.html">{{i:train}}Eastbank Station</a>
+            <a href="north-quay-museum.html">{{i:museum}}North Quay Museum</a>
+          </div>
+        </details>
+        <a href="{{home}}#about">About</a>
+      </div>
+      <a class="ts-button start-link" href="{{brief}}" data-ts-keep{{brief-current}}>Prepare a brief {{i:up-right}}</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+{{content}}
+  </main>
+  <footer class="ts-end wrap">
+    <div class="ts-identity">
+      <a class="brand" href="index.html" rel="home">{{i:pilot}}Pilot House</a>
+      <p>Independent wayfinding design</p>
+    </div>
+    <nav class="ts-routes" aria-label="Case studies">
+      <a href="eastbank-station.html">Eastbank Station</a>
+      <a href="north-quay-museum.html">North Quay Museum</a>
+    </nav>
+    <nav class="ts-service" aria-label="Studio">
+      <a href="{{home}}#about">About Pilot House</a>
+      <a href="{{brief}}">Prepare a brief</a>
+    </nav>
+    <a class="to-top" href="#top">Back to top {{i:arrow}}</a>
+    <p class="ts-terms">© Pilot House 2026<span aria-hidden="true"> · </span>Concept portfolio with fictional projects</p>
+  </footer>
+</body>
+</html>

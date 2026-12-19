@@ -1,0 +1,110 @@
+<header class="project-intro wrap">
+  <h1>Eastbank Station</h1>
+  <p>Follow the step-free route from the ticket hall to Platform&nbsp;4. Compare the signs before and after at each stop.</p>
+</header>
+
+<section class="route wrap" id="route" aria-label="Step-free route to Platform 4" data-route>
+  <div class="stops" role="group" aria-label="Choose a stop" hidden>
+    <button type="button" data-stop="hall" aria-current="step">Ticket hall</button>
+    <button type="button" data-stop="lift">Lift</button>
+    <button type="button" data-stop="platform">Platform 4</button>
+  </div>
+
+  <div class="versions" role="group" aria-label="Compare signs" hidden>
+    <button type="button" aria-pressed="false" data-view="before">Before</button>
+    <button type="button" aria-pressed="true" data-view="after">After</button>
+  </div>
+
+  <div class="route-scene" data-scene="hall-after">
+    <figure class="route-view"><img src="assets/images/eastbank-tall.webp" width="1122" height="1402" alt="Over the ticket hall, a blue sign reads Platforms 3–4 with a train symbol and a right arrow." fetchpriority="high"></figure>
+    <div class="route-text">
+      <span class="static-label">Ticket hall · After</span>
+      <h2>Turn right for 3 and 4</h2>
+      <p>I put the platform numbers above the turn. You can choose the right-hand passage while you can still see both options.</p>
+    </div>
+  </div>
+  <div class="route-scene" data-scene="hall-before">
+    <figure class="route-view"><img src="assets/images/before-hall.webp" width="1122" height="1402" alt="The original grey sign says Trains with arrows pointing both left and right." fetchpriority="low"></figure>
+    <div class="route-text">
+      <span class="static-label">Ticket hall · Before</span>
+      <h2>Trains in both directions</h2>
+      <p>Both passages led to trains. The first sign with platform numbers was around the corner, out of sight from the ticket hall.</p>
+    </div>
+  </div>
+  <div class="route-scene" data-scene="lift-after">
+    <figure class="route-view"><img src="assets/images/eastbank-lift.webp" width="1122" height="1402" loading="lazy" alt="A blue lift symbol projects from the column. A second sign above the doors lists Platforms 3–4."></figure>
+    <div class="route-text">
+      <span class="static-label">Lift · After</span>
+      <h2>Spot the lift from the side</h2>
+      <p>A projecting sign faces the passage. Above the doors, the same platform numbers confirm this is the lift for Platform 4.</p>
+    </div>
+  </div>
+  <div class="route-scene" data-scene="lift-before">
+    <figure class="route-view"><img src="assets/images/before-lift.webp" width="1122" height="1402" loading="lazy" alt="A small dark sign above the stainless steel doors reads Lift. It gives no destinations."></figure>
+    <div class="route-text">
+      <span class="static-label">Lift · Before</span>
+      <h2>A lift to where?</h2>
+      <p>The small sign only said “Lift”. You had to stand in front of the doors to read it, and it didn’t say which platforms the lift served.</p>
+    </div>
+  </div>
+  <div class="route-scene" data-scene="platform-after">
+    <figure class="route-view"><img src="assets/images/eastbank-four.webp" srcset="assets/images/eastbank-four-sm.webp 900w, assets/images/eastbank-four.webp 1536w" sizes="(max-width: 800px) 92vw, 56vw" width="1536" height="1024" loading="lazy" alt="A large white 4 on a blue projecting sign faces people arriving from the lift."></figure>
+    <div class="route-text">
+      <span class="static-label">Platform 4 · After</span>
+      <h2>You’re on Platform 4</h2>
+      <p>The number now projects beyond the column. A single large 4 faces the lift so you can check your platform as the doors open.</p>
+    </div>
+  </div>
+  <div class="route-scene" data-scene="platform-before">
+    <figure class="route-view"><img src="assets/images/before-four.webp" srcset="assets/images/before-four-sm.webp 900w, assets/images/before-four.webp 1536w" sizes="(max-width: 800px) 92vw, 56vw" width="1536" height="1024" loading="lazy" alt="A small grey plate with a white 4 sits flat against a concrete column beside a moving train."></figure>
+    <div class="route-text">
+      <span class="static-label">Platform 4 · Before</span>
+      <h2>A number easy to miss</h2>
+      <p>A small plate sat flat against the column. It was hard to pick out from the lift, where passengers needed to check which side was Platform 4.</p>
+    </div>
+  </div>
+
+  <div class="route-actions" hidden>
+    <button class="round previous" aria-label="Previous stop" type="button" data-previous disabled>{{i:arrow}}</button>
+    <button class="ts-button" type="button" data-next><span>Go to the lift</span> {{i:arrow}}</button>
+  </div>
+  <p class="load-error" role="status"></p>
+  <p class="sr-only" role="status" data-announce></p>
+</section>
+
+<div class="project-meta wrap">
+  <p>Station signage concept, 2025</p>
+  <p>Route planning, pictograms and sign design by Pilot House.</p>
+</div>
+
+<section class="feature-story" aria-labelledby="sequence-title">
+  <div class="wrap story-text">
+    <h2 id="sequence-title">When to drop the arrow</h2>
+    <p>In the hall, the arrow tells you where to turn. At the lift, a symbol and the two platform numbers tell you which door to use. On the platform, an arrow would suggest there’s further to go. I left just the 4.</p>
+  </div>
+  <figure class="material" data-taste-scene="expand" data-focus="40 45">
+    <div class="ts-window">
+      <img src="assets/images/eastbank-hall.webp" srcset="assets/images/eastbank-hall-sm.webp 900w, assets/images/eastbank-hall.webp 1942w" sizes="100vw" width="1942" height="809" loading="lazy" alt="The enamel hall sign in detail, with the train pictogram before the words Platforms 3–4 and a single arrow after them.">
+    </div>
+  </figure>
+</section>
+
+<section class="handoff wrap" aria-labelledby="station-brief">
+  <div class="signs" aria-hidden="true">{{i:walk}}{{i:train}}{{i:turn}}</div>
+  <div>
+    <h2 id="station-brief">Planning a similar route?</h2>
+    <p>Include Eastbank Station as a reference in your brief. You can change it at any time.</p>
+    <a class="ts-button" href="brief.html?reference=eastbank">Prepare a brief {{i:up-right}}</a>
+  </div>
+</section>
+
+<nav class="next-case wrap" aria-label="Next case study">
+  <a href="north-quay-museum.html">
+    <picture>
+      <source media="(max-width: 640px)" srcset="assets/images/quay-tall.webp">
+      <img src="assets/images/quay-sculpture.webp" srcset="assets/images/quay-sculpture-sm.webp 900w, assets/images/quay-sculpture.webp 1942w" sizes="92vw" width="1942" height="809" loading="lazy" alt="">
+    </picture>
+    <span class="next-name">North Quay Museum {{i:up-right}}</span>
+    <span class="next-type">Gallery signs and maps, 2026</span>
+  </a>
+</nav>

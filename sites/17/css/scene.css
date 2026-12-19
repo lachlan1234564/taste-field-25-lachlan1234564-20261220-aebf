@@ -1,0 +1,3 @@
+.material { max-width: 136rem; margin-inline: auto; }
+.ts-window { overflow: clip; isolation: isolate; }
+.ts-window img { display: block; width: 100%; height: auto; margin: 0; }

@@ -1,0 +1,9 @@
+[
+  ["tap","[data-shift='1']"],
+  ["see","[data-caption='quay'] a","North Quay Museum"],
+  ["see","[data-project='quay'] img"],
+  ["tap","[data-shift='-1']"],
+  ["see","[data-caption='eastbank'] a","Eastbank Station"],
+  ["tap","[data-shift='-1']"],
+  ["see","[data-caption='quay'] a","North Quay Museum"]
+]
