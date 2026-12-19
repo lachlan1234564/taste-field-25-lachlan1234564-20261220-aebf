@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**7 of 25 complete** · 26 linked subpages in complete sites · 35 of 125 requested views.
+**8 of 25 complete** · 30 linked subpages in complete sites · 40 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -31,7 +31,7 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 | 05 | complete | [Open](sites/05/index.html) | [Source](source/05/) | [Evidence](proof/05/) |
 | 06 | complete | [Open](sites/06/index.html) | [Source](source/06/) | [Evidence](proof/06/) |
 | 07 | complete | [Open](sites/07/index.html) | [Source](source/07/) | [Evidence](proof/07/) |
-| 08 | incomplete | [Open](sites/08/index.html) | [Source](source/08/) | — |
+| 08 | complete | [Open](sites/08/index.html) | [Source](source/08/) | [Evidence](proof/08/) |
 | 09 | incomplete | — | — | — |
 | 10 | incomplete | — | — | — |
 | 11 | incomplete | — | — | — |
@@ -63,7 +63,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 05 | The missing Roles description and date appeared as null. The copied cURL matched the displayed request. The included local server returned HTTP 200 and one credit. Pricing showed $0 at 500, $0.002 at 501 and $19 at 10,000 pages. | Showing a support reply in the middle makes the extracted information useful. The phone view explains what a missing date means for a reply. |
 | 06 | The reader opened on pages 8–9. Keyboard reversal and a jump to 54–55 worked. Removing the signed book cut the total from $140 to $76 and Undo restored $140 at both sizes. | The middle links the miniature spreads to readable pages. The two inks carry through to the reader. The footer keeps order review accessible below the credits. |
 | 07 | One bottle of each cost €58 delivered. Adding a second mild bottle raised the subtotal to €77 and removed the fee. Two peppery bottles alone cost €58 plus €5 delivery. Undo restored the correct total. | The same two label colours carry through the photos and bag. The focaccia pairing leads back to the matching mild bottle. |
-| 08 | No task result recorded. | — |
+| 08 | Back restored the courtyard selection. ArrowRight changed the floor plan and caption together. The enquiry carried the library reference, and changing it to the timber house preserved the manually selected project type at both widths. | The bench detail makes the change from parking to a garden legible. Holding the walls still when the shelves move clarifies the library renovation. The last drawing leads back to an enquiry. |
 
 ## Method and rights
 

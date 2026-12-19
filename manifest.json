@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 13,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 7
+    "complete": 8
   },
-  "completeSubpages": 26,
-  "views": 35,
+  "completeSubpages": 30,
+  "views": 40,
   "sites": [
     {
       "id": "01",
@@ -7256,7 +7256,7 @@
     },
     {
       "id": "08",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -7272,28 +7272,925 @@
       "links": {
         "sites": "sites/08/",
         "source": "source/08/",
+        "proof": "proof/08/",
         "website": "sites/08/index.html",
-        "brief": "source/08/brief.txt"
+        "brief": "source/08/brief.txt",
+        "home": "proof/08/home.jpg",
+        "middle": "proof/08/middle.jpg",
+        "end": "proof/08/end.jpg",
+        "phone": "proof/08/phone.jpg",
+        "inside": "proof/08/inside.jpg",
+        "interaction": [
+          "proof/08/interaction-1.jpg",
+          "proof/08/interaction-2.jpg",
+          "proof/08/interaction-3.jpg"
+        ]
       },
       "subpages": [
         "sites/08/bibliothek-geidorf.html",
-        "sites/08/haus-am-hang.html",
         "sites/08/innenhof-lend.html",
+        "sites/08/haus-am-hang.html",
         "sites/08/studio.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "08",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T15:31:24.535Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/08/index.html",
+            "title": "Werkraum · Architekturbüro in Graz",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 6035,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16.128,
+            "activeAnimations": 0,
+            "sha256": "3974795d8087faeb98b1a3cbf6d0f922fb58ace2b8f5aae027cc7425ca928c11"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/08/index.html",
+            "title": "Werkraum · Architekturbüro in Graz",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 6035,
+            "maxScroll": 6035,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16.128,
+            "activeAnimations": 0,
+            "sha256": "9d5f5dbf31d2dabfe73cef805bfc90973cd99eccd365d31de7f1ab210b8219cd"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/08/index.html",
+            "title": "Werkraum · Architekturbüro in Graz",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 3018,
+            "maxScroll": 6035,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16.128,
+            "activeAnimations": 0,
+            "sha256": "72daad4fea479d7af1ccc8f0ae12bd7c8019e0c95ca48f784aaf6ac59af2c74f"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/08/bibliothek-geidorf.html",
+            "title": "Bibliothek Geidorf · Werkraum Architektur",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 2740,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16.128,
+            "activeAnimations": 0,
+            "sha256": "813bcea55ed275db0b1e57e2365ab8a92cc573647810483d0d37ebccf26e9b4a"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/08/index.html",
+            "title": "Werkraum · Architekturbüro in Graz",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2472,
+            "maxScroll": 4944,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.04,
+            "activeAnimations": 0,
+            "sha256": "37079250a81229688af2f1b592c15c23d68749521a22f85f425637faa74ccbee"
+          }
+        },
+        "interaction": {
+          "label": "Compare the library plan with the original shelves",
+          "from": "/sites/08/bibliothek-geidorf.html",
+          "to": "/sites/08/bibliothek-geidorf.html",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open the library from its featured title",
+                "evidence": "/sites/08/bibliothek-geidorf.html",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/08/bibliothek-geidorf.html",
+                  "after": "/sites/08/index.html",
+                  "ok": true
+                },
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Select the courtyard",
+                "evidence": "Innenhof Lend",
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Image opens the chosen courtyard",
+                "evidence": "/sites/08/innenhof-lend.html",
+                "url": "/sites/08/innenhof-lend.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/08/innenhof-lend.html",
+                  "after": "/sites/08/index.html",
+                  "ok": true
+                },
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Back restores the previous project",
+                "evidence": "Innenhof Lend",
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Open the timber home from the carousel",
+                "evidence": "/sites/08/haus-am-hang.html",
+                "url": "/sites/08/haus-am-hang.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/08/haus-am-hang.html",
+                  "after": "/sites/08/index.html",
+                  "ok": true
+                },
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Compare the library plan with the original shelves",
+                "evidence": "/sites/08/bibliothek-geidorf.html",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "Existing layout describes three shelving rows",
+                "evidence": "Drei Regalreihen teilen den Saal. Zwischen den Büchern bleibt nur an einem Fenster Platz für einen kleinen Tisch.",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "ArrowRight changes the plan and its explanation",
+                "evidence": "Das Regal folgt der Innenwand und fasst den Durchgang ein. Der gemeinsame Tisch reicht jetzt über alle drei Fenster.",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "Enquiry carries the library reference",
+                "evidence": "bibliothek-geidorf",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Empty draft returns focus to the project field",
+                "evidence": "Bitte beschreiben Sie kurz Ihr Vorhaben.",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Prepare an enquiry about the selected project",
+                "evidence": "Liebes Werkraum-Team,\n\nWir möchten die kleine Bibliothek unserer Schule umbauen. Tagsüber soll die Klasse dort lesen können. Am Abend brauchen wir Platz für Lesungen mit Eltern.\n\nAls Beispiel aus Ihrem Portfolio interessiert mich das Projek",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Change reference and retain manually selected project type",
+                "evidence": "Liebes Werkraum-Team,\n\nWir möchten die kleine Bibliothek unserer Schule umbauen. Tagsüber soll die Klasse dort lesen können. Am Abend brauchen wir Platz für Lesungen mit Eltern.\n\nAls Beispiel aus Ihrem Portfolio interessiert mich das Projek",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Cancel deletion and keep the edited draft",
+                "evidence": true,
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/08/index.html",
+                "title": "Werkraum · Architekturbüro in Graz",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 6035,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16.128,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/08/index.html",
+                "title": "Werkraum · Architekturbüro in Graz",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 3018,
+                "maxScroll": 6035,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16.128,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/08/bibliothek-geidorf.html",
+                "title": "Bibliothek Geidorf · Werkraum Architektur",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2740,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16.128,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Courtyard",
+                "url": "/sites/08/innenhof-lend.html",
+                "title": "Innenhof Lend · Werkraum Architektur",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2681,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16.128,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Timber home",
+                "url": "/sites/08/haus-am-hang.html",
+                "title": "Haus am Hang · Werkraum Architektur",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2740,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16.128,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Studio enquiry",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage",
+                "title": "Studio und Projektanfrage · Werkraum Architektur, Graz",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1383,
+                "maxScroll": 1511,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage",
+                "title": "Studio und Projektanfrage · Werkraum Architektur, Graz",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1383,
+                "maxScroll": 1548,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/08/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/bibliothek-geidorf.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/innenhof-lend.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/haus-am-hang.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/08/haus-am-hang.html",
+              "after": "/sites/08/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "ArrowRight",
+              "after": "/sites/08/bibliothek-geidorf.html"
+            },
+            "changedChoice": {
+              "ref": "bibliothek-geidorf",
+              "after": "haus-am-hang",
+              "subject": "Projektanfrage · Neubau in Graz"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt springen",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Werkraum Architektur, Graz – Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Projekte",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Studio",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                }
+              ],
+              "reverse": "Projekte"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open the library from its featured title",
+                "evidence": "/sites/08/bibliothek-geidorf.html",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/08/bibliothek-geidorf.html",
+                  "after": "/sites/08/index.html",
+                  "ok": true
+                },
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Select the courtyard",
+                "evidence": "Innenhof Lend",
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Image opens the chosen courtyard",
+                "evidence": "/sites/08/innenhof-lend.html",
+                "url": "/sites/08/innenhof-lend.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/08/innenhof-lend.html",
+                  "after": "/sites/08/index.html",
+                  "ok": true
+                },
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Back restores the previous project",
+                "evidence": "Innenhof Lend",
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Open the timber home from the carousel",
+                "evidence": "/sites/08/haus-am-hang.html",
+                "url": "/sites/08/haus-am-hang.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/08/haus-am-hang.html",
+                  "after": "/sites/08/index.html",
+                  "ok": true
+                },
+                "url": "/sites/08/index.html"
+              },
+              {
+                "action": "Compare the library plan with the original shelves",
+                "evidence": "/sites/08/bibliothek-geidorf.html",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "Existing layout describes three shelving rows",
+                "evidence": "Drei Regalreihen teilen den Saal. Zwischen den Büchern bleibt nur an einem Fenster Platz für einen kleinen Tisch.",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "ArrowRight changes the plan and its explanation",
+                "evidence": "Das Regal folgt der Innenwand und fasst den Durchgang ein. Der gemeinsame Tisch reicht jetzt über alle drei Fenster.",
+                "url": "/sites/08/bibliothek-geidorf.html"
+              },
+              {
+                "action": "Enquiry carries the library reference",
+                "evidence": "bibliothek-geidorf",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Empty draft returns focus to the project field",
+                "evidence": "Bitte beschreiben Sie kurz Ihr Vorhaben.",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Prepare an enquiry about the selected project",
+                "evidence": "Liebes Werkraum-Team,\n\nWir möchten die kleine Bibliothek unserer Schule umbauen. Tagsüber soll die Klasse dort lesen können. Am Abend brauchen wir Platz für Lesungen mit Eltern.\n\nAls Beispiel aus Ihrem Portfolio interessiert mich das Projek",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Change reference and retain manually selected project type",
+                "evidence": "Liebes Werkraum-Team,\n\nWir möchten die kleine Bibliothek unserer Schule umbauen. Tagsüber soll die Klasse dort lesen können. Am Abend brauchen wir Platz für Lesungen mit Eltern.\n\nAls Beispiel aus Ihrem Portfolio interessiert mich das Projek",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              },
+              {
+                "action": "Cancel deletion and keep the edited draft",
+                "evidence": true,
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/08/index.html",
+                "title": "Werkraum · Architekturbüro in Graz",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4710,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/08/index.html",
+                "title": "Werkraum · Architekturbüro in Graz",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2472,
+                "maxScroll": 4944,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/08/bibliothek-geidorf.html",
+                "title": "Bibliothek Geidorf · Werkraum Architektur",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2710,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Courtyard",
+                "url": "/sites/08/innenhof-lend.html",
+                "title": "Innenhof Lend · Werkraum Architektur",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2611,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Timber home",
+                "url": "/sites/08/haus-am-hang.html",
+                "title": "Haus am Hang · Werkraum Architektur",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2750,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Studio enquiry",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage",
+                "title": "Studio und Projektanfrage · Werkraum Architektur, Graz",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1362,
+                "maxScroll": 2111,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage",
+                "title": "Studio und Projektanfrage · Werkraum Architektur, Graz",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1919,
+                "maxScroll": 1992,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.04,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/08/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/bibliothek-geidorf.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/innenhof-lend.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/haus-am-hang.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/08/studio.html?bezug=bibliothek-geidorf#anfrage",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/08/haus-am-hang.html",
+              "after": "/sites/08/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "ArrowRight",
+              "after": "/sites/08/bibliothek-geidorf.html"
+            },
+            "changedChoice": {
+              "ref": "bibliothek-geidorf",
+              "after": "haus-am-hang",
+              "subject": "Projektanfrage · Neubau in Graz"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt springen",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Werkraum Architektur, Graz – Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Menü",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Voriges Projekt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                }
+              ],
+              "reverse": "Menü"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/08/assets/chevron.svg": "e172fd0b55bed0e5b6d3710d6332ed30876fbc32c88de61efcff50c83dbba62a",
         "sites/08/assets/css/body.css": "10c2709e6acea414e39c7108b7e08b020c181e907441464d4c8e7f5b3cbc22b2",
@@ -7369,7 +8266,16 @@
         "source/08/src/parts.mjs": "1f0b4aca32eef67781aab46a5b7b25b385a7ce0cd99f22c2419f76c9d7e22df4",
         "source/08/src/plans.mjs": "fcc1ab8f577218f2f35cf007e39ada5534b77ba07c4db77697e9e39ad9d0d675",
         "source/08/src/project.mjs": "0eaf872574bf7a1d6f68afc7d548da8abc78e1acd40b1ba25e680f1291630851",
-        "source/08/src/studio.mjs": "d8ee899e2bbd4238519977824a152ab8e623bdcbe803039baa4e9d2c801c8324"
+        "source/08/src/studio.mjs": "d8ee899e2bbd4238519977824a152ab8e623bdcbe803039baa4e9d2c801c8324",
+        "proof/08/checks.json": "1c80206b71aad890a4f76874b84f4b9773a3c877ef908003d866a80a999c17f7",
+        "proof/08/end.jpg": "9d5f5dbf31d2dabfe73cef805bfc90973cd99eccd365d31de7f1ab210b8219cd",
+        "proof/08/home.jpg": "3974795d8087faeb98b1a3cbf6d0f922fb58ace2b8f5aae027cc7425ca928c11",
+        "proof/08/inside.jpg": "813bcea55ed275db0b1e57e2365ab8a92cc573647810483d0d37ebccf26e9b4a",
+        "proof/08/interaction-1.jpg": "43d32c9a1da4a559b069ca1b22748234d983e6186ff67405a6fbfea042948844",
+        "proof/08/interaction-2.jpg": "35c06af570921a08603a04656c6e21fbe3adb6140715d4301486d64131b39d3e",
+        "proof/08/interaction-3.jpg": "97f65622b48041c5c60a7bd027ae8c56df08be48b0e5d3b6d91b09674b85bb1e",
+        "proof/08/middle.jpg": "72daad4fea479d7af1ccc8f0ae12bd7c8019e0c95ca48f784aaf6ac59af2c74f",
+        "proof/08/phone.jpg": "37079250a81229688af2f1b592c15c23d68749521a22f85f425637faa74ccbee"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T15:27:01+00:00",
@@ -7379,6 +8285,14 @@
       "rawHandoffFiles": 74,
       "siteBytesPreserved": true,
       "drawNotes": "The initial draw was unseeded. The builder chose Cameo, recorded seed 360702944 and checked the pinned direction.",
+      "measured": "Back restored the courtyard selection. ArrowRight changed the floor plan and caption together. The enquiry carried the library reference, and changing it to the timber house preserved the manually selected project type at both widths.",
+      "reviewerImpression": "The bench detail makes the change from parking to a garden legible. Holding the walls still when the shelves move clarifies the library renovation. The last drawing leads back to an enquiry.",
+      "verifiedPages": [
+        "sites/08/bibliothek-geidorf.html",
+        "sites/08/innenhof-lend.html",
+        "sites/08/haus-am-hang.html",
+        "sites/08/studio.html"
+      ],
       "linkAudit": {
         "sourceFiles": 58,
         "htmlFiles": 5,

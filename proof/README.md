@@ -44,11 +44,11 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 [Middle](07/middle.jpg) · [Home](07/home.jpg) · [End](07/end.jpg) · [Inside](07/inside.jpg) · [Phone](07/phone.jpg) · Frames [1](07/interaction-1.jpg) / [2](07/interaction-2.jpg) / [3](07/interaction-3.jpg) · [Checks](07/checks.json) · [Files](../sites/07/) · [Brief](../source/07/brief.txt)
 
-## 08 · incomplete
+## 08 · complete
 
-Middle view unavailable.
+[![Site 08, middle section](08/middle.jpg)](08/middle.jpg)
 
-[Files](../sites/08/) · [Brief](../source/08/brief.txt)
+[Middle](08/middle.jpg) · [Home](08/home.jpg) · [End](08/end.jpg) · [Inside](08/inside.jpg) · [Phone](08/phone.jpg) · Frames [1](08/interaction-1.jpg) / [2](08/interaction-2.jpg) / [3](08/interaction-3.jpg) · [Checks](08/checks.json) · [Files](../sites/08/) · [Brief](../source/08/brief.txt)
 
 ## 09 · incomplete
 
