@@ -9390,6 +9390,9 @@
         "end": "proof/10/end.jpg",
         "phone": "proof/10/phone.jpg",
         "inside": "proof/10/inside.jpg",
+        "scroll-end": "proof/10/scroll-end.jpg",
+        "scroll-middle": "proof/10/scroll-middle.jpg",
+        "scroll-phone": "proof/10/scroll-phone.jpg",
         "interaction": [
           "proof/10/interaction-1.jpg",
           "proof/10/interaction-2.jpg",
