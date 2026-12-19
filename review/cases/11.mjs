@@ -1,0 +1,46 @@
+export const selectable='[data-response-code]'
+export async function test({p,c,expect,log,mark,press,record,burst,back,settle,text,check,path}){
+ const el=s=>p.locator(s).first(),click=async s=>{await el(s).click();await settle(400)}
+ await c.context.grantPermissions(['clipboard-read','clipboard-write'],{origin:new URL(c.base).origin})
+ await click('#run');await settle(450)
+ const exported=await text('[data-response-code]')
+ expect(exported.includes('Export your workspace')&&exported.includes('2026-05-12'),'Export the dated source to JSON',exported.slice(0,220))
+ await click('.combo-toggle');await click('#option-roles');await press(el('#run'));await settle(480)
+ const roles=await text('[data-response-code]')
+ expect(roles.includes('Account roles')&&roles.match(/null/g)?.length===2,'Both missing fields are null in the Roles JSON',roles.slice(0,320))
+ const missing=el('button.null[data-inspect=description]')
+ await missing.scrollIntoViewIfNeeded()
+ await burst('Inspect the missing Account roles description',()=>missing.click(),780)
+ expect((await text('#inspect')).includes('meta description'),'Explain the missing HTML description',(await text('#inspect')).slice(0,240))
+ await click('[data-field=updated]');await mark('Date inspector')
+ expect((await text('#field-value')).includes('null'),'Inspect the absent update time',await text('#field-value'))
+ await p.keyboard.press('Escape');await settle()
+ expect(await missing.evaluate(e=>e===document.activeElement),'Escape restores the original field')
+ await click('[data-format=markdown]');await click('#expand')
+ const md=(await text('[data-response-code]')).trim()
+ expect(md.includes('## Change a role'),'View Roles as Markdown',md.slice(0,150))
+ check.changedChoice={from:'Exports JSON',to:'Roles Markdown'}
+ await click('#request-tab');await click('[data-language=curl]')
+ const command=await el('[data-request-code]').textContent()
+ await click('#request-panel [data-copy=request]')
+ const copied=await p.evaluate(async s=>(await navigator.clipboard.readText()).trim()===s.trim(),command)
+ const expected=new URL('api/help.example.org/roles.md',c.base).href
+ const normalized=command.replace(/\\\s+/g,' ').replace(/\s+/g,' ').trim()
+ expect(copied&&normalized==="curl --fail --silent --show-error '"+expected+"'",'Copy the displayed cURL command for a local file',{copied,request:normalized.replace(c.base,'./')})
+ const response=await fetch(expected,{redirect:'error'})
+ const body=(await response.text()).trim()
+ expect(response.status===200&&body===md,'The copied request target returns the full displayed Markdown',{status:response.status,characters:body.length,exactMatch:body===md})
+ await click('a[href*="quickstart.html"]:visible');await record('inside',800)
+ expect(path().includes('quickstart.html'),'Open Quickstart',path())
+ await el('#quick-page').selectOption('roles');await click('[data-format=json]');await click('[data-language=js]')
+ await click('#test-request');await settle(330)
+ const js=await text('[data-response-code]')
+ expect(js.includes('Account roles')&&js.includes('null'),'Run the local JavaScript example for Roles',js.slice(0,230))
+ await back(/index\.html/)
+ await click('a[href*="usage.html"]:visible');await mark('Usage')
+ for (const [count,total] of [['500','$0.00'],['501','$0.002'],['10000','$19.00']]){
+   await el('#page-count').fill(count);await el('#page-count').press('Enter');await settle(450)
+   const amount=await text('[data-total]')
+   expect(amount.trim()===total,'Monthly cost at '+count+' successful pages',amount)
+ }
+}

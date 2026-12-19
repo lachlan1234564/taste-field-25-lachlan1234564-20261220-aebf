@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**9 of 25 complete** · 32 linked subpages in complete sites · 45 of 125 requested views.
+**10 of 25 complete** · 34 linked subpages in complete sites · 50 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -34,11 +34,11 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 08 | complete | [Open](sites/08/index.html) | [Source](source/08/) | [Evidence](proof/08/) |
 | 09 | incomplete | — | — | — |
 | 10 | complete | [Open](sites/10/index.html) | [Source](source/10/) | [Evidence](proof/10/) |
-| 11 | incomplete | [Open](sites/11/index.html) | [Source](source/11/) | — |
+| 11 | complete | [Open](sites/11/index.html) | [Source](source/11/) | [Evidence](proof/11/) |
 | 12 | incomplete | — | — | — |
 | 13 | incomplete | — | — | — |
 | 14 | incomplete | — | — | — |
-| 15 | unstarted | — | — | — |
+| 15 | incomplete | — | — | — |
 | 16 | unstarted | — | — | — |
 | 17 | unstarted | — | — | — |
 | 18 | unstarted | — | — | — |
@@ -64,8 +64,9 @@ The following findings come from the recorded checks. The final column is a revi
 | 06 | The reader opened on pages 8–9. Keyboard reversal and a jump to 54–55 worked. Removing the signed book cut the total from $140 to $76 and Undo restored $140 at both sizes. | The middle links the miniature spreads to readable pages. The two inks carry through to the reader. The footer keeps order review accessible below the credits. |
 | 07 | One bottle of each cost €58 delivered. Adding a second mild bottle raised the subtotal to €77 and removed the fee. Two peppery bottles alone cost €58 plus €5 delivery. Undo restored the correct total. | The same two label colours carry through the photos and bag. The focaccia pairing leads back to the matching mild bottle. |
 | 08 | Back restored the courtyard selection. ArrowRight changed the floor plan and caption together. The enquiry carried the library reference, and changing it to the timber house preserved the manually selected project type at both widths. | The bench detail makes the change from parking to a garden legible. Holding the walls still when the shelves move clarifies the library renovation. The last drawing leads back to an enquiry. |
+| 09 | No task result recorded. | — |
 | 10 | Assigning SP-1049 emptied the filtered queue. Undo returned its 1.8 km. Resolving SP-1048 left four resolved exceptions. Individual route distances summed to 31.9 km across 12 deliveries before and after both changes at each width. | Seeing the outstanding delay beside the route makes the first action clear. The rider choice shows who is available. On the phone the sort control loses its written label, leaving its icon and accessible name. |
-| 11 | No task result recorded. | — |
+| 11 | Roles returned two null fields. The copied local cURL target returned HTTP 200 and the displayed Markdown exactly. Quickstart ran the JavaScript example. At both widths 500, 501 and 10,000 pages cost $0, $0.002 and $19. | The open question invites a support task. The answer takes another step. The inspector ties missing values directly to the original HTML, and the last row lets a visitor copy the current request. |
 
 ## Method and rights
 
