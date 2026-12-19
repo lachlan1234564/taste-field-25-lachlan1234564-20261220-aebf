@@ -1,0 +1,922 @@
+{
+  "id": "02",
+  "browser": "Chrome 159.0.8154.108",
+  "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+  "date": "2026-12-19T14:36:38.016Z",
+  "views": {
+    "home": {
+      "path": "home.jpg",
+      "url": "/sites/02/index.html",
+      "title": "Radio Post · Sound design and mixing",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 2859,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.848,
+      "activeAnimations": 0,
+      "sha256": "69bc40b0095c21c730dc2ba4843f25bb5760fb3147b79ba6f9298ecef5498fd3"
+    },
+    "end": {
+      "path": "end.jpg",
+      "url": "/sites/02/index.html",
+      "title": "Radio Post · Sound design and mixing",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2859,
+      "maxScroll": 2859,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.848,
+      "activeAnimations": 0,
+      "sha256": "470ba3a72fcb03902c034a3adb8523be0842f3495e8b5a343ff60f46f48a7260"
+    },
+    "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/02/index.html",
+      "title": "Radio Post · Sound design and mixing",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1430,
+      "maxScroll": 2859,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.848,
+      "activeAnimations": 0,
+      "sha256": "488a56e377a6e111d9906cd916f94a25f0bb4bfb02c25512375ee8aaf8af1fda"
+    },
+    "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/02/good-reception.html",
+      "title": "Good Reception · Radio Post",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 968,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.848,
+      "activeAnimations": 0,
+      "sha256": "d236e7708923fc5dd807100747c3c404fd4cacea926f1b272e1c3ca8c6001b80"
+    },
+    "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/02/index.html",
+      "title": "Radio Post · Sound design and mixing",
+      "viewport": [
+        390,
+        844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1836,
+      "maxScroll": 3671,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.56,
+      "activeAnimations": 0,
+      "sha256": "aeff2db3b883b1d51732bb6669303e666bd62d8513a5c7de0cd118b67fe91ac9"
+    }
+  },
+  "interaction": {
+    "label": "Switch Night Ferry from after to before at the same cue",
+    "from": "/sites/02/night-ferry.html",
+    "to": "/sites/02/night-ferry.html",
+    "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+    ],
+    "sequence": "Immediately before input, after the action, then after the view settles."
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Play showreel",
+          "evidence": [
+            {
+              "file": "showreel.mp3",
+              "elapsed": 0.16,
+              "duration": 30
+            }
+          ],
+          "url": "/sites/02/index.html"
+        },
+        {
+          "action": "Play good-reception",
+          "evidence": [
+            {
+              "file": "good-reception.mp3",
+              "elapsed": 0.16,
+              "duration": 16
+            }
+          ],
+          "url": "/sites/02/good-reception.html"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/02/good-reception.html",
+            "after": "/sites/02/index.html",
+            "ok": true
+          },
+          "url": "/sites/02/index.html"
+        },
+        {
+          "action": "Play pocket-orbit",
+          "evidence": [
+            {
+              "file": "pocket-orbit.mp3",
+              "elapsed": 0.17,
+              "duration": 12
+            }
+          ],
+          "url": "/sites/02/pocket-orbit.html"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/02/pocket-orbit.html",
+            "after": "/sites/02/index.html",
+            "ok": true
+          },
+          "url": "/sites/02/index.html"
+        },
+        {
+          "action": "Play night-ferry",
+          "evidence": [
+            {
+              "file": "night-ferry.mp3",
+              "elapsed": 0.17,
+              "duration": 20
+            }
+          ],
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Switch Night Ferry from after to before at the same cue",
+          "evidence": "/sites/02/night-ferry.html",
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Preserve position across mixes",
+          "evidence": {
+            "v": 0.8,
+            "w": 0.8
+          },
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Play the before mix from the horn cue",
+          "evidence": [
+            {
+              "file": "night-ferry-before.mp3",
+              "elapsed": 3.71,
+              "duration": 20
+            }
+          ],
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Preserve project and mix in enquiry",
+          "evidence": {
+            "ref": "night-ferry",
+            "detail": "Before mix at 0:03\nReview mix"
+          },
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.8"
+        },
+        {
+          "action": "Prepare local draft with reference",
+          "evidence": "Hi Kit,\n\nPlease add a harbour scene.\n\nMy sound reference is Night Ferry (before mix at 0:03).",
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.8"
+        },
+        {
+          "action": "Edit retains the project details",
+          "evidence": true,
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.8"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/02/index.html",
+          "title": "Radio Post · Sound design and mixing",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 2859,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16.848,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/02/index.html",
+          "title": "Radio Post · Sound design and mixing",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1430,
+          "maxScroll": 2859,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16.848,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/02/good-reception.html",
+          "title": "Good Reception · Radio Post",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 968,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16.848,
+          "activeAnimations": 0
+        },
+        {
+          "label": "pocket-orbit",
+          "url": "/sites/02/pocket-orbit.html",
+          "title": "Pocket Orbit · Radio Post",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 941,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16.848,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Night Ferry",
+          "url": "/sites/02/night-ferry.html",
+          "title": "Night Ferry · Radio Post",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 936,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16.848,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Enquiry",
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.8",
+          "title": "Enquire · Radio Post",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 279,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.8",
+          "title": "Enquire · Radio Post",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 279,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/02/index.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/good-reception.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/pocket-orbit.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/night-ferry.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.8",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "back": {
+        "before": "/sites/02/pocket-orbit.html",
+        "after": "/sites/02/index.html",
+        "ok": true
+      },
+      "keyboardAction": {
+        "key": "ArrowRight",
+        "after": "/sites/02/night-ferry.html"
+      },
+      "changedChoice": {
+        "from": "after",
+        "to": "before",
+        "secondsBeforeSwitch": 0.8,
+        "secondsAfterSwitch": 0.8
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Skip to content",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Radio Post",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Work",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "About",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Work"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Play showreel",
+          "evidence": [
+            {
+              "file": "showreel.mp3",
+              "elapsed": 0.16,
+              "duration": 30
+            }
+          ],
+          "url": "/sites/02/index.html"
+        },
+        {
+          "action": "Play good-reception",
+          "evidence": [
+            {
+              "file": "good-reception.mp3",
+              "elapsed": 0.15,
+              "duration": 16
+            }
+          ],
+          "url": "/sites/02/good-reception.html"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/02/good-reception.html",
+            "after": "/sites/02/index.html",
+            "ok": true
+          },
+          "url": "/sites/02/index.html"
+        },
+        {
+          "action": "Play pocket-orbit",
+          "evidence": [
+            {
+              "file": "pocket-orbit.mp3",
+              "elapsed": 0.16,
+              "duration": 12
+            }
+          ],
+          "url": "/sites/02/pocket-orbit.html"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/02/pocket-orbit.html",
+            "after": "/sites/02/index.html",
+            "ok": true
+          },
+          "url": "/sites/02/index.html"
+        },
+        {
+          "action": "Play night-ferry",
+          "evidence": [
+            {
+              "file": "night-ferry.mp3",
+              "elapsed": 0.16,
+              "duration": 20
+            }
+          ],
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Switch Night Ferry from after to before at the same cue",
+          "evidence": "/sites/02/night-ferry.html",
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Preserve position across mixes",
+          "evidence": {
+            "v": 0.7,
+            "w": 0.7
+          },
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Play the before mix from the horn cue",
+          "evidence": [
+            {
+              "file": "night-ferry-before.mp3",
+              "elapsed": 3.71,
+              "duration": 20
+            }
+          ],
+          "url": "/sites/02/night-ferry.html"
+        },
+        {
+          "action": "Preserve project and mix in enquiry",
+          "evidence": {
+            "ref": "night-ferry",
+            "detail": "Before mix at 0:03\nReview mix"
+          },
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.7"
+        },
+        {
+          "action": "Prepare local draft with reference",
+          "evidence": "Hi Kit,\n\nPlease add a harbour scene.\n\nMy sound reference is Night Ferry (before mix at 0:03).",
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.7"
+        },
+        {
+          "action": "Edit retains the project details",
+          "evidence": true,
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.7"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/02/index.html",
+          "title": "Radio Post · Sound design and mixing",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 3671,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.56,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/02/index.html",
+          "title": "Radio Post · Sound design and mixing",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1836,
+          "maxScroll": 3671,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.56,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/02/good-reception.html",
+          "title": "Good Reception · Radio Post",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1302,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "pocket-orbit",
+          "url": "/sites/02/pocket-orbit.html",
+          "title": "Pocket Orbit · Radio Post",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1304,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Night Ferry",
+          "url": "/sites/02/night-ferry.html",
+          "title": "Night Ferry · Radio Post",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1351,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Enquiry",
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.7",
+          "title": "Enquire · Radio Post",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 405,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.56,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.7",
+          "title": "Enquire · Radio Post",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 150,
+          "maxScroll": 405,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.56,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/02/index.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/good-reception.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/pocket-orbit.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/night-ferry.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/02/enquire.html?project=night-ferry&mix=before&at=3.7",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "back": {
+        "before": "/sites/02/pocket-orbit.html",
+        "after": "/sites/02/index.html",
+        "ok": true
+      },
+      "keyboardAction": {
+        "key": "ArrowRight",
+        "after": "/sites/02/night-ferry.html"
+      },
+      "changedChoice": {
+        "from": "after",
+        "to": "before",
+        "secondsBeforeSwitch": 0.7,
+        "secondsAfterSwitch": 0.7
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Skip to content",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Radio Post",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Work",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "About",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Work"
+      }
+    }
+  ],
+  "exceptions": []
+}
