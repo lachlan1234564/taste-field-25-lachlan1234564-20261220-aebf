@@ -14,11 +14,11 @@ Middle view unavailable.
 
 Middle view unavailable.
 
-## 04 · incomplete
+## 04 · complete
 
-Middle view unavailable.
+[![Site 04, middle section](04/middle.jpg)](04/middle.jpg)
 
-[Files](../sites/04/) · [Brief](../source/04/brief.txt)
+[Middle](04/middle.jpg) · [Home](04/home.jpg) · [End](04/end.jpg) · [Inside](04/inside.jpg) · [Phone](04/phone.jpg) · Frames [1](04/interaction-1.jpg) / [2](04/interaction-2.jpg) / [3](04/interaction-3.jpg) · [Checks](04/checks.json) · [Files](../sites/04/) · [Brief](../source/04/brief.txt)
 
 ## 05 · incomplete
 

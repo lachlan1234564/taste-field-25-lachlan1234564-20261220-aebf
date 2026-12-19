@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 20,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 0
+    "complete": 1
   },
-  "completeSubpages": 0,
-  "views": 0,
+  "completeSubpages": 3,
+  "views": 5,
   "sites": [
     {
       "id": "01",
@@ -143,7 +143,7 @@
     },
     {
       "id": "04",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -159,27 +159,916 @@
       "links": {
         "sites": "sites/04/",
         "source": "source/04/",
+        "proof": "proof/04/",
         "website": "sites/04/index.html",
-        "brief": "source/04/brief.txt"
+        "brief": "source/04/brief.txt",
+        "home": "proof/04/home.jpg",
+        "middle": "proof/04/middle.jpg",
+        "end": "proof/04/end.jpg",
+        "phone": "proof/04/phone.jpg",
+        "inside": "proof/04/inside.jpg",
+        "interaction": [
+          "proof/04/interaction-1.jpg",
+          "proof/04/interaction-2.jpg",
+          "proof/04/interaction-3.jpg"
+        ]
       },
       "subpages": [
-        "sites/04/book.html",
         "sites/04/repairs.html",
-        "sites/04/workshop.html"
+        "sites/04/workshop.html",
+        "sites/04/book.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "04",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T14:20:30.106Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/04/index.html",
+            "title": "Touring bike repairs in Leeds | Bellwether",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 3094,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.84,
+            "activeAnimations": 0,
+            "sha256": "7df57cd4836c1cf9333ff1776864a126db5d203bbb309bc2950e61e66fa4b7f1"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/04/index.html",
+            "title": "Touring bike repairs in Leeds | Bellwether",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 3094,
+            "maxScroll": 3094,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.84,
+            "activeAnimations": 0,
+            "sha256": "0da872cdf55ef69781af83e906cbd2801b23311b1cff48ce9c8e24c17f49aec2"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/04/index.html",
+            "title": "Touring bike repairs in Leeds | Bellwether",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1547,
+            "maxScroll": 3094,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.84,
+            "activeAnimations": 0,
+            "sha256": "961f2ee64622cda50c8823fb727e0083b5e46a0bc759d0839f13f9595ff4fc87"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/04/repairs.html",
+            "title": "Repairs & prices | Bellwether, Leeds",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1045,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.84,
+            "activeAnimations": 0,
+            "sha256": "201d08faab8f16b9b3f16422f5f83b5bbed7ddf2a3f1358ff39f268bac4c130d"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/04/index.html",
+            "title": "Touring bike repairs in Leeds | Bellwether",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1721,
+            "maxScroll": 3441,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.2,
+            "activeAnimations": 0,
+            "sha256": "8ed4d6b5d4d884d0d451e5c4ba309a0b2fded80da91699e7cf7c9b8aed046e6b"
+          }
+        },
+        "interaction": {
+          "label": "Switch from the final check of the day to a 90-minute service",
+          "from": "/sites/04/book.html?repair=check",
+          "to": "/sites/04/book.html?repair=check",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Compare costs on repairs page",
+                "evidence": "£25 and £72",
+                "url": "/sites/04/repairs.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/04/repairs.html",
+                  "after": "/sites/04/index.html",
+                  "ok": true
+                },
+                "url": "/sites/04/index.html"
+              },
+              {
+                "action": "Workshop checklist activates reset",
+                "evidence": true,
+                "url": "/sites/04/workshop.html"
+              },
+              {
+                "action": "Choose last available 30-minute check",
+                "evidence": {
+                  "range": "16:30 to 17:00",
+                  "slots": [
+                    "09:00",
+                    "09:30",
+                    "10:00",
+                    "11:30",
+                    "12:00",
+                    "13:30",
+                    "14:00",
+                    "14:30",
+                    "15:30",
+                    "16:00",
+                    "16:30"
+                  ]
+                },
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Switch from the final check of the day to a 90-minute service",
+                "evidence": "/sites/04/book.html?repair=check",
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Remove incompatible time and reset review",
+                "evidence": {
+                  "removed": "16:30",
+                  "remaining": [
+                    "09:00",
+                    "13:30",
+                    "15:30"
+                  ],
+                  "schedule": "Showing 90-minute slots in Leeds time.",
+                  "reviewDisabled": true
+                },
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Review valid service duration, cost and note",
+                "evidence": [
+                  "90 minutes",
+                  "£72",
+                  "09:00–10:30 (Leeds time)",
+                  "Check rear rack"
+                ],
+                "url": "/sites/04/book.html?repair=check#summary"
+              },
+              {
+                "action": "Edit retains selected time",
+                "evidence": "09:00",
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Confirm locally",
+                "evidence": "Demo booking complete",
+                "url": "/sites/04/book.html?repair=check#finished"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/04/index.html",
+                "title": "Touring bike repairs in Leeds | Bellwether",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 3094,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.84,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/04/index.html",
+                "title": "Touring bike repairs in Leeds | Bellwether",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1547,
+                "maxScroll": 3094,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.84,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/04/repairs.html",
+                "title": "Repairs & prices | Bellwether, Leeds",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1045,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.84,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Workshop",
+                "url": "/sites/04/workshop.html",
+                "title": "The workshop | Bellwether, Leeds",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1452,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.24,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Check diary",
+                "url": "/sites/04/book.html?repair=check",
+                "title": "Book a repair | Bellwether, Leeds",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 341,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Service diary after invalidation",
+                "url": "/sites/04/book.html?repair=check",
+                "title": "Book a repair | Bellwether, Leeds",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 341,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Booking review",
+                "url": "/sites/04/book.html?repair=check#summary",
+                "title": "Review your booking | Bellwether, Leeds",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 162,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.5952,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/04/book.html?repair=check#finished",
+                "title": "Demo booking complete | Bellwether, Leeds",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 451,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/04/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/04/repairs.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/04/workshop.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/04/book.html?repair=check",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/04/repairs.html",
+              "after": "/sites/04/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/04/book.html?repair=check"
+            },
+            "changedChoice": {
+              "old": "16:30 to 17:00",
+              "newStarts": [
+                "09:00",
+                "13:30",
+                "15:30"
+              ]
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to content",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Bellwether home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Repairs & prices",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Home"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Compare costs on repairs page",
+                "evidence": "£25 and £72",
+                "url": "/sites/04/repairs.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/04/repairs.html",
+                  "after": "/sites/04/index.html",
+                  "ok": true
+                },
+                "url": "/sites/04/index.html"
+              },
+              {
+                "action": "Workshop checklist activates reset",
+                "evidence": true,
+                "url": "/sites/04/workshop.html"
+              },
+              {
+                "action": "Choose last available 30-minute check",
+                "evidence": {
+                  "range": "16:30 to 17:00",
+                  "slots": [
+                    "09:00",
+                    "09:30",
+                    "10:00",
+                    "11:30",
+                    "12:00",
+                    "13:30",
+                    "14:00",
+                    "14:30",
+                    "15:30",
+                    "16:00",
+                    "16:30"
+                  ]
+                },
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Switch from the final check of the day to a 90-minute service",
+                "evidence": "/sites/04/book.html?repair=check",
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Remove incompatible time and reset review",
+                "evidence": {
+                  "removed": "16:30",
+                  "remaining": [
+                    "09:00",
+                    "13:30",
+                    "15:30"
+                  ],
+                  "schedule": "Showing 90-minute slots in Leeds time.",
+                  "reviewDisabled": true
+                },
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Review valid service duration, cost and note",
+                "evidence": [
+                  "90 minutes",
+                  "£72",
+                  "09:00–10:30 (Leeds time)",
+                  "Check rear rack"
+                ],
+                "url": "/sites/04/book.html?repair=check#summary"
+              },
+              {
+                "action": "Edit retains selected time",
+                "evidence": "09:00",
+                "url": "/sites/04/book.html?repair=check"
+              },
+              {
+                "action": "Confirm locally",
+                "evidence": "Demo booking complete",
+                "url": "/sites/04/book.html?repair=check#finished"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/04/index.html",
+                "title": "Touring bike repairs in Leeds | Bellwether",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 3441,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/04/index.html",
+                "title": "Touring bike repairs in Leeds | Bellwether",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1721,
+                "maxScroll": 3441,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/04/repairs.html",
+                "title": "Repairs & prices | Bellwether, Leeds",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1883,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Workshop",
+                "url": "/sites/04/workshop.html",
+                "title": "The workshop | Bellwether, Leeds",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1934,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.24,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Check diary",
+                "url": "/sites/04/book.html?repair=check",
+                "title": "Book a repair | Bellwether, Leeds",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1036,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Service diary after invalidation",
+                "url": "/sites/04/book.html?repair=check",
+                "title": "Book a repair | Bellwether, Leeds",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1000,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Booking review",
+                "url": "/sites/04/book.html?repair=check#summary",
+                "title": "Review your booking | Bellwether, Leeds",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 567,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/04/book.html?repair=check#finished",
+                "title": "Demo booking complete | Bellwether, Leeds",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 685,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/04/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/04/repairs.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/04/workshop.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/04/book.html?repair=check",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/04/repairs.html",
+              "after": "/sites/04/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/04/book.html?repair=check"
+            },
+            "changedChoice": {
+              "old": "16:30 to 17:00",
+              "newStarts": [
+                "09:00",
+                "13:30",
+                "15:30"
+              ]
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to content",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Bellwether home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Menu",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Book a repair",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Menu"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/04/assets/LICENSE-Taste.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
         "sites/04/assets/art/brush.svg": "db1e63c7153d0530d259ada727c70fd8871084b7b6a1a9e10be29689dc6bd99f",
@@ -224,7 +1113,16 @@
         "source/04/checks/calendar.test.mjs": "507f5d4dbba4fa93f9acc11c27f2a748ae74c5bf59aab07653e273d1419ec437",
         "source/04/checks/home-flow.json": "8905316510833fd2e7711746af52df19c162d78c7ea2905bcba4f4c76e19c7c6",
         "source/04/checks/static.test.mjs": "beeb90152345be1d64f8519779da509651ee2a2600f0fa04ebdb6c8222a8cf6e",
-        "source/04/checks/workshop-flow.json": "d03b99e581eac857a185f3c85d90003b063e5706509ad431434a1c030feb56f3"
+        "source/04/checks/workshop-flow.json": "d03b99e581eac857a185f3c85d90003b063e5706509ad431434a1c030feb56f3",
+        "proof/04/checks.json": "eef313b89bda1ff84b803095a56da9ca8d0c450a021bfbe9e7513ee7cd231e2b",
+        "proof/04/end.jpg": "0da872cdf55ef69781af83e906cbd2801b23311b1cff48ce9c8e24c17f49aec2",
+        "proof/04/home.jpg": "7df57cd4836c1cf9333ff1776864a126db5d203bbb309bc2950e61e66fa4b7f1",
+        "proof/04/inside.jpg": "201d08faab8f16b9b3f16422f5f83b5bbed7ddf2a3f1358ff39f268bac4c130d",
+        "proof/04/interaction-1.jpg": "2e0ee11b5dc77b65bcd13c882a2cd18479f0aa424c3a597f9ad685b3f4d11994",
+        "proof/04/interaction-2.jpg": "26311d9e94815521030d41b2a73ee415c54a450a13d626af24223158ef058036",
+        "proof/04/interaction-3.jpg": "8535142256a03241adf2c8d513962a5b37b3ca3c0a1409d08e63b050a105596a",
+        "proof/04/middle.jpg": "961f2ee64622cda50c8823fb727e0083b5e46a0bc759d0839f13f9595ff4fc87",
+        "proof/04/phone.jpg": "8ed4d6b5d4d884d0d451e5c4ba309a0b2fded80da91699e7cf7c9b8aed046e6b"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
@@ -232,7 +1130,18 @@
       "handoff": "first",
       "rawHandoffFiles": 43,
       "siteBytesPreserved": true,
-      "direction": "Habitat"
+      "direction": "Habitat",
+      "reviewNotes": [
+        "All four pages opened under the site subdirectory at both widths. No horizontal overflow or unreadable text was observed in the captured views.",
+        "A preliminary keyboard driver raced navigation. The independent driver was corrected before evidence capture. Site files were untouched."
+      ],
+      "measured": "Switching a 16:30 check to a 90-minute service cleared the incompatible start and disabled review at both widths. A new 09:00 selection produced a 10:30 finish and £72 total.",
+      "reviewerImpression": "The mid-page symptom questions connect a repair choice to its price. The last workshop times and return link remain useful beside the closing landscape.",
+      "verifiedPages": [
+        "sites/04/repairs.html",
+        "sites/04/workshop.html",
+        "sites/04/book.html"
+      ]
     },
     {
       "id": "05",
@@ -284,7 +1193,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -312,7 +1223,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -340,7 +1253,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -368,7 +1283,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -396,7 +1313,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -424,7 +1343,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -452,7 +1373,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -480,7 +1403,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -508,7 +1433,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -536,7 +1463,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -564,7 +1493,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -592,7 +1523,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -620,7 +1553,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -648,7 +1583,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -676,7 +1613,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -704,7 +1643,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -732,7 +1673,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -760,7 +1703,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -788,7 +1733,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [
@@ -816,7 +1763,9 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
+      "checks": {
+        "independentReview": "Skipped — builder not started."
+      },
       "errors": [],
       "withheld": [],
       "missingEvidence": [

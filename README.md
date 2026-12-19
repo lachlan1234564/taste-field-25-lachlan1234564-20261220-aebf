@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**0 of 25 complete** · 0 linked subpages in complete sites · 0 of 125 requested views.
+**1 of 25 complete** · 3 linked subpages in complete sites · 5 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -27,7 +27,7 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 | 01 | incomplete | — | — | — |
 | 02 | incomplete | — | — | — |
 | 03 | incomplete | — | — | — |
-| 04 | incomplete | [Open](sites/04/index.html) | [Source](source/04/) | — |
+| 04 | complete | [Open](sites/04/index.html) | [Source](source/04/) | [Evidence](proof/04/) |
 | 05 | incomplete | — | — | — |
 | 06 | unstarted | — | — | — |
 | 07 | unstarted | — | — | — |
@@ -57,6 +57,8 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 Review uses loopback HTTP beneath `sites/ID/`, fresh isolated Chrome contexts and local demo data. JPEGs are captured at 1× after assets settle. Desktop is 1440 × 900 and phone is 390 × 844. Three consecutive interaction frames are separate from the five comparison views. Check the per-ID evidence for actual coverage.
 
 The briefs, generated gallery and relevant skill material are covered by the [Taste Skill MIT notice](LICENSE-Taste-Skill.txt). See each site's credits and input notices for asset attribution, modifications and separate licences. No blanket licence is implied for third-party works. The three matched sets are illustrative samples. One build per wording cannot establish a general ranking.
+
+The builder notes and credits are preserved in their original form. A path such as `site/foo` in those documents refers to `sites/ID/foo` from this repository root. To run any supplied builder tests, copy that site folder next to its notes as `site/`.
 
 Private working state, agent folders, credentials, dependencies, browser data and workflows are excluded. Any other omissions are recorded by ID. The gallery comes from the generator's UTF-8 stdout, with missing views and unavailable sites labelled.
 
