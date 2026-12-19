@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**16 of 25 complete** · 56 linked subpages in complete sites · 80 of 125 requested views.
+**17 of 25 complete** · 59 linked subpages in complete sites · 85 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -40,7 +40,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 14 | complete | [Open](sites/14/index.html) | [Source](source/14/) | [Evidence](proof/14/) |
 | 15 | complete | [Open](sites/15/index.html) | [Source](source/15/) | [Evidence](proof/15/) |
 | 16 | complete | [Open](sites/16/index.html) | [Source](source/16/) | [Evidence](proof/16/) |
-| 17 | incomplete | [Open](sites/17/index.html) | [Source](source/17/) | — |
+| 17 | complete | [Open](sites/17/index.html) | [Source](source/17/) | [Evidence](proof/17/) |
 | 18 | incomplete | — | — | — |
 | 19 | incomplete | — | — | — |
 | 20 | incomplete | — | — | — |
@@ -72,7 +72,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 14 | Quartz at 0.72 mm and pale silt at 0.024 mm gave 30× in either order. Swapping rewrote the URL and reloading retained the pair. Resume reopened the gravel bar at 2×. Following the bank note led to Rust and Black sand at both widths. | The middle gives the grain sizes a visual key. Four labelled drawings fit together on the phone. The closing text explains that samples are fictional and selections stay in the browser. |
 | 15 | The milk filter hid café con leche and kept café solo visible. Two croissants and two coffees cost €9.20. All 21 quarter-hour choices from 08:00 to 13:00 were present. The local order survived reload and a move to the final slot at both widths. | The cut loaf and menu link in the middle pair a process detail with a product. The closing hours distinguish the longer opening time from the pickup window. |
 | 16 | Switching flavours kept two bottles and changed delivery-inclusive estimates from €53 to €63. The bag charged €5 on €58 of merchandise. A mixed €77 subtotal removed the fee. Undo and reload preserved the recalculated totals on both screens. | The estimate below Add to bag makes the fee visible before purchase. The focaccia pairing leads to the mild oil. The delivery example near the footer helps price a mixed order. |
-| 17 | No task result recorded. | — |
+| 17 | Painting, Prints and Sculpture each changed the highlighted room, route line and instructions together. All six station states opened. At both widths the downloaded brief showed the revised Room 7 destination, visitor maps and both projects. | The red 2 connects the folded guide in the middle to the gallery wall on the museum page. Watching the line change from Painting to Prints explains the turn. The footer brings both case studies back within reach of the brief. |
 
 ## Method and rights
 

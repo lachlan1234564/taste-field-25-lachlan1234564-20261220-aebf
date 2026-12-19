@@ -1,0 +1,856 @@
+{
+  "id": "17",
+  "browser": "Chrome 159.0.8154.108",
+  "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+  "date": "2026-12-19T17:31:47.191Z",
+  "views": {
+    "home": {
+      "path": "home.jpg",
+      "url": "/sites/17/index.html",
+      "title": "Pilot House | Wayfinding for public spaces",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 3930,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15,
+      "activeAnimations": 0,
+      "sha256": "25a15d6eebee2b9dc78c12a3c93dc1f348d33e373309c9f59257e72a1e475d57"
+    },
+    "end": {
+      "path": "end.jpg",
+      "url": "/sites/17/index.html",
+      "title": "Pilot House | Wayfinding for public spaces",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 3930,
+      "maxScroll": 3930,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15,
+      "activeAnimations": 0,
+      "sha256": "009beb0ed6b9ba62378be3c5e3092e19e3cae6710715e9d9b45947357c85aa60"
+    },
+    "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/17/index.html",
+      "title": "Pilot House | Wayfinding for public spaces",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1965,
+      "maxScroll": 3930,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15,
+      "activeAnimations": 0,
+      "sha256": "84a5a429f8a657acd32812232b157855e2f88d3477674451379c78f65a4b5ccb"
+    },
+    "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/17/north-quay-museum.html",
+      "title": "North Quay Museum | Pilot House",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 4103,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15,
+      "activeAnimations": 0,
+      "sha256": "585a8b13d2130f878f68024a97f984ce92797774e24c7b68b90eb3026273875d"
+    },
+    "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/17/index.html",
+      "title": "Pilot House | Wayfinding for public spaces",
+      "viewport": [
+        390,
+        844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1867,
+      "maxScroll": 3734,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "3b0c0a303c1364dd2cabf52a4bf5ea1a6798c53bd5d5c014e5bf54765b150fb2"
+    }
+  },
+  "interaction": {
+    "label": "Switch the museum route from Painting to Prints",
+    "from": "/sites/17/north-quay-museum.html",
+    "to": "/sites/17/north-quay-museum.html",
+    "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+    ],
+    "sequence": "Immediately before input, after the action, then after the view settles."
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Project switch opens the museum case",
+          "evidence": "/sites/17/north-quay-museum.html",
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Map, selection and directions agree for painting",
+          "evidence": {
+            "choice": "painting",
+            "line": "painting",
+            "room": "painting",
+            "instruction": "From the welcome desk, turn left. Follow the courtyard round to the right. Painting is the first gallery on your left, marked 1."
+          },
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Switch the museum route from Painting to Prints",
+          "evidence": "/sites/17/north-quay-museum.html",
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Map, selection and directions agree for prints",
+          "evidence": {
+            "choice": "prints",
+            "line": "prints",
+            "room": "prints",
+            "instruction": "From the welcome desk, turn right, then left at the courtyard. Walk to the end and look for the red 3 at the entrance to Prints."
+          },
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Map, selection and directions agree for sculpture",
+          "evidence": {
+            "choice": "sculpture",
+            "line": "sculpture",
+            "room": "sculpture",
+            "instruction": "From the welcome desk, turn right. Take the first left by the courtyard and then turn right into Gallery 2, Sculpture."
+          },
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/17/north-quay-museum.html",
+            "after": "/sites/17/index.html",
+            "ok": true
+          },
+          "url": "/sites/17/index.html"
+        },
+        {
+          "action": "One route image and caption for hall-after",
+          "evidence": "Turn right for 3 and 4",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for hall-before",
+          "evidence": "Trains in both directions",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for lift-before",
+          "evidence": "A lift to where?",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for lift-after",
+          "evidence": "Spot the lift from the side",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for platform-after",
+          "evidence": "You’re on Platform 4",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for platform-before",
+          "evidence": "A number easy to miss",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "Station reference carries over from the project",
+          "evidence": true,
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "Blank project focuses the required name",
+          "evidence": true,
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "First review shows original destination",
+          "evidence": true,
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "Second review reflects changed destination",
+          "evidence": "Pilot House\nWayfinding brief\nWest Court\n\nVisitor route\n\nCourtyard entrance\n\nRoom 7 – Studio\n\nDesign work\n\nVisitor maps\n\nReferences\n\nEastbank Station\n\n\nNorth Quay Museum\n\n\nChange references",
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "Downloaded brief includes revised route, scope and both projects",
+          "evidence": {
+            "file": "west-court-brief.txt",
+            "contents": "Wayfinding brief\nWest Court\n\nVisitor route\nFrom Courtyard entrance\nTo Room 7 – Studio\n\nDesign work\nVisitor maps\n\nReference projects by Pilot House\nEastbank Station, North Quay Museum\n"
+          },
+          "url": "/sites/17/brief.html?reference=eastbank"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/17/index.html",
+          "title": "Pilot House | Wayfinding for public spaces",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 3930,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/17/index.html",
+          "title": "Pilot House | Wayfinding for public spaces",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1965,
+          "maxScroll": 3930,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/17/north-quay-museum.html",
+          "title": "North Quay Museum | Pilot House",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 4103,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Eastbank Station",
+          "url": "/sites/17/eastbank-station.html",
+          "title": "Eastbank Station | Pilot House",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 2366,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Client brief",
+          "url": "/sites/17/brief.html?reference=eastbank",
+          "title": "Prepare a brief | Pilot House",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 398,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/17/brief.html?reference=eastbank",
+          "title": "Prepare a brief | Pilot House",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 138,
+          "maxScroll": 433,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 5
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/17/index.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/17/north-quay-museum.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/17/eastbank-station.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/17/brief.html?reference=eastbank",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "keyboardAction": {
+        "key": "ArrowLeft",
+        "after": "/sites/17/north-quay-museum.html"
+      },
+      "back": {
+        "before": "/sites/17/north-quay-museum.html",
+        "after": "/sites/17/index.html",
+        "ok": true
+      },
+      "changedChoice": {
+        "from": "Old library",
+        "to": "Room 7 – Studio",
+        "exported": true
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Skip to content",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Pilot House",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "summary",
+            "name": "Projects",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "About",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Projects"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Project switch opens the museum case",
+          "evidence": "/sites/17/north-quay-museum.html",
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Map, selection and directions agree for painting",
+          "evidence": {
+            "choice": "painting",
+            "line": "painting",
+            "room": "painting",
+            "instruction": "From the welcome desk, turn left. Follow the courtyard round to the right. Painting is the first gallery on your left, marked 1."
+          },
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Switch the museum route from Painting to Prints",
+          "evidence": "/sites/17/north-quay-museum.html",
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Map, selection and directions agree for prints",
+          "evidence": {
+            "choice": "prints",
+            "line": "prints",
+            "room": "prints",
+            "instruction": "From the welcome desk, turn right, then left at the courtyard. Walk to the end and look for the red 3 at the entrance to Prints."
+          },
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Map, selection and directions agree for sculpture",
+          "evidence": {
+            "choice": "sculpture",
+            "line": "sculpture",
+            "room": "sculpture",
+            "instruction": "From the welcome desk, turn right. Take the first left by the courtyard and then turn right into Gallery 2, Sculpture."
+          },
+          "url": "/sites/17/north-quay-museum.html"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/17/north-quay-museum.html",
+            "after": "/sites/17/index.html",
+            "ok": true
+          },
+          "url": "/sites/17/index.html"
+        },
+        {
+          "action": "One route image and caption for hall-after",
+          "evidence": "Turn right for 3 and 4",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for hall-before",
+          "evidence": "Trains in both directions",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for lift-before",
+          "evidence": "A lift to where?",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for lift-after",
+          "evidence": "Spot the lift from the side",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for platform-after",
+          "evidence": "You’re on Platform 4",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "One route image and caption for platform-before",
+          "evidence": "A number easy to miss",
+          "url": "/sites/17/eastbank-station.html"
+        },
+        {
+          "action": "Station reference carries over from the project",
+          "evidence": true,
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "Blank project focuses the required name",
+          "evidence": true,
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "First review shows original destination",
+          "evidence": true,
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "Second review reflects changed destination",
+          "evidence": "Pilot House\nWayfinding brief\nWest Court\n\nVisitor route\n\nCourtyard entrance\n\nRoom 7 – Studio\n\nDesign work\n\nVisitor maps\n\nReferences\n\nEastbank Station\n\n\nNorth Quay Museum\n\n\nChange references",
+          "url": "/sites/17/brief.html?reference=eastbank"
+        },
+        {
+          "action": "Downloaded brief includes revised route, scope and both projects",
+          "evidence": {
+            "file": "west-court-brief.txt",
+            "contents": "Wayfinding brief\nWest Court\n\nVisitor route\nFrom Courtyard entrance\nTo Room 7 – Studio\n\nDesign work\nVisitor maps\n\nReference projects by Pilot House\nEastbank Station, North Quay Museum\n"
+          },
+          "url": "/sites/17/brief.html?reference=eastbank"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/17/index.html",
+          "title": "Pilot House | Wayfinding for public spaces",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 3734,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/17/index.html",
+          "title": "Pilot House | Wayfinding for public spaces",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1867,
+          "maxScroll": 3734,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/17/north-quay-museum.html",
+          "title": "North Quay Museum | Pilot House",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 3072,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Eastbank Station",
+          "url": "/sites/17/eastbank-station.html",
+          "title": "Eastbank Station | Pilot House",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1820,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Client brief",
+          "url": "/sites/17/brief.html?reference=eastbank",
+          "title": "Prepare a brief | Pilot House",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1008,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/17/brief.html?reference=eastbank",
+          "title": "Prepare a brief | Pilot House",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 657,
+          "maxScroll": 897,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/17/index.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/17/north-quay-museum.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/17/eastbank-station.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/17/brief.html?reference=eastbank",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "keyboardAction": {
+        "key": "ArrowLeft",
+        "after": "/sites/17/north-quay-museum.html"
+      },
+      "back": {
+        "before": "/sites/17/north-quay-museum.html",
+        "after": "/sites/17/index.html",
+        "ok": true
+      },
+      "changedChoice": {
+        "from": "Old library",
+        "to": "Room 7 – Studio",
+        "exported": true
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Skip to content",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Pilot House",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Prepare a brief",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "button",
+            "name": "Menu",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Prepare a brief"
+      }
+    }
+  ],
+  "exceptions": []
+}
