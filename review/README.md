@@ -25,6 +25,10 @@ To exercise the three category links on 15 from the home page at both widths, ru
 
 [The validator log](style-options.json) records the initial commands for 03 and 20 and the successful commands from the same builder runs. Both initial commands exited with code 1. To check the errors, place the extracted skill under `.agents/skills/design-taste-frontend/` in a new empty folder and run each initial command from that folder. The check rejects the `--views` and `--media` combination before reading any labels or generating files. The coordinator repeated only the failing argument checks in disposable directories. Neither site was rebuilt.
 
+## Matched sets
+
+[The nine ratings](ratings.json) follow four questions about the opening, middle, feedback and end. The scores and reasons were recorded by ID before opening the plan. [Shared file digests](code-overlap.json) compare identical web code between pairs of matched projects. The coordinator checked these against local outputs of the pinned skill. The manifest preserves the public file hashes. Hidden working files are excluded.
+
 ## How to read a record
 
 - The five comparison views include the initial home, scroll midpoint, end, first linked detail and phone midpoint. For fixed-height apps the gallery uses the workflow. In 10 the document moves by just one CSS pixel. The extra scroll-middle, scroll-phone and scroll-end JPEGs record those positions too. The three interaction frames show the state before input, immediately after input and after settling. Instant changes can produce identical frames. For example, the second and third captures in 05, 07 and 21 have the same bytes. Both were captured independently and retained. The audit also decodes the interaction frames and any extra literal scroll views.

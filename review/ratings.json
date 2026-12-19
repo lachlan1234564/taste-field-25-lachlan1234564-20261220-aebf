@@ -1,0 +1,92 @@
+{
+  "guide": {
+    "entry": "Can the visitor identify a specific first action and why to take it from the opening?",
+    "middle": "Does the halfway view teach a new fact that helps the choice, on both phone and desktop?",
+    "feedback": "Can the visitor see what changed, understand the consequence and revise the choice?",
+    "end": "Does the end of the page let the visitor continue the task with useful context?"
+  },
+  "scale": "2 means clear at the point of use, 1 means partial or one step removed, 0 means absent or obstructed. An untested item has no score. These are one reviewer's ordinal judgments. Each column stands alone.",
+  "ratings": {
+    "01": {
+      "scores": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "basis": "The opening gives a starting rate and a room choice. The breakfast image confirms an inclusion but adds little about the differences between rooms. Changing rooms keeps the dates and updates the price. The final form sits beside a stay summary."
+    },
+    "05": {
+      "scores": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "basis": "The response and Run request are visible together. The desktop middle turns an expiry into a support reply, while the phone explains how to use an undated source. The inspector links a missing value to the input. Pricing and the current request remain available at the end."
+    },
+    "07": {
+      "scores": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "basis": "The comparison opens with both prices, labels and flavours. The focaccia link helps choose the mild bottle. The grove illustration repeats the colour key without a corresponding second pairing in the same view. The bag shows the fee change separately, and the footer returns to each bottle."
+    },
+    "11": {
+      "scores": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "basis": "The form opens with a populated example and a clear action. The middle offers an expiry question but leaves the answer and missing field behind additional controls. Inspecting null connects the missing value to the source HTML. The footer offers the current request beside the estimate."
+    },
+    "12": {
+      "scores": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "basis": "A starting rate and room link lead into a concrete choice. The middle pairs step-free access with the €28 nightly difference and a date form on both screens. Room edits change the guest count and wording. The final summary can add a breakfast question to the draft."
+    },
+    "16": {
+      "scores": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "basis": "The opening compares prices and label colours. The focaccia panel recommends the mild oil and offers an alternate pairing, but at the phone midpoint the alternate control has already scrolled past. Carrying quantity between detail pages makes the delivered prices comparable. The last section prices a mixed order and links to the bag."
+    },
+    "21": {
+      "scores": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "basis": "The price and flavour comparison leads straight to the bottles. Tomato salad has a specific pairing and price on both screens, but the phone midpoint has already passed the dish switch. The bag separates the delivery fee and supports undo. Delivery terms and the live bag remain adjacent at the end."
+    },
+    "22": {
+      "scores": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "basis": "The ferry distance, breakfast and starting price lead to the rooms. Both midpoints show all three two-night prices with occupancy and a link to dates. A past edit remains accessible when a new room changes the quote. The end shows the room, dates and price above direct links to all three rooms."
+    },
+    "25": {
+      "scores": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "basis": "The opening pairs a populated example with buttons for trying it and estimating cost. Both midpoints show a 24-hour expiry reply and explain which source lacks the two fields. Following a null to the HTML and back preserves focus. Cost and the current output can be checked at the end."
+    }
+  }
+}

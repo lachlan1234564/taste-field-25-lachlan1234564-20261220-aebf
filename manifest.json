@@ -27,7 +27,7 @@
   "agent": "Codex, one fresh context and one separate working directory per ID",
   "budget": "One first handoff, identical default model and tool settings. No design retries. Shared weekly reserve takes priority."
  },
- "status": "Fieldwork is in progress.",
+ "status": "All first handoffs were reviewed. The weekly cutoff was not reached.",
  "counts": {
   "unstarted": 0,
   "incomplete": 0,
@@ -25708,6 +25708,7 @@
     "proof": "proof/24/",
     "scenario": "review/cases/24.mjs",
     "website": "sites/24/index.html",
+    "download": "proof/24/coast-revised.vtt",
     "brief": "source/24/brief.txt",
     "home": "proof/24/home.jpg",
     "middle": "proof/24/middle.jpg",
@@ -27672,11 +27673,13 @@
   }
  ],
  "reviewToolsSHA256": {
-  "review/README.md": "46d9d2ae057e2ded366be66ef7d7a47636908ed4ec9786bc126a393aa99f3d0c",
+  "review/README.md": "735ec4841ad9f658d34218b987384cecd12e5112a99e6383691b58d866ce0972",
   "review/audit.mjs": "bf0f9306dd7b8200af2e9467265805b41872e28d617866e1331b226dda5e3144",
   "review/browser.mjs": "7c6ecd42b0b36cfe5eb8cfac50e734f755b716f87df8969f4254d036e9ca1f7e",
   "review/check-categories.mjs": "46fcea285f8e4fdd8cbd7ef1bf9bb00aa2d289bb831cc05a91389a1b2675208e",
+  "review/code-overlap.json": "d24a63ea98b9431b3568b9bdcd00a58f577119ad794369ce04a9160d3ca70276",
   "review/http.mjs": "7a53ab557001583dee44a4f2fa0d9eb570ef5f7623bace01c30ff0ca913b8e22",
+  "review/ratings.json": "7b95eea8692427d7865cd0a52cccdf8601817d12858257723ead4ad36205e91d",
   "review/replay.mjs": "fc0fbc53f2641f6b0e8424dcffb57cd64eadd46bda84444938acdc61809ba5b5",
   "review/style-options.json": "781117ae572a8aad932b4a12672675e7453ce4916801e26f34232e8505ef83df"
  }

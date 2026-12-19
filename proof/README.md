@@ -144,7 +144,7 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 [![Site 24, middle section](24/middle.jpg)](24/middle.jpg)
 
-[Middle](24/middle.jpg) · [Home](24/home.jpg) · [End](24/end.jpg) · [Inside](24/inside.jpg) · [Phone](24/phone.jpg) · Frames [1](24/interaction-1.jpg) / [2](24/interaction-2.jpg) / [3](24/interaction-3.jpg) · [Checks](24/checks.json) · [Scenario](../review/cases/24.mjs) · [Files](../sites/24/) · [Brief](../source/24/brief.txt)
+[Middle](24/middle.jpg) · [Home](24/home.jpg) · [End](24/end.jpg) · [Inside](24/inside.jpg) · [Phone](24/phone.jpg) · Frames [1](24/interaction-1.jpg) / [2](24/interaction-2.jpg) / [3](24/interaction-3.jpg) · [Checks](24/checks.json) · [Downloaded WebVTT](24/coast-revised.vtt) · [Scenario](../review/cases/24.mjs) · [Files](../sites/24/) · [Brief](../source/24/brief.txt)
 
 ## 25 · complete
 

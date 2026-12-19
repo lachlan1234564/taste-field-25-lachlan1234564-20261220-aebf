@@ -2,7 +2,7 @@
 
 **25 of 25 complete** · 87 linked subpages in complete sites · 125 of 125 requested views.
 
-Fieldwork is in progress.
+All first handoffs were reviewed. The weekly cutoff was not reached.
 
 [Browse the middle sections on GitHub](proof/README.md) or run the full gallery below.
 

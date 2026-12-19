@@ -1,0 +1,296 @@
+[
+  {
+    "ids": [
+      "01",
+      "12"
+    ],
+    "directions": [
+      "Salon",
+      "Salon"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "0ffc9dfcb95c107caf7a9c3f9b2816f775081d6b6571acd741f9d444ca45030e",
+        "paths": [
+          "sites/01/assets/scripts/scene.js",
+          "sites/12/assets/scene.js"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "6c2e923d64daa33e89f5dd3bf69c30578abbcc14feb835c5cbf4cf850206e849",
+        "paths": [
+          "sites/01/assets/styles/font.css",
+          "sites/12/assets/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "8b3fb9b56ebbc17b67e218567411018f5101a30ed6f14560b2fd7f9a635cb823",
+        "paths": [
+          "sites/01/assets/styles/scene.css",
+          "sites/12/assets/scene.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "d8c328bb5958f326342915fa0866926f6f057d323e6fcebf9bee98a75c3c4db6",
+        "paths": [
+          "sites/01/assets/styles/surface.css",
+          "sites/12/assets/surface.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "01",
+      "22"
+    ],
+    "directions": [
+      "Salon",
+      "Salon"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "0ffc9dfcb95c107caf7a9c3f9b2816f775081d6b6571acd741f9d444ca45030e",
+        "paths": [
+          "sites/01/assets/scripts/scene.js",
+          "sites/22/assets/stil/scene.js"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "6c2e923d64daa33e89f5dd3bf69c30578abbcc14feb835c5cbf4cf850206e849",
+        "paths": [
+          "sites/01/assets/styles/font.css",
+          "sites/22/assets/schrift/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "8b3fb9b56ebbc17b67e218567411018f5101a30ed6f14560b2fd7f9a635cb823",
+        "paths": [
+          "sites/01/assets/styles/scene.css",
+          "sites/22/assets/stil/scene.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "d8c328bb5958f326342915fa0866926f6f057d323e6fcebf9bee98a75c3c4db6",
+        "paths": [
+          "sites/01/assets/styles/surface.css",
+          "sites/22/assets/stil/surface.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "12",
+      "22"
+    ],
+    "directions": [
+      "Salon",
+      "Salon"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "0ffc9dfcb95c107caf7a9c3f9b2816f775081d6b6571acd741f9d444ca45030e",
+        "paths": [
+          "sites/12/assets/scene.js",
+          "sites/22/assets/stil/scene.js"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "6c2e923d64daa33e89f5dd3bf69c30578abbcc14feb835c5cbf4cf850206e849",
+        "paths": [
+          "sites/12/assets/font.css",
+          "sites/22/assets/schrift/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "8b3fb9b56ebbc17b67e218567411018f5101a30ed6f14560b2fd7f9a635cb823",
+        "paths": [
+          "sites/12/assets/scene.css",
+          "sites/22/assets/stil/scene.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "d8c328bb5958f326342915fa0866926f6f057d323e6fcebf9bee98a75c3c4db6",
+        "paths": [
+          "sites/12/assets/surface.css",
+          "sites/22/assets/stil/surface.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "05",
+      "11"
+    ],
+    "directions": [
+      "Instrument",
+      "Instrument"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "b201a44be22ab5fc0e0ede62721b47f54a9c2ecfcccdf8dada4f5d5ecfab0361",
+        "paths": [
+          "sites/05/assets/font.css",
+          "sites/11/assets/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "05",
+      "25"
+    ],
+    "directions": [
+      "Instrument",
+      "Instrument"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "b201a44be22ab5fc0e0ede62721b47f54a9c2ecfcccdf8dada4f5d5ecfab0361",
+        "paths": [
+          "sites/05/assets/font.css",
+          "sites/25/assets/type/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "11",
+      "25"
+    ],
+    "directions": [
+      "Instrument",
+      "Instrument"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "b201a44be22ab5fc0e0ede62721b47f54a9c2ecfcccdf8dada4f5d5ecfab0361",
+        "paths": [
+          "sites/11/assets/font.css",
+          "sites/25/assets/type/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "07",
+      "16"
+    ],
+    "directions": [
+      "Light",
+      "Light"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "02d57a55c09ce3cec16200f39ec91d8c233f2100e0f2f7b1a616265a6fe5f485",
+        "paths": [
+          "sites/07/assets/type/font.css",
+          "sites/16/fonts/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "5733c74f440e16b99b726b68471d7e0e5d8c3584b80593d0851571b9504325ad",
+        "paths": [
+          "sites/07/assets/surface.css",
+          "sites/16/styles/surface.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "07",
+      "21"
+    ],
+    "directions": [
+      "Light",
+      "Light"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "02d57a55c09ce3cec16200f39ec91d8c233f2100e0f2f7b1a616265a6fe5f485",
+        "paths": [
+          "sites/07/assets/type/font.css",
+          "sites/21/css/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "5733c74f440e16b99b726b68471d7e0e5d8c3584b80593d0851571b9504325ad",
+        "paths": [
+          "sites/07/assets/surface.css",
+          "sites/21/css/surface.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "16",
+      "21"
+    ],
+    "directions": [
+      "Light",
+      "Light"
+    ],
+    "initialCommandsMatch": true,
+    "inputsMatch": true,
+    "identicalWebCode": [
+      {
+        "sha256": "02d57a55c09ce3cec16200f39ec91d8c233f2100e0f2f7b1a616265a6fe5f485",
+        "paths": [
+          "sites/16/fonts/font.css",
+          "sites/21/css/font.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      },
+      {
+        "sha256": "5733c74f440e16b99b726b68471d7e0e5d8c3584b80593d0851571b9504325ad",
+        "paths": [
+          "sites/16/styles/surface.css",
+          "sites/21/css/surface.css"
+        ],
+        "reason": "coincides with both local skill outputs"
+      }
+    ]
+  }
+]
