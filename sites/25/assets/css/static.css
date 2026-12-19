@@ -1,0 +1,16 @@
+/* Saved examples remain available when JavaScript is disabled. */
+body .trial .console,body .demo-note,body .chapter,body .end-flow,
+body .quick-work,body .field-guide,body .guide-last [data-inspect],
+body .volume-help,body .calculator {display:none}
+.trial noscript {display:block; grid-area:work}
+.static-example {background:white; box-shadow:0 8px 24px #0a25551f; padding:clamp(1rem,4vw,3rem); border-radius:16px; line-height:1.6}
+.static-example :is(h2,h3) {margin-bottom:1rem; font-size:clamp(1.25rem,3.5vw,2rem)}
+.static-example h3 {font-size:1.1rem; margin-top:1.5rem; margin-bottom:.4rem}
+.static-example p+p {margin-top:1.2rem}
+.static-example pre {padding:1rem; margin-block:1.1rem; background:var(--ice)}
+body .examples tbody button {display:none}
+@media(max-width:42.5em){
+  nav.menu {padding-block:.9rem; flex-wrap:wrap; gap:.35rem 1rem}
+  nav.menu .brand {flex-basis:100%}
+  nav.menu a {font-size:.91rem}
+}

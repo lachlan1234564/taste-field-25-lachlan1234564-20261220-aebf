@@ -1,0 +1,256 @@
+/* Shared typography, controls, and the six-column sequence adapted for Rill. */
+:root {
+  --ink: #0c203e;
+  --muted: #51617a;
+  --blue: #125de3;
+  --blue-text: #104fc4;
+  --line: #dce3ed;
+  --line-dark: #c2cee0;
+  --paper: #fff;
+  --ice: #f4f8ff;
+  --night: #101e35;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --gutter: clamp(1.2rem, 5.7vw, 8.75rem);
+  --wide: 77rem;
+  --measure: 66rem;
+  --radius: 10px;
+  font-family: "Public Sans", system-ui, sans-serif;
+  color-scheme: light;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 1rem;
+}
+* {box-sizing: border-box}
+body {margin:0; color:var(--ink); background:var(--paper); font-size:1rem; line-height:1.55; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale}
+h1,h2,h3,h4,p,ol,ul,pre,blockquote,figure,fieldset,dl,dd {margin:0}
+h1,h2,h3,h4 {font-weight:630; line-height:1.11; text-wrap:balance}
+h2 {font-size:clamp(2rem,3.3vw,3.25rem)}
+p {text-wrap:pretty}
+a {color:var(--blue-text); text-underline-offset:.2em; text-decoration-thickness:.075em}
+a:hover {color:#083895}
+img,svg {max-width:100%; display:block}
+.icon {width:1.22em; height:1.22em; flex:none; display:inline-block; vertical-align:middle}
+:where(code,pre,kbd,samp) {font-family:var(--mono); font-variant-ligatures:none; white-space:pre-wrap; overflow-wrap:anywhere}
+p code, li code, dd code {font-size:.92em; background:#eaf2ff; color:#123f8e; padding:.08em .28em; border-radius:4px}
+button,input,select,textarea {font:inherit; color:inherit; letter-spacing:normal; min-width:0}
+button {border:0; background:none; padding:0; cursor:pointer; line-height:1.25}
+a,button,input,summary,select {touch-action:manipulation; -webkit-tap-highlight-color:transparent}
+button:disabled {opacity:.5; cursor:default}
+summary {cursor:pointer}
+[hidden] {display:none!important}
+:focus-visible {outline:3px solid #1364ee; outline-offset:4px; border-radius:4px}
+[tabindex="-1"]:focus {outline:none}
+::selection {background:#a6d6ff; color:#061b3e}
+.sr,.skip:not(:focus) {position:absolute; inline-size:1px; block-size:1px; margin:-1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0}
+.skip:focus {position:fixed; left:1rem; top:1rem; background:#fff; z-index:100; padding:.7rem 1rem}
+nav.menu {width:min(calc(100% - var(--gutter)*2),var(--wide)); margin-inline:auto; display:flex; flex-wrap:wrap; align-items:center; gap:.5rem clamp(1.5rem,2.35vw,2.4rem); font-size:1rem; letter-spacing:normal; font-weight:500; line-height:1.25; position:relative; z-index:10; min-height:clamp(5.25rem,6.5vw,6.5rem)}
+nav.menu :where(a:not(.brand)) {padding-block:.7rem; transition:color .14s}
+nav.menu a:is(:hover,[aria-current="page"]) {color:var(--blue-text); text-decoration:none}
+nav.menu a[aria-current="page"] {text-decoration:underline; text-underline-offset:.4em}
+.menu.menu>a.brand,.ts-end .brand {display:inline-flex; flex:none; align-items:center; gap:.25em; font-size:2rem; font-weight:760; color:#081b36; letter-spacing:-.04em; text-decoration:none; margin-inline-end:.55em; line-height:1.1}
+.brand img {width:1.1em; height:auto; margin-bottom:.09em}
+nav.menu .ts-fold {margin-left:auto; gap:.5rem; font-size:1rem; font-weight:540}
+nav.menu .ts-fold::after {margin-inline-start:calc(-21px - .5rem)}
+nav.menu .ts-routes[popover] {border-radius:12px; color:var(--ink); background:white; box-shadow:0 12px 32px #10295523,0 2px 4px #10295517; border:1px solid var(--line)}
+nav.menu .ts-routes[popover] a {font-size:1rem; line-height:1.5; padding:.75rem 1rem; display:block; color:var(--ink); border-radius:6px}
+nav.menu .ts-routes[popover] a:is(:hover,:focus-visible,[aria-current]) {color:var(--blue-text); background:var(--ice)}
+.ts-button,.secondary,.subtle,.text-button,.icon-btn {display:inline-flex; align-items:center; justify-content:center; gap:.52em; white-space:normal; text-align:center; text-decoration:none; font-size:1rem; font-weight:580; line-height:1.25; min-height:3rem; padding:.76em 1.23em; border-radius:var(--radius); transition:background-color .16s, box-shadow .16s, transform .16s, border-color .16s, color .16s}
+.ts-button {
+  --button-color: var(--blue);
+  --button-hover: #0b4dcd;
+  color:#fff;
+  isolation:isolate;
+  background-color:var(--button-color);
+  background-image:linear-gradient(#ffffff0a,#ffffff00);
+  box-shadow:inset 0 1px #ffffff50, inset 0 -2px #002e9e26,0 1px 2px #07286526,0 3px 8px #0b4ed315;
+  border:1px solid #0c53d5;
+}
+.ts-button:not(:disabled):hover {background-color:var(--button-hover); color:#fff; box-shadow:0 4px 13px #1140952b,inset 0 1px #ffffff36}
+.ts-button:active,.secondary:active {transform:translateY(1px)}
+.secondary,.ts-button.secondary {color:var(--ink); background:white; box-shadow:0 1px 3px #14285012; border:1px solid var(--line-dark)}
+.secondary:not(:disabled):hover,.ts-button.secondary:not(:disabled):hover {color:var(--blue-text); background:#f8fbff; border-color:#95b8eb; box-shadow:0 2px 6px #14285019}
+.subtle,.icon-btn {padding:0 .45rem; color:#475973; font-size:.89rem; min-height:2.4rem; font-weight:540; border-radius:7px}
+.subtle:hover,.icon-btn:hover {background:#ebf2fd; color:var(--blue-text)}
+.text-button {color:var(--blue-text); padding:.5em .15em; min-height:2.75rem}
+.text-button:hover {text-decoration:underline; text-underline-offset:.25em}
+.format-select {display:flex; border:1px solid var(--line); background:#f1f4f9; border-radius:10px; min-inline-size:0; padding:3px; gap:2px}
+.format-select label {display:flex; align-items:stretch; flex:auto; position:relative; border-radius:7px; min-width:0}
+.format-select input {position:absolute; inset:0; margin:0; width:100%; height:100%; cursor:pointer; opacity:0}
+.format-select span {display:flex; justify-content:center; align-items:center; gap:.45rem; border:1px solid transparent; border-radius:7px; width:100%; color:var(--muted); font-size:.925rem; font-weight:550; padding:.45rem .85rem; line-height:1.2}
+.format-select input:hover + span {color:var(--blue-text)}
+.format-select input:checked + span {background:white; color:var(--blue-text); box-shadow:0 1px 3px #102c5520; border-color:#dae2ef}
+.format-select input:focus-visible + span {outline:3px solid var(--blue); outline-offset:1px}
+.copy .icon-tick, .copy[data-done] .icon-copy {display:none}
+.copy[data-done] .icon-tick {display:block}
+.copy[data-done] {color:#04704f}
+.icon-only {width:2.75rem; height:2.75rem; padding:0; display:inline-grid; place-items:center; border-radius:8px; flex:none}
+.icon-only span {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; white-space:nowrap}
+.copy-status {position:fixed; z-index:15; inset:auto 1.25rem max(1.25rem,env(safe-area-inset-bottom)); margin-inline:auto; padding:.8rem 1.25rem; width:max-content; max-width:calc(100% - 2.5rem); font-size:.94rem; line-height:1.4; font-weight:550; color:white; background:var(--night); border-radius:10px; box-shadow:0 10px 30px #0b1a4230; pointer-events:none; transition:transform .18s,opacity .18s}
+.copy-status:empty {opacity:0; transform:translateY(.5rem)}
+dialog {color:var(--ink); background:white; max-width:min(34rem,90vw); padding:1.5rem; border:0; border-radius:15px; line-height:1.45}
+dialog::backdrop {background:#081c3d75}
+.dialog-title {display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem}
+.dialog-title h2 {font-size:1.42rem}
+dialog textarea {margin-top:.8rem; width:100%; font-family:var(--mono); font-size:.9rem; padding:.75rem; border-radius:6px; border:1px solid var(--line-dark)}
+/* One set of readable, native-spaced syntax colors for all active examples. */
+.editor {background:var(--night); color:#e4eeff; min-width:0; --bar:#2a3a55; --sub:#b7c8e1; --field:#9fc8ff; --value:#a5e6cf; --odd:#ffcc88; --keyword:#c1adff; color-scheme:dark}
+.editor :focus-visible {outline-color:#91c4ff; outline-offset:-4px}
+.editor pre {font:400 .9rem/1.72 var(--mono); white-space:pre-wrap; overflow-wrap:anywhere; tab-size:2}
+.editor .key {color:var(--field)}
+.editor .string {color:var(--value)}
+.editor .nil,.editor .number {color:var(--odd)}
+.editor .keyword {color:var(--keyword)}
+.editor .comment {color:var(--sub)}
+.editor button.nil {font:inherit; vertical-align:baseline; text-decoration:underline dotted; text-underline-offset:3px}
+.editor button.nil:hover {text-decoration-style:solid}
+.editor :is(.icon-only,.editor-link) {color:#cfe2ff}
+.editor .icon-only:hover {background:#273c59; color:white}
+.editor .icon-only[data-done] {color:#7eefca}
+.editor-heading,.pane-head {display:flex; align-items:center; justify-content:space-between; gap:.7rem}
+.view-tabs {height:100%; display:flex; align-items:stretch; font-size:.91rem; font-weight:540; gap:clamp(.75rem,1.8vw,1.65rem)}
+.view-tabs button {color:var(--sub); position:relative; min-height:2.9rem}
+.view-tabs button:is(:hover,[aria-selected=true]) {color:white}
+.view-tabs button[aria-selected=true]::after {content:""; position:absolute; inset:auto 0 -1px; height:2px; background:#74acff}
+.view-tabs .missing-count {margin-inline-start:.3rem; color:#ffc782; font-weight:650}
+[data-fields] {--c-key:var(--blue-text); --c-detail:var(--muted); --c-line:var(--line); --c-null:#8c4300}
+.editor [data-fields] {--c-key:var(--field); --c-detail:var(--sub); --c-line:var(--bar); --c-null:var(--odd)}
+[data-fields] details {border-bottom:1px solid var(--c-line); overflow-wrap:anywhere}
+[data-fields] details:last-child {border-bottom:0}
+[data-fields] summary {display:flex; align-items:center; gap:.55rem; padding:.82rem 0; list-style:none; line-height:1.4}
+[data-fields] summary::-webkit-details-marker {display:none}
+[data-fields] summary::before {content:""; flex:none; width:.38rem; height:.38rem; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(-45deg); margin-inline:.2rem; transition:transform .18s}
+[data-fields] details[open] summary::before {transform:rotate(45deg)}
+[data-fields] summary code {font-size:.91em; color:var(--c-key); font-weight:550}
+[data-fields] summary span {margin-left:auto; color:var(--c-detail); font-size:.9em; text-align:right; min-width:0}
+[data-fields] [data-null] summary span {color:var(--c-null)}
+[data-fields] p {color:var(--c-detail); line-height:1.6; padding-bottom:.8rem}
+[data-fields] pre {font:400 .91em/1.61 var(--mono); margin:0 0 .9rem; background:#6589c219; padding:.72rem; border-radius:7px}
+[data-fields] .fields-intro {font-size:.93em; padding:.15rem 0 .6rem}
+[data-fields] .fields-intro button {color:var(--c-key); text-decoration:underline; text-underline-offset:.2em; font-weight:560}
+/* Adapted from the instrument body. Group content as one sequence. */
+.ts-flow {--side:var(--gutter); --gap:clamp(1rem,1.8vw,2.25rem)}
+.ts-flow > * {display:grid; width:min(calc(100% - 2 * var(--side)),var(--measure)); margin-inline:auto; gap:var(--gap); align-items:center; grid-template-columns:repeat(6,minmax(0,1fr)); overflow-wrap:anywhere}
+.ts-flow > * > * {min-inline-size:0; margin:0}
+.ts-flow > * > .heading {grid-area:heading}
+.ts-flow > * > .context {grid-area:context}
+.ts-flow > * > .work {grid-area:work}
+.ts-flow > * > .records {grid-area:records}
+.ts-flow > * > .action {grid-area:action}
+.ts-end {position:relative; margin-top:clamp(4rem,8vw,8rem); background:linear-gradient(white,#e9f6ff 50%,#b9dffd); isolation:isolate; padding-top:2rem; overflow:clip}
+.foot-inner {width:min(calc(100% - 2 * var(--gutter)),var(--measure)); margin-inline:auto; display:flex; align-items:center; justify-content:space-between; gap:2rem}
+.foot-inner nav {display:flex; flex-wrap:wrap; gap:.75rem 1.7rem}
+.foot-inner nav a {color:var(--ink); text-decoration:none; font-weight:500}
+.foot-inner nav a:hover {color:var(--blue); text-decoration:underline}
+.foot-water {position:relative; height:clamp(10rem,20.5vw,27rem); margin-top:.7rem; z-index:-1; background:url("../river.png") center 43% / 100% auto no-repeat; mask-image:linear-gradient(transparent,#000a 18%,black 38%); image-rendering:pixelated}
+@media(max-width:56.25em) {
+  :root {--gutter:clamp(1.15rem,4vw,2.5rem)}
+  .foot-inner {align-items:flex-start}
+  .foot-inner nav {justify-content:end}
+}
+@media(max-width:47.5em) {
+  nav.menu {min-height:4.5rem; gap:.25rem 1.2rem; font-size:.97rem}
+  .menu.menu>a.brand,.ts-end .brand {font-size:1.74rem; margin-inline-end:.35rem}
+  .foot-inner {flex-direction:column; gap:1.5rem}
+  .foot-inner nav {justify-content:start; gap:.75rem 1.25rem; font-size:.94rem}
+  .foot-inner nav a {padding-block:.45rem}
+  .foot-water {margin-top:1rem; height:clamp(10rem,36vw,15rem); background-size:cover}
+}
+@media(max-width:29.375em) {
+  .foot-water {background-image:url("../river-phone.png"); height:56vw; background-size:100% auto; background-position:50% 73%}
+  .foot-inner nav {display:grid; grid-template-columns:auto auto}
+}
+@media(prefers-reduced-motion:no-preference) {
+  html {scroll-behavior:smooth}
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {transition:none!important; animation:none!important; scroll-behavior:auto!important}
+}
+@media(forced-colors:active) {
+  .ts-button,.format-select span, .editor, .secondary {border:1px solid ButtonText}
+  .format-select input:checked+span {outline:2px solid Highlight}
+  .view-tabs button[aria-selected=true] {text-decoration:underline}
+}
+
+/* The compact estimate and the full usage page share one calculation. */
+.calculator {display:grid; grid-template-columns:1fr 1fr; background:white; border:1px solid var(--line); box-shadow:0 14px 50px -24px #18356330,0 2px 6px #0e2b5205; border-radius:20px; overflow:clip; font-variant-numeric:tabular-nums; text-wrap:pretty; overflow-wrap:anywhere}
+.calculator>* {min-width:0; padding:clamp(1.6rem,3vw,2.65rem)}
+.calculator label,.estimate-label,.request-settings label:not(.format-select label),.format-label {font-weight:610; display:block; font-size:1.02rem}
+.volume-input {display:flex; flex-direction:column; justify-content:center; align-items:stretch}
+.entry-wrap {display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; border:1px solid #c0cee1; min-height:4.8rem; border-radius:12px; padding:.38rem; margin-top:1.1rem; gap:.24rem; container-type:inline-size}
+.entry-wrap input {color:var(--ink); background:transparent; border:0; outline:0; width:100%; text-align:center; padding:.2rem 0; min-height:3.2rem; font-size:clamp(1rem,calc(100cqi / var(--digits, 5) * .96),2.25rem); font-weight:590; line-height:1.3; font-variant-numeric:tabular-nums}
+.entry-wrap:focus-within,.select-wrap:focus-within {border-color:var(--blue); box-shadow:0 0 0 3px #1e70fe1c}
+.entry-wrap button {min-width:2.85rem; min-height:2.85rem; display:grid; place-items:center; border-radius:8px; color:var(--blue-text)}
+.entry-wrap button:not(:disabled):hover {background:var(--ice)}
+.entry-wrap button:focus-visible {outline-offset:0}
+.entry-wrap .icon {width:1.4rem; height:1.4rem}
+.calculator[data-invalid] .entry-wrap {border-color:#b84227}
+.count-error {color:#9b340c; margin-top:.6rem; font-size:.9rem}
+.estimate {display:flex; flex-direction:column; justify-content:center; background:#f0f6ff; border-inline-start:1px solid var(--line)}
+.total-wrap {display:flex; align-items:baseline; flex-wrap:wrap; gap:.3rem .7rem; margin:.6rem 0 1.2rem; color:#0d50c8; line-height:1.08; font-weight:620}
+#total-cost {font-size:clamp(2.65rem,4.4vw,4rem)}
+#total-cost[data-length=medium] {font-size:clamp(1.8rem,3vw,2.75rem)}
+#total-cost[data-length=long] {font-size:clamp(1.2rem,1.9vw,1.85rem)}
+.currency {font-size:1rem; font-weight:570}
+.breakdown dl {display:grid; gap:.43rem; font-size:.97rem}
+.breakdown dl>div {display:flex; align-items:baseline; gap:.6rem; justify-content:space-between}
+.breakdown dt {color:var(--muted)}
+.breakdown dd {font-weight:575; text-align:end}
+#subtotal {margin-top:1rem; padding-top:1rem; border-top:1px solid #c6d9f3; font-size:.95rem; font-weight:540; line-height:1.4}
+@media(max-width:47.5em) {
+  .calculator {grid-template-columns:minmax(0,1fr); border-radius:15px}
+  .calculator>* {padding:clamp(1.18rem,5vw,2rem)}
+  .entry-wrap {min-height:3.8rem; margin-top:.75rem}
+  .entry-wrap input {font-size:clamp(1rem,calc(100cqi / var(--digits, 5) * .92),1.7rem)}
+  .entry-wrap button {min-width:2.75rem; min-height:2.75rem}
+  .estimate {border:0; border-top:1px solid var(--line)}
+  .total-wrap {margin:.4rem 0 .9rem}
+  .breakdown dl {gap:.28rem; font-size:.94rem}
+  #subtotal {margin-top:.8rem; padding-top:.8rem}
+}
+
+/* Reflow when the reader prefers large type or has little horizontal space. */
+main, .end-flow, .chapter {color:var(--ink)}
+body[data-page="index"] main {background:var(--paper)}
+[data-fields] .fields-intro button {display:inline; padding:.12em 0; line-height:1.48}
+@media(max-width:47.5rem) {
+  [data-fields] .fields-intro button {min-height:44px; text-align:left}
+  .format-select span {min-height:36px}
+  .entry-wrap button {min-width:min(2.75rem,44px); min-height:min(2.75rem,44px)}
+  .breakdown dl>div {flex-wrap:wrap; column-gap:.5em; row-gap:0}
+  .breakdown dd {margin-inline-start:auto}
+}
+@media(max-width:22em) {
+  :root {--gutter:5vw}
+  .entry-wrap input {font-size:clamp(1rem,calc(85cqi / var(--digits,5)),1.5rem)}
+  .format-select span {padding-inline:.4em}
+  .ts-end {margin-top:2.5rem}
+  .foot-inner nav {column-gap:.75rem}
+}
+@media(max-width:19.9em) {
+  nav.menu {gap:4px 10px; flex-wrap:wrap; padding-block:.35rem; min-height:3.6rem}
+  .menu.menu>a.brand,.ts-end .brand {margin:0; font-size:1.45rem}
+  .menu .ts-fold {justify-content:center}
+  .menu .ts-fold span {display:none}
+  .menu.menu .ts-routes[popover] {max-width:94vw; padding:.3rem}
+  nav.menu .ts-routes[popover] a {padding:.5rem; font-size:.94rem; overflow-wrap:anywhere}
+  .foot-inner nav {grid-template-columns:1fr; gap:.2rem}
+  .ts-end * {min-width:0; overflow-wrap:anywhere}
+  .format-select {display:grid; grid-template-columns:minmax(0,1fr); gap:3px}
+  .format-select span {min-height:44px}
+  .format-select .icon {display:none}
+  .calculator>* {padding:4.25vw}
+  .entry-wrap {padding:5px; grid-template-columns:1fr 1fr}
+  .entry-wrap input {grid-column:1/-1; grid-row:1; min-height:2rem}
+  .entry-wrap button {background:var(--ice)}
+  .entry-wrap button .icon {width:1rem; height:1rem}
+  .calculator, .calculator.compact {grid-template-columns:minmax(0,1fr)}
+  .total-wrap {gap:.4rem}
+  #total-cost {font-size:clamp(1.5rem,17vw,2.65rem)}
+  .calculator label,.estimate-label {font-size:.98rem}
+  .breakdown dl>div {border-top:1px solid #c6d9f3; padding-block:.25rem}
+  .currency {font-size:.87rem}
+  [data-fields] summary {flex-wrap:wrap; gap:.35em}
+  [data-fields] summary code {overflow-wrap:anywhere}
+  [data-fields] summary span {margin:0; text-align:left}
+  [data-fields] pre {padding:.44rem}
+}

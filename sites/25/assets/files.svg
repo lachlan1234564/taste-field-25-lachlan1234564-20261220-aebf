@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 145" shape-rendering="crispEdges">
+  <!-- Ground and the rear wall of the index drawer. -->
+  <path fill="#d0e4fb" d="M16 129h118v2h9v2h6v3h-4v2H29v-1H14v-2H7v-2h9z"/>
+  <path fill="#b5d2f0" d="M24 128h104v2h8v2h7v2H16v-3h8z"/>
+  <path fill="#103c8e" d="M29 54h104v2h2v54h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3h-3v3h-3v2H14v-2h-2V75h2v-3h3v-3h3v-3h3v-3h3V60h3z"/>
+  <path fill="#4f9bf5" d="M30 56h102v52H31z"/>
+  <path fill="#183c8c" d="M33 59h95v50H33z"/>
+  <path fill="#0b2b73" d="M34 62h93v45H34z"/>
+  <path fill="#3384e5" d="M14 77v-2h2v-3h3v-3h3v-3h3v-3h3v-3h3v-3h4v52H14z"/>
+  <path fill="#6ab2ff" d="M14 75h2v-3h3v-3h3v-3h3v-3h3v-3h3v-3h3v3h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3h-3z"/>
+  <path fill="#092963" d="M17 77h90v19H17z"/>
+  <path fill="#1e64c6" d="M108 75h3v-2h3v-3h3v-3h3v-3h3v-3h3v-3h3v-2h4v54h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3h-4v3h-4z"/>
+  <path fill="#448df6" d="M111 74h3v-3h3v-3h3v-3h3v-3h3v-3h3v-3h3v12h-2v4h-4v4h-3v3h-3v3h-3v2h-6z"/>
+  <path fill="#88c6ff" d="M111 76v-3h3v-3h3v-3h3v-3h3v-3h3v-3h3v-2h3v2h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3z"/>
+  <path fill="#1357ad" d="M113 96h2v-2h3v-3h3v-3h3v-3h3v-3h3v-2h3v30h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3h-4z"/>
+  <path fill="#184a9c" d="M114 119h2v-2h3v-3h3v-3h3v-3h3v-3h3v-3h2v8h-2v3h-3v3h-3v3h-3v3h-3v3h-3v3h-2z"/>
+  <path fill="#78acff" d="M144 122h4v-2h2v-4h2v4h2v2h4v2h-4v2h-2v4h-2v-4h-2v-2h-4z"/>
+  <path fill="#b3d7ff" d="M5 41h3v-3h2v3h3v2h-3v3H8v-3H5zm135 8h3v-3h2v3h3v2h-3v3h-2v-3h-3z"/>
+</svg>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Estimate the cost of converting public pages. Each successful page costs one credit. Your first 500 pages each month are free.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; connect-src 'none'; form-action 'none'; object-src 'none'; font-src 'self' data:; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+  <title>Usage and pricing | Rill</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/type/font.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/body.css">
+  <noscript><link rel="stylesheet" href="assets/css/static.css"></noscript>
+  <link rel="stylesheet" href="assets/css/guides.css">
+  <script defer src="rill.js"></script>
+  <script defer src="assets/js/menu.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  
+  <script defer src="assets/js/cost.js"></script>
+</head>
+<body data-page="usage" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="sub-head"><nav class="menu" aria-label="Main" data-ts-menu="Menu">
+    <a class="brand" rel="home" href="index.html" data-route="index.html" aria-label="Rill home"><img src="assets/mark.svg" width="36" height="32" alt="">Rill</a>
+    <a href="index.html#playground" data-route="index.html#playground">Playground</a>
+    <a href="quickstart.html" data-route="quickstart.html" >Quickstart</a>
+    <a href="usage.html" data-route="usage.html" aria-current="page">Usage &amp; pricing</a>
+  </nav></header>
+  <main id="main"><div class="guide-intro">
+  <div class="guide-landscape" aria-hidden="true"></div>
+  <div class="measure">
+    <h1 class="ts-title">Usage &amp; pricing</h1>
+    <p>Each successful page costs one credit. The first 500 pages each month are free, then each additional page costs $0.002 USD.</p>
+  </div>
+</div>
+    <div class="guide-body measure">
+      <section id="estimate" aria-labelledby="estimate-title">
+        <h2 id="estimate-title" class="sr">Monthly cost calculator</h2>
+        <noscript>
+          <div class="static-example">
+            <h2>Calculate your monthly cost</h2>
+            <p>Count the pages that converted successfully. Subtract 500, then multiply any remaining pages by $0.002. For example, 1,000 successful pages cost $1.00.</p>
+            <p>Enable JavaScript for the live calculator.</p>
+          </div>
+        </noscript>
+        <div class="calculator " data-calculator>
+    <div class="volume-input">
+      <label for="monthly-count">Successful pages per month</label>
+      <div class="entry-wrap">
+        <button class="subtract" aria-label="Subtract one page"><svg aria-hidden="true" class="icon icon-minus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4.5 12h15"/></svg></button>
+        <input id="monthly-count" inputmode="numeric" autocomplete="off" spellcheck="false" type="text" value="10,000" aria-describedby="count-error">
+        <button class="add" aria-label="Add one page"><svg aria-hidden="true" class="icon icon-plus" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M4.5 12h15M12 4.5v15"/></svg></button>
+      </div>
+      <p id="count-error" class="count-error" role="alert" hidden></p>
+      <div class="volume-slider">
+        <div class="slider-track">
+          <input type="range" id="page-range" aria-label="Adjust successful pages per month" min="0" max="20000" step="1" value="10000">
+        </div>
+        <div class="bounds" aria-hidden="true"><span>0</span><span id="max-label">20,000</span></div>
+      </div>
+      <div class="presets" role="group" aria-label="Try a monthly page count">
+        <button data-volume="500" aria-pressed="false">500</button><button data-volume="501" aria-pressed="false">501</button><button data-volume="10000" aria-pressed="false">10,000</button><button data-volume="50000" aria-pressed="false">50,000</button>
+      </div>
+    </div>
+    <div class="estimate">
+      <p class="estimate-label">Estimated monthly cost</p>
+      <div class="total-wrap" aria-live="polite" aria-atomic="true">
+        <output id="total-cost" for="monthly-count">$19.00</output> <span class="currency">USD</span>
+      </div>
+      <div class="breakdown">
+        <dl>
+          <div><dt>Total credits</dt><dd id="total-credits">10,000</dd></div>
+          <div><dt>Free pages</dt><dd id="free-pages">500</dd></div>
+          <div><dt>Paid pages</dt><dd id="paid-pages">9,500</dd></div>
+        </dl>
+        <p id="subtotal">9,500 × $0.002 = $19.00</p>
+      </div>
+    </div>
+  </div>
+      </section>
+      <section class="guide-section examples">
+        <div>
+          <h2>At the free limit</h2>
+          <p>Only the pages above 500 count toward your bill. <span class="volume-help">Choose a page count to see the calculation.</span></p>
+        </div>
+        <table>
+          <caption class="sr">Monthly cost by number of successful pages.</caption>
+          <thead><tr><th scope="col">Pages</th><th scope="col">Free</th><th scope="col">Paid</th><th scope="col">USD</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><noscript>0</noscript><button data-volume="0" aria-label="Estimate 0 pages">0</button></th><td>0</td><td>0</td><td>$0.00</td></tr><tr><th scope="row"><noscript>500</noscript><button data-volume="500" aria-label="Estimate 500 pages">500</button></th><td>500</td><td>0</td><td>$0.00</td></tr><tr><th scope="row"><noscript>501</noscript><button data-volume="501" aria-label="Estimate 501 pages">501</button></th><td>500</td><td>1</td><td>$0.002</td></tr><tr><th scope="row"><noscript>1,000</noscript><button data-volume="1000" aria-label="Estimate 1,000 pages">1,000</button></th><td>500</td><td>500</td><td>$1.00</td></tr><tr><th scope="row"><noscript>10,000</noscript><button data-volume="10000" aria-label="Estimate 10,000 pages">10,000</button></th><td>500</td><td>9,500</td><td>$19.00</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="guide-section guide-last">
+        <div><h2>What uses a credit?</h2></div>
+        <div>
+          <p>One successful conversion to JSON or Markdown uses one credit. Converting the same page twice successfully uses two credits.</p>
+          <p>Missing fields don’t make a request fail. For example, Account roles has no update date, but the article still converts. Failed requests use no credits.</p>
+          <p>The playground runs locally. It won’t use credits or charge you.</p>
+          <div class="inline-links">
+            <a class="ts-button" href="index.html#playground" data-route="index.html#playground"><svg aria-hidden="true" class="icon icon-terminal" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="m4 5 7 7-7 7M13 19h7" stroke-width="2.3"/></svg>Try a request</a>
+            <a href="quickstart.html" data-route="quickstart.html">Developer quickstart</a>
+          </div>
+        </div>
+      </section>
+    </div></main>
+  <footer class="ts-end">
+    <div class="foot-inner">
+      <a class="brand ts-identity" href="index.html" data-route="index.html" aria-label="Rill home"><img src="assets/mark.svg" width="36" height="32" alt="">Rill</a>
+      <nav class="ts-routes" aria-label="Footer">
+        <a href="index.html#playground" data-route="index.html#playground">Playground</a>
+        <a href="quickstart.html" data-route="quickstart.html">Quickstart</a>
+        <a href="usage.html" data-route="usage.html">Usage &amp; pricing</a>
+        <a href="#top">Back to top</a>
+      </nav>
+    </div>
+    <div class="foot-water" aria-hidden="true"></div>
+  </footer>
+  <div role="status" aria-live="polite" class="copy-status"></div>
+  <dialog id="copy-dialog" aria-labelledby="copy-heading">
+    <div class="dialog-title">
+      <h2 id="copy-heading">Copy the text below</h2>
+      <button aria-label="Close" class="icon-btn"><svg aria-hidden="true" class="icon icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5.5 5.5 18.5 18.5M18.5 5.5l-13 13"/></svg></button>
+    </div>
+    <p>Automatic copying is unavailable. Select the text and use your device’s Copy command.</p>
+    <textarea readonly aria-label="Text to copy" rows="7"></textarea>
+  </dialog>
+</body>
+</html>

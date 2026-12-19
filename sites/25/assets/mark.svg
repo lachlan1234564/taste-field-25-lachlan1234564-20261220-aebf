@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 32" fill="#1261eb">
+  <path id="current" d="M0 7h4V5h4V3h8v2h4v2h8V5h4V3h4v6h-4v2h-4v2h-8v-2h-4V9H8v2H4v2H0z"/>
+  <use href="#current" y="9"/>
+  <use href="#current" y="18"/>
+</svg>

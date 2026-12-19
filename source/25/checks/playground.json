@@ -1,0 +1,20 @@
+[
+  ["scroll","#playground"],
+  ["tap","#show-samples"],
+  ["see","#option-roles","Account roles"],
+  ["tap","#option-roles"],
+  ["tap","#run"],
+  ["see","#output","Account roles"],
+  ["tap","#output button[title='Inspect missing description']"],
+  ["see","#fields details[open]","Rill returns null"],
+  ["tap","#tab-response"],
+  ["see","#output","updated_at"],
+  ["tap",".format-select label:has([value=markdown])"],
+  ["see","#output","# Account roles"],
+  ["tap","#tab-request"],
+  ["see","#request","markdown"],
+  ["tap","#tab-response"],
+  ["tap","#reset"],
+  ["scroll","#playground"],
+  ["see","#output","Export your workspace"]
+]

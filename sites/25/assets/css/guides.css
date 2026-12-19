@@ -1,0 +1,198 @@
+body {--intro-height:27rem; background:linear-gradient(#f6fbff,#edf6ff 60%,#fff) top/100% var(--intro-height) no-repeat}
+.sub-head {position:relative; z-index:2}
+.measure {width:min(calc(100% - var(--gutter)*2),var(--measure)); margin-inline:auto}
+.guide-intro {position:relative; isolation:isolate; padding:clamp(2.5rem,4vw,4.8rem) 0 clamp(2.4rem,3.4vw,4rem)}
+.guide-intro h1 {font-size:clamp(2.75rem,4.25vw,4.6rem); line-height:1.08}
+.guide-intro p {margin-top:1rem; font-size:clamp(1.06rem,1.36vw,1.32rem); line-height:1.55; color:#364d6b; max-width:min(55ch,57vw)}
+.guide-landscape {position:absolute; z-index:-1; inset:-6rem 0 -8rem; overflow:clip; pointer-events:none}
+.guide-landscape::before {content:""; position:absolute; right:0; bottom:0; background:url("../river.png") right 28% / auto 140% no-repeat; image-rendering:pixelated; width:max(42%,calc((100% - var(--measure)) / 2 + 16rem)); height:100%; mask-image:linear-gradient(to right,transparent 4%,black 73%),linear-gradient(transparent,black 25% 67%,transparent 99%); mask-composite:intersect}
+.guide-landscape::after {content:""; position:absolute; z-index:1; bottom:8.9rem; right:14%; width:3.8rem; aspect-ratio:2; background:url("../boat.svg") center/contain no-repeat}
+.guide-body {position:relative}
+.quick-work {display:grid; grid-template-columns:minmax(16rem,.82fr) minmax(0,1.45fr); align-items:start; gap:2rem clamp(2rem,4.5vw,4rem); padding:clamp(1.6rem,2.8vw,2.5rem); background:white; border:1px solid var(--line); box-shadow:0 14px 50px -24px #18356330,0 2px 6px #0e2b5205; border-radius:20px}
+.quick-work>* {min-width:0}
+.request-settings {padding-top:.3rem}
+.request-settings .select-wrap {position:relative; display:flex; align-items:center; margin-top:.7rem; border:1px solid var(--line-dark); border-radius:10px; min-height:3.14rem}
+.select-wrap .icon {position:absolute; pointer-events:none; color:var(--muted); width:1.16rem; height:1.16rem}
+.select-wrap .icon-doc {left:.95rem}
+.select-wrap .icon-down {right:.8rem}
+.select-wrap select {padding:.6rem 2.35rem .6rem 2.7rem; border:0; outline:none; color:var(--ink); margin:0; width:100%; appearance:none; background:transparent; font-size:1rem; font-weight:500; min-height:3rem; cursor:pointer}
+.request-settings p {font-size:.925rem; margin-top:.7rem; color:var(--muted); line-height:1.58; overflow-wrap:anywhere}
+.request-settings .sample-address {font-family:var(--mono); font-size:.85rem}
+.format-label {margin-top:1.8rem}
+.request-settings .format-select {margin-top:.7rem; min-height:3rem}
+.request-settings .format-select span {padding:.6rem .5rem}
+.guide-code {border-radius:13px; overflow:clip}
+.guide-code .pane-head {min-height:3.6rem; padding:0 1.2rem 0 1.4rem; border-bottom:1px solid var(--bar); gap:.7rem}
+.guide-code .view-tabs {gap:1.35rem; min-height:3.6rem}
+.copy-quick {display:flex; align-items:center; gap:.48rem; font-size:.875rem; min-height:2.75rem; color:#dbe9ff; font-weight:530; padding:.2rem}
+.copy-quick:is(:hover,[data-done]) {color:#85dffc}
+#command-panel {padding:1.45rem; display:flex; align-items:center; min-height:9.7rem}
+#guide-command {font-size:.94rem; line-height:1.65}
+.setup {margin-top:1.25rem; font-size:.967rem; color:#3b4d68; line-height:1.58; overflow-wrap:anywhere}
+.setup strong {font-weight:610}
+.setup p+p {margin-top:.7rem}
+.guide-actions,.inline-links {display:flex; align-items:center; gap:.75rem 1.5rem; flex-wrap:wrap; margin-top:1.25rem; font-weight:550; font-size:.96rem}
+.setup .ts-button {min-height:2.83rem; font-size:.94rem}
+.setup .icon-play {width:1rem}
+.shell-line {margin-block:.75rem; display:flex; gap:.75rem; align-items:center; justify-content:space-between; border-radius:9px; background:#eff5fd; padding:.35rem .35rem .35rem 1rem; font-size:.91rem}
+.shell-line .icon-only:hover {background:#dceaff}
+.quick-answer {grid-column:1/-1; padding-top:1.5rem; border-top:1px solid var(--line)}
+.answer-top {display:flex; align-items:center; gap:.75rem; flex-wrap:wrap}
+.answer-top h3 {font-size:1.25rem}
+.answer-top .copy {margin-left:auto}
+.answer-status {color:#077452; margin-top:.45rem; font-size:.9rem}
+.quick-answer pre {margin-top:1rem; padding:1.2rem; max-height:min(50svh,24rem); overflow:auto; color:#1a4267; font-size:.91rem; line-height:1.7; background:#f3f8ff; border-radius:10px}
+.guide-section {display:grid; grid-template-columns:38% minmax(0,1fr); gap:clamp(2.25rem,5.2vw,5.5rem); margin-top:clamp(4rem,7.1vw,7.25rem); align-items:start}
+.guide-section h2 {font-size:clamp(1.85rem,2.62vw,2.65rem); line-height:1.16; text-wrap:pretty}
+.guide-section p,.guide-section dd {font-size:1.05rem; color:#41536f; line-height:1.64; overflow-wrap:anywhere}
+.guide-section h2+p,.guide-section p+p {margin-top:1rem}
+.guide-section .inline-links {margin-top:1.5rem}
+.param-list>div {display:grid; grid-template-columns:5.1rem 1fr; gap:.5rem}
+.param-list>div+div {margin-top:1.55rem}
+.param-list dt {font-weight:600; color:var(--blue-text)}
+.guide-fields .fields-intro {line-height:1.55; padding-bottom:.9rem; text-wrap:pretty}
+.guide-fields summary {min-height:3.6rem; padding-block:1rem}
+.guide-fields summary code {font-size:1rem}
+.guide-fields summary span {font-size:.94rem}
+.guide-fields details[open] {padding-bottom:.75rem}
+.guide-fields details p {font-size:1rem}
+.guide-last a,.guide-last button {font-size:1rem}
+.guide-last .text-button {padding:0; text-decoration:underline; text-underline-offset:.2em}
+.guide-last p strong {font-weight:610}
+.volume-slider {margin-top:1.5rem}
+.slider-track {display:flex; position:relative; align-items:center}
+.slider-track input {--progress:50%; appearance:none; display:block; padding:0; width:100%; background:transparent; height:2.8rem; margin:0; cursor:pointer; border-radius:6px}
+.slider-track input::-webkit-slider-runnable-track {height:6px; background:linear-gradient(to right,var(--blue) var(--progress),#d8e4f5 var(--progress)); border-radius:8px}
+.slider-track input::-moz-range-track {height:6px; background:linear-gradient(to right,var(--blue) var(--progress),#d8e4f5 var(--progress)); border-radius:8px}
+.slider-track input::-webkit-slider-thumb {appearance:none; border:2px solid white; box-shadow:0 0 0 1px #0b54d6,0 2px 6px #0c387d38; width:22px; height:22px; background:var(--blue); border-radius:50%; margin-top:-8px}
+.slider-track input::-moz-range-thumb {border:2px solid white; box-shadow:0 0 0 1px #0b54d6,0 2px 6px #0c387d38; width:18px; height:18px; background:var(--blue); border-radius:50%}
+.bounds {display:flex; gap:1rem; justify-content:space-between; font-size:.875rem; color:var(--muted); margin-top:-.3rem}
+.presets {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.5rem; margin-top:1.35rem}
+.presets button {min-height:2.8rem; border-radius:8px; color:var(--muted); font-size:.94rem; font-weight:540; background:white; border:1px solid var(--line)}
+.presets button:is(:hover,[aria-pressed=true]) {border-color:#7da5ef; color:var(--blue-text); background:#eef5ff}
+.examples table {border-collapse:collapse; line-height:1.3; width:100%; font-variant-numeric:tabular-nums}
+.examples :is(td,th) {text-align:right; padding:.45rem 0 .45rem .7rem}
+.examples :is(td,th):first-child {padding-left:0; text-align:left}
+.examples th {font-weight:600}
+.examples thead {color:var(--muted); font-size:.94rem; border-bottom:1px solid var(--line)}
+.examples thead th {padding-block:.1rem .9rem}
+.examples tbody tr {border-bottom:1px solid #e9eef5}
+.examples tbody tr:last-child {border-bottom:0}
+.examples tbody button {text-decoration:underline; text-underline-offset:.21em; color:var(--blue-text); font-weight:540; min-height:2.5rem; padding-right:.6em}
+.examples tbody button:hover {color:#0a2d74}
+@media(max-width:63.75em) {
+  .quick-work {grid-template-columns:minmax(14rem,.85fr) minmax(0,1.2fr); gap:1.65rem}
+  .request-settings .format-select span {font-size:.87rem}
+  .guide-intro p {max-width:56vw}
+  .guide-landscape::after {right:11%}
+  .guide-code .pane-head {padding-inline:1rem}
+  .guide-code .view-tabs {gap:1.1rem}
+  .guide-code .copy-quick span {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+  .copy-quick {min-width:2.6rem; justify-content:center; margin-right:-.6rem}
+  #command-panel {padding:1.2rem}
+  .presets {gap:.38rem}
+  .presets button {font-size:.87rem}
+  .guide-section {grid-template-columns:35% minmax(0,1fr); gap:2rem}
+}
+@media(max-width:47.5em) {
+  .guide-intro {padding-block:2rem 3rem}
+  .guide-intro h1 {font-size:clamp(2.1rem,6.6vw,3rem)}
+  .guide-intro p {font-size:1rem; max-width:min(70vw,27rem); line-height:1.52}
+  .guide-landscape {inset:-4rem 0 -5rem}
+  .guide-landscape::before {width:43%; background-size:auto 115%; background-position:95% center; mask-image:linear-gradient(to right,transparent 10%,black 100%),linear-gradient(transparent,black 35% 70%,transparent); mask-composite:intersect}
+  .guide-landscape::after {width:2.6rem; bottom:5.58rem; right:13%}
+  .quick-work {grid-template-columns:1fr; gap:1.6rem; padding:clamp(1rem,4vw,2rem); border-radius:15px}
+  .request-settings {padding:0}
+  .request-settings .select-wrap,.request-settings .format-select {margin-top:.53rem}
+  .format-label {margin-top:1rem}
+  .request-settings p {margin-top:.5rem}
+  .request-settings .format-select span {font-size:.93rem}
+  .guide-actions,.guide-last .inline-links {gap:.8rem 1.13rem}
+  #command-panel {padding:1.15rem; min-height:8.7rem}
+  #guide-command {font-size:.88rem}
+  .guide-section {grid-template-columns:1fr; gap:1.5rem; margin-top:3.75rem}
+  .guide-section h2 {font-size:clamp(1.65rem,5.75vw,2.1rem)}
+  .guide-section p,.guide-section dd,.guide-fields details p {font-size:1rem}
+  .guide-section h2+p {margin-top:.67rem}
+  .param-list>div {grid-template-columns:4.6rem 1fr}
+  .volume-slider {margin-top:.7rem}
+  .presets {margin-top:.95rem}
+  .presets button {font-size:.91rem}
+  .examples :is(th,td) {font-size:.92rem; padding-inline-start:.4rem}
+}
+@media(max-width:30.625em) {
+  .guide-intro {padding-block:1.6rem 3.7rem}
+  .guide-intro h1 {font-size:clamp(1.78rem,8.3vw,2.5rem); text-wrap:wrap}
+  .guide-intro p {max-width:100%; font-size:.98rem; text-shadow:0 1px #fff}
+  .guide-landscape::before {width:100%; top:53%; height:47%; background-size:100% auto; background-position:center 47%; mask-image:linear-gradient(transparent 2%,#0001 16%,black 46%,#0008 62%,transparent 100%)}
+  .guide-landscape::after {bottom:5.6rem; right:21%; width:2.1rem}
+  .guide-code .view-tabs {font-size:.86rem; gap:1rem; min-height:3.25rem}
+  .guide-code .pane-head {min-height:3.25rem}
+  #command-panel {padding:.93rem}
+  #guide-command {font-size:.83rem}
+  .setup .guide-actions {flex-direction:column; align-items:stretch; text-align:center}
+  .setup .guide-actions a {padding:.45rem 0}
+  .quick-answer .answer-top {gap:.5rem}
+  .answer-top h3 {font-size:1.05rem}
+  .answer-top .copy span {display:none}
+  .quick-answer pre {padding:.9rem; font-size:.85rem}
+  .presets {gap:.33rem}
+  .presets button {font-size:clamp(.78rem,3.3vw,.93rem)}
+}
+@media(max-width:22.1875em){
+  .select-wrap .icon-doc,.request-settings .format-select .icon {display:none}
+  .select-wrap select {padding-left:.72rem}
+  .guide-code .view-tabs {gap:.72rem; font-size:.83rem}
+  .guide-code .pane-head {padding-inline:.75rem; gap:.25rem}
+}
+@media(forced-colors:active){
+  .slider-track input {appearance:auto}
+}
+
+.guide-section,.guide-section>*,.guide-intro,.request-settings,.answer-top {min-width:0; overflow-wrap:anywhere}
+.guide-section p,.guide-section dd {hyphens:auto}
+.examples tbody button {min-width:44px; min-height:44px; text-align:left}
+@media(max-width:28em) {
+  .presets {gap:.32rem}
+  .presets button {min-height:44px}
+  .param-list>div {display:block}
+  .param-list dd {margin-top:.45rem}
+}
+@media(max-width:19.9em) {
+  .guide-intro {padding:1.1rem 0 72px; overflow-wrap:anywhere}
+  .guide-intro h1 {font-size:min(10.6vw,1.78rem)}
+  .guide-intro p {font-size:.97rem; margin-top:.75rem}
+  .guide-landscape {inset:auto 0 -4rem; height:calc(78px + 5rem)}
+  .guide-landscape::before {inset:0; width:100%; height:100%; background-size:cover}
+  .guide-landscape::after {bottom:calc(4rem + 8px); width:2rem}
+  .quick-work {padding:4vw; grid-template-columns:minmax(0,1fr)}
+  .request-settings .select-wrap {min-height:2.35rem}
+  .select-wrap .icon-doc {display:none}
+  .select-wrap .icon-down {width:.8rem; right:.35rem}
+  .select-wrap select {padding-inline:.45rem 1.32rem; min-height:2.35rem}
+  .request-settings .sample-address {font-size:.8rem}
+  .guide-code .pane-head {height:auto; flex-wrap:wrap; padding:.32rem .5rem}
+  .guide-code .view-tabs {flex-wrap:wrap; gap:.22rem .6rem; min-height:0; font-size:.79rem}
+  .guide-code .view-tabs button {min-height:1.88rem}
+  .guide-code .copy-quick {min-height:1.74rem; font-size:.82rem; margin:0}
+  .guide-code .copy-quick span {position:static; width:auto; height:auto; clip-path:none; white-space:normal}
+  #command-panel {padding:.6rem}
+  #guide-command {font-size:.76rem}
+  .guide-section {grid-template-columns:minmax(0,1fr)}
+  .guide-section h2 {font-size:min(10.5vw,1.65rem)}
+  .guide-section dd,.guide-section p {font-size:.96rem}
+  .guide-last .inline-links a {max-width:100%; overflow-wrap:normal}
+  .guide-last a.ts-button {padding:.6rem .4rem}
+  .presets {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .presets button {font-size:.89rem}
+  .examples table,.examples tbody,.examples tr {display:block; width:100%}
+  .examples thead {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+  .examples tbody tr {padding-block:.4rem}
+  .examples :is(th,td),.examples tr th:first-child {padding:.2rem 0; font-size:.88rem; display:flex; justify-content:space-between; gap:.25rem; align-items:baseline; flex-wrap:wrap; text-align:right; white-space:nowrap}
+  .examples :is(th,td)::before {font-weight:500; color:var(--muted)}
+  .examples th::before {content:"Pages"}
+  .examples td:nth-child(2)::before {content:"Free"}
+  .examples td:nth-child(3)::before {content:"Paid"}
+  .examples td:nth-child(4)::before {content:"USD"}
+  .examples tbody button {min-width:0; padding-right:0}
+}

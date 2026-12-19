@@ -1,0 +1,14 @@
+[
+  ["tap",".presets [data-volume='500']"],
+  ["see","#total-cost","$0.00"],
+  ["tap",".add"],
+  ["see","#total-cost","$0.002"],
+  ["see","#paid-pages","1"],
+  ["tap","#monthly-count"],
+  ["type","1500"],
+  ["see","#total-cost","$2.00"],
+  ["tap",".presets [data-volume='10000']"],
+  ["see","#total-cost","$19.00"],
+  ["tap",".presets [data-volume='50000']"],
+  ["see","#total-cost","$99.00"]
+]

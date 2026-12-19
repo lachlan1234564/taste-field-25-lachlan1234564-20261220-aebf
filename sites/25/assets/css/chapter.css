@@ -1,0 +1,162 @@
+/* One article, a support reply, and its source fields. */
+[data-taste-chapter=drawer] {
+  --td-ink:#125de3;
+  --td-paper:#fff;
+  --td-bits:#b7d8ff;
+  --td-copy:#0c203e;
+  width:min(calc(100% - 2 * var(--gutter)),var(--measure));
+  margin:clamp(5rem,8.5vw,9.25rem) auto 0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-areas:"question drawer" "reply drawer" "exception exception";
+  align-items:center; gap:1.65rem clamp(2rem,5.4vw,5rem);
+}
+.piece-3 {display:contents}
+.piece-3>.tc-copy {grid-area:question}
+.piece-3>.tc-art {grid-area:drawer}
+.piece-4 {grid-area:reply}
+.piece-5 {grid-area:exception; margin-top:clamp(4rem,7.6vw,7.75rem); display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(2.6rem,6.6vw,6.4rem)}
+.piece-5 .tc-art {grid-area:1/1}
+.tc-copy>h2 {font-size:clamp(2rem,3.05vw,3.05rem); line-height:1.13; text-wrap:pretty}
+.tc-copy>h2~p,.end-flow .heading>p,.piece-6 .context {margin-top:1rem; color:#40536f; max-width:44ch; font-size:clamp(1.02rem,1.34vw,1.16rem); line-height:1.58}
+.question-list {margin-top:1.45rem; display:grid; gap:.6rem}
+.question-list button {display:flex; align-items:center; justify-content:start; gap:.78em; font-size:1rem; line-height:1.36; font-weight:520; text-align:start; background:white; min-height:3.4rem; padding:.76rem 1rem; border:1px solid var(--line); border-radius:10px; transition:background-color .15s,border-color .15s,color .15s}
+.question-list button::before {display:block; content:""; flex:none; width:1em; height:1em; box-sizing:border-box; border:1.5px solid #9aadc6; border-radius:50%}
+.question-list button:hover {border-color:#96bcec}
+.question-list button[aria-pressed=true] {color:var(--blue-text); background:#f3f8ff; border-color:#77abfb}
+.question-list button[aria-pressed=true]::before {border:1px solid var(--blue); background:var(--blue); box-shadow:inset 0 0 0 3px white}
+.piece-4 h3 {font-size:1.02rem; line-height:1.4}
+.piece-4 p,.piece-4 a {font-size:1rem; line-height:1.6}
+.piece-4 p {margin-top:.5rem; color:#334761}
+.piece-4 a {display:inline-block; margin-top:.25rem; font-size:.94rem; overflow-wrap:anywhere}
+.reply-citation {display:flex; align-items:baseline; flex-wrap:wrap; gap:.2rem .72rem}
+#reply-stamp {font-size:.875rem; color:var(--muted)}
+.reply-actions {display:flex; gap:.5rem 1rem; align-items:center; margin-top:.7rem; flex-wrap:wrap; justify-content:space-between}
+.reply-actions label {display:flex; align-items:center; gap:.53rem; cursor:pointer; min-height:2.75rem; color:#425471; font-size:.925rem}
+.reply-actions input {width:1.03rem; height:1.03rem; margin:0; accent-color:var(--blue)}
+.reply-actions button {color:var(--blue-text); min-height:2.75rem}
+.td-desk {position:relative; margin:0 auto; isolation:isolate; aspect-ratio:160/145; width:100%; max-width:33.75rem; container-type:inline-size}
+.td-tray,.td-front {position:absolute; inset:0; pointer-events:none; user-select:none; background-position:center; background-size:contain; background-repeat:no-repeat}
+.td-tray {background-image:url("../files.svg")}
+.td-front {background-image:url("../drawer.svg")}
+.td-front span {position:absolute; top:67.5%; left:25%; width:28.75%; height:7.58%; display:grid; place-items:center; font-size:4.1cqi; line-height:1; font-weight:640; color:#113873}
+.td-sheets {position:absolute; inset:0}
+.td-sheets i {position:absolute; display:block; width:61.2%; height:38%; left:20%; top:20%; border:2px solid #376cc1; background:#b6d9ff; box-shadow:inset 0 .65cqi 0 #fefeff; border-radius:1.1cqi .4cqi 0 0}
+.td-sheets i::before,.lifted::before {content:""; position:absolute; left:69%; bottom:100%; width:26%; height:3.2cqi; border:.48cqi solid #3a73c6; border-bottom:none; border-radius:1.2cqi 1.2cqi 0 0; background:inherit}
+.td-sheets i:nth-child(2) {top:23.5%; left:17%; background:#8ac5ff}
+.td-sheets i:nth-child(2)::before {left:5%}
+.td-sheets i:nth-child(3) {top:27%; left:14%; background:#cee4ff}
+.td-sheets i:nth-child(3)::before {left:36%}
+.td-sheets i:nth-child(4) {top:31%; left:11.2%; background:#90bbf6}
+.lifted {position:absolute; width:59.5%; height:58%; top:4%; left:19%; background:linear-gradient(white 60%,#d3e3f9 94%); border:.5cqi solid #407aca; border-radius:1.14cqi 1.14cqi .3cqi .3cqi; padding:5.3cqi 4.1cqi 0; color:var(--td-copy); box-shadow:1.1cqi 1.1cqi 0 #105ebf21; transform-origin:center bottom}
+.lifted::before {background:white; left:5%; transition:left .28s ease-out}
+[data-chosen=roles] .lifted::before {left:68%}
+.lifted h3 {font-size:4.25cqi; font-weight:640; line-height:1.23; text-wrap:pretty}
+.lifted p {font-size:3.58cqi; line-height:1.45; color:#3c5373; margin-top:2.6cqi; text-wrap:pretty}
+.lifted mark {background:none; color:#0a4cc1; font-weight:610; white-space:nowrap; position:relative}
+.ts-trail {position:absolute; pointer-events:none; width:102%; height:.44em; bottom:-.25em; left:-1%}
+.ts-trail path {stroke:#267cfa; stroke-width:3; stroke-linecap:round; fill:none; stroke-dasharray:1; stroke-dashoffset:0}
+.metadata {min-width:0; padding:1.7rem 1.8rem; border-radius:17px; background:#f4f8fe; align-self:stretch; display:flex; flex-direction:column; justify-content:center}
+.compare-controls {display:flex; flex-wrap:wrap; align-items:stretch; gap:.5rem 1.6rem; font-size:1rem; border-bottom:1px solid #ccdbf0; color:var(--muted)}
+.compare-controls button {font-weight:545; padding:0 0 .6rem; min-height:2.7rem; position:relative}
+.compare-controls button[aria-pressed=true] {color:var(--blue-text)}
+.compare-controls button:hover {color:var(--blue)}
+.compare-controls button[aria-pressed=true]::after {content:""; position:absolute; height:2px; background:var(--blue); inset:auto 0 -1px}
+.metadata dl {display:grid; gap:1rem; margin-top:1.5rem; font-size:.96rem; line-height:1.55}
+.metadata dl>div {display:grid; grid-template-columns:7.6rem 1fr; gap:.55rem}
+.metadata dt,.metadata [data-null] {font:500 .91rem/1.62 var(--mono); color:#154c96}
+.metadata dd {overflow-wrap:anywhere}
+.metadata [data-null] {color:#955017}
+.meta-count {margin-top:1.25rem; color:var(--muted); font-size:.91rem}
+.piece-5 .text-button {margin-top:.82rem}
+.end-flow {--side:var(--gutter); margin-top:clamp(4.35rem,9vw,9rem)}
+.end-flow>.piece-6 {text-align:center; row-gap:0; grid-template-areas:". heading heading heading heading ." ". context context context context ." ". action action action action ."; justify-items:center}
+.piece-6 .context {max-width:56ch; margin:1rem auto 1.45rem}
+.piece-6 strong {font-weight:580}
+.end-flow>.piece-7 {margin-top:clamp(4rem,8vw,8rem); grid-template-areas:"heading heading records records records records"; column-gap:clamp(1.25rem,3.3vw,3rem)}
+.piece-7 .heading>h2 {font-size:clamp(1.9rem,2.7vw,2.72rem); line-height:1.16}
+.piece-7 .heading>p {font-size:1.06rem; max-width:38ch}
+.piece-7 .heading>a {display:inline-block; font-weight:560; margin-top:1.15rem}
+.calculator.compact>* {padding:clamp(1.26rem,2vw,2rem)}
+.compact .total-wrap {margin:.35rem 0 .7rem}
+.compact #total-cost {font-size:clamp(2rem,3vw,2.8rem)}
+.compact #total-cost[data-length=medium] {font-size:1.72rem}
+.compact #total-cost[data-length=long] {font-size:1.3rem}
+.compact .breakdown dl {gap:.28rem; font-size:.9rem}
+.compact #subtotal {margin-top:.8rem; padding-top:.8rem; font-size:.88rem}
+.compact .entry-wrap {min-height:4.2rem}
+.compact .entry-wrap button {min-width:2.5rem}
+.compact .entry-wrap input {font-size:clamp(1rem,calc(85cqi / var(--digits,5)),1.72rem)}
+.compact label,.compact .estimate-label {font-size:.98rem}
+.end-flow>.piece-8 {margin-top:clamp(3.6rem,7vw,6rem); padding-top:2.4rem; border-top:1px solid var(--line); grid-template-areas:"work work work action action action"}
+.piece-8 .work,.piece-8 .action {display:flex; align-items:center; gap:1.1rem}
+.piece-8 .action {justify-content:end; flex-wrap:wrap}
+.piece-8 .work strong {font-weight:610; font-size:1.1rem}
+.piece-8 .work span {display:block; color:var(--muted); font:400 .87rem/1.6 var(--mono); margin-top:.15rem}
+.piece-8 .work img {flex:none}
+@media(max-width:62.5em) {
+  [data-taste-chapter=drawer] {column-gap:2rem; grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .piece-5 {gap:2rem}
+  .metadata {padding:1.35rem}
+  .metadata dl>div {grid-template-columns:6.9rem 1fr; gap:.42rem}
+  .metadata dt {font-size:.88rem}
+  .end-flow>.piece-6 {grid-template-areas:"heading heading heading heading heading heading" "context context context context context context" "action action action action action action"}
+  .end-flow>.piece-7 {grid-template-areas:"heading heading heading heading heading heading" "records records records records records records"; row-gap:1.65rem}
+  .piece-7 .heading>p {max-width:54ch}
+  .piece-7 .heading>a {margin-top:.62rem}
+}
+@media(max-width:47.5em) {
+  [data-taste-chapter=drawer] {max-width:34rem; grid-template-columns:minmax(0,1fr); grid-template-areas:"question" "drawer" "reply" "exception"; row-gap:1.5rem; margin-top:4.5rem}
+  .tc-copy>h2,.piece-7 .heading>h2,.piece-6 .heading {font-size:clamp(1.7rem,6.6vw,2.36rem)}
+  .tc-copy>h2~p,.piece-6 .context,.piece-7 .heading>p {font-size:1rem; margin-top:.75rem}
+  .question-list {margin-top:1.2rem}
+  .question-list button {font-size:.95rem; min-height:3.12rem; padding:.67rem .85rem}
+  .piece-3 .tc-art {margin-top:.25rem}
+  .td-desk {width:min(100%,25rem)}
+  .td-sheets i {border-width:1px}
+  .piece-4 {margin-top:-1.2rem}
+  .reply-actions {column-gap:.6rem}
+  .reply-actions label,.reply-actions button {font-size:.875rem}
+  .reply-actions button {padding-inline:.2rem}
+  .piece-5 {display:flex; flex-direction:column; align-items:stretch; gap:1rem; margin-top:2.5rem}
+  .piece-5 .text-button {margin-top:.56rem; font-size:.98rem}
+  .metadata {padding:1.1rem 1.25rem 1.25rem}
+  .metadata dl {margin-top:1.2rem; gap:.8rem; font-size:.927rem}
+  .metadata dl>div {grid-template-columns:6.5rem 1fr}
+  .metadata dt {font-size:.84rem}
+  .end-flow>.piece-6 {max-width:34rem; text-align:left; justify-items:start}
+  .piece-6 .context {margin-inline:0}
+  .end-flow>.piece-7,.end-flow>.piece-8 {max-width:34rem}
+  .end-flow>.piece-8 {grid-template-areas:"work work work work work work" "action action action action action action"; gap:1.4rem; padding-top:1.8rem}
+  .piece-8 .work {gap:.85rem}
+  .piece-8 .work img {width:2.6rem}
+  .piece-8 .work span {font-size:.82rem}
+  .piece-8 .action {justify-content:space-between; gap:.6rem}
+  .piece-8 .action .ts-button {font-size:.91rem; padding-inline:.85rem}
+}
+@media(max-width:23.75em) {
+  .reply-actions {gap:.3rem}
+  .metadata {padding-inline:.92rem}
+  .metadata dl>div {grid-template-columns:6.4rem 1fr}
+  .metadata dt {font-size:.81rem}
+  .piece-8 .action {flex-direction:column-reverse; align-items:stretch}
+}
+
+.tc-copy {min-width:0; overflow-wrap:anywhere}
+@media(max-width:24em) {
+  .metadata dl>div {display:block}
+  .metadata dd {margin-top:.12rem}
+  .metadata dt {font-size:.89rem}
+}
+@media(max-width:19.9em) {
+  .tc-copy>h2,.piece-6 .heading,.piece-7 .heading>h2 {font-size:min(10.7vw,1.65rem)}
+  .question-list button {padding:.57rem; gap:.48rem}
+  .reply-actions {flex-direction:column; align-items:start}
+  .meta-count {font-size:.82rem}
+  .metadata,.calculator.compact>* {padding:.65rem}
+  .compare-controls {flex-wrap:wrap; gap:.25rem .5rem; font-size:.93rem}
+  .compare-controls button {padding-block:.4rem; min-height:2.1rem; text-align:left}
+  .end-flow>.piece-6,.end-flow>.piece-7,.end-flow>.piece-8 {display:flex; flex-direction:column; align-items:stretch}
+  .piece-8 .work {align-items:start; gap:.6rem}
+  .piece-8 .action .ts-button,.piece-6 .ts-button {padding:.6rem; font-size:.92rem; width:100%; min-height:2.3rem}
+}

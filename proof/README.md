@@ -147,3 +147,5 @@ Middle view unavailable.
 ## 25 · incomplete
 
 Middle view unavailable.
+
+[Files](../sites/25/) · [Brief](../source/25/brief.txt)

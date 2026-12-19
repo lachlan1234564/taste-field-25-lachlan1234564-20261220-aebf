@@ -25727,20 +25727,31 @@
    "briefSHA256": "eee9e310e44994c8001088d6dde2b5f6ec58a67772023f144c7e38584f7b8ecb",
    "prescribedCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs software \"web data API for documents, web requests, JSON and Markdown, trial and usage pricing\" --from auto --start --type --story --media ui --seed 41603",
    "prescribedSeed": 41603,
-   "startingCommand": null,
-   "seed": null,
+   "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs software \"web data API for documents, web requests, JSON and Markdown, trial and usage pricing\" --from auto --start --type --story --media ui --seed 41603",
+   "seed": 41603,
    "inputs": {
     "CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
     "exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
     "roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df"
    },
-   "sources": [],
-   "links": {},
-   "subpages": [],
-   "checks": {},
-   "errors": [
-    "First handoff and independent verification pending."
+   "sources": [
+    "source/25/CREDITS.md",
+    "source/25/inputs/CREDITS.md"
    ],
+   "links": {
+    "sites": "sites/25/",
+    "source": "source/25/",
+    "website": "sites/25/index.html",
+    "brief": "source/25/brief.txt"
+   },
+   "subpages": [
+    "sites/25/quickstart.html",
+    "sites/25/usage.html"
+   ],
+   "checks": {
+    "independentReview": "pending"
+   },
+   "errors": [],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -25750,8 +25761,75 @@
     "inside",
     "interaction"
    ],
-   "hashes": {},
-   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+   "hashes": {
+    "sites/25/api/exports.json": "ae8387a36d2925e2f7a54e061bca67ace3eb9cb44ac665bce04c959351dd04ef",
+    "sites/25/api/exports.md": "0aff21a9ea440e724729d765274221d898590f7a4f775e32e7456b9220cc589e",
+    "sites/25/api/roles.json": "464165799029d90653cd9f2f232dee41c2f4bb3fb33360f139c31bc4ed6a678d",
+    "sites/25/api/roles.md": "7eaa1762761a613d37753eca9b274b96bbe7f97dcfd6b4cc4d37a74ad2404061",
+    "sites/25/assets/MIT.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+    "sites/25/assets/boat.svg": "c1497797fa8d03c699420c1c25b7b59194fab5cf93f04d6c0fc334f9a908844e",
+    "sites/25/assets/css/body.css": "5e61968a9412ec2621eb7bf92f42eec48997fce83f8e20a1fa9eff1661ddc10d",
+    "sites/25/assets/css/chapter.css": "05efd115c00e7d33eaca8ad505bb50625b29c305f5cfa196581842aa69ebb6fe",
+    "sites/25/assets/css/guides.css": "a724b2d856b9943ecf6683b338ecec63b3c298c7f68d63fa3332c106ee9203d5",
+    "sites/25/assets/css/menu.css": "63ea7d10bf6a63240f2524e6b2e951aa7d8068eedfbcf4ae846212a56e3c7b89",
+    "sites/25/assets/css/opening.css": "965d568851f742d7a96dba3ed60b704a4923e7a4385a4c200cb073a25c742e6f",
+    "sites/25/assets/css/static.css": "5f253ca1279826855d4a43624f2f1662eaf6b4134edc82cd8735b5f10a1ae717",
+    "sites/25/assets/drawer.svg": "aa3a313366c7c0c84dda39b67111c3083046dca5279aeb6de16eb42f5c1d8ce4",
+    "sites/25/assets/files.svg": "af890218dcabbb12ce94669792f107276601557ce04f169c909c62e576ff4afc",
+    "sites/25/assets/js/chapter.js": "46c0385db60021acdd209b038b26fb555453c651bac7969bb770c35838f5397e",
+    "sites/25/assets/js/common.js": "82027ff1c11272f71c202cfd7f89851c77efa31a7f101daca9a08c88c31eda70",
+    "sites/25/assets/js/cost.js": "b5d69adf4629df193035ad413753faa611ff21ffab265f35d730a7e537625c51",
+    "sites/25/assets/js/menu.js": "ca55fc058bd37c083e082ed5c51388bd499fedd97cf2a3dc74e40f2ca60cdd5f",
+    "sites/25/assets/js/playground.js": "2936614b498e2a0c0d18faee1fd37bd416a6265af9c6a21dcbd4405cfc41c103",
+    "sites/25/assets/js/quickstart.js": "c7371c0b7a0b60b22afee395330bf0fce3f1179ee78c92dd6011dc42059be74b",
+    "sites/25/assets/mark.svg": "56e1bbce4fe85bd533ba0b0b60212499faff6203e5670a5bd51c3e41f1011803",
+    "sites/25/assets/page.svg": "b1ae25eaa8dc4f07e483192bfc98399fde34886c6ad77918b6bafe730608cddf",
+    "sites/25/assets/river-phone.png": "07cc349416aa73d363d3b70186bb6a37d6188e3ffbc3647535f91ef37b569b93",
+    "sites/25/assets/river.png": "7f4c38c12f5f9727f0af46a7b071543336907565aef7ccdc17cf213e4ddb3536",
+    "sites/25/assets/sky-phone.png": "0a75db01914fe270202f15e32da538dc7862c86e48bfa86c68d21c85a1495302",
+    "sites/25/assets/sky.png": "aa85d73514cf1ffa6b8b3e1a247c619f60ebaf0f76ec7f64f4464e051c3ab77a",
+    "sites/25/assets/type/OFL.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
+    "sites/25/assets/type/font.css": "b201a44be22ab5fc0e0ede62721b47f54a9c2ecfcccdf8dada4f5d5ecfab0361",
+    "sites/25/index.html": "69bfd224168b0421bb13a70e87450ba06466fb1be84498c7b0ab104de1cee6ef",
+    "sites/25/quickstart.html": "459de57ba170c0ada1a6f638c2ce8443062f2a7e43a105cd4614f8f6e4cb3176",
+    "sites/25/rill.js": "158697d25d09abd6af94af334efb48be98287d66712698583ccd2ad45f994ebf",
+    "sites/25/usage.html": "5e0ab87893d1d2b68bc6de8f271308003c5ad6a1cfe85895125a79ec0b50a616",
+    "source/25/CREDITS.md": "0c7fbd5db10fd1ffa74dc326b59c11d39a3ad4382579aba0f824a6f195855c4e",
+    "source/25/NOTES.md": "f4855b7f3a50d936d679656b374e697d9d9b2f5883d732e6c0421e8c4b746e7f",
+    "source/25/brief.txt": "eee9e310e44994c8001088d6dde2b5f6ec58a67772023f144c7e38584f7b8ecb",
+    "source/25/checks/playground.json": "f61773687c0dd2f725b748f832e00ce20c625aea64d3f2534ac29e6f234b3dae",
+    "source/25/checks/quickstart.json": "fd12c32651d358013667abcfd4b86ef7a170465aa22e968a79fdb73c503796b8",
+    "source/25/checks/reflow.mjs": "07f57a46a6e65d98a739f13af810ba776faa697ff53d29bbd6d95c227d9d87ad",
+    "source/25/checks/usage.json": "6d56bd877a2d68b60c45a87520f3dc5fcf8a154273d4cf47128a7d91af37ee81",
+    "source/25/checks/verify.mjs": "675718934535240b813d92e4edae85d05d8f01bc92858c28025c6773bd20e766",
+    "source/25/inputs/CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
+    "source/25/inputs/exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
+    "source/25/inputs/roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df",
+    "source/25/src/build.mjs": "07ae3d7920b4f1d84844b3e72080705ed127fcde48732a06392a3aa8acb3bd4f",
+    "source/25/src/guides.mjs": "b706225df66688f8c7e1114af9d33ac31cf71c31bef4f62aa348d7d60bc8cef9",
+    "source/25/src/icons.mjs": "7b659740dd142ff5a189820f9ce6736db26aededfc92b46200820463b9314129",
+    "source/25/src/landscape.mjs": "33c3936803b12933566fe6a3b0297de97ae9bf9fcd84af565a760a9bd93ec17c",
+    "source/25/src/rill-core.js": "58ba533a40657399006bd401dea788cebcd3a746781ec9358c11f4d509d6e938",
+    "source/25/src/story.mjs": "733525c6ef407e23a388ec1f93fbd6c12751e9debad305d4c482bd86ef1ce60b",
+    "source/25/src/templates.mjs": "b6c5af31ad995988e197baa27b99af96861c82ec8206f086a4f22d40a201b11a"
+   },
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+   "frozenAt": "2026-12-19T19:01:04+00:00",
+   "handoff": "first",
+   "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+   "direction": "Instrument",
+   "prescribedDrawVerified": true,
+   "prescribedDrawRecorded": true,
+   "rawHandoffFiles": 49,
+   "siteBytesPreserved": true,
+   "linkAudit": {
+    "sourceFiles": 32,
+    "htmlFiles": 3,
+    "localReferences": 91,
+    "unresolvedLocalPaths": [],
+    "possibleMissingFragments": [],
+    "externalReferencesNotFollowed": 0
+   }
   }
  ],
  "reviewToolsSHA256": {

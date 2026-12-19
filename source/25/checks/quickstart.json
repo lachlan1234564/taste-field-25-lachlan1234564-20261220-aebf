@@ -1,0 +1,16 @@
+[
+  ["tap",".format-select label:has([value=markdown])"],
+  ["tap","#lang-node"],
+  ["see","#guide-command","require"],
+  ["see","#guide-command","markdown"],
+  ["tap","#lang-curl"],
+  ["see","#guide-command","exports.md"],
+  ["tap","#lang-browser"],
+  ["tap","#quick-run"],
+  ["scroll","#quick-answer"],
+  ["see","#quick-answer","# Export your workspace"],
+  ["tap","#close-answer"],
+  ["tap",".guide-last [data-inspect]"],
+  ["scroll",".guide-fields [data-field=description]"],
+  ["see",".guide-fields [data-field=description]","null"]
+]

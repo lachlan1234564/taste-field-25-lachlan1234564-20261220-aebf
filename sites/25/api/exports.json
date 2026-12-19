@@ -1,0 +1,13 @@
+{
+  "title": "Export your workspace",
+  "url": "https://help.example.org/exports",
+  "description": "Download a copy of your workspace as CSV or JSON.",
+  "updated_at": "2026-05-12",
+  "text": "Owners and admins can download a copy of the workspace. The export includes open and archived projects.\n\nCreate an export\n\n1. Open Settings and select Data exports.\n2. Choose CSV for a spreadsheet or JSON for a full project archive.\n3. Select Create export. When the status changes to Ready, select Download.\n\nThe download expires after 24 hours. If the link has expired, create a new export.\n\nSee Account roles for access rules.\n\nUpdated 12 May 2026",
+  "links": [
+    {
+      "text": "Account roles",
+      "url": "https://help.example.org/roles"
+    }
+  ]
+}

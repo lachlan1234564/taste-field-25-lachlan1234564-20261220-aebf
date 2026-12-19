@@ -48,7 +48,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 22 | complete | [Open](sites/22/index.html) | [Source](source/22/) | [Evidence](proof/22/) |
 | 23 | complete | [Open](sites/23/index.html) | [Source](source/23/) | [Evidence](proof/23/) |
 | 24 | incomplete | — | — | — |
-| 25 | incomplete | — | — | — |
+| 25 | incomplete | [Open](sites/25/index.html) | [Source](source/25/) | — |
 
 ## Per-site observations
 
@@ -79,6 +79,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 21 | Changing the dish changed the image, recommendation and product link together. A mixed pair cost €58 delivered. A second mild bottle brought the total to €77 with free delivery. Two peppery bottles cost €63 after the fee. Reload, direct quantity entry and undo worked at both widths. | The dish selector makes the taste difference concrete. Both versions show the tomato recommendation in the middle, while the phone has scrolled past the switch. The delivery example immediately before the bag helps explain the total. |
 | 22 | The 13–16 May stay cost €354 in Garten, €438 in See and €276 in Dach. Cancelling a date change retained the original stay. Returning to two guests restored See. The previous hand-edited message was available verbatim while Copy returned the new Dach enquiry. | The two-night example shows occupancy and prices for all three rooms at both midpoints. The photo changes with the quote. The direct room links at the end make it easy to reconsider. An exterior gives less information about Dach than the interior views do for the other rooms. |
 | 23 | Increasing one place to two on 4 February cleared the date and blocked the enquiry. The two suitable dates tested kept both places and their ingredient lists through review, with totals of €136 and €164. Back restored the three filtered dates. | The kitchen in the middle puts the eight-person class size in context. The price calculator before the footer makes it easy to compare both courses for a group. The ingredient lists are also available during review. |
+| 25 | No task result recorded. | — |
 
 ## Method and rights
 
