@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 6,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 14
+    "complete": 15
   },
-  "completeSubpages": 48,
-  "views": 70,
+  "completeSubpages": 54,
+  "views": 75,
   "sites": [
     {
       "id": "01",
@@ -13716,7 +13716,7 @@
     },
     {
       "id": "14",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -13732,30 +13732,1160 @@
       "links": {
         "sites": "sites/14/",
         "source": "source/14/",
+        "proof": "proof/14/",
+        "scenario": "review/cases/14.mjs",
         "website": "sites/14/index.html",
-        "brief": "source/14/brief.txt"
+        "brief": "source/14/brief.txt",
+        "home": "proof/14/home.jpg",
+        "middle": "proof/14/middle.jpg",
+        "end": "proof/14/end.jpg",
+        "phone": "proof/14/phone.jpg",
+        "inside": "proof/14/inside.jpg",
+        "interaction": [
+          "proof/14/interaction-1.jpg",
+          "proof/14/interaction-2.jpg",
+          "proof/14/interaction-3.jpg"
+        ]
       },
       "subpages": [
-        "sites/14/bank.html",
         "sites/14/channel.html",
-        "sites/14/compare.html",
+        "sites/14/bank.html",
         "sites/14/grains.html",
-        "sites/14/notebook.html",
-        "sites/14/specimen.html"
+        "sites/14/specimen.html",
+        "sites/14/compare.html",
+        "sites/14/notebook.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "14",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T17:04:17.311Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/14/index.html",
+            "title": "River sediments · Silt",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 5738,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.88,
+            "activeAnimations": 0,
+            "sha256": "98d741ac5d2e271bc3540cfc8ddf7f023bf8d211cdcd83da682fe0534ed16616"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/14/index.html",
+            "title": "River sediments · Silt",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 5738,
+            "maxScroll": 5738,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.88,
+            "activeAnimations": 0,
+            "sha256": "65eb917830c96aa0a424dfe56c3e5d49f99ef87f0e2201f668184f44426af987"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/14/index.html",
+            "title": "River sediments · Silt",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2869,
+            "maxScroll": 5738,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.88,
+            "activeAnimations": 0,
+            "sha256": "9a29c4b1c483881d4f74e2efb6e4838b689c476fa87ed254f97367b54ec5de47"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/14/channel.html",
+            "title": "Braided channels · Silt",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1509,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.88,
+            "activeAnimations": 0,
+            "sha256": "b3c6c8e2ee63cebf3b68411a3e2144ea35ac18f42256bbefd05085623165cd9a"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/14/index.html",
+            "title": "River sediments · Silt",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2448,
+            "maxScroll": 4896,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.88,
+            "activeAnimations": 0,
+            "sha256": "bb5f986dcf55addd8d1c9f4035b89c062308e694c273fa40c61d8ee7d4c8576a"
+          }
+        },
+        "interaction": {
+          "label": "Swap quartz and pale silt without changing the diameter ratio",
+          "from": "/sites/14/compare.html?left=quartz&right=silt",
+          "to": "/sites/14/compare.html?left=silt&right=quartz",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open the river study",
+                "evidence": "/sites/14/channel.html",
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Marker magnifies the gravel bar",
+                "evidence": [
+                  "2×",
+                  "A gravel bar"
+                ],
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Escape restores focus after expansion",
+                "evidence": true,
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Open a linked specimen",
+                "evidence": "/sites/14/specimen.html?sample=silt",
+                "url": "/sites/14/specimen.html?sample=silt"
+              },
+              {
+                "action": "Move between specimens by keyboard",
+                "evidence": "/sites/14/specimen.html?sample=black",
+                "url": "/sites/14/specimen.html?sample=black"
+              },
+              {
+                "action": "Compare quartz and silt at their stated median sizes",
+                "evidence": {
+                  "first": [
+                    "quartz",
+                    "silt",
+                    "The median grain in quartz sand is 30 times as wide as one in pale silt."
+                  ],
+                  "sizes": [
+                    "0.72 mm",
+                    "0.024 mm"
+                  ]
+                },
+                "url": "/sites/14/compare.html?left=quartz&right=silt"
+              },
+              {
+                "action": "Swap quartz and pale silt without changing the diameter ratio",
+                "evidence": "/sites/14/compare.html?left=silt&right=quartz",
+                "url": "/sites/14/compare.html?left=silt&right=quartz"
+              },
+              {
+                "action": "Swap updates the URL and retains the ratio",
+                "evidence": [
+                  "silt",
+                  "quartz",
+                  "The median grain in quartz sand is 30 times as wide as one in pale silt."
+                ],
+                "url": "/sites/14/compare.html?left=silt&right=quartz"
+              },
+              {
+                "action": "Reload retains both positions",
+                "evidence": "/sites/14/compare.html?left=silt&right=quartz",
+                "url": "/sites/14/compare.html?left=silt&right=quartz"
+              },
+              {
+                "action": "Return to the original specimen",
+                "evidence": "/sites/14/specimen.html?sample=quartz",
+                "url": "/sites/14/specimen.html?sample=quartz"
+              },
+              {
+                "action": "Return to the magnified observation",
+                "evidence": [
+                  "2×",
+                  "A gravel bar"
+                ],
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Home Resume recovers the observation and zoom",
+                "evidence": [
+                  "2×",
+                  "A gravel bar"
+                ],
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Inspect the exposed bank",
+                "evidence": [
+                  "2×",
+                  "A dark seam"
+                ],
+                "url": "/sites/14/bank.html"
+              },
+              {
+                "action": "Inspect the grains",
+                "evidence": [
+                  "2×",
+                  "A round grain"
+                ],
+                "url": "/sites/14/grains.html"
+              },
+              {
+                "action": "Open the related notebook entry",
+                "evidence": "/sites/14/notebook.html#grains",
+                "url": "/sites/14/notebook.html#grains"
+              },
+              {
+                "action": "The bank note compares Rust and Black sand",
+                "evidence": [
+                  "ochre",
+                  "black",
+                  "The median grain in black sand is 2 times as wide as one in rust sand."
+                ],
+                "url": "/sites/14/compare.html?left=ochre&right=black"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/14/specimen.html?sample=ochre",
+                  "after": "/sites/14/compare.html?left=ochre&right=black",
+                  "ok": true
+                },
+                "url": "/sites/14/compare.html?left=ochre&right=black"
+              },
+              {
+                "action": "Browser Back restores the same comparison",
+                "evidence": [
+                  "ochre",
+                  "black",
+                  "The median grain in black sand is 2 times as wide as one in rust sand."
+                ],
+                "url": "/sites/14/compare.html?left=ochre&right=black"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/14/index.html",
+                "title": "River sediments · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 5738,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/14/index.html",
+                "title": "River sediments · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2869,
+                "maxScroll": 5738,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/14/channel.html",
+                "title": "Braided channels · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1509,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Pale silt",
+                "url": "/sites/14/specimen.html?sample=silt",
+                "title": "Pale silt · Specimens · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1170,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Compare quartz and clay",
+                "url": "/sites/14/compare.html?left=quartz&right=clay",
+                "title": "Compare samples · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1040,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "The cut bank",
+                "url": "/sites/14/bank.html",
+                "title": "The cut bank · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1509,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Individual grains",
+                "url": "/sites/14/grains.html",
+                "title": "Individual grains · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1509,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Field notebook",
+                "url": "/sites/14/notebook.html#grains",
+                "title": "Field notebook · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1993,
+                "maxScroll": 2191,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/14/compare.html?left=ochre&right=black",
+                "title": "Compare samples · Silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1040,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/14/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/channel.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/specimen.html?sample=silt",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/compare.html?left=quartz&right=clay",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/bank.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/grains.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/notebook.html#grains",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "keyboardAction": {
+              "key": "ArrowRight",
+              "after": "/sites/14/specimen.html?sample=black"
+            },
+            "changedChoice": {
+              "first": [
+                "quartz",
+                "silt",
+                "The median grain in quartz sand is 30 times as wide as one in pale silt."
+              ],
+              "second": [
+                "silt",
+                "quartz",
+                "The median grain in quartz sand is 30 times as wide as one in pale silt."
+              ]
+            },
+            "back": {
+              "before": "/sites/14/specimen.html?sample=ochre",
+              "after": "/sites/14/compare.html?left=ochre&right=black",
+              "ok": true
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to content",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Silt home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Studies",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Specimens",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 2px"
+                }
+              ],
+              "reverse": "Studies"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open the river study",
+                "evidence": "/sites/14/channel.html",
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Marker magnifies the gravel bar",
+                "evidence": [
+                  "2×",
+                  "A gravel bar"
+                ],
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Escape restores focus after expansion",
+                "evidence": true,
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Open a linked specimen",
+                "evidence": "/sites/14/specimen.html?sample=silt",
+                "url": "/sites/14/specimen.html?sample=silt"
+              },
+              {
+                "action": "Move between specimens by keyboard",
+                "evidence": "/sites/14/specimen.html?sample=black",
+                "url": "/sites/14/specimen.html?sample=black"
+              },
+              {
+                "action": "Compare quartz and silt at their stated median sizes",
+                "evidence": {
+                  "first": [
+                    "quartz",
+                    "silt",
+                    "The median grain in quartz sand is 30 times as wide as one in pale silt."
+                  ],
+                  "sizes": [
+                    "0.72 mm",
+                    "0.024 mm"
+                  ]
+                },
+                "url": "/sites/14/compare.html?left=quartz&right=silt"
+              },
+              {
+                "action": "Swap quartz and pale silt without changing the diameter ratio",
+                "evidence": "/sites/14/compare.html?left=silt&right=quartz",
+                "url": "/sites/14/compare.html?left=silt&right=quartz"
+              },
+              {
+                "action": "Swap updates the URL and retains the ratio",
+                "evidence": [
+                  "silt",
+                  "quartz",
+                  "The median grain in quartz sand is 30 times as wide as one in pale silt."
+                ],
+                "url": "/sites/14/compare.html?left=silt&right=quartz"
+              },
+              {
+                "action": "Reload retains both positions",
+                "evidence": "/sites/14/compare.html?left=silt&right=quartz",
+                "url": "/sites/14/compare.html?left=silt&right=quartz"
+              },
+              {
+                "action": "Return to the original specimen",
+                "evidence": "/sites/14/specimen.html?sample=quartz",
+                "url": "/sites/14/specimen.html?sample=quartz"
+              },
+              {
+                "action": "Return to the magnified observation",
+                "evidence": [
+                  "2×",
+                  "A gravel bar"
+                ],
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Home Resume recovers the observation and zoom",
+                "evidence": [
+                  "2×",
+                  "A gravel bar"
+                ],
+                "url": "/sites/14/channel.html"
+              },
+              {
+                "action": "Inspect the exposed bank",
+                "evidence": [
+                  "2×",
+                  "A dark seam"
+                ],
+                "url": "/sites/14/bank.html"
+              },
+              {
+                "action": "Inspect the grains",
+                "evidence": [
+                  "2×",
+                  "A round grain"
+                ],
+                "url": "/sites/14/grains.html"
+              },
+              {
+                "action": "Open the related notebook entry",
+                "evidence": "/sites/14/notebook.html#grains",
+                "url": "/sites/14/notebook.html#grains"
+              },
+              {
+                "action": "The bank note compares Rust and Black sand",
+                "evidence": [
+                  "ochre",
+                  "black",
+                  "The median grain in black sand is 2 times as wide as one in rust sand."
+                ],
+                "url": "/sites/14/compare.html?left=ochre&right=black"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/14/specimen.html?sample=ochre",
+                  "after": "/sites/14/compare.html?left=ochre&right=black",
+                  "ok": true
+                },
+                "url": "/sites/14/compare.html?left=ochre&right=black"
+              },
+              {
+                "action": "Browser Back restores the same comparison",
+                "evidence": [
+                  "ochre",
+                  "black",
+                  "The median grain in black sand is 2 times as wide as one in rust sand."
+                ],
+                "url": "/sites/14/compare.html?left=ochre&right=black"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/14/index.html",
+                "title": "River sediments · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4896,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/14/index.html",
+                "title": "River sediments · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2448,
+                "maxScroll": 4896,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/14/channel.html",
+                "title": "Braided channels · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1756,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Pale silt",
+                "url": "/sites/14/specimen.html?sample=silt",
+                "title": "Pale silt · Specimens · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1435,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 12.48,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Compare quartz and clay",
+                "url": "/sites/14/compare.html?left=quartz&right=clay",
+                "title": "Compare samples · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 882,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "The cut bank",
+                "url": "/sites/14/bank.html",
+                "title": "The cut bank · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1796,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Individual grains",
+                "url": "/sites/14/grains.html",
+                "title": "Individual grains · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1808,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Field notebook",
+                "url": "/sites/14/notebook.html#grains",
+                "title": "Field notebook · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2110,
+                "maxScroll": 2654,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/14/compare.html?left=ochre&right=black",
+                "title": "Compare samples · Silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 882,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.88,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/14/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/channel.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/specimen.html?sample=silt",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/compare.html?left=quartz&right=clay",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/bank.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/grains.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/14/notebook.html#grains",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "keyboardAction": {
+              "key": "ArrowRight",
+              "after": "/sites/14/specimen.html?sample=black"
+            },
+            "changedChoice": {
+              "first": [
+                "quartz",
+                "silt",
+                "The median grain in quartz sand is 30 times as wide as one in pale silt."
+              ],
+              "second": [
+                "silt",
+                "quartz",
+                "The median grain in quartz sand is 30 times as wide as one in pale silt."
+              ]
+            },
+            "back": {
+              "before": "/sites/14/specimen.html?sample=ochre",
+              "after": "/sites/14/compare.html?left=ochre&right=black",
+              "ok": true
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to content",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Silt home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Compare",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Menu",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Compare"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/14/assets/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
         "sites/14/assets/body.css": "8363ad4dec5b75c1269de8c3462afa11dbcaa3ba5c349b5430be413cd8e44d45",
@@ -13819,7 +14949,17 @@
         "source/14/source/plates/notebook.png": "e24ccbef511e4ff5a5cf0df7b08ec21d3cad7dff3877a812517dc78bfa2bc444",
         "source/14/source/plates/tray.png": "74386786abee1de70c01f332b8d96340af36344dd20e9805c88495d463a49785",
         "source/14/source/specimens.mjs": "870a9757c5fe568f20d9089013c575f0213c70b49df4ca52e58b42b23d2ff8ce",
-        "source/14/source/study.mjs": "dbd74198e5ca5377ad63841092cb565d3608fcfa649954023d9c438c38782f23"
+        "source/14/source/study.mjs": "dbd74198e5ca5377ad63841092cb565d3608fcfa649954023d9c438c38782f23",
+        "proof/14/checks.json": "672926a390950b13b532b80181d1eea22dc602c82080677f6f43d9819711d645",
+        "proof/14/end.jpg": "65eb917830c96aa0a424dfe56c3e5d49f99ef87f0e2201f668184f44426af987",
+        "proof/14/home.jpg": "98d741ac5d2e271bc3540cfc8ddf7f023bf8d211cdcd83da682fe0534ed16616",
+        "proof/14/inside.jpg": "b3c6c8e2ee63cebf3b68411a3e2144ea35ac18f42256bbefd05085623165cd9a",
+        "proof/14/interaction-1.jpg": "4d035311587afb16357bb196570c08e1f5778b66fed512467d4a63c2f47b7245",
+        "proof/14/interaction-2.jpg": "871967a53d39bcd77ab2a6f8fe80b3019f70c83ef9fe2dd1f58599887c53685c",
+        "proof/14/interaction-3.jpg": "a56f68f76dc46715f8b2176f87ae91fd153b7b0ea82e94bff6e119f08c0ce49a",
+        "proof/14/middle.jpg": "9a29c4b1c483881d4f74e2efb6e4838b689c476fa87ed254f97367b54ec5de47",
+        "proof/14/phone.jpg": "bb5f986dcf55addd8d1c9f4035b89c062308e694c273fa40c61d8ee7d4c8576a",
+        "review/cases/14.mjs": "7905af880297d56d0799159f9e51cb3a8f09a43baaed37bd96fbaac93c06e718"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T17:03:03+00:00",
@@ -13829,6 +14969,19 @@
       "reproductionCommand": "node '../../.agents/skills/design-taste-frontend/scripts/style.mjs' site \"Digital exhibition of river sediments, three original visual studies from an aerial view of a braided river through a cross section of its banks to grains under a microscope, explore the artwork at each scale, compare specimens and read the field notebook\" --media work --from mosaic --start --type --story --scene auto --views 9 --pool 3 --seed 745861501 --words ../../.taste-skill/words.json",
       "rawHandoffFiles": 62,
       "siteBytesPreserved": true,
+      "reviewNotes": [
+        "All three scales, specimen detail, comparison and notebook were visited at both widths. The browser close call timed out after the isolated contexts closed and the checks were saved."
+      ],
+      "measured": "Quartz at 0.72 mm and pale silt at 0.024 mm gave 30× in either order. Swapping rewrote the URL and reloading retained the pair. Resume reopened the gravel bar at 2×. Following the bank note led to Rust and Black sand at both widths.",
+      "reviewerImpression": "The middle gives the grain sizes a visual key. Four labelled drawings fit together on the phone. The closing text explains that samples are fictional and selections stay in the browser.",
+      "verifiedPages": [
+        "sites/14/channel.html",
+        "sites/14/bank.html",
+        "sites/14/grains.html",
+        "sites/14/specimen.html",
+        "sites/14/compare.html",
+        "sites/14/notebook.html"
+      ],
       "linkAudit": {
         "sourceFiles": 36,
         "htmlFiles": 7,
