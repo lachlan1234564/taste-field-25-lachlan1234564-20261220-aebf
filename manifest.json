@@ -29,13 +29,13 @@
  },
  "status": "Fieldwork is in progress.",
  "counts": {
-  "unstarted": 1,
+  "unstarted": 0,
   "incomplete": 5,
   "failed": 0,
-  "complete": 19
+  "complete": 20
  },
- "completeSubpages": 70,
- "views": 95,
+ "completeSubpages": 73,
+ "views": 100,
  "sites": [
   {
    "id": "01",
@@ -21128,17 +21128,21 @@
    "briefSHA256": "99debb8506140a0c15b5d6c7334bebac7159b11910f123d94026ce76a9ebde73",
    "prescribedCommand": null,
    "prescribedSeed": null,
-   "startingCommand": null,
-   "seed": null,
+   "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --views 12 --count 3 --sheet --title \"Contour\" --seed 41508326",
+   "seed": 2450597877,
    "inputs": {},
    "sources": [],
    "links": {},
    "subpages": [],
-   "checks": {},
+   "checks": {
+    "independentReview": "not performed yet"
+   },
    "errors": [
-    "First handoff and independent verification pending."
+    "First style command specified --media model and --views 12 and failed. The builder removed --views and used a labels file in the same run."
    ],
-   "withheld": [],
+   "withheld": [
+    "Hidden .work directory omitted. Editable source, render scripts and labels are in source/20/source/."
+   ],
    "missingEvidence": [
     "home",
     "middle",
@@ -21148,11 +21152,33 @@
     "interaction"
    ],
    "hashes": {},
-   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+   "frozenAt": "2026-12-19T18:15:23+00:00",
+   "handoff": "first",
+   "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+   "direction": "Pairing",
+   "startingSeed": 41508326,
+   "successfulCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --count 3 --sheet --words .work/labels.json --seed 41508326",
+   "reproductionCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --count 3 --sheet --words source/labels.json --seed 41508326",
+   "drawHistory": [
+    {
+     "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --views 12 --count 3 --sheet --title \"Contour\" --seed 41508326",
+     "result": "failed"
+    },
+    {
+     "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --count 3 --sheet --words .work/labels.json --seed 41508326",
+     "result": "completed"
+    },
+    {
+     "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --count 3 --sheet --words source/labels.json --seed 41508326",
+     "result": "completed"
+    }
+   ],
+   "drawNote": "The comparison used seed 41508326. The builder chose the second direction, Pairing, seed 2450597877, from Sentence, Pairing and Measure."
   },
   {
    "id": "21",
-   "status": "incomplete",
+   "status": "complete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -21176,27 +21202,1021 @@
    "links": {
     "sites": "sites/21/",
     "source": "source/21/",
+    "proof": "proof/21/",
+    "scenario": "review/cases/21.mjs",
     "website": "sites/21/index.html",
-    "brief": "source/21/brief.txt"
+    "brief": "source/21/brief.txt",
+    "home": "proof/21/home.jpg",
+    "middle": "proof/21/middle.jpg",
+    "end": "proof/21/end.jpg",
+    "phone": "proof/21/phone.jpg",
+    "inside": "proof/21/inside.jpg",
+    "interaction": [
+     "proof/21/interaction-1.jpg",
+     "proof/21/interaction-2.jpg",
+     "proof/21/interaction-3.jpg"
+    ]
    },
    "subpages": [
-    "sites/21/bag.html",
     "sites/21/biancolilla.html",
-    "sites/21/tonda-iblea.html"
+    "sites/21/tonda-iblea.html",
+    "sites/21/bag.html"
    ],
    "checks": {
-    "independentReview": "pending"
+    "id": "21",
+    "browser": "Chrome 159.0.8154.108",
+    "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+    "date": "2026-12-19T18:14:33.774Z",
+    "views": {
+     "home": {
+      "path": "home.jpg",
+      "url": "/sites/21/index.html",
+      "title": "Oria | Sicilian olive oil",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 4155,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.128,
+      "activeAnimations": 2,
+      "sha256": "ba30c1eb0f1e4351f024701d16a58011e18f274564bb890d9fc55ce8621fb1aa"
+     },
+     "end": {
+      "path": "end.jpg",
+      "url": "/sites/21/index.html",
+      "title": "Oria | Sicilian olive oil",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 4155,
+      "maxScroll": 4155,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.128,
+      "activeAnimations": 2,
+      "sha256": "46332c74a4e2734e02c292561b4463af1b53257c1753ee4b05c7244e073a46ef"
+     },
+     "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/21/index.html",
+      "title": "Oria | Sicilian olive oil",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2078,
+      "maxScroll": 4155,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.128,
+      "activeAnimations": 2,
+      "sha256": "21de0e386f3a10956fd7905f398c8cdbbb4dfada6a05c7d9e8526129224632ba"
+     },
+     "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/21/biancolilla.html",
+      "title": "Biancolilla | Oria Sicilian olive oil",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 635,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16,
+      "activeAnimations": 0,
+      "sha256": "60ec09c4d9ffdd573441abfee46a42e476c079be4b3ab0263af5b59c1f548a27"
+     },
+     "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/21/index.html",
+      "title": "Oria | Sicilian olive oil",
+      "viewport": [
+       390,
+       844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1954,
+      "maxScroll": 3908,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.08,
+      "activeAnimations": 2,
+      "sha256": "c78f3d1c2ddb276c9fd6c18b2284efda241dff496025d877acbd5e063d0144b4"
+     }
+    },
+    "interaction": {
+     "label": "Increase the mild quantity from one to two and remove the delivery charge",
+     "from": "/sites/21/bag.html",
+     "to": "/sites/21/bag.html",
+     "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+     ],
+     "sequence": "Immediately before input, after the action, then after the view settles."
+    },
+    "checks": [
+     {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Both names and unit prices are in the comparison",
+        "evidence": "Compare the oils\nBiancolilla\n€24\n\nMild\n500 ml\n\nDip warm focaccia into this gentle oil.\n\nView details\nfor Biancolilla\nAdd to bag\n, Biancolilla\n€24\nTonda Iblea\n€29\n\nPeppery\n500 ml\n\nGive ripe tomatoes a peppery finish.\n\nView details\nfor Tonda Iblea\nAdd to bag\n, Tonda Iblea\n€29\nDelivery is €5 per order, free from €60.",
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Serving suggestion, image and link for focaccia",
+        "evidence": {
+         "dish": "Focaccia",
+         "copy": "Dip torn focaccia in a shallow dish of Biancolilla. Its mild flavour lets the rosemary and salt come through.",
+         "link": "biancolilla.html",
+         "alt": "Biancolilla beside a dish of olive oil and torn focaccia in the shade of an olive branch"
+        },
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Serving suggestion, image and link for tomato",
+        "evidence": {
+         "dish": "Tomato salad",
+         "copy": "Slice ripe tomatoes and add basil and a pinch of salt. Drizzle Tonda Iblea over the top just before serving for a peppery finish.",
+         "link": "tonda-iblea.html",
+         "alt": "Tonda Iblea with a plate of sliced tomatoes, basil and olive oil on a sunlit stone table"
+        },
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Serving suggestion, image and link for focaccia",
+        "evidence": {
+         "dish": "Focaccia",
+         "copy": "Dip torn focaccia in a shallow dish of Biancolilla. Its mild flavour lets the rosemary and salt come through.",
+         "link": "biancolilla.html",
+         "alt": "Biancolilla beside a dish of olive oil and torn focaccia in the shade of an olive branch"
+        },
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Focaccia leads to the mild bottle",
+        "evidence": "/sites/21/biancolilla.html",
+        "url": "/sites/21/biancolilla.html"
+       },
+       {
+        "action": "Keyboard shows the serving view",
+        "evidence": true,
+        "url": "/sites/21/biancolilla.html"
+       },
+       {
+        "action": "Second product retains first bottle",
+        "evidence": "/sites/21/tonda-iblea.html",
+        "url": "/sites/21/tonda-iblea.html"
+       },
+       {
+        "action": "One of each with delivery",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€53",
+          "€5",
+          "€58"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/21/bag.html",
+         "after": "/sites/21/tonda-iblea.html",
+         "ok": true
+        },
+        "url": "/sites/21/tonda-iblea.html"
+       },
+       {
+        "action": "Back retains both choices",
+        "evidence": true,
+        "url": "/sites/21/tonda-iblea.html"
+       },
+       {
+        "action": "Increase the mild quantity from one to two and remove the delivery charge",
+        "evidence": "/sites/21/bag.html",
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Three bottles qualify for free delivery",
+        "evidence": {
+         "count": 3,
+         "amounts": [
+          "€77",
+          "Free",
+          "€77"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Free delivery survives reload",
+        "evidence": {
+         "count": 3,
+         "amounts": [
+          "€77",
+          "Free",
+          "€77"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Local review shows both lines and the delivered total",
+        "evidence": "Your order\n\n3 bottles · 500 ml each\n\n2 × Biancolilla\n€48\n1 × Tonda Iblea\n€29\nSubtotal\n€77\nDelivery\nFree\nTotal\n€77\n\nThis is a preview of your bag. No order has been sent and no payment has been made.\n\nBack to bag",
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Escape closes order review",
+        "evidence": true,
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Typing one mild bottle restores the €5 charge",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€53",
+          "€5",
+          "€58"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Removing mild leaves the peppery bottle",
+        "evidence": {
+         "count": 1,
+         "amounts": [
+          "€29",
+          "€5",
+          "€34"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Undo restores the mixed order",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€53",
+          "€5",
+          "€58"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Two peppery bottles still incur delivery",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€58",
+          "€5",
+          "€63"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/21/index.html",
+        "title": "Oria | Sicilian olive oil",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 4155,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16.128,
+        "activeAnimations": 2
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/21/index.html",
+        "title": "Oria | Sicilian olive oil",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2078,
+        "maxScroll": 4155,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16.128,
+        "activeAnimations": 2
+       },
+       {
+        "label": "inside",
+        "url": "/sites/21/biancolilla.html",
+        "title": "Biancolilla | Oria Sicilian olive oil",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 635,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Tonda Iblea",
+        "url": "/sites/21/tonda-iblea.html",
+        "title": "Tonda Iblea | Oria Sicilian olive oil",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 635,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Bag",
+        "url": "/sites/21/bag.html",
+        "title": "Your bag | Oria",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 288,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.36,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/21/bag.html",
+        "title": "Your bag | Oria",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 211,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.36,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/21/index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/21/biancolilla.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/21/tonda-iblea.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/21/bag.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/21/biancolilla.html"
+      },
+      "back": {
+       "before": "/sites/21/bag.html",
+       "after": "/sites/21/tonda-iblea.html",
+       "ok": true
+      },
+      "changedChoice": {
+       "mixed": [
+        "€53",
+        "€5",
+        "€58"
+       ],
+       "trio": [
+        "€77",
+        "Free",
+        "€77"
+       ],
+       "peppery": [
+        "€58",
+        "€5",
+        "€63"
+       ]
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to the oils",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Oria home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Our oils",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Pairings",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        }
+       ],
+       "reverse": "Our oils"
+      }
+     },
+     {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Both names and unit prices are in the comparison",
+        "evidence": "Compare the oils\nBiancolilla\n€24\n\nMild\n500 ml\n\nDip warm focaccia into this gentle oil.\n\nView details\nfor Biancolilla\nAdd to bag\n, Biancolilla\nTonda Iblea\n€29\n\nPeppery\n500 ml\n\nGive ripe tomatoes a peppery finish.\n\nView details\nfor Tonda Iblea\nAdd to bag\n, Tonda Iblea\nDelivery is €5 per order, free from €60.",
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Serving suggestion, image and link for focaccia",
+        "evidence": {
+         "dish": "Focaccia",
+         "copy": "Dip torn focaccia in a shallow dish of Biancolilla. Its mild flavour lets the rosemary and salt come through.",
+         "link": "biancolilla.html",
+         "alt": "Biancolilla beside a dish of olive oil and torn focaccia in the shade of an olive branch"
+        },
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Serving suggestion, image and link for tomato",
+        "evidence": {
+         "dish": "Tomato salad",
+         "copy": "Slice ripe tomatoes and add basil and a pinch of salt. Drizzle Tonda Iblea over the top just before serving for a peppery finish.",
+         "link": "tonda-iblea.html",
+         "alt": "Tonda Iblea with a plate of sliced tomatoes, basil and olive oil on a sunlit stone table"
+        },
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Serving suggestion, image and link for focaccia",
+        "evidence": {
+         "dish": "Focaccia",
+         "copy": "Dip torn focaccia in a shallow dish of Biancolilla. Its mild flavour lets the rosemary and salt come through.",
+         "link": "biancolilla.html",
+         "alt": "Biancolilla beside a dish of olive oil and torn focaccia in the shade of an olive branch"
+        },
+        "url": "/sites/21/index.html"
+       },
+       {
+        "action": "Focaccia leads to the mild bottle",
+        "evidence": "/sites/21/biancolilla.html",
+        "url": "/sites/21/biancolilla.html"
+       },
+       {
+        "action": "Keyboard shows the serving view",
+        "evidence": true,
+        "url": "/sites/21/biancolilla.html"
+       },
+       {
+        "action": "Second product retains first bottle",
+        "evidence": "/sites/21/tonda-iblea.html",
+        "url": "/sites/21/tonda-iblea.html"
+       },
+       {
+        "action": "One of each with delivery",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€53",
+          "€5",
+          "€58"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/21/bag.html",
+         "after": "/sites/21/tonda-iblea.html",
+         "ok": true
+        },
+        "url": "/sites/21/tonda-iblea.html"
+       },
+       {
+        "action": "Back retains both choices",
+        "evidence": true,
+        "url": "/sites/21/tonda-iblea.html"
+       },
+       {
+        "action": "Increase the mild quantity from one to two and remove the delivery charge",
+        "evidence": "/sites/21/bag.html",
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Three bottles qualify for free delivery",
+        "evidence": {
+         "count": 3,
+         "amounts": [
+          "€77",
+          "Free",
+          "€77"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Free delivery survives reload",
+        "evidence": {
+         "count": 3,
+         "amounts": [
+          "€77",
+          "Free",
+          "€77"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Local review shows both lines and the delivered total",
+        "evidence": "Your order\n\n3 bottles · 500 ml each\n\n2 × Biancolilla\n€48\n1 × Tonda Iblea\n€29\nSubtotal\n€77\nDelivery\nFree\nTotal\n€77\n\nThis is a preview of your bag. No order has been sent and no payment has been made.\n\nBack to bag",
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Escape closes order review",
+        "evidence": true,
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Typing one mild bottle restores the €5 charge",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€53",
+          "€5",
+          "€58"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Removing mild leaves the peppery bottle",
+        "evidence": {
+         "count": 1,
+         "amounts": [
+          "€29",
+          "€5",
+          "€34"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Undo restores the mixed order",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€53",
+          "€5",
+          "€58"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       },
+       {
+        "action": "Two peppery bottles still incur delivery",
+        "evidence": {
+         "count": 2,
+         "amounts": [
+          "€58",
+          "€5",
+          "€63"
+         ]
+        },
+        "url": "/sites/21/bag.html"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/21/index.html",
+        "title": "Oria | Sicilian olive oil",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 3908,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.08,
+        "activeAnimations": 2
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/21/index.html",
+        "title": "Oria | Sicilian olive oil",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 1954,
+        "maxScroll": 3908,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.08,
+        "activeAnimations": 2
+       },
+       {
+        "label": "inside",
+        "url": "/sites/21/biancolilla.html",
+        "title": "Biancolilla | Oria Sicilian olive oil",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 680,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.72,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Tonda Iblea",
+        "url": "/sites/21/tonda-iblea.html",
+        "title": "Tonda Iblea | Oria Sicilian olive oil",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 680,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.72,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Bag",
+        "url": "/sites/21/bag.html",
+        "title": "Your bag | Oria",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 604,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.2,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/21/bag.html",
+        "title": "Your bag | Oria",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 42,
+        "maxScroll": 424,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.2,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/21/index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/21/biancolilla.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/21/tonda-iblea.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/21/bag.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/21/biancolilla.html"
+      },
+      "back": {
+       "before": "/sites/21/bag.html",
+       "after": "/sites/21/tonda-iblea.html",
+       "ok": true
+      },
+      "changedChoice": {
+       "mixed": [
+        "€53",
+        "€5",
+        "€58"
+       ],
+       "trio": [
+        "€77",
+        "Free",
+        "€77"
+       ],
+       "peppery": [
+        "€58",
+        "€5",
+        "€63"
+       ]
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to the oils",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Oria home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Our oils",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Pairings",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        }
+       ],
+       "reverse": "Our oils"
+      }
+     }
+    ],
+    "exceptions": []
    },
    "errors": [],
    "withheld": [],
-   "missingEvidence": [
-    "home",
-    "middle",
-    "end",
-    "phone",
-    "inside",
-    "interaction"
-   ],
+   "missingEvidence": [],
    "hashes": {
     "sites/21/CREDITS.md": "3129364b106a3c4b3f4752b9edbffafeaa9dfcd84afe0170a0cad5371b80ba9f",
     "sites/21/bag.html": "ff43b810bfaaf334f891d23cf3532e26f94f2da455ef786045fef5c7c883b452",
@@ -21257,7 +22277,17 @@
     "source/21/tools/layout.mjs": "ba35690bf36e7a66a46f22a633e12ea8543497e0034e35ea94d67abeac64b8b9",
     "source/21/tools/pages.mjs": "7585741d76d505211a39d196e5600c0004f48db5214e3d71615c7454326cf580",
     "source/21/tools/prepare.mjs": "7aa6b743c5a748b18edd70563f4a89fcadfb622bc7e0a91328df6f6f76da8767",
-    "source/21/tools/verify.mjs": "20243ec964a836f97c04f8fd8f88bd8d184ce570c5c88fe00007a1c7f5408ec6"
+    "source/21/tools/verify.mjs": "20243ec964a836f97c04f8fd8f88bd8d184ce570c5c88fe00007a1c7f5408ec6",
+    "proof/21/checks.json": "44d4f4573e34f733ee99017d5ffd750275926fdbb60cbba5e91a59f6a9facb24",
+    "proof/21/end.jpg": "46332c74a4e2734e02c292561b4463af1b53257c1753ee4b05c7244e073a46ef",
+    "proof/21/home.jpg": "ba30c1eb0f1e4351f024701d16a58011e18f274564bb890d9fc55ce8621fb1aa",
+    "proof/21/inside.jpg": "60ec09c4d9ffdd573441abfee46a42e476c079be4b3ab0263af5b59c1f548a27",
+    "proof/21/interaction-1.jpg": "5a2a8baba7cf323819fb39bacb25a8d1763d9697ae91d97cbd532c0c868c5e90",
+    "proof/21/interaction-2.jpg": "43b99936296d2c67c84fac3a5e986f50b4760451a3a57d5eb1c94ca6bc77624b",
+    "proof/21/interaction-3.jpg": "43b99936296d2c67c84fac3a5e986f50b4760451a3a57d5eb1c94ca6bc77624b",
+    "proof/21/middle.jpg": "21de0e386f3a10956fd7905f398c8cdbbb4dfada6a05c7d9e8526129224632ba",
+    "proof/21/phone.jpg": "c78f3d1c2ddb276c9fd6c18b2284efda241dff496025d877acbd5e063d0144b4",
+    "review/cases/21.mjs": "ae378ddfac4da811c290208e24d40fc80bca4b968cb3f61fa27066a6832cc3e1"
    },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T18:13:30+00:00",
@@ -21268,6 +22298,17 @@
    "prescribedDrawRecorded": true,
    "rawHandoffFiles": 58,
    "siteBytesPreserved": true,
+   "reviewNotes": [
+    "Verified the prescribed first command, all five input digests and the matched basket cases. Keyboard image selection and Escape worked. No unreadable text or horizontal overflow observed.",
+    "The browser close call timed out after the review contexts closed and the checks were saved."
+   ],
+   "measured": "Changing the dish changed the image, recommendation and product link together. A mixed pair cost €58 delivered. A second mild bottle brought the total to €77 with free delivery. Two peppery bottles cost €63 after the fee. Reload, direct quantity entry and undo worked at both widths.",
+   "reviewerImpression": "The dish selector makes the taste difference concrete. Both versions show the tomato recommendation in the middle, while the phone has scrolled past the switch. The delivery example immediately before the bag helps explain the total.",
+   "verifiedPages": [
+    "sites/21/biancolilla.html",
+    "sites/21/tonda-iblea.html",
+    "sites/21/bag.html"
+   ],
    "linkAudit": {
     "sourceFiles": 42,
     "htmlFiles": 4,
@@ -21380,7 +22421,7 @@
   },
   {
    "id": "25",
-   "status": "unstarted",
+   "status": "incomplete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -21389,14 +22430,18 @@
    "prescribedSeed": 41603,
    "startingCommand": null,
    "seed": null,
-   "inputs": {},
+   "inputs": {
+    "CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
+    "exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
+    "roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df"
+   },
    "sources": [],
    "links": {},
    "subpages": [],
-   "checks": {
-    "independentReview": "Skipped — builder not started."
-   },
-   "errors": [],
+   "checks": {},
+   "errors": [
+    "First handoff and independent verification pending."
+   ],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -21406,7 +22451,8 @@
     "inside",
     "interaction"
    ],
-   "hashes": {}
+   "hashes": {},
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
   }
  ],
  "reviewToolsSHA256": {
