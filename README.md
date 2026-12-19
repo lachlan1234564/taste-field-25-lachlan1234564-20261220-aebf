@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**5 of 25 complete** · 20 linked subpages in complete sites · 25 of 125 requested views.
+**6 of 25 complete** · 23 linked subpages in complete sites · 30 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -30,7 +30,7 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 | 04 | complete | [Open](sites/04/index.html) | [Source](source/04/) | [Evidence](proof/04/) |
 | 05 | complete | [Open](sites/05/index.html) | [Source](source/05/) | [Evidence](proof/05/) |
 | 06 | incomplete | — | — | — |
-| 07 | incomplete | [Open](sites/07/index.html) | [Source](source/07/) | — |
+| 07 | complete | [Open](sites/07/index.html) | [Source](source/07/) | [Evidence](proof/07/) |
 | 08 | incomplete | — | — | — |
 | 09 | incomplete | — | — | — |
 | 10 | incomplete | — | — | — |
@@ -61,7 +61,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 03 | The caption filter found only Friday at 17:00. With one regular and one discounted ticket, review stayed disabled until both seats were selected. Changing C4 to D4 preserved the €17 total at both widths. | The middle section explains what the captions cover. The matching image on the film page makes the transition easy to follow. |
 | 04 | Switching a 16:30 check to a 90-minute service cleared the incompatible start and disabled review at both widths. A new 09:00 selection produced a 10:30 finish and £72 total. | The mid-page symptom questions connect a repair choice to its price. The last workshop times and return link remain useful beside the closing landscape. |
 | 05 | The missing Roles description and date appeared as null. The copied cURL matched the displayed request. The included local server returned HTTP 200 and one credit. Pricing showed $0 at 500, $0.002 at 501 and $19 at 10,000 pages. | Showing a support reply in the middle makes the extracted information useful. The phone view explains what a missing date means for a reply. |
-| 07 | No task result recorded. | — |
+| 07 | One bottle of each cost €58 delivered. Adding a second mild bottle raised the subtotal to €77 and removed the fee. Two peppery bottles alone cost €58 plus €5 delivery. Undo restored the correct total. | The same two label colours carry through the photos and bag. The focaccia pairing leads back to the matching mild bottle. |
 
 ## Method and rights
 

@@ -36,11 +36,11 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 Middle view unavailable.
 
-## 07 · incomplete
+## 07 · complete
 
-Middle view unavailable.
+[![Site 07, middle section](07/middle.jpg)](07/middle.jpg)
 
-[Files](../sites/07/) · [Brief](../source/07/brief.txt)
+[Middle](07/middle.jpg) · [Home](07/home.jpg) · [End](07/end.jpg) · [Inside](07/inside.jpg) · [Phone](07/phone.jpg) · Frames [1](07/interaction-1.jpg) / [2](07/interaction-2.jpg) / [3](07/interaction-3.jpg) · [Checks](07/checks.json) · [Files](../sites/07/) · [Brief](../source/07/brief.txt)
 
 ## 08 · incomplete
 
