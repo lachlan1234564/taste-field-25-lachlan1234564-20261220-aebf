@@ -1,0 +1,192 @@
+/* Cameo. A single print, its caption and a contact sheet. */
+.ts-cameo {
+  --plate: min(70vw, 108svh, 92rem);
+  display: grid;
+  position: relative;
+  isolation: isolate;
+  grid-template-columns: 1fr var(--plate) 1fr;
+  grid-template-rows: minmax(1rem, 1fr) auto auto minmax(1rem, 1fr) auto;
+  min-block-size: calc(100svh - var(--mast));
+}
+.frame {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: subgrid;
+  align-items: center;
+}
+.ts-cameo .work {
+  grid-column: 2;
+  display: grid;
+  width: 100%;
+  max-height: max(19rem, calc(100svh - var(--mast) - 12rem));
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  isolation: isolate;
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.ts-cameo .work picture {
+  grid-area: 1 / 1;
+  min-width: 0; min-height: 0;
+}
+.ts-cameo .work img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: var(--position,50% 50%);
+  -webkit-user-drag: none;
+}
+.ts-cameo .work .previous { z-index: 1; pointer-events: none; }
+.frame .step {
+  position: relative;
+  align-self: stretch; display: grid; place-items: center;
+  min-inline-size: 3rem; color: var(--ink);
+}
+.frame .step .icon { width: clamp(2.25rem,3.05vw,3.9rem); }
+.frame .step-back { grid-column: 1; }
+.frame .step-next { grid-column: 3; }
+.frame-caption {
+  grid-column: 2; grid-row: 3;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1.75rem;
+  padding-block-start: clamp(1rem, 2.45svh, 2rem);
+}
+.caption h1 {
+  display: flex;
+  font-size: clamp(1.62rem, 2.22vw, 3rem);
+  line-height: 1.1;
+  font-stretch: 91%; font-weight: 550; letter-spacing: -.03em;
+}
+.project-name { display: inline-flex; align-items: center; gap: .27em; }
+.project-name .icon { width: .69em; stroke-width: 1.9; }
+.caption .context { font-size: clamp(1rem, 1.15vw, 1.3rem); color: var(--subtle); margin-top: .16em; line-height: 1.25; }
+.picks { display: flex; align-items: center; gap: clamp(.55rem,.75vw,.9rem); }
+.pick { position: relative; display: grid; place-content: center; min-height: 44px; }
+.pick img { width: clamp(4rem,5vw,6.5rem); max-width: none; }
+.pick[aria-current="true"] img { outline: 1px solid currentColor; outline-offset: 3px; }
+.pick:not([aria-current]) img { opacity: .78; transition: opacity .22s; }
+.showcase-base {
+  grid-column: 1 / -1; grid-row: 5;
+  padding: 0 var(--edge) clamp(1rem, 2.3svh, 1.8rem);
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: clamp(1rem,1.12vw,1.24rem);
+}
+.show-index { font-size: inherit; font-weight: 460; }
+.show-index span { text-decoration: none; }
+.counter { display: flex; align-items: center; gap: .58em; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.counter .slash { color: var(--subtle); font-size: .95em; }
+.image-status:not(:empty) { grid-area: 4 / 2; color: var(--mark); font-size: 1rem; padding-top: .5em; }
+@media (hover:hover) and (pointer:fine) {
+  .pick:not([aria-current]):hover img { opacity: 1; }
+  .step-back:hover .icon { transform: translateX(-18%); }
+  .step-next:hover .icon { transform: translateX(18%); }
+  .ts-cameo:has(.work:hover) .project-name .icon { transform: translate(12%,-12%); }
+}
+@media (min-aspect-ratio: 19/10) and (width > 47.5em) {
+  .ts-cameo { --plate: min(70vw, 114svh, 92rem); }
+  .ts-cameo .work { aspect-ratio: 1.8; }
+}
+@media (max-width: 68.75em) and (width > 47.5em) {
+  .ts-cameo { --plate: min(78vw, 102svh); }
+  .pick img { width: clamp(3.5rem,6.25vw,4.5rem); }
+}
+@media (max-aspect-ratio: 6/5) and (width > 40.625em) {
+  .ts-cameo { --plate: 80vw; }
+  .ts-cameo .work { aspect-ratio: 5 / 4; }
+  .ts-cameo .step .icon { width: 1.8rem; }
+}
+@media (max-width: 40.625em) {
+  .ts-cameo {
+    --plate: calc(100% - 2 * var(--edge));
+    grid-template-rows: minmax(1rem, .8fr) auto auto minmax(1.5rem, 1fr) auto;
+    min-height: min(calc(100svh - var(--mast)), 60rem);
+  }
+  .frame { display: contents; }
+  .ts-cameo .work { grid-area: 2 / 2; aspect-ratio: auto; height: min(56svh, 125vw); max-height: none; }
+  .ts-cameo .work img { object-position: var(--position,50% 50%); }
+  .ts-cameo .step {
+    grid-area: 3 / 2; place-self: start end;
+    margin-top: 1rem;
+    width: 2.8rem; min-inline-size: 2.8rem; height: 3rem; z-index: 1;
+  }
+  .ts-cameo .step-back { margin-right: 3.2rem; }
+  .ts-cameo .step .icon { width: 1.75rem; }
+  .ts-cameo .step-next .icon { margin-left: auto; }
+  .frame-caption { display: block; padding-top: 1.12rem; }
+  .caption { padding-right: 6.1rem; }
+  .caption h1 { font-size: clamp(1.5rem, 5.8vw, 1.9rem); }
+  .picks { margin-top: clamp(1.25rem, 3.5svh, 2rem); gap: .75rem; margin-left: 3px; }
+  .pick img { width: 4.2rem; }
+  .showcase-base { grid-column: 2; padding: 0 0 max(1rem, env(safe-area-inset-bottom)); }
+}
+@media (max-height: 730px) and (max-width: 40.625em) {
+  :root { --mast: 4.35rem; }
+  .ts-cameo { grid-template-rows: minmax(.65rem, 1fr) auto auto minmax(.75rem,1fr) auto; }
+  .ts-cameo .work { height: min(56svh, max(16rem, calc(100svh - 16.75rem)), 122vw); }
+  .picks { margin-top: 1.05rem; }
+  .showcase-base { padding-bottom: .5rem; }
+}
+@media (max-width: 22.8125em) {
+  .caption { padding-right: 5.8rem; }
+  .caption h1 { font-size: 1.35rem; }
+  .frame .step .icon { width: 1.55rem; }
+  .frame .step-back { margin-right: 2.5rem; }
+  .picks { gap: .65rem; }
+  .pick img { width: 3.75rem; }
+}
+@media (max-height: 530px) {
+  :root { --mast: 4rem; }
+  .ts-cameo { --plate: min(74vw, 110svh); }
+  .ts-cameo .work { height: auto; aspect-ratio: 1.88; max-height: max(11rem, calc(100svh - var(--mast) - 10rem)); }
+  .ts-cameo .step .icon { width: 1.6rem; }
+  .showcase-base { padding-bottom: .25rem; }
+}
+@container content (max-width: 19rem) {
+  .ts-cameo { grid-template-rows: auto auto auto auto auto auto; }
+  .frame-caption { display: contents; }
+  .caption { grid-area: 3/2; padding: 1rem 0 0; }
+  .caption h1 { font-size: 1.25rem; }
+  .picks { grid-area: 4/2; margin-block: 1rem; gap: .6rem; }
+  .pick { flex: 1; max-width: 5rem; }
+  .pick img { width: 100%; }
+  .ts-cameo .step { grid-area: 5/2; margin: 0; }
+  .ts-cameo .step-back { justify-self: start; }
+  .ts-cameo .step-back .icon { margin-right: auto; }
+  .showcase-base { grid-row: 6; flex-wrap: wrap; gap: .5rem; }
+  .image-status:not(:empty) { grid-row: 7; }
+}
+/* In a short landscape window, place the viewing controls beside the print. */
+@media (width > 34.375em) and (max-height: 545px) and (orientation: landscape) {
+  :root { --mast: 3.75rem; }
+  .ts-cameo {
+    width: calc(100% - var(--edge) * 2);
+    margin-inline: auto;
+    padding-block: .75rem 1.2rem;
+    grid-template-columns: minmax(0,1fr) clamp(13rem,31vw,21rem);
+    grid-template-rows: 1fr auto auto auto 1fr;
+    gap: 0 clamp(1.5rem,4vw,4.5rem);
+  }
+  .ts-cameo .frame, .ts-cameo .showcase-base { display: contents; }
+  .ts-cameo .work {
+    grid-area: 1/1/6/2;
+    align-self: center;
+    width: 100%; height: max(12rem, calc(100svh - var(--mast) - 1.95rem));
+    max-height: none; aspect-ratio: auto;
+  }
+  .ts-cameo .frame-caption { grid-area: 2/2; padding: 0; display: block; }
+  .ts-cameo .caption { padding-right: 0; }
+  .ts-cameo .caption h1 { font-size: clamp(1.3rem,2.9vw,1.8rem); }
+  .picks { margin: clamp(.8rem, 4svh, 1.25rem) 0 .55rem 3px; gap: .68rem; }
+  .pick img { width: clamp(3.6rem,7.8vw,4.55rem); }
+  .ts-cameo .step, .counter { grid-area: 3/2; place-self: center start; margin: 0; width: 3rem; height: 2.75rem; }
+  .ts-cameo .step-next { justify-self: end; }
+  .ts-cameo .step-back .icon { margin-right: auto; width: 1.9rem; }
+  .ts-cameo .step-next .icon { margin-left: auto; width: 1.9rem; }
+  .counter { width: fit-content; justify-self: center; }
+  .showcase-base .show-index { grid-area: 4/2; place-self: start; margin-top: .45rem; }
+  .image-status:not(:empty) { grid-area: 6/1/7/-1; }
+}
+@media (min-width: 103.125em) and (min-height: 820px) {
+  .ts-cameo .work { max-height: max(19rem, calc(100svh - var(--mast) - clamp(12.5rem,11.25vw,16rem))); }
+}

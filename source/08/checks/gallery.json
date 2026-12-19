@@ -1,0 +1,12 @@
+[
+  ["tap",".step-next"],
+  ["see","[data-title]","Innenhof Lend"],
+  ["tap",".step-next"],
+  ["see","[data-title]","Haus am Hang"],
+  ["tap",".step-next"],
+  ["see","[data-title]","Bibliothek Geidorf"],
+  ["tap",".step-back"],
+  ["see","[data-title]","Haus am Hang"],
+  ["tap",".step-next"],
+  ["see","[data-title]","Bibliothek Geidorf"]
+]

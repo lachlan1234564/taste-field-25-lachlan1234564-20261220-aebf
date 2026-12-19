@@ -1,0 +1,71 @@
+/* The supplied responsive route menu collapses only when the links stop fitting. */
+.masthead {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--mast);
+  padding-inline: var(--edge);
+}
+.menu {
+  display: flex;
+  flex: 1 1 auto;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .32em clamp(1.7rem, 2.7vw, 3.7rem);
+  max-width: 100%;
+  font-weight: 460;
+  font-size: clamp(1rem,1.2vw,1.35rem);
+  line-height: 1.2;
+}
+.menu .brand { display: inline-flex; align-items: baseline; margin-right: auto; gap: 1.25em; }
+.descriptor { font-weight: 430; white-space: nowrap; }
+.nav-link, .ts-fold { position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; gap: .3em; }
+.nav-link .icon { width: 1em; }
+.nav-link[aria-current]::before {
+  content: ""; display: block; position: absolute;
+  width: .42em; aspect-ratio: 1; left: -.85em; border-radius: 50%;
+  background-color: currentColor;
+}
+@media (hover:hover) {
+  .nav-link:hover { color: var(--mark); }
+}
+.menu > .ts-routes:not([popover]) { display: contents; }
+.menu .ts-fold { gap: .6em; padding-right: 1.9em; }
+.ts-fold::before, .ts-fold::after {
+  content: ""; position: absolute; width: 1.3em; height: 1.5px;
+  background: currentColor; right: 0; transition: transform .26s var(--ease);
+  transform: translateY(-.21em);
+}
+.ts-fold::after { transform: translateY(.21em); }
+.ts-fold:has(+ :popover-open)::before { transform: rotate(45deg); }
+.ts-fold:has(+ :popover-open)::after { transform: rotate(-45deg); }
+.menu .ts-routes[popover] {
+  --sheet: min(19rem,var(--room));
+  position: fixed;
+  inset: auto;
+  width: var(--sheet);
+  margin: 0;
+  padding: .5rem 1.5rem 1rem 2rem;
+  border: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.25rem;
+  box-shadow: 0 10px 22px #38211114;
+}
+.menu .ts-routes[data-up] { translate: 0 -100%; }
+.menu .ts-routes[popover] .nav-link { display: flex; min-height: 3.5rem; }
+.menu .ts-routes::backdrop { background: #1d1d1914; }
+@media (max-width: 51.875em) {
+  .menu .descriptor { display: none; }
+  .menu { column-gap: 1.6rem; }
+}
+@media (max-width: 51.875em) and (min-height: 546px) {
+  .menu .brand { flex-direction: column; align-items: flex-start; gap: .15em; }
+  .menu .descriptor { display: inline; font-size: min(.92rem, 6vw); }
+}
+@media (max-width: 27.5em) {
+  .menu .ts-routes[popover] { --sheet: var(--room); box-shadow: none; }
+}

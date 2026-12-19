@@ -48,6 +48,8 @@ Middle view unavailable.
 
 Middle view unavailable.
 
+[Files](../sites/08/) · [Brief](../source/08/brief.txt)
+
 ## 09 · incomplete
 
 Middle view unavailable.

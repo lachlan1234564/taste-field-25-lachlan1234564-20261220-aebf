@@ -31,7 +31,7 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 | 05 | complete | [Open](sites/05/index.html) | [Source](source/05/) | [Evidence](proof/05/) |
 | 06 | incomplete | [Open](sites/06/index.html) | [Source](source/06/) | — |
 | 07 | complete | [Open](sites/07/index.html) | [Source](source/07/) | [Evidence](proof/07/) |
-| 08 | incomplete | — | — | — |
+| 08 | incomplete | [Open](sites/08/index.html) | [Source](source/08/) | — |
 | 09 | incomplete | — | — | — |
 | 10 | incomplete | — | — | — |
 | 11 | incomplete | — | — | — |

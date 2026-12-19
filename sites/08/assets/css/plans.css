@@ -1,0 +1,100 @@
+.comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  grid-template-rows: 1fr auto 1fr;
+  column-gap: clamp(2rem,7vw,8rem);
+  margin-block: var(--section);
+  scroll-margin-top: min(14svh,9rem);
+}
+.comparison-tool { display: contents; }
+.idea { grid-area: 1/2; align-self: end; margin: 0; max-width: 39ch; }
+.idea > p { margin-top: 1em; }
+.plan-picker {
+  grid-area: 2/2;
+  align-self: start;
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 1.55rem;
+}
+.plan-picker label {
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--subtle);
+  padding: .6em 1.15em;
+  min-height: 2.85rem;
+  font-size: clamp(1rem,1.16vw,1.25rem);
+  line-height: 1.25;
+  transition: background .22s, color .22s, border-color .22s;
+  cursor: pointer;
+}
+.plan-picker label:last-child { margin-inline-start: -1px; }
+.plan-picker input:checked + label {
+  color: var(--paper); background-color: var(--ink);
+  border-color: var(--ink); position: relative;
+}
+.plan-picker input:focus-visible + label { outline: 2px solid var(--mark); outline-offset: 3px; }
+.plan-picker input:not(:checked) + label:hover { background: var(--tint); }
+.change-description {
+  grid-area: 2/2;
+  align-self: start;
+  margin-top: 6.1rem;
+  max-width: 39ch;
+  font-size: clamp(1rem,1.18vw,1.35rem);
+  color: var(--subtle);
+}
+.change-description .before, .cad .before { opacity: 0; }
+.change-description .before { display: none; }
+.comparison:has(#zuvor:checked) .before { opacity: 1; }
+.comparison:has(#zuvor:checked) .after { opacity: 0; }
+.comparison:has(#zuvor:checked) .change-description .before { display: block; }
+.comparison:has(#zuvor:checked) .change-description .after { display: none; }
+.cad :is(.before,.after) { transition: opacity .42s var(--ease); }
+.plan-figure { grid-area: 1/1/4/2; align-self: center; }
+.drawing { background: var(--tint); padding: 6.8% 2.6%; }
+.cad {
+  width: 100%; height: auto;
+  stroke: #262621; fill: none; stroke-width: 1.45;
+  stroke-linejoin: round; stroke-linecap: round;
+}
+.cad .masonry { fill: #45463e; stroke: #262621; }
+.cad .thin, .cad .ground { stroke-width: 1; }
+.cad .floor, .cad .opening, .cad .vehicle { fill: #fbfaf6; }
+.cad .timber { fill: #d9ae82; stroke: #76472a; }
+.cad .fine { stroke: #827c74; stroke-width: .85; }
+.cad .hidden-edge { stroke-width: 1; stroke-dasharray: 6 5; }
+.cad .paver { stroke: #bdbbb0; stroke-width: .85; }
+.cad .planting { fill: #d6d9c8; stroke: #777b5b; }
+.cad .canopy { fill: #bec299; fill-opacity: .58; stroke-dasharray: 4 6; stroke: #50543d; }
+.cad .trunk { fill: #696d49; }
+.cad .leaf { stroke: #626846; stroke-width: 1.1; }
+.cad .light { stroke: none; fill: #f7dfab; opacity: .66; }
+.cad .glass { fill: #edf4f4; }
+.cad .solar { stroke: #a96322; stroke-width: 1.4; stroke-dasharray: 8 7; }
+.cad .dimension { font-size: 23px; fill: currentColor; stroke: none; font-variant-numeric: tabular-nums; }
+@media (width > 50em) {
+  .change-description { grid-row: 3; margin-top: 1.1rem; }
+}
+@media (max-width: 62.5em) {
+  .comparison { grid-template-columns: 1.3fr 1fr; column-gap: 4vw; }
+  .plan-picker label { padding-inline: .9em; }
+}
+@media (max-width: 50em) {
+  .comparison { display: flex; flex-direction: column; max-width: 38rem; scroll-margin-top: 1rem; }
+  .idea { align-self: start; }
+  .plan-picker { margin-block: 1.25rem; }
+  .plan-figure { width: 100%; }
+  .drawing { padding: 3% 0; }
+  .change-description { margin: .95rem 0 0; max-width: 44ch; min-height: 5.8em; }
+}
+@media (forced-colors: active) {
+  .plan-picker input:checked + label { outline: 2px solid Highlight; outline-offset: -5px; }
+  .cad { forced-color-adjust: none; background: #efeee9; }
+}
+@container content (max-width: 19rem) {
+  .plan-picker { display: grid; width: 100%; }
+  .plan-picker label:last-child { margin: -1px 0 0; }
+  .plan-picker label { width: 100%; }
+}

@@ -1,0 +1,136 @@
+.studio-intro, .process, .enquiry {
+  display: grid;
+  grid-template-columns: minmax(0,1.6fr) minmax(0,1fr);
+  align-items: center;
+  gap: clamp(2.4rem, 7vw, 8rem);
+}
+.studio-intro { margin-block: clamp(2rem,5.5svh,5rem) var(--section); }
+.studio-head { grid-column: 2; }
+.studio-head h1 { font-size: clamp(3rem,5.1vw,6rem); }
+.studio-head p { max-width: 30ch; font-size: clamp(1.3rem,1.8vw,2.12rem); margin-top: 1em; line-height: 1.35; }
+.studio-space { grid-area: 1 / 1; }
+.studio-space img { width: 100%; }
+.studio main p + .text-link { margin-top: 1.1rem; }
+.process { grid-template-columns: minmax(0,1fr) minmax(0, 1.1fr); margin-bottom: var(--section); }
+.process p { margin-top: 1em; max-width: 40ch; font-size: clamp(1.14rem,1.39vw,1.65rem); line-height: 1.45; }
+.process > div { padding-inline-start: min(5.4vw,6.4rem); }
+.enquiry {
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0,1.5fr);
+  border-top: 1px solid var(--hairline);
+  padding-top: clamp(2.5rem, 5.5vw, 7rem);
+  scroll-margin-top: .5rem;
+}
+.enquiry > *, .enquiry .field { min-width: 0; }
+.enquiry-intro h2 { font-size: clamp(2.25rem,4.12vw,5rem); }
+.enquiry-intro p {
+  font-size: clamp(1.15rem, 1.4vw, 1.6rem);
+  max-width: 32ch; line-height: 1.4; margin-top: 1em;
+}
+.enquiry-intro #hinweis {
+  font-size: clamp(1rem,1.1vw,1.25rem); color: var(--subtle); max-width: 36ch;
+}
+.chosen-project a {
+  display: flex; align-items: center; gap: .7em; width: fit-content;
+  margin-top: 2rem; font-size: clamp(1rem,1.2vw,1.35rem);
+}
+.chosen-project img { width: clamp(4rem,6.2vw,7rem); }
+.chosen-project .icon { width: .94em; }
+.chosen-project a:hover { color: var(--mark); }
+#editor { scroll-margin-top: 1.5rem; }
+.field-wrap {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 1.6rem var(--gutter);
+}
+.field.wide { grid-column: 1 / -1; }
+.enquiry label, .enquiry input, .enquiry textarea, .enquiry select {
+  display: block; width: 100%;
+  font-size: clamp(1.0625rem,1.24vw,1.4rem);
+  line-height: 1.35;
+}
+.enquiry label { font-weight: 490; margin-bottom: .48rem; }
+.enquiry label span { color: var(--subtle); font-weight: 420; }
+.enquiry input, .enquiry textarea, .enquiry select {
+  padding: .72em .88em; border: 1px solid #97958b; background: transparent;
+}
+.enquiry textarea { resize: vertical; min-height: 6.8em; }
+.enquiry input:hover, .enquiry select:hover, .enquiry textarea:hover { border-color: var(--ink); }
+.enquiry input::placeholder, .enquiry textarea::placeholder { opacity: 1; color: #706f68; }
+.enquiry [aria-invalid="true"] { border-color: #963822; }
+.enquiry :is(input,textarea,select):focus { outline: 2px solid var(--ink); outline-offset: -1px; }
+.enquiry select {
+  appearance: none;
+  background: url('../chevron.svg') no-repeat right 1rem center / 1rem;
+  padding-inline-end: 2.5em;
+}
+.enquiry select option { color: var(--ink); background-color: var(--paper); }
+.error, .enquiry [role="status"] { font-size: 1rem; line-height: 1.3; }
+.error { color: #963822; margin-top: .46em; }
+.enquiry [role=status]:not(:empty) { color: var(--subtle); margin-top: 1.05rem; }
+.form-actions { display: flex; flex-wrap: wrap; align-items: center; margin-top: 1.85rem; gap: .8rem 1.7rem; }
+.ts-button {
+  display: inline-flex; align-items: center; justify-content: center; isolation: isolate;
+  min-height: 3.25rem; padding: .85em 1.6em; position: relative;
+  font-size: clamp(1.06rem,1.2vw,1.3rem); font-weight: 495; background: var(--ink);
+  line-height: 1.3; text-align: center; color: var(--paper);
+  --fold: .62em;
+  clip-path: polygon(0 0,100% 0,100% calc(100% - var(--fold)),calc(100% - var(--fold)) 100%,0 100%);
+  transition: clip-path .23s var(--ease);
+}
+.ts-button:focus-visible { outline: 2px solid var(--paper); outline-offset: -5px; }
+.ts-button::after {
+  position: absolute; bottom: 0; right: 0; content: ""; z-index: -1;
+  transition: transform .23s var(--ease);
+  width: 1em; height: 1em; background: #8c8982;
+  clip-path: polygon(0 0,100% 0,0 100%); transform-origin: bottom right; transform: scale(.62);
+}
+.ts-button:hover { --fold: 1em; }
+.ts-button:hover::after { transform: scale(1); }
+.ts-button:active { opacity: .75; }
+#review { overflow-wrap: anywhere; }
+.review-heading { font-size: clamp(1.6rem, 2.3vw, 2.7rem); font-weight: 500; line-height: 1.12; }
+.letter { padding: clamp(1.35rem, 2.55vw, 3rem); background: var(--tint); margin-block: 1.65rem; }
+.letter .subject { font-weight: 580; margin-block-end: 1.3em; }
+.letter #message { white-space: pre-wrap; line-height: 1.5; }
+.confirm-clear, .manual-copy { margin-top: 1.65rem; }
+.confirm-clear p { font-weight: 490; }
+.confirm-clear > button { margin: .35em 1.2em 0 0; }
+.confirm-clear #discard { color: #963822; }
+@media (max-width: 65em) {
+  .studio-intro { grid-template-columns: 1.2fr 1fr; gap: 5vw; }
+  .process > div { padding-inline-start: 0; }
+  .enquiry { gap: 4vw; }
+}
+@media (max-width: 50em) {
+  .studio-intro, .process, .enquiry { display: flex; flex-direction: column; align-items: stretch; gap: 2rem; }
+  .studio-intro { margin-top: 1.7rem; }
+  .studio-head h1 { font-size: clamp(2.45rem,10.2vw,4.5rem); }
+  .studio-head p { margin-top: .7em; }
+  .studio-space { order: 2; }
+  .studio main p + .text-link { margin-top: .85rem; }
+  .process { gap: 1.75rem; }
+  .process .loupe { order: -1; width: 84%; align-self: end; }
+  .enquiry { padding-top: 2rem; scroll-margin-top: 0; margin-bottom: 4rem; }
+  .enquiry-intro p { margin-top: .75em; max-width: 39ch; }
+  .enquiry-intro #hinweis { max-width: 44ch; }
+  .chosen-project a { margin-top: 1.25rem; }
+}
+@media (max-width: 33.75em) {
+  .field-wrap { grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
+  .form-actions { gap: .8rem 1.5rem; margin-top: 1.45rem; }
+  .form-actions .ts-button { width: 100%; }
+  .form-actions .text-link { justify-content: center; }
+  .form-actions { justify-content: center; }
+  .enquiry-intro h2 { font-size: clamp(2.1rem,9.75vw,3rem); }
+}
+@media (forced-colors: active) {
+  .ts-button { border: 1px solid ButtonText; color: ButtonText; background: ButtonFace; }
+  .ts-button::after,.ts-button::before { display: none; }
+  .enquiry select { appearance: auto; }
+}
+@container content (max-width: 19rem) {
+  .enquiry-intro h2, .studio-head h1 { font-size: 1.72rem; }
+  .chosen-project a { flex-wrap: wrap; }
+  .ts-button { padding-inline: .75rem; }
+}

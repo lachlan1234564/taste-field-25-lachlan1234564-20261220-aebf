@@ -1,0 +1,47 @@
+/* A pair of upright prints. The front sheet follows the handoff between paragraphs. */
+.prints {
+  --height: min(87svh, 65vw, 68rem);
+  --art-width: min(40vw, 51svh, 38rem);
+  position: relative;
+  isolation: isolate;
+  margin-block: clamp(5rem,9vw,11rem) var(--section);
+}
+.prints > section,
+.prints[data-tc-run] {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  align-items: center;
+}
+.prints > section + section { margin-top: 5rem; }
+.prints .tc-copy { grid-column: 1; grid-row: 1; padding-inline: 13% 10%; }
+.prints .tc-art {
+  grid-column: 2; grid-row: 1;
+  width: var(--art-width);
+  justify-self: center;
+}
+.prints .tc-art img { width: 100%; }
+.prints[data-tc-run] { grid-template-rows: repeat(2, auto); }
+.prints[data-tc-run] > section { display: contents; }
+.prints[data-tc-run] .tc-art {
+  position: sticky;
+  grid-row: 1 / -1; top: calc((100svh - var(--height)) / 2);
+  height: var(--height);
+  display: grid; align-items: center;
+  align-self: start;
+}
+.prints[data-tc-run] section:first-child .tc-art { z-index: 1; }
+.prints[data-tc-run] section:first-child .tc-art img { clip-path: inset(0 0 var(--turn, 0%) 0); }
+.prints[data-tc-run] .tc-copy {
+  grid-row: auto; min-height: var(--height); display: flex; flex-direction: column;
+  align-items: start; justify-content: center;
+}
+@media (max-width: 61.25em) {
+  .prints .tc-copy { padding-inline: 0 9%; }
+}
+@media (max-width: 47.5em) {
+  .prints > section { display: flex; gap: 1.75rem; flex-direction: column; }
+  .prints .tc-copy { padding: 0; width: min(100%,30rem); }
+  .prints .tc-art { width: min(100%,30rem); }
+  .prints section:nth-child(2) { margin-top: 4.5rem; }
+  .prints section:nth-child(2) .tc-art { width: min(70vw,22rem); margin-inline-end: 0; align-self: end; }
+}

@@ -1,0 +1,17 @@
+[
+  ["tap","#create"],
+  ["see","#vorhaben-fehler","Bitte beschreiben"],
+  ["tap","#example"],
+  ["tap","#create"],
+  ["see","#subject","Graz"],
+  ["see","#message","Mara Beispiel"],
+  ["tap","#edit"],
+  ["see","#vorhaben"],
+  ["tap","#create"],
+  ["tap","#clear"],
+  ["see","#clear-label","Entwurf und Eingaben löschen?"],
+  ["tap","#keep"],
+  ["see","#clear:focus"],
+  ["scroll","#subject"],
+  ["see","#subject","Graz"]
+]

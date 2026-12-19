@@ -1,0 +1,10 @@
+[
+  ["tap","label[for=zuvor]"],
+  ["see","#plan-copy","Drei Regalreihen"],
+  ["tap","label[for=danach]"],
+  ["see","#plan-copy","Das Regal folgt"],
+  ["tap",".ts-glass"],
+  ["see",".ts-glass[aria-pressed=true]"],
+  ["key","Escape"],
+  ["see",".ts-glass[aria-pressed=false]"]
+]
