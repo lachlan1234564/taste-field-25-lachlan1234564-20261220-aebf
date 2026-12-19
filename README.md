@@ -75,7 +75,7 @@ The following findings come from the recorded checks. The final column is a revi
 
 ## Method and rights
 
-[Protocol and generator](https://github.com/Leonxlnx/taste-skill/tree/c3f24d92206b4e84deb523789c72688c9a051e5c/tests/field) at `c3f24d92206b4e84deb523789c72688c9a051e5c`. The portable package was built from this commit on Node 24.16.0. The archive filename still says 2.6.0. All 210 entries passed the package checks. Each builder receives only the generated brief for its ID and the extracted skill, plus the matched source folder where applicable. One fresh Codex context per attempt, GPT-6.3 Astra with persistent reasoning. First handoffs are preserved without design fixes. Only infrastructure interruptions qualify for another attempt.
+[Protocol and generator](https://github.com/Leonxlnx/taste-skill/tree/c3f24d92206b4e84deb523789c72688c9a051e5c/tests/field) at `c3f24d92206b4e84deb523789c72688c9a051e5c`. The portable package was built from this commit on Node 24.16.0. The archive filename still says 2.6.0. All 210 entries passed the package checks. The intended starting materials were the generated brief for the ID and the extracted skill, plus the matched source folder where applicable. Initial setup exceptions are listed below. One fresh Codex context per attempt, GPT-6.3 Astra with persistent reasoning. First handoffs are preserved without design fixes. Only infrastructure interruptions qualify for another attempt.
 
 Review uses loopback HTTP beneath `sites/ID/`, fresh isolated Chrome contexts and local demo data. JPEGs are captured at 1× after assets settle. Desktop is 1440 × 900 and phone is 390 × 844. Three consecutive interaction frames are separate from the five comparison views. Check the per-ID evidence for actual coverage.
 
