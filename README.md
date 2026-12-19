@@ -4,7 +4,7 @@
 
 All first handoffs were reviewed. The weekly cutoff was not reached.
 
-[Browse the middle sections on GitHub](proof/README.md) or run the full gallery below.
+[Browse the middle sections on GitHub](proof/README.md) or run the full gallery below. See [matched comparisons](comparisons.md) for scores and preferences by subject.
 
 ## Open the gallery locally
 
@@ -52,6 +52,8 @@ The [independent review scripts](review/README.md) document the exact browser ac
 
 ## Per-site observations
 
+All 50 task runs across the two widths passed. Each included a changed choice, Back and a keyboard action. The recorded normal and reduced-motion pages showed no horizontal page overflow or broken images. The checks cover specific paths in Chrome. They cannot establish full accessibility or coverage of every possible state.
+
 The following findings come from the recorded checks. The final column is a reviewer’s judgment. Open the evidence for the precise viewports, steps and any exceptions. A compact font or a clipped text candidate in the raw measurements needs visual review.
 
 | ID | Observed behavior | Reviewer impression |
@@ -90,10 +92,14 @@ Review uses loopback HTTP beneath `sites/ID/`, fresh isolated Chrome contexts an
 
 The briefs, generated gallery and relevant skill material are covered by the [Taste Skill MIT notice](LICENSE-Taste-Skill.txt). See each site's credits and input notices for asset attribution, modifications and separate licences. No blanket licence is implied for third-party works. The three matched sets are illustrative samples. One build per wording cannot establish a general ranking.
 
+The manifest’s `startingCommand` records the first attempt. Its `startingSeedArgument` is null where that command omitted `--seed`. The `seed` field records the chosen direction’s seed. In [20](source/20/NOTES.md) the chosen direction and initial comparison used different seeds. The [validation log](review/style-options.json) includes both rejected commands and the subsequent corrections.
+
 The builder notes and credits are preserved in their original form. A path such as `site/foo` in those documents refers to `sites/ID/foo` from this repository root. To run any supplied builder tests, copy that site folder next to its notes as `site/`.
 
-Private working state, agent folders, credentials, dependencies, browser data and workflows are excluded. Any other omissions are recorded by ID. The gallery comes from the generator's UTF-8 stdout, with missing views and unavailable sites labelled.
+Private working state, agent folders, credentials, dependencies, browser data and workflows are excluded. Any other omissions are recorded by ID. The gallery matches the generator’s UTF-8 stdout byte for byte.
 
 The coordinator saw the generator while preparing the inputs. The submitted prompts included the generator's final newline. The delegation interface trimmed that newline when storing message text. The source briefs keep the original bytes. No variant key, comparison results or sibling files were sent to builders. Two initial workspace requests failed before generation. For 01–04, T3 briefly included clean copies of the upstream tree and the initial empty gallery. The protocol was accessible. These extra mounts were removed, and the coordinator repositories were moved outside the project before 05. The study used isolated worktrees from a local materials repository. Evidence was collected with separate temporary Chrome sessions because the host browser used a 2× display.
 
 The guesthouse photographs show one property in Lackenbach. They illustrate a fictional property in Gmunden. The olive oil images were generated for the study, and the local help documents are fictional. The first inventory of 13 differed during workspace setup. A second read verified all 210 files without any changes or restart. Browser shutdown delays after evidence was saved are noted by ID.
+
+For 10 the gallery shows assignment and resolution because the dashboard scrolls by just one pixel. The [three extra captures](proof/10/) preserve the literal scroll positions. In 20 the hidden working folder is excluded, with render scripts and labels retained in [source](source/20/source/). In 23 the image masters were inside the private skill folder and are withheld. The [delivered WebP images](sites/23/) remain intact.
