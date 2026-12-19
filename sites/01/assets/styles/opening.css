@@ -1,0 +1,94 @@
+/* Salon, two pictures hanging at different heights. */
+.ts-salon {
+  width: 100%; max-width: var(--limit); margin: 0 auto;
+  display: grid; isolation: isolate;
+  grid-template-columns: var(--rail) minmax(0, 2.06fr) var(--space) minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas:
+    ".     intro  . other"
+    ".     work   . other"
+    "ferry work   . context";
+  align-items: start;
+  padding: var(--top) var(--margin) clamp(46px, 4.65vw, 86px);
+}
+.ts-salon > * { min-inline-size: 0; margin: 0; }
+.ts-salon > .intro { grid-area: intro; align-self: center; padding-bottom: clamp(36px, 3.8vw, 68px); }
+.ts-salon .title {
+  font-family: "Figtree", system-ui, sans-serif; font-weight: 400; letter-spacing: -.015em;
+  font-size: clamp(4rem, 8.12vw, 9rem); line-height: .98; margin-left: -.063em;
+}
+.ts-salon .location { margin-top: clamp(13px, 1.44vw, 28px); line-height: 1.3; font-size: clamp(1.2rem, 1.64vw, 1.88rem); }
+.ts-salon .other { grid-area: other; }
+.ts-salon .portrait { aspect-ratio: .868; }
+.ts-salon .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 8% 50%; }
+.ts-salon .portrait[data-photo="zimmer"] img {
+  object-position: 37.5% 50%;
+  scale: 1.285; transform-origin: 42% 86%;
+}
+.ts-salon .work { grid-area: work; align-self: start; }
+.ts-salon .landscape { aspect-ratio: 1920 / 1281; }
+.ts-salon .landscape img { width: 100%; height: 100%; object-fit: contain; }
+.ts-salon .context {
+  grid-area: context; padding: clamp(32px, 3.2vw, 54px) 0 1.4rem;
+  font-size: clamp(1.25rem, 1.69vw, 1.95rem); line-height: 1.36;
+  display: grid; align-content: start; justify-items: start;
+  row-gap: clamp(24px, 2.15vw, 42px);
+}
+.ts-salon .context p { max-width: 23ch; text-wrap: balance; }
+.ts-salon .ferry-note {
+  grid-area: ferry; align-self: end; margin-bottom: 3.25rem; justify-self: start;
+  display: flex; flex-direction: column; align-items: flex-start; gap: .84rem;
+  font-size: var(--small); line-height: 1.35; text-underline-offset: .2em;
+}
+.ferry-note img { width: clamp(65px, 6.7vw, 116px); margin-left: -.2rem; transition: transform .6s var(--ease); }
+.ferry-note:is(:hover,:focus-visible) img { transform: translate(6px, -2px); }
+.ferry-note:is(:hover,:focus-visible) span { text-decoration: underline; }
+@media (min-width: 1200px) and (min-aspect-ratio: 17/10) {
+  .ts-salon { --top: clamp(35px, 3.15vw, 62px); padding-bottom: 3.2vw; }
+  .masthead { top: clamp(35px, 3.15vw, 62px); }
+  .ts-salon .title { font-size: min(7.35vw, 8.6rem); }
+  .ts-salon .intro { padding-bottom: 2.75vw; }
+  .ts-salon .portrait { aspect-ratio: .95; }
+}
+@media (min-width: 761px) and (max-width: 1020px) {
+  .ts-salon { grid-template-columns: var(--rail) minmax(0, 1.78fr) var(--space) minmax(0, 1fr); }
+  .ts-salon .portrait { aspect-ratio: 1; }
+  .ts-salon .context { font-size: 1.17rem; padding-block: 1.6rem .5rem; gap: 1.3rem; }
+  .choose { font-size: 1rem; padding: .85em 1em; min-height: 48px; }
+  .ts-salon .location { font-size: 1.06rem; }
+  .ts-salon .ferry-note { margin-bottom: 2.25rem; }
+}
+@media (max-width: 760px) {
+  .ts-salon {
+    grid-template-columns: minmax(0, 1fr) 41%; grid-template-rows: auto auto auto;
+    grid-template-areas: "intro other" "work work" "context context";
+    gap: clamp(22px, 5.9vw, 36px) clamp(14px, 4vw, 30px);
+    padding-block: clamp(22px, 5.6vw, 35px) clamp(42px, 11vw, 64px);
+  }
+  .ts-salon > .intro { padding: 0; align-self: center; }
+  .ts-salon .title { font-size: clamp(3.1rem, 15.45vw, 6.8rem); line-height: .93; max-width: 4em; }
+  .ts-salon .location { font-size: clamp(1rem, 4.4vw, 1.5rem); margin-top: 1.03rem; line-height: 1.32; }
+  .ts-salon .portrait { aspect-ratio: .747; }
+  .ts-salon .other { align-self: center; }
+  .ts-salon .context {
+    gap: 1.15rem; padding: 0; grid-template-columns: 1fr auto; align-items: center;
+    font-size: clamp(1.1rem, 3.8vw, 1.38rem); margin-top: -.4rem;
+  }
+  .ts-salon .context p { max-width: 22ch; text-wrap: pretty; }
+  .ts-salon .ferry-note { display: none; }
+}
+@media (max-width: 530px) {
+  .ts-salon .context { grid-template-columns: 1fr; margin-top: -.45rem; font-size: 1.2rem; gap: 1.4rem; }
+  .ts-salon .context p { max-width: 28ch; text-wrap: balance; }
+  .ts-salon .context .ts-button { width: 100%; }
+}
+@media (max-width: 355px) {
+  .ts-salon .title { font-size: 2.94rem; }
+  .ts-salon .location { font-size: .97rem; margin-top: .85rem; }
+}
+@media (max-width: 19em) {
+  .ts-salon { grid-template-columns: minmax(0, 1fr); grid-template-areas: "intro" "other" "work" "context"; }
+  .ts-salon .title { max-width: none; font-size: 2.3rem; }
+  .ts-salon .portrait { aspect-ratio: 1920 / 1281; }
+  .ts-salon .portrait[data-photo] img { scale: 1; }
+}

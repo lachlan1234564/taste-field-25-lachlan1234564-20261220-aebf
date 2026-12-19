@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7f0">
+  <meta name="description" content="Wählen Sie ein Zimmer und Ihre Reisedaten. Prüfen Sie den Gesamtpreis und erstellen Sie einen Anfrageentwurf für Haus Ufer in Gmunden.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; img-src 'self' data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'">
+  <title>Anfrage vorbereiten · Haus Ufer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/art/icon.svg">
+  <link rel="stylesheet" href="assets/styles/font.css">
+  <link rel="stylesheet" href="assets/styles/base.css">
+  <link rel="stylesheet" href="assets/styles/menu.css">
+  <link rel="stylesheet" href="assets/styles/pages.css">
+  <link rel="stylesheet" href="assets/styles/stay.css">
+  <script type="application/json" id="house-data">{"rooms":{"garten":{"name":"Garten","rate":118,"guests":2,"photo":"maulbeerzimmer","stepFree":true,"note":"Garten erreichen Sie ohne Stufen."},"see":{"name":"See","rate":146,"guests":2,"photo":"zimmer","note":"See ist ein Zimmer für zwei."},"dach":{"name":"Dach","rate":92,"guests":1,"photo":"garten","note":"Dach ist unser Einzelzimmer. Das Foto zeigt die Gartenseite."}},"photos":{"hof-a":{"caption":"Die Hofseite","alt":"Ein großer Baum und blühende Stauden vor der weißen Fassade des Gästehauses."},"zimmer":{"caption":"Zimmer See","alt":"Ein Doppelbett mit dunkelblauer Decke neben einem großen Sprossenfenster."},"maulbeerzimmer":{"caption":"Zimmer Garten","alt":"Ein Zimmer mit grüner Wand, hellem Holzboden und Schreibtisch am Fenster."},"kueche":{"caption":"Die Küche","alt":"Eine Kücheninsel unter einer Holzdecke, dahinter ein Tisch am Fenster."},"hof-b":{"caption":"Der Eingang","alt":"Grüne Eingangstür, Gartentische und Sonnenschirm im Schatten der Bäume."},"garten":{"caption":"Die Gartenseite","alt":"Blick aus dem Garten auf die weiße Hauswand und das Ziegeldach zwischen hohen Bäumen."}}}</script>
+  <script defer src="assets/scripts/menu.js"></script>
+  <script defer src="assets/scripts/house.js"></script>
+  <script defer src="assets/scripts/calendar.js"></script>
+</head>
+<body id="anfang" data-page="anfrage">
+  <a href="#inhalt" class="skip">Zum Inhalt</a>
+  <header class="masthead">
+    <nav class="menu" aria-label="Hauptmenü" data-ts-menu>
+      <a class="mark" href="index.html" aria-label="Haus Ufer, Startseite" rel="home"><img src="assets/art/haus.svg" width="136" height="92" alt=""></a>
+      <a href="index.html#anfang" data-nav="index"><span class="long-nav">Das </span>Haus</a>
+      <a href="index.html#zimmer" data-nav="zimmer">Zimmer</a>
+      <a href="index.html#lage" data-nav="lage">Lage</a>
+      <a href="#anfang" aria-current="page" data-ts-keep data-nav="anfrage">Anfrage</a>
+    </nav>
+  </header>
+  <main id="inhalt">
+  <div class="page-body inquiry">
+    <div class="inquiry-intro">
+      <a class="back-link" href="index.html#zimmer"><svg class="icon i-prev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg> Alle Zimmer</a>
+      <h1 class="ts-title" id="inquiry-title">Ihre Anfrage</h1>
+      <p data-privacy>Hier erstellen Sie einen Entwurf. Es wird nichts verschickt oder reserviert.</p>
+    </div>
+    <div class="controls" data-edit>
+      <div class="field room-select">
+    <label for="zimmerwahl">Zimmer</label>
+    <div class="select-wrap">
+      <select id="zimmerwahl" name="zimmerwahl">
+        <option value="garten" selected>Garten · 2 Personen · 118&nbsp;€ / Nacht</option>
+        <option value="see" >See · 2 Personen · 146&nbsp;€ / Nacht</option>
+        <option value="dach" >Dach · 1 Person · 92&nbsp;€ / Nacht</option>
+      </select>
+      <svg class="icon i-chevron" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg>
+    </div>
+  </div>
+      <div class="dates">
+    <div class="field date-field">
+      <label for="anreise">Anreise</label>
+      <div class="date-wrap">
+        <input type="date" id="anreise" name="anreise" lang="de-AT" min="2000-01-01" max="9999-12-30" required aria-describedby="date-error">
+        <span class="date-value" data-day-label="0" aria-hidden="true">TT.MM.JJJJ</span>
+        <button type="button" class="date-open" aria-haspopup="dialog" aria-describedby="date-error" data-open-date="0" aria-label="Kalender für Anreise öffnen"><svg class="icon i-calendar" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M7 3v5m10-5v5M3 10.5h18M7 14h1m3.5 0h1M16 14h1M7 17.5h1m3.5 0h1"/></svg></button>
+      </div>
+    </div>
+    <div class="field date-field">
+      <label for="abreise">Abreise</label>
+      <div class="date-wrap">
+        <input type="date" id="abreise" name="abreise" lang="de-AT" min="2000-01-01" max="9999-12-31" required aria-describedby="date-error">
+        <span class="date-value" data-day-label="1" aria-hidden="true">TT.MM.JJJJ</span>
+        <button type="button" class="date-open" aria-haspopup="dialog" aria-describedby="date-error" data-open-date="1" aria-label="Kalender für Abreise öffnen"><svg class="icon i-calendar" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="1.5"/><path d="M7 3v5m10-5v5M3 10.5h18M7 14h1m3.5 0h1M16 14h1M7 17.5h1m3.5 0h1"/></svg></button>
+      </div>
+    </div>
+    <p class="message error" role="alert" id="date-error" hidden></p>
+  </div>
+    </div>
+    <section class="check-stay" aria-label="Ihr Aufenthalt">
+      <div class="selected" data-summary>
+    <div class="thumb"><img width="1920" height="1281" src="assets/img/maulbeerzimmer-960.jpg"
+        srcset="assets/img/maulbeerzimmer-480.jpg 480w, assets/img/maulbeerzimmer-960.jpg 960w, assets/img/maulbeerzimmer-1440.jpg 1440w, assets/img/maulbeerzimmer.jpg 1920w"
+        sizes="(max-width: 760px) 110px, 185px" alt="Ein Zimmer mit grüner Wand, hellem Holzboden und Schreibtisch am Fenster." loading="lazy" data-summary-photo></div>
+    <div class="selected-details">
+      <h3 class="ts-title" data-room-name>Garten</h3>
+      <span data-room-capacity>2 Personen · stufenfrei</span>
+      <a class="inline-link" href="garten.html" data-room-link>Zimmerdetails</a>
+    </div>
+  </div>
+      <p data-stay-span hidden></p>
+      <div class="estimate" aria-live="polite" aria-atomic="true">
+    <p class="subtotal" data-breakdown>118&nbsp;€ pro Nacht für zwei Personen</p>
+    <div class="total"><span>Gesamtpreis</span> <strong data-price>–</strong></div>
+    <p data-inclusive>Frühstück inklusive</p>
+  </div>
+    </section>
+    <div class="about-guest" data-edit>
+      <fieldset class="guest-fields">
+        <legend>Ihre Angaben <span>(optional)</span></legend>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" maxlength="100" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="email">E-Mail-Adresse</label>
+          <input type="email" id="email" autocomplete="off" maxlength="180" aria-describedby="mail-error">
+          <p id="mail-error" class="message error" role="alert" hidden>Bitte prüfen Sie die E-Mail-Adresse oder lassen Sie das Feld leer.</p>
+        </div>
+        <div class="field">
+          <label for="wuensche">Fragen oder Wünsche</label>
+          <textarea id="wuensche" rows="3" maxlength="1500"></textarea>
+        </div>
+      </fieldset>
+      <button class="ts-button" type="button" id="prepare">Anfrage vorbereiten <svg class="icon i-edit" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5 4 4M3 21l5-1L21 7l-4-4L4 16z"/></svg></button>
+    </div>
+    <section class="draft" hidden aria-label="Vorbereitete Anfrage">
+      <label for="draft-text">Anfragetext</label>
+      <textarea id="draft-text" rows="13" readonly spellcheck="false"></textarea>
+      <div class="draft-actions">
+        <button class="ts-button" type="button" id="copy">Text kopieren <svg class="icon i-copy" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="1.5"/><path d="M4.5 16A1.5 1.5 0 0 1 3 14.5v-10A1.5 1.5 0 0 1 4.5 3h10A1.5 1.5 0 0 1 16 4.5"/></svg></button>
+        <button class="inline-link" type="button" id="revise">Angaben ändern</button>
+      </div>
+      <p role="status" id="copy-status"></p>
+    </section>
+  </div>
+  </main>
+  <footer class="ts-end">
+  <div class="footer-inner">
+    <div class="ts-identity">
+      <a href="index.html#anfang" aria-label="Haus Ufer, Startseite"><img src="assets/art/haus.svg" width="136" height="92" alt=""><span>Haus Ufer</span></a>
+      <p>Gmunden am Traunsee<br>Österreich</p>
+    </div>
+    <nav class="ts-routes" aria-label="Zimmer im Haus Ufer">
+      <a href="index.html#zimmer">Zimmer vergleichen</a>
+      <a href="garten.html">Garten</a>
+      <a href="see.html">See</a>
+      <a href="dach.html">Dach</a>
+    </nav>
+    <nav class="ts-routes" aria-label="Aufenthalt">
+      <a href="index.html#lage">Lage und Fähre</a>
+      <a href="index.html#aufenthalt">Reisedaten wählen</a>
+      <a href="#inhalt">Anfrage vorbereiten</a>
+    </nav>
+    <a href="#anfang" class="to-top">Nach oben <svg class="icon i-up" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V2m-7 7 7-7 7 7"/></svg></a>
+    <div class="ts-terms">
+      <span>Haus Ufer ist ein fiktives Gästehaus. Alle Fotos sind Beispielbilder.</span>
+      <a href="bildnachweise.html">Bildnachweise</a>
+    </div>
+  </div>
+</footer>
+  <dialog id="bilder" class="gallery-dialog" aria-label="Bilder des Gästehauses">
+  <div class="gallery-inner">
+    <div class="gallery-tools">
+      <span>Haus Ufer</span>
+      <button class="icon-button" type="button" data-close aria-label="Galerie schließen" autofocus><svg class="icon i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 16 16M4 20 20 4"/></svg></button>
+    </div>
+    <div class="gallery-frame" data-gallery-frame></div>
+    <div class="gallery-bar">
+      <div>
+        <p data-gallery-caption aria-live="polite" aria-atomic="true"></p>
+        <a href="bildnachweise.html">R.List · CC BY-SA 4.0</a>
+      </div>
+      <div class="gallery-keys" aria-label="Bildauswahl" role="group">
+    <button class="icon-button" type="button" data-gallery-prev aria-label="Vorheriges Bild"><svg class="icon i-prev" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg></button>
+    <span class="gallery-count" aria-hidden="true"><span data-gallery-num>1</span> <span class="divider">/</span> 6</span>
+    <button class="icon-button" type="button" data-gallery-next aria-label="Nächstes Bild"><svg class="icon i-next" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></button>
+  </div>
+    </div>
+    <p class="sr-only" role="status" data-gallery-status></p>
+  </div>
+</dialog>
+  <dialog class="calendar" id="kalender" aria-labelledby="calendar-title">
+    <div class="calendar-inner">
+      <div class="calendar-head">
+        <h2 class="ts-title" id="calendar-title">Reisedaten wählen</h2>
+        <button class="icon-button" data-close type="button" aria-label="Kalender schließen"><svg class="icon i-close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 16 16M4 20 20 4"/></svg></button>
+      </div>
+      <div class="date-summary" aria-label="Reisezeitraum">
+        <button type="button" data-mode="0">Anreise<strong>Datum wählen</strong></button>
+        <button type="button" data-mode="1">Abreise<strong>Datum wählen</strong></button>
+      </div>
+      <p id="calendar-help" class="sr-only">Mit den Pfeiltasten einen Tag wählen. Mit der Eingabetaste bestätigen. Mit Escape schließen.</p>
+      <div class="month-nav">
+        <button type="button" class="icon-button" aria-label="Vorheriger Monat" data-month="-1"><svg class="icon i-chevronLeft" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" class="icon-button" aria-label="Nächster Monat" data-month="1"><svg class="icon i-chevronRight" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+      <div class="months"></div>
+      <div class="calendar-status" aria-live="polite" aria-atomic="true"></div>
+      <div class="calendar-actions">
+        <button type="button" class="inline-link" data-clear>Zurücksetzen</button>
+        <button type="button" class="ts-button" data-apply>Daten übernehmen</button>
+      </div>
+    </div>
+  </dialog>
+  <noscript>Zum Berechnen des Preises und Vorbereiten der Anfrage aktivieren Sie bitte JavaScript.</noscript>
+</body>
+</html>

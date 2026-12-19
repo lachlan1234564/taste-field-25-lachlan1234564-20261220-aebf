@@ -24,12 +24,12 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 
 | ID | Status | Website | Materials | Captures and checks |
 | --- | --- | --- | --- | --- |
-| 01 | incomplete | — | — | — |
+| 01 | incomplete | [Open](sites/01/index.html) | [Source](source/01/) | — |
 | 02 | incomplete | — | — | — |
 | 03 | incomplete | — | — | — |
 | 04 | complete | [Open](sites/04/index.html) | [Source](source/04/) | [Evidence](proof/04/) |
 | 05 | incomplete | — | — | — |
-| 06 | unstarted | — | — | — |
+| 06 | incomplete | — | — | — |
 | 07 | unstarted | — | — | — |
 | 08 | unstarted | — | — | — |
 | 09 | unstarted | — | — | — |

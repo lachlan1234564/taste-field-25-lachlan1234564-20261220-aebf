@@ -1,0 +1,136 @@
+/* Room details, enquiry and photo notes share the opening page's left edge. */
+.page-body {
+  width: 100%; max-width: var(--limit); margin: 0 auto; min-height: min(80svh, 810px);
+  padding: calc(var(--top) - .5rem) var(--margin) clamp(64px, 7vw, 120px) calc(var(--margin) + var(--rail));
+}
+.page-body h1 { font-size: clamp(3.6rem, 6.35vw, 7.4rem); line-height: 1.04; margin: .27em 0 0 -.055em; }
+.page-body h1:focus { outline: none; }
+.page-body > * { min-width: 0; }
+.detail {
+  display: grid; gap: 0 var(--space);
+  grid-template-columns: minmax(0, 1.48fr) minmax(338px, 1fr);
+  grid-template-rows: auto auto auto 1fr;
+  grid-template-areas:
+    "intro intro"
+    "image info"
+    "image dates"
+    "image .";
+}
+.detail-intro { grid-area: intro; margin-bottom: clamp(36px, 3.4vw, 60px); }
+.detail-figure { grid-area: image; }
+.detail-photo img { width: 100%; aspect-ratio: 1920 / 1281; }
+.detail-description { grid-area: info; margin-top: -.7rem; }
+.features { list-style: none; display: grid; gap: .6rem; font-size: 1rem; margin-block: 1.45rem 2rem; }
+.features li { display: flex; align-items: center; gap: .75rem; }
+.features .icon { width: 1.16rem; height: 1.16rem; }
+.detail-stay { grid-area: dates; }
+.night-price { font-size: var(--body); font-weight: 400; line-height: 1.24; margin-bottom: 1.25rem; }
+.night-price span { font-size: clamp(2.2rem, 3.45vw, 3.9rem); font-weight: 440; margin-right: .08em; white-space: nowrap; letter-spacing: -.015em; }
+.other-rooms { background: var(--wash); }
+.other-rooms > div {
+  width: 100%; max-width: var(--limit); margin-inline: auto;
+  padding: clamp(58px,5.6vw,110px) var(--margin) clamp(58px,6.7vw,120px) calc(var(--margin) + var(--rail));
+}
+.other-rooms h2,.source-notes h2 { font-size: clamp(2.25rem,3.5vw,4.4rem); letter-spacing: -.015em; }
+.more-choices { display: grid; grid-template-columns: repeat(2,minmax(0, 1fr)); gap: var(--space); margin-top: 3rem; }
+.room-reference {
+  display: grid; grid-template-columns: minmax(115px, 36%) 1fr auto;
+  gap: clamp(12px, 1.6vw, 32px); align-items: center; font-size: 1rem;
+}
+.room-reference img { width: 100%; }
+.room-reference h3 { font-size: clamp(1.7rem, 2.45vw, 2.67rem); margin: 0 0 .22em; }
+.room-reference [data-reference-rate] { font-weight: 570; }
+.room-reference .icon { width: 1.6rem; height: 1.6rem; transition: transform .2s var(--ease); }
+.room-reference:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+
+.inquiry {
+  display: grid;
+  grid-template-columns: minmax(0,1.24fr) minmax(290px,1fr); grid-template-rows: auto auto auto;
+  grid-template-areas: "intro intro" "controls summary" "guest summary";
+  gap: 0 clamp(45px,6vw,115px); align-content: start; align-items: start;
+}
+.inquiry-intro { grid-area: intro; margin-bottom: clamp(30px,2.5vw,50px); }
+.inquiry-intro p { margin-top: 1.1rem; max-width: 60ch; }
+.inquiry-intro h1 { scroll-margin-top: 2rem; }
+.inquiry .controls { grid-area: controls; gap: 1.27rem; }
+.check-stay { grid-area: summary; padding: clamp(24px, 2.35vw, 44px); background: var(--wash); }
+.check-stay .selected { gap: 1.5vw; }
+.check-stay .estimate { margin-bottom: 0; }
+.about-guest { grid-area: guest; margin-top: 1.6rem; }
+.guest-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.3rem 1rem; }
+.guest-fields legend { font-size: 1.4rem; font-weight: 480; margin-bottom: 1rem; }
+.guest-fields legend span { font-size: 1rem; font-weight: 400; }
+.guest-fields .field:last-child { grid-column: 1/-1; }
+.about-guest > .ts-button { margin-top: 1.65rem; }
+.inquiry.prepared { grid-template-areas: "intro intro" "draft summary"; grid-template-rows: auto auto; }
+.inquiry.prepared h1 { font-size: clamp(2.8rem, 5.1vw, 5.7rem); }
+.inquiry.prepared .check-stay .inline-link { display: none; }
+.draft { grid-area: draft; }
+.draft textarea { display: block; margin-top: .65rem; min-height: 18rem; }
+.draft-actions { display: flex; flex-flow: row wrap; align-items: center; gap: 1.25rem 2rem; margin-top: 1.4rem; }
+.draft-actions .inline-link { font-size: 1rem; min-height: 44px; }
+#copy-status { font-size: 1rem; margin-top: 1rem; min-height: 1.42em; }
+.sources-intro p,.source-notes p { margin-top: 1.42rem; max-width: 64ch; }
+.source-url { font-size: .85rem; overflow-wrap: anywhere; color: var(--muted); }
+@media (min-width: 761px) {
+  .inquiry h1 { font-size: clamp(3.6rem,5.75vw,6.85rem); margin-top: .16em; }
+}
+.photo-sources { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4.2vw, 64px) var(--space); margin-block: var(--space) 5rem; }
+.photo-sources figcaption { display: grid; gap: .65rem; margin-top: 1rem; font-size: 1rem; }
+.photo-sources strong { font-size: var(--body); font-weight: 560; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .inquiry { gap: 0 2rem; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); }
+  .check-stay .selected { flex-wrap: wrap; gap: 1rem; }
+  .check-stay .selected .thumb { width: 100%; }
+  .check-stay .selected-details { gap: .15rem; }
+  .guest-fields { grid-template-columns: minmax(0,1fr); }
+  .detail {
+    grid-template-columns: minmax(0,1.06fr) minmax(0,1fr);
+    grid-template-areas: "intro intro" "image info" "dates dates";
+  }
+  .detail-stay { margin-top: 1.8rem; max-width: 38rem; }
+  .detail-stay .dates { margin-top: .7rem; }
+  .room-reference { grid-template-columns: minmax(70px, 34%) minmax(0, 1fr) auto; }
+  .room-reference h3 { font-size: 1.55rem; }
+}
+@media (max-width: 760px) {
+  .page-body { padding-block: 1.35rem 3.8rem; }
+  .page-body h1 { font-size: clamp(2.68rem, 11.8vw, 4.55rem); line-height: 1.05; margin-top: .24em; }
+  .detail { grid-template-columns: minmax(0,1fr); grid-template-areas: "intro" "image" "info" "dates"; }
+  .detail-intro { margin-bottom: 1.65rem; }
+  .detail-description { margin-top: 1.25rem; }
+  .features { margin: 1.12rem 0 1.6rem; }
+  .detail-stay > .ts-button,.about-guest > .ts-button { width: 100%; }
+  .other-rooms > div { padding-block: 3.3rem; }
+  .more-choices { margin-top: 1.7rem; grid-template-columns: minmax(0,1fr); gap: 1.8rem; }
+  .room-reference { grid-template-columns: minmax(86px, 33%) 1fr auto; gap: 1rem; font-size: .94rem; }
+  .room-reference h3 { font-size: 1.5rem; }
+  .other-rooms h2,.source-notes h2 { font-size: clamp(1.94rem, 8vw, 2.5rem); }
+  .inquiry { grid-template-columns: minmax(0,1fr); grid-template-rows: auto; grid-template-areas: "intro" "controls" "summary" "guest"; }
+  .inquiry-intro { margin-bottom: 1.9rem; }
+  .inquiry-intro p { margin-top: .9rem; }
+  .check-stay { margin-top: 1.65rem; padding: 1.2rem; }
+  .check-stay .selected { gap: 1rem; }
+  .inquiry.prepared { grid-template-areas: "intro" "draft" "summary"; }
+  .inquiry.prepared h1 { font-size: clamp(2.36rem, 10.2vw, 3.8rem); }
+  .guest-fields { grid-template-columns: 1fr; }
+  .draft-actions { gap: .8rem 1.2rem; }
+  .draft-actions .ts-button { width: 100%; }
+  .draft textarea { min-height: 22rem; }
+  .photo-sources { grid-template-columns: minmax(0,1fr); margin-block: 3.2rem; }
+  .sources h1 { font-size: clamp(2.18rem, 10.8vw, 4.2rem); }
+}
+@media (max-width: 355px) {
+  .page-body h1 { font-size: 2.28rem; }
+  .check-stay { padding-inline: 1rem; }
+  .sources h1 { font-size: 2.11rem; }
+  .room-reference { gap: .75rem; font-size: .89rem; }
+  .room-reference .icon { width: 1.22rem; }
+}
+@media (max-width: 19em) {
+  .selected,.room-reference { display: flex; flex-wrap: wrap; }
+  .room-reference img { width: 100%; }
+  .room-reference .icon { display: none; }
+  .night-price span { white-space: normal; }
+  .check-stay { padding: 1rem .5rem; }
+}

@@ -1,0 +1,45 @@
+/* A continuous field, from the breakfast kitchen to the door. */
+[data-taste-chapter=field] {
+  max-width: 1620px; margin-inline: auto; padding: clamp(66px, 8.3vw, 140px) 8vw;
+  display: grid; gap: clamp(56px, 6vw, 112px);
+}
+[data-taste-chapter=field] > section {
+  display: grid; align-items: center; gap: clamp(40px, 7vw, 130px);
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+  grid-template-areas: "photo copy";
+}
+[data-taste-chapter=field] > .piece-6 {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.24fr);
+  grid-template-areas: "copy photo";
+}
+.tc-art { grid-area: photo; position: relative; }
+.tc-art img { aspect-ratio: 1920 / 1281; }
+.tc-copy { grid-area: copy; align-self: center; }
+.tc-copy h2 { font-size: clamp(2.4rem,3.68vw,4.5rem); margin: 0 0 .46em -.03em; }
+.tc-copy p { font-size: var(--medium); line-height: 1.42; max-width: 32ch; }
+.tc-copy > img { width: clamp(100px, 10vw, 175px); margin: 0 0 2rem -.15em; }
+.piece-6 .tc-copy { padding-left: 3vw; }
+#lage { scroll-margin-top: clamp(28px, 5vw, 80px); }
+@media (prefers-reduced-motion: no-preference) and (min-width: 761px) {
+  .tc-art { transform: scale(var(--photo-size,1)); transform-origin: center; }
+}
+@media (max-width: 1000px) and (min-width: 761px) {
+  [data-taste-chapter=field] { padding-inline: 5vw; }
+  [data-taste-chapter=field] > section { gap: 5vw; }
+  .tc-copy h2 { font-size: 2.15rem; }
+  .tc-copy p { font-size: 1.12rem; }
+  .tc-copy > img { margin-bottom: 1rem; width: 88px; }
+  .piece-6 .tc-copy { padding: 0; }
+}
+@media (max-width: 760px) {
+  [data-taste-chapter=field] { padding: 3.8rem var(--margin); }
+  [data-taste-chapter=field] > :is(section,.piece-6) {
+    grid-template-columns: minmax(0,1fr); gap: 1.5rem; grid-template-areas: "photo" "copy";
+  }
+  [data-taste-chapter=field] > .piece-6 { gap: 1.8rem; }
+  .piece-5 .tc-art { width: 92%; }
+  .piece-6 .tc-art { width: 90%; justify-self: end; }
+  .piece-6 .tc-copy { padding: 0; }
+  .tc-copy h2 { font-size: clamp(1.85rem, 8.55vw, 2.5rem); }
+  .tc-copy > img { width: 84px; margin-bottom: 1.5rem; }
+}

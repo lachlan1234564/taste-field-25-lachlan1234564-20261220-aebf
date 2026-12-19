@@ -1,0 +1,45 @@
+/* A small index on the left. The same links stay visible across the top on phones. */
+.masthead {
+  position: absolute; top: var(--top); left: max(var(--margin), (100% - var(--limit)) / 2 + var(--margin));
+  width: var(--rail); z-index: 3;
+}
+nav[data-ts-menu] {
+  display: flex; flex-direction: column; align-items: flex-start;
+  gap: .52rem; font-size: clamp(1.02rem, .9rem + .2vw, 1.25rem);
+  line-height: 1.22; font-weight: 480; letter-spacing: normal;
+}
+.menu a { display: block; position: relative; max-width: 100%; padding-block: .26rem; text-underline-offset: .27em; }
+.menu .mark { padding-block: 0; margin: -.2vw 0 clamp(32px, 3.4vw, 62px) -.43vw; width: clamp(84px, 7.6vw, 136px); }
+.menu a[aria-current]::before {
+  content: ""; position: absolute; top: calc(50% - .15em); left: -.86em;
+  width: .35em; height: .35em; border-radius: 50%; background: currentColor;
+}
+.menu [data-ts-keep],.menu a:is(:hover,:focus-visible) { text-decoration: underline; text-decoration-thickness: 1px; }
+@media (pointer: coarse) {
+  .menu { gap: 0; }
+  .menu a { min-height: 44px; align-content: center; }
+}
+@media (max-width: 760px) {
+  .masthead { width: auto; margin-inline: var(--margin); position: relative; top: auto; left: auto; padding: clamp(15px, 4vw, 28px) 0 .5rem; }
+  nav[data-ts-menu] {
+    flex-flow: row wrap; justify-content: space-between; align-items: center;
+    font-size: 1rem; gap: .2em .67em;
+  }
+  .menu .mark { width: clamp(54px, 13vw, 78px); margin: 0 0 0 -3px; }
+  .menu a { display: block; min-height: 44px; align-content: center; }
+  .menu a[aria-current]::before {
+    top: auto; bottom: 3px; left: calc(50% - 2px); width: 4px; height: 4px;
+  }
+  .menu [data-ts-keep][aria-current] { text-decoration: none; }
+  .menu.compact .long-nav { display: none; }
+}
+@media (max-width: 440px) {
+  .long-nav { display: none; }
+}
+@media (max-width: 360px) {
+  nav[data-ts-menu] { font-size: .96rem; gap: 6px; }
+  .menu .mark { width: 44px; }
+}
+@media (max-width: 319px) {
+  .menu .mark { display: none; }
+}

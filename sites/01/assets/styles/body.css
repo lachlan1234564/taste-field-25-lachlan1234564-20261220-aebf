@@ -1,0 +1,116 @@
+/* The room, its distinguishing detail and all three rates share one spread. */
+.ts-flow {
+  --side: clamp(2rem, 6.2vw, 7rem);
+  --gap: clamp(2rem, 6.5vw, 7.4rem);
+  --flow-limit: min(100%, 1680px);
+}
+.rooms-flow { background: var(--ink); color: var(--paper); }
+.rooms-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.38fr) minmax(18rem,1fr);
+  grid-template-rows: auto auto auto;
+  grid-template-areas:
+     "work title"
+     "work rates"
+     "more action";
+  width: var(--flow-limit); margin-inline: auto;
+  padding: clamp(65px, 7vw, 118px) var(--side);
+  column-gap: var(--gap);
+  align-items: start;
+}
+.room-stage { display: contents; }
+.room-stage h2 { grid-area: title; margin: -.085em 0 .22em -.04em; }
+.room-stage .work {
+  grid-area: work; position: relative; min-width: 0; align-self: end;
+}
+.room-stage .ts-window { aspect-ratio: 1920 / 1281; cursor: zoom-in; }
+.room-stage .work .expand-icon { opacity: 1; transform: none; }
+.room-difference {
+  grid-area: more; display: flex; margin: 1.4rem 0 0; gap: .65rem 1.4rem;
+  flex-flow: row wrap; justify-content: space-between; align-items: baseline;
+  font-size: var(--small); line-height: 1.45;
+}
+.room-difference .inline-link { font-weight: 510; }
+.room-rates { grid-area: rates; align-self: start; min-width: 0; }
+.room-rates > p { font-size: var(--body); }
+.room-rates > fieldset { margin: clamp(21px, 2.3vw, 38px) 0 clamp(29px, 2.7vw, 48px); }
+.rate-action { grid-area: action; }
+.rate {
+  display: grid; cursor: pointer; gap: clamp(15px, 1.35vw, 24px);
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center; border-bottom: 1px solid #719084;
+  padding-block: clamp(15px, 1.35vw, 25px); transition: background .25s;
+}
+.rate:first-of-type { border-top: 1px solid #719084; }
+.rate input {
+  appearance: none; width: 20px; height: 20px; margin: 0;
+  color: var(--paper); cursor: pointer; border-radius: 50%;
+  border: 1.5px solid currentColor; background: transparent;
+  display: grid; place-content: center;
+}
+.rate input::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: currentColor; transform: scale(0); transition: transform .26s var(--ease); }
+.rate input:checked::before { transform: none; }
+.rate:has(:focus-visible) { outline: 2px solid var(--paper); outline-offset: 4px; }
+.rate input:focus-visible { outline: none; }
+.rate-label { display: flex; flex-direction: column; gap: 4px; }
+.rate-name { font-size: clamp(1.58rem, 2.21vw, 2.55rem); line-height: 1.08; letter-spacing: -.015em; }
+.rate-value { font-size: clamp(1.35rem, 1.86vw, 2.12rem); font-variant-numeric: tabular-nums; text-align: right; }
+.rate-value span { display: block; }
+.capacity { font-size: var(--small); color: #e2ebe1; }
+@media (hover: hover) {
+  .rate:hover .rate-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .14em; }
+}
+.stay-surface { background: var(--wash); }
+[data-taste-surface].stay-surface { --ts-power: .125; }
+.plan-layout {
+  display: grid; width: var(--flow-limit); margin: 0 auto;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); gap: var(--gap);
+  padding: clamp(60px, 7vw, 126px) clamp(4.5rem, 10vw, 11rem);
+}
+.plan-layout h2 { margin: -.06em 0 clamp(33px, 3.2vw, 54px) -.04em; }
+.plan-layout .piece-8 { align-self: start; }
+@media (min-width: 1060px) {
+  .rooms-layout { align-content: center; }
+}
+@media (max-width: 1100px) {
+  .ts-flow { --side: 4.8vw; --gap: 4.8vw; }
+  .rooms-layout { grid-template-columns: minmax(0, 1.15fr) minmax(17rem, 1fr); }
+  .room-stage .work { align-self: end; }
+  .plan-layout { padding-inline: var(--side); }
+}
+@media (min-width: 761px) and (max-width: 960px) {
+  .rooms-layout { grid-template-columns: 1.18fr 1fr; }
+  .rate { padding-block: .85rem; gap: .75rem; }
+  .room-rates > fieldset { margin: 1rem 0 1.5rem; }
+  .room-stage h2 { font-size: 2.1rem; }
+  .room-difference { display: grid; }
+  .plan-layout { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); }
+}
+@media (max-width: 760px) {
+  .ts-flow { --side: var(--margin); --gap: 2rem; }
+  .rooms-layout {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "title" "work" "rates" "more" "action";
+    grid-template-rows: auto; padding: clamp(42px, 11vw, 70px) var(--side);
+  }
+  .room-stage h2 { margin: 0 0 1.45rem; }
+  .room-stage .work { max-width: 100%; }
+  .room-stage .expand-icon { right: 10px; bottom: 10px; width: 40px; height: 40px; }
+  .room-difference { margin: .95rem 0 1.25rem; gap: .3rem 1rem; }
+  .room-difference .inline-link { display: inline-flex; align-items: center; min-height: 36px; }
+  .room-rates { margin-top: 1.35rem; }
+  .room-rates > fieldset { margin: .85rem 0 0; }
+  .rate { padding: .95rem 0; }
+  .rate-action { width: 100%; }
+  .plan-layout { grid-template-columns: 1fr; gap: 2rem; padding-block: 3.6rem; }
+  .plan-layout h2 { margin-bottom: 1.65rem; }
+  .plan-layout .piece-8 .ts-button { width: 100%; }
+}
+@media (max-width: 19em) {
+  .rate { grid-template-columns: 20px minmax(0,1fr); row-gap: .6rem; }
+  .rate-value { grid-column: 2; text-align: left; }
+}
+@media (forced-colors: active) {
+  .rate input { appearance: auto; }
+  .rate input::before { display: none; }
+}

@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 20,
-    "incomplete": 4,
+    "unstarted": 19,
+    "incomplete": 5,
     "failed": 0,
     "complete": 1
   },
@@ -46,8 +46,8 @@
       "briefSHA256": "7ef7321b32b76dfe1e7efcfcd049e0bdb7774213e1412987258dba1049c2c8e9",
       "prescribedCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"hotel by a lake with three rooms and direct booking enquiries\" --from auto --start --type --story --media photo --scene auto --views 6 --seed 73829",
       "prescribedSeed": 73829,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"hotel by a lake with three rooms and direct booking enquiries\" --from auto --start --type --story --media photo --scene auto --views 6 --seed 73829",
+      "seed": 73829,
       "inputs": {
         "CREDITS.md": "aef6b634ab575e20986fe5aaf29580392171f63888ea801225d5f3a3df0ac3aa",
         "garten.jpg": "cd2f751e6c24cc247b159e0eaca4c6538a2262c91747d2fd1b5e62066e19c85a",
@@ -57,13 +57,27 @@
         "maulbeerzimmer.jpg": "e4920bfa67598cb58bbffb1bea88fc94c569ec2932824f0d25c121d915a2a13a",
         "zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf"
       },
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/01/CREDITS.md",
+        "source/01/inputs/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/01/",
+        "source": "source/01/",
+        "website": "sites/01/index.html",
+        "brief": "source/01/brief.txt"
+      },
+      "subpages": [
+        "sites/01/anfrage.html",
+        "sites/01/bildnachweise.html",
+        "sites/01/dach.html",
+        "sites/01/garten.html",
+        "sites/01/see.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -73,9 +87,80 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
+      "hashes": {
+        "sites/01/anfrage.html": "5199eb22f6f5eca04de414281fd8bbc9cab27cf1c6b70d6836959a11adcc8bb6",
+        "sites/01/assets/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+        "sites/01/assets/art/faehre.svg": "63700c3278177b1667651db0d56db661ac3112b6abcf984978c0dc7b5850d17a",
+        "sites/01/assets/art/haus.svg": "02f97fc0336c44c02ec373ac3a6a30b7b999e28ea1d656cba839065ffef7139a",
+        "sites/01/assets/art/icon.svg": "8bd61a2653fbe476951aebaac52ce89040ac97d6e2ecbff5c8023485dfb83a6f",
+        "sites/01/assets/img/garten-1440.jpg": "89280f39a9e92d98499a9c27b3dd5482e295294624179659dc997a5c626ab22b",
+        "sites/01/assets/img/garten-480.jpg": "78ec84986469f1b285a5d4b63fde25e52b61e49ecca692cd94989653860b7caf",
+        "sites/01/assets/img/garten-960.jpg": "7471361f6568eca2e1eaafe0f14e277e346ef1031f3d5218527d4a271305b2ef",
+        "sites/01/assets/img/garten.jpg": "cd2f751e6c24cc247b159e0eaca4c6538a2262c91747d2fd1b5e62066e19c85a",
+        "sites/01/assets/img/hof-a-1440.jpg": "2b6f54841ae05a20d5ad6aa42f69f08f7e654bd7e005ac7ea7c533bbcc5a84d4",
+        "sites/01/assets/img/hof-a-480.jpg": "1dc4d1fb9d24602dc835b996d9589bdf13afcf9a8c93f0fb6ef4973573a3e757",
+        "sites/01/assets/img/hof-a-960.jpg": "e126ec86f2f9de983074e6c0eaaf2bcf59c8c46b5df2e3790d529b96cd758e5a",
+        "sites/01/assets/img/hof-a.jpg": "1cb34d0e32f9f89bb6013a9e02d4f5ff98d91bce15a32be1393dcc90bf54da9b",
+        "sites/01/assets/img/hof-b-1440.jpg": "72ca88e079dc43033c17e99c05bac883407a1333183de8049e098c0aa4a2a26a",
+        "sites/01/assets/img/hof-b-480.jpg": "7921ef57d1ff6bd0b1110cceb95c91c6592887176a1a23019a72940856573682",
+        "sites/01/assets/img/hof-b-960.jpg": "62b6cd4e0a50ccb78ee33bf017c297007296e1e54d03cf6c9c8642034bb377d9",
+        "sites/01/assets/img/hof-b.jpg": "27cab2a3a94e90b0b6d9aa545aad1cb8a19f5b5f22bbb951a6d4ecde7863f983",
+        "sites/01/assets/img/kueche-1440.jpg": "2ac1fbf5b5160ba1861584a899b4783932309f37cba81bac25551cf81a4c167c",
+        "sites/01/assets/img/kueche-480.jpg": "88d7970be04f030157605b976e98910c5ab597d402cc4ca16efcdf2bb2156ea6",
+        "sites/01/assets/img/kueche-960.jpg": "95211b4b7044c160e4d7a4f39a4ec4b24c7d08a9d63d272c2ca2c4684e3c9036",
+        "sites/01/assets/img/kueche.jpg": "a5f1acd70adc8096284e8895af893228381c9a96570ee081ad54238b7ed66baf",
+        "sites/01/assets/img/maulbeerzimmer-1440.jpg": "90a9541cfbd027455a56330bb76daf7fd079c69efb99201ef7d712e049d4cc25",
+        "sites/01/assets/img/maulbeerzimmer-480.jpg": "44fae1eeda2fc903aec4afa52ff38494bcfaa0026cb266e01a177e7d1c4af048",
+        "sites/01/assets/img/maulbeerzimmer-960.jpg": "85871025b8c97a4db863f823017f1a4ef8f77d0e485b87970a480d06ee111a2d",
+        "sites/01/assets/img/maulbeerzimmer.jpg": "e4920bfa67598cb58bbffb1bea88fc94c569ec2932824f0d25c121d915a2a13a",
+        "sites/01/assets/img/zimmer-1440.jpg": "6726df2fa09f6398532984e19e2f1cdae99188c7dc5a6d7cc358ff43d49a72d9",
+        "sites/01/assets/img/zimmer-480.jpg": "6cf62e2a1ed9c7c0d533d73834ff05dd242b045ff743c2f1fa4cccbb04489ad5",
+        "sites/01/assets/img/zimmer-960.jpg": "403e33a01bc3dd13471e966eb622da3158016ae36fcd39c9f3056ea1c5cef603",
+        "sites/01/assets/img/zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf",
+        "sites/01/assets/scripts/calendar.js": "2fcd20ff290606b6a1626ea3ced663279ef0355cef195877faab79ce98a65f86",
+        "sites/01/assets/scripts/chapter.js": "377d8cadf1aec77f22a5bd938e1cee6961950e6a3c9309e8f82a02ba13ecb031",
+        "sites/01/assets/scripts/house.js": "7cd6dc93f2bc10606420612380b382de9019e36ab244d9360f742f0d84191a26",
+        "sites/01/assets/scripts/menu.js": "b111f0b570550d5b1e450603fab2318f8fa7f97b3ab382548f76bb66b8c08936",
+        "sites/01/assets/scripts/scene.js": "0ffc9dfcb95c107caf7a9c3f9b2816f775081d6b6571acd741f9d444ca45030e",
+        "sites/01/assets/styles/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
+        "sites/01/assets/styles/base.css": "f9835da4f977c26e6cf43bfdc908d1caede0a20f3319d74189976a67cc38d329",
+        "sites/01/assets/styles/body.css": "84953246237d3070bd2ddf2d4da96e73942cae0d9e241761b8ac1f28d3558f64",
+        "sites/01/assets/styles/chapter.css": "5d5a7617e9b20ac4096e50bb98a4b7cfa9f1c6656eae1842dfe0678dca40feee",
+        "sites/01/assets/styles/font.css": "6c2e923d64daa33e89f5dd3bf69c30578abbcc14feb835c5cbf4cf850206e849",
+        "sites/01/assets/styles/menu.css": "98078a2b2c01e563e407cbba529253674bf067b65ee6dc377be5ddd5ae9315a5",
+        "sites/01/assets/styles/opening.css": "092af04fdfec718dee8d8429489babf54d9464c46941df11485fb42436471c78",
+        "sites/01/assets/styles/pages.css": "898aefa4d8225d36407282d97efbd06ed76a88125a7e20ad2fd5fa7bcbf58dce",
+        "sites/01/assets/styles/scene.css": "8b3fb9b56ebbc17b67e218567411018f5101a30ed6f14560b2fd7f9a635cb823",
+        "sites/01/assets/styles/stay.css": "636f86439ee09684655a2f6b95bd9cd1f128eb34d63d9f0979c5d87b9a785a97",
+        "sites/01/assets/styles/surface-far.svg": "83fc48b4db21e2825123ba5912c4092ce1d2a92add0a97939396fce54e076f91",
+        "sites/01/assets/styles/surface-near.svg": "53d3b625ff5cf731d79f963ca0ddcd59b71725df88ceb63a891c296148b13938",
+        "sites/01/assets/styles/surface.css": "d8c328bb5958f326342915fa0866926f6f057d323e6fcebf9bee98a75c3c4db6",
+        "sites/01/bildnachweise.html": "ba1d228b08ae7c24872e05f44b31141dbe2ba2fbc1712a10d8d835f3d39f07d7",
+        "sites/01/dach.html": "28436297c415c467531461431a89a71cfb93be6938ff66b933bb5c84b1c73949",
+        "sites/01/garten.html": "721557f0ca7bb80c9ad1cf714f85f0e258e88c74d91f9ff7ec08d8727176f9d5",
+        "sites/01/index.html": "d945256843626c57fe8d7e3baa513a8c9658f3059d1392182fbbe7ac5a9559af",
+        "sites/01/see.html": "df8ed096fbbbe3c3efef5b07ffcf4f7ba19845039831a3c4d78c059a32542315",
+        "source/01/CREDITS.md": "74c7fa003ef41b77ec6b43700768aa4fbbbc7939d90e8bd0e588a9306afd4457",
+        "source/01/NOTES.md": "f7f622ff98afc87845aab0c91aa2350480a1017cf75f6a58fcf846b5346ffe9d",
+        "source/01/brief.txt": "7ef7321b32b76dfe1e7efcfcd049e0bdb7774213e1412987258dba1049c2c8e9",
+        "source/01/inputs/CREDITS.md": "aef6b634ab575e20986fe5aaf29580392171f63888ea801225d5f3a3df0ac3aa",
+        "source/01/inputs/garten.jpg": "cd2f751e6c24cc247b159e0eaca4c6538a2262c91747d2fd1b5e62066e19c85a",
+        "source/01/inputs/hof-a.jpg": "1cb34d0e32f9f89bb6013a9e02d4f5ff98d91bce15a32be1393dcc90bf54da9b",
+        "source/01/inputs/hof-b.jpg": "27cab2a3a94e90b0b6d9aa545aad1cb8a19f5b5f22bbb951a6d4ecde7863f983",
+        "source/01/inputs/kueche.jpg": "a5f1acd70adc8096284e8895af893228381c9a96570ee081ad54238b7ed66baf",
+        "source/01/inputs/maulbeerzimmer.jpg": "e4920bfa67598cb58bbffb1bea88fc94c569ec2932824f0d25c121d915a2a13a",
+        "source/01/inputs/zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf",
+        "source/01/source/build.mjs": "8e54830cdc52a2b59cb7dc45d791def34a5230ee8dcf87ff6f98aeb9ec5bc7a9",
+        "source/01/source/check.mjs": "be8f3b581d18677eb7cd91de242ec8bc7b09a0d1b1398c9aaff6e0ee0311d681",
+        "source/01/source/content.mjs": "7678e4ed27bb67cb32a5951660a2f7cb4dd40852a348934ef633e996f77d6d89"
+      },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. No command targeting the extra folder was found in the available early log. No direct read of the generator, plan or ratings was identified in those commands.",
-      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3."
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "frozenAt": "2026-12-19T14:28:40+00:00",
+      "handoff": "first",
+      "prescribedDrawRecorded": true,
+      "rawHandoffFiles": 64,
+      "siteBytesPreserved": true
     },
     {
       "id": "02",
@@ -1180,7 +1265,7 @@
     },
     {
       "id": "06",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -1193,10 +1278,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -1206,7 +1291,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "07",
