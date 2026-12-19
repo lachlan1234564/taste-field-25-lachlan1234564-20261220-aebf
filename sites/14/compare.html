@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Set two river samples side by side and compare the colour, size, texture and source of their grains.">
+  <meta name="theme-color" content="#f8f7f2">
+  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+  <title>Compare samples · Silt</title>
+  <link rel="icon" href="assets/silt.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/type/font.css">
+  <link rel="stylesheet" href="assets/menu.css">
+  <link rel="stylesheet" href="assets/body.css">
+  <link rel="stylesheet" href="assets/samples.css">
+  <script defer src="assets/collection.js"></script>
+  <script defer src="assets/menu.js"></script>
+  <script defer src="assets/visit.js"></script>
+  <script defer src="assets/samples.js"></script>
+</head>
+<body data-page="compare" data-id="compare">
+  <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead" id="top">
+      <nav aria-label="Main" class="menu" data-ts-menu>
+        <a class="brand" rel="home" href="index.html" aria-label="Silt home"><img alt="" src="assets/silt.svg" width="52" height="44">Silt</a>
+        <a class="nav-study" href="index.html#studies" >Studies</a>
+        <a class="nav-specimen" href="specimen.html" data-open-collection>Specimens</a>
+        <a class="nav-notebook" href="notebook.html" >Field notebook</a>
+        <a class="nav-compare" href="compare.html" data-ts-keep data-open-compare aria-current="page"><svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.6" cy="12" r="6.9"/><circle cx="15.4" cy="12" r="6.9"/></svg>Compare</a>
+      </nav>
+    </header>
+  <main id="main">
+    
+    <div class="page-bar"><a class="back-link" data-return href="index.html"><svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M11 4l-8 8 8 8"/></svg><span>Back to exhibition</span></a></div>
+    <article class="comparison">
+      <h1>Compare samples</h1>
+      <div class="two-up picker">
+        <div class="selector select-left">
+     <label for="choose-left" class="sr-only">Choose the left sample</label>
+     <select name="left" id="choose-left">
+       <option value="gravel" selected>Bar gravel</option><option value="silt">Pale silt</option><option value="ochre">Rust sand</option><option value="black">Black sand</option><option value="quartz">Quartz sand</option><option value="clay">Buff clay</option>
+     </select>
+     <svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg>
+  </div>
+        <button class="round-link" id="swap" aria-label="Swap samples" title="Swap samples"><svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h17l-4.5-4.5M21 16H4l4.5 4.5"/></svg></button>
+        <div class="selector select-right">
+     <label for="choose-right" class="sr-only">Choose the right sample</label>
+     <select name="right" id="choose-right">
+       <option value="gravel">Bar gravel</option><option value="silt" selected>Pale silt</option><option value="ochre">Rust sand</option><option value="black">Black sand</option><option value="quartz">Quartz sand</option><option value="clay">Buff clay</option>
+     </select>
+     <svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg>
+  </div>
+      </div>
+      <div class="two-up pairing">
+        <a class="compare-image image-left" href="specimen.html?sample=gravel" data-image="left" aria-label="Open Bar gravel specimen, SR–01">
+   <span class="dish" data-dish="gravel" role="img" aria-label="Rounded grey and brown pebbles with a few small white stones."><img src="assets/images/tray.webp" alt="" width="1536" height="1024" decoding="sync"></span><span>SR–01 <svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5 4h15v15"/></svg></span>
+  </a><a class="compare-image image-right" href="specimen.html?sample=silt" data-image="right" aria-label="Open Pale silt specimen, SR–02">
+   <span class="dish" data-dish="silt" role="img" aria-label="Pale grey, flour-like dry silt with a shallow scoop mark."><img src="assets/images/tray.webp" alt="" width="1536" height="1024" decoding="sync"></span><span>SR–02 <svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5 4h15v15"/></svg></span>
+  </a>
+      </div>
+      <p class="ratio" aria-live="polite" aria-atomic="true" id="difference">The median grain in bar gravel is 250 times as wide as one in pale silt.</p>
+      <table class="comparison-data">
+        <caption class="sr-only">Sample measurements and observations</caption>
+        <thead class="sr-only"><tr><td></td><th scope="col" data-value="left-name">Bar gravel</th><th scope="col" data-value="right-name">Pale silt</th></tr></thead>
+        <tbody><tr><th scope="row">Median grain size</th><td data-value="left-size">6 mm</td><td data-value="right-size">0.024 mm</td></tr><tr><th scope="row">Collected at</th><td data-value="left-place">Head of the bar</td><td data-value="right-place">Quiet side pool</td></tr><tr><th scope="row">Colour</th><td data-value="left-shade">Slate and brown</td><td data-value="right-shade">Warm grey</td></tr><tr><th scope="row">Texture</th><td data-value="left-texture">Smooth, rounded</td><td data-value="right-texture">Soft, powdery</td></tr>
+        <tr><th scope="row">Visual study</th><td><a data-study-link="left" href="channel.html">Braided channels</a></td><td><a data-study-link="right" href="channel.html">Braided channels</a></td></tr>
+        </tbody>
+      </table>
+      <div class="compare-explain"><p>Half the grains in each sample are smaller than the median size and half are larger. The measurements are illustrative.</p></div>
+    </article>
+  </main>
+  <footer class="ts-end" id="end">
+    <div class="ts-identity"><a class="brand" rel="home" href="index.html" aria-label="Silt home"><img alt="" src="assets/silt.svg" width="52" height="44">Silt</a><p>A digital exhibition<br>of river sediments.</p></div>
+    <nav class="ts-routes" aria-label="Explore Silt">
+      <a href="index.html#studies">Studies</a>
+      <a href="specimen.html" data-open-collection>Specimens</a>
+      <a href="notebook.html">Field notebook</a>
+      <a href="compare.html" data-open-compare>Compare samples</a>
+    </nav>
+    <div class="ts-service"><a class="round-link" href="#top" aria-label="Back to top" title="Back to top"><svg class="icon " aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3M4 11l8-8 8 8"/></svg></a></div>
+    <div class="ts-terms"><p>Illustrated studies and sample data from an imagined river.</p><a href="index.html#about">About the exhibition</a></div>
+    <div class="foot-art" aria-hidden="true"></div>
+  </footer>
+</body>
+</html>

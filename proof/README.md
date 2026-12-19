@@ -84,6 +84,8 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 Middle view unavailable.
 
+[Files](../sites/14/) · [Brief](../source/14/brief.txt)
+
 ## 15 · incomplete
 
 Middle view unavailable.
@@ -102,7 +104,7 @@ Middle view unavailable.
 
 Middle view unavailable.
 
-## 19 · unstarted
+## 19 · incomplete
 
 Middle view unavailable.
 

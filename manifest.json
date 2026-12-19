@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 7,
-    "incomplete": 4,
+    "unstarted": 6,
+    "incomplete": 5,
     "failed": 0,
     "complete": 14
   },
@@ -13723,16 +13723,30 @@
       "briefSHA256": "53a99fac7057343082871a5212195e98c9346c1467dc1340560d3772bb4f219f",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs site \"Digital exhibition of river sediments, three original visual studies from an aerial view of a braided river through a cross section of its banks to grains under a microscope, explore the artwork at each scale, compare specimens and read the field notebook\" --media work --from auto --start --type --story --scene auto --views 9 --pool 3 --count 3 --sheet --words .work/words.json",
+      "seed": 745861501,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/14/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/14/",
+        "source": "source/14/",
+        "website": "sites/14/index.html",
+        "brief": "source/14/brief.txt"
+      },
+      "subpages": [
+        "sites/14/bank.html",
+        "sites/14/channel.html",
+        "sites/14/compare.html",
+        "sites/14/grains.html",
+        "sites/14/notebook.html",
+        "sites/14/specimen.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -13742,8 +13756,87 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+      "hashes": {
+        "sites/14/assets/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+        "sites/14/assets/body.css": "8363ad4dec5b75c1269de8c3462afa11dbcaa3ba5c349b5430be413cd8e44d45",
+        "sites/14/assets/chapter.css": "a522a949646928c6c46ba3a3eedbce75597cfa8a6d39d65c1c96eeffab11a522",
+        "sites/14/assets/chapter.js": "f71165b7a1e5fe0f16789f958c7b0e802fc5c275783bcd4e2c7465533929f23d",
+        "sites/14/assets/collection.js": "a1dd69c6d6d2d6a02c80bf9f78a77362fabfad1bc77398baa4cb46ffefe5c201",
+        "sites/14/assets/grain-key.svg": "6b083ea7bf60160208f7517dd3d162e8204e382237349c97dd82db19e7c851ca",
+        "sites/14/assets/images/bank-small.webp": "0a8feafe8336160bec6f7c05ba4e0a33a8178a31c06d7bc59d27f7b91c86fdc8",
+        "sites/14/assets/images/bank.webp": "d527ffa9be473df559e4db5b5c110d915f7815347d97bef0ed2c46e5a428fc1b",
+        "sites/14/assets/images/channel-small.webp": "2d12eac5a4872c568716bb34640ea5c4baaf292438c648c34423e6207001b361",
+        "sites/14/assets/images/channel.webp": "ca79f7dae453d518e2c44afcaea132d203b2c358a6615a27871489720f97bca3",
+        "sites/14/assets/images/formation.webp": "72d6539c304819d6894ce3816581337d4ab19211c794d844f76a34192a983cd7",
+        "sites/14/assets/images/grains-small.webp": "a4aeda46c33ed5e65a75bf283c1892a23e03fb2e7dec8fa2dab53304b1c450f6",
+        "sites/14/assets/images/grains.webp": "bd75e8e7ebd5f4f6ce717b1ad892a680e52b27a5022598ca161dc1dc5c68fecf",
+        "sites/14/assets/images/notebook.webp": "c18d14e87bcd93bbacc5a5710e8db9b935bb372d63b123d7e65d802f819b28d7",
+        "sites/14/assets/images/tray.webp": "8c7c3859e9269b0827ca31d8268d34bd51ae2705b093c9535a98f47f50855160",
+        "sites/14/assets/menu.css": "0c4b811c650c7351109f04e2eee8fbf704ab9434d9b7492e54269ab53c40abd9",
+        "sites/14/assets/menu.js": "656fed68599da601dac5522a86f7dda3df517c24e560e74ec5701857e5799e51",
+        "sites/14/assets/notebook.css": "06e59927f79487855c591cb989db1b29d67a2c82ad3e2c66da43a1c94f2315f4",
+        "sites/14/assets/opening.css": "d60dacff480f4c3cc651b497aec87064913b2919d62cb5ccc69149d91ba857f6",
+        "sites/14/assets/samples.css": "690ddbdbf4b04c95a1f95e4268820f68e31c9a0767a22cde70a46847593408b0",
+        "sites/14/assets/samples.js": "939aacef6eb44aaf6455a73e93bc0eb9d18b38a09ac69eb6bb039380d23206ba",
+        "sites/14/assets/scene.css": "07ce5c920735741d8f668e2d60da53c43f7147f4df2cec59ceb556d3cfe95c21",
+        "sites/14/assets/scene.js": "92cc725628a9cc5ea99a54111e11fdc090871470b5069c9e263cbeaa0999eb36",
+        "sites/14/assets/silt.svg": "e92b24f3f2556f799c3efca2235d5dcbaacfccae8a6d26a6dc6d783d7dcaa63e",
+        "sites/14/assets/study.css": "d6205246cf65992bca0e6a2a6163c36afe71da9a794f8ae142448ed00a5317eb",
+        "sites/14/assets/type/OFL.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
+        "sites/14/assets/type/font.css": "6670959e671920dbb9c8ae4409cdec9163dc8d836ddcf9103503c136c40f4d9a",
+        "sites/14/assets/viewer.js": "b655e1ce92f00b7c933420198109deacb15d7c916ed232577e4d235ec8d38e31",
+        "sites/14/assets/visit.js": "631dce8c69ca767d6173987b5dc0cdeffea0fcc702040ddf4e60f5b7424b60b2",
+        "sites/14/bank.html": "c7ce71a9fb59408ebaaff6408e3eb19f44a7b19306d07963249d56d2a0a8bab7",
+        "sites/14/channel.html": "c502442eae2b8b69e87f481554953f31d7a73cb79adff25448bf7fc7ec924ab6",
+        "sites/14/compare.html": "ff3080552615e867e504c68fd388d5c96c5d5803c58bf9026c110b58f6801c0d",
+        "sites/14/grains.html": "b6b8da2a4fbf382498763c1c894ba4974dcb7fa100c3fba2b74869db9ac6a61f",
+        "sites/14/index.html": "22dea08500e47467702d3eb3cf91d39aa23459ed66027690c0bdb5711626d4a0",
+        "sites/14/notebook.html": "6fe2ab735e8c5f38e86e233af85cb392047337a23d1d3fee8f44d49c44e35910",
+        "sites/14/specimen.html": "cae3c4a544bbbe0e116d41cb9bd3e060c9531097c44afeeb78647cfe7e0d24fc",
+        "source/14/CREDITS.md": "2ee2e13bcd00c9c7a4e66577b067a70f8c34d4a28085fc7d2926970fac9bc0b5",
+        "source/14/NOTES.md": "508e5001a40c1db1425c5953eb826ff8e3a3eb7af98ba84c09572d6a23d660ae",
+        "source/14/brief.txt": "53a99fac7057343082871a5212195e98c9346c1467dc1340560d3772bb4f219f",
+        "source/14/checks/a11y.mjs": "72c24774b9738ca7c65e3e122ea12b080c167360e65a0b9d159ebc0013130cd2",
+        "source/14/checks/flows.mjs": "ff1e0fbb97a2a630053a3a0f585feb9974052e2eb68e3a96d1f6148f13b054e4",
+        "source/14/checks/layout.mjs": "15cfc92f91f80b6383f677166b6cd4938f800b61f983867ad1010af9452fc691",
+        "source/14/checks/package-lock.json": "b075d35819787314704526bec2f56c1b9452b1b8318e89a338ca14737801bfed",
+        "source/14/checks/package.json": "c8515512bcca8df21d8943e0e7bdd0c94a5146588e3d638f3a5d671100e65d7a",
+        "source/14/checks/pairs.mjs": "75a6b7da9d7ef0b3a6699d564a051b168651fb564de7d7cfb83cfe82bc0d9f9b",
+        "source/14/checks/tasks/inspect-study.json": "8f0b15cd47d17e052e518e2338d85fb93ac7f07a5e50e48fe707132ba73e657d",
+        "source/14/checks/tasks/modify-compare.json": "5d6398de386d7d0c8ebc8cc8a46a7d5eb138fc585737c14cc23e9238d4cc3ca5",
+        "source/14/checks/tasks/pick.json": "7a53faa1d2a5b763f00d5123494e128050c5656e3bf32c57d45a634bba601584",
+        "source/14/checks/touch.mjs": "cd3d0f0a05491fb319803ba260070c82242924c3f8e6b25bba95740bf4567147",
+        "source/14/source/build.mjs": "e09820e566a20e6a39f1ee5b1af550023a83b09438d7763bdfc177abbd6f5d2c",
+        "source/14/source/check.mjs": "9df451443664e11cdb8dd35933da2fdce0b1e0eead2ea0eec946c5073e3a7ec7",
+        "source/14/source/grain-key.mjs": "19900a4c21bca42fbc812755d78a781d31d56790c1feecfca27460d741ba65b3",
+        "source/14/source/home.mjs": "0ed268ad019e7484b57845376643d7ebb49c095134c6e96c7cc6e8e012e27ab2",
+        "source/14/source/notebook.mjs": "5e1c30c1129d1d57277389dac087922172051cf9dd91637ff6b095d5c8232531",
+        "source/14/source/parts.mjs": "602b9bf4875df9d81782100a14d24abfe3e99f3e98ac20eb65ebb8d8e037b20c",
+        "source/14/source/plates/bank.png": "cef1713183d35e53359d1ea4eaa9d3b9e935efe5f9a0b651e87bb9e912441228",
+        "source/14/source/plates/channel.png": "8295ff92a12af38945678a998ed1abdfc8c1062c1d25ef3a41238f4bb3d174d8",
+        "source/14/source/plates/formation.png": "8ef6354255ca6d24adf4f6e80d864c3b506f9132cb0626adb01e3f26f902960d",
+        "source/14/source/plates/grains.png": "706fec7b68d588be114c20b6a3b91277e84640d616021e74e65255810dc87288",
+        "source/14/source/plates/notebook.png": "e24ccbef511e4ff5a5cf0df7b08ec21d3cad7dff3877a812517dc78bfa2bc444",
+        "source/14/source/plates/tray.png": "74386786abee1de70c01f332b8d96340af36344dd20e9805c88495d463a49785",
+        "source/14/source/specimens.mjs": "870a9757c5fe568f20d9089013c575f0213c70b49df4ca52e58b42b23d2ff8ce",
+        "source/14/source/study.mjs": "dbd74198e5ca5377ad63841092cb565d3608fcfa649954023d9c438c38782f23"
+      },
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "frozenAt": "2026-12-19T17:03:03+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "direction": "Mosaic",
+      "reproductionCommand": "node '../../.agents/skills/design-taste-frontend/scripts/style.mjs' site \"Digital exhibition of river sediments, three original visual studies from an aerial view of a braided river through a cross section of its banks to grains under a microscope, explore the artwork at each scale, compare specimens and read the field notebook\" --media work --from mosaic --start --type --story --scene auto --views 9 --pool 3 --seed 745861501 --words ../../.taste-skill/words.json",
+      "rawHandoffFiles": 62,
+      "siteBytesPreserved": true,
+      "linkAudit": {
+        "sourceFiles": 36,
+        "htmlFiles": 7,
+        "localReferences": 315,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "15",
@@ -14887,7 +14980,7 @@
     },
     {
       "id": "19",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -14900,10 +14993,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -14913,7 +15006,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "20",

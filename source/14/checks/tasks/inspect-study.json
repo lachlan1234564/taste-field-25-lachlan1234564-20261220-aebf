@@ -1,0 +1,1 @@
+[["tap","[data-pin='0']"],["see",".observation","A gravel bar"],["see",".zoom-level","2×"],["tap","[data-tool='expand']"],["see","dialog[open] .tools"],["key","Escape"],["see","[data-tool='expand']:focus"],["tap","[data-tool='reset']"],["see",".zoom-level","1×"]]

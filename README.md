@@ -37,12 +37,12 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 11 | complete | [Open](sites/11/index.html) | [Source](source/11/) | [Evidence](proof/11/) |
 | 12 | complete | [Open](sites/12/index.html) | [Source](source/12/) | [Evidence](proof/12/) |
 | 13 | complete | [Open](sites/13/index.html) | [Source](source/13/) | [Evidence](proof/13/) |
-| 14 | incomplete | — | — | — |
+| 14 | incomplete | [Open](sites/14/index.html) | [Source](source/14/) | — |
 | 15 | incomplete | — | — | — |
 | 16 | complete | [Open](sites/16/index.html) | [Source](source/16/) | [Evidence](proof/16/) |
 | 17 | incomplete | — | — | — |
 | 18 | incomplete | — | — | — |
-| 19 | unstarted | — | — | — |
+| 19 | incomplete | — | — | — |
 | 20 | unstarted | — | — | — |
 | 21 | unstarted | — | — | — |
 | 22 | unstarted | — | — | — |
@@ -69,6 +69,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 11 | Roles returned two null fields. The copied local cURL target returned HTTP 200 and the displayed Markdown exactly. Quickstart ran the JavaScript example. At both widths 500, 501 and 10,000 pages cost $0, $0.002 and $19. | The open question invites a support task. The answer takes another step. The inspector ties missing values directly to the original HTML, and the last row lets a visitor copy the current request. |
 | 12 | The same dates carried from Garten (€354) through See (€438) to Dach (€276). Editing the draft to one night in Dach changed the price to €92, used singular wording and dropped the step-free claim. The copy matched the draft at both widths. | The €28 saving and step-free access appear beside the date section. The last section lets guests prepare specific questions before opening the draft. |
 | 13 | Changing the day cleared the time and disabled review while retaining Malik, 45 minutes and €48. Choosing Toni and switching by keyboard gave 30 minutes and €34. Escape returned focus to the slot, and Back reopened the choices at both widths. | The captions connect each cut to the person who did it. The desktop midpoint crops most of the examples. The phone keeps the beard and its caption together. Hours and booking links are easy to find at the end. |
+| 14 | No task result recorded. | — |
 | 16 | Switching flavours kept two bottles and changed delivery-inclusive estimates from €53 to €63. The bag charged €5 on €58 of merchandise. A mixed €77 subtotal removed the fee. Undo and reload preserved the recalculated totals on both screens. | The estimate below Add to bag makes the fee visible before purchase. The focaccia pairing leads to the mild oil. The delivery example near the footer helps price a mixed order. |
 
 ## Method and rights

@@ -1,0 +1,1 @@
+[["tap","#swap"],["see","[data-value=left-size]","0.024 mm"],["see","[data-value=right-size]","6 mm"],["tap","#swap"],["see","[data-value=right-size]","0.024 mm"],["see","#difference","250 times"]]
