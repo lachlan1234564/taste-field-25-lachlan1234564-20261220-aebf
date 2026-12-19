@@ -3343,6 +3343,7 @@
         "sites/03/tickets.html",
         "sites/03/auswahl.html"
       ],
+      "initialDrawError": "Count all photos or works with --views N. Include opening options. Use --story and --media photo or work on a page.",
       "linkAudit": {
         "sourceFiles": 42,
         "htmlFiles": 7,
@@ -15912,6 +15913,69 @@
         "sites/15/carta.html",
         "sites/15/recogida.html"
       ],
+      "categoryLinkChecks": [
+        {
+          "width": 1440,
+          "category": "pan",
+          "link": "/sites/15/carta.html#pan",
+          "selected": "pan",
+          "visible": [
+            "pan"
+          ],
+          "items": 3
+        },
+        {
+          "width": 1440,
+          "category": "bebidas",
+          "link": "/sites/15/carta.html#bebidas",
+          "selected": "bebidas",
+          "visible": [
+            "bebidas"
+          ],
+          "items": 4
+        },
+        {
+          "width": 1440,
+          "category": "bolleria",
+          "link": "/sites/15/carta.html#bolleria",
+          "selected": "bolleria",
+          "visible": [
+            "bolleria"
+          ],
+          "items": 4
+        },
+        {
+          "width": 390,
+          "category": "pan",
+          "link": "/sites/15/carta.html#pan",
+          "selected": "pan",
+          "visible": [
+            "pan"
+          ],
+          "items": 3
+        },
+        {
+          "width": 390,
+          "category": "bebidas",
+          "link": "/sites/15/carta.html#bebidas",
+          "selected": "bebidas",
+          "visible": [
+            "bebidas"
+          ],
+          "items": 4
+        },
+        {
+          "width": 390,
+          "category": "bolleria",
+          "link": "/sites/15/carta.html#bolleria",
+          "selected": "bolleria",
+          "visible": [
+            "bolleria"
+          ],
+          "items": 4
+        }
+      ],
+      "categoryLinkNote": "The three static fragment flags select menu filters in JavaScript. Each opened the matching category at both widths.",
       "linkAudit": {
         "sourceFiles": 56,
         "htmlFiles": 3,
@@ -17260,9 +17324,10 @@
     }
   ],
   "reviewToolsSHA256": {
-    "review/README.md": "9014a569299f4784bf1015bcac9c7077de41c4bf9e5deb870d97acd11dc3eb60",
+    "review/README.md": "c9f89612a34f0a7c6da09f779b99cc4949036345bdf78124be163004297340a7",
     "review/audit.mjs": "f520b6216affbd24f90b2f44b3c58e015f23edb79f175ddb37dae413fa17163f",
     "review/browser.mjs": "7c6ecd42b0b36cfe5eb8cfac50e734f755b716f87df8969f4254d036e9ca1f7e",
+    "review/check-categories.mjs": "46fcea285f8e4fdd8cbd7ef1bf9bb00aa2d289bb831cc05a91389a1b2675208e",
     "review/http.mjs": "7a53ab557001583dee44a4f2fa0d9eb570ef5f7623bace01c30ff0ca913b8e22",
     "review/replay.mjs": "fc0fbc53f2641f6b0e8424dcffb57cd64eadd46bda84444938acdc61809ba5b5"
   }
