@@ -1,0 +1,108 @@
+import {launch,assert,wait} from './browser.mjs';
+
+const hosted = process.argv.includes('--hosted');
+const browser = await launch({hosted});
+try {
+  const t = await browser.context(390,844,{touch:true,dark:true});
+  const {js,tap,go,ready,text,value,focused,input,key,until,visible,call} = t;
+  const select = async id => {
+    await js(room=>{ const field=document.getElementById('zimmerwahl');field.value=room;field.dispatchEvent(new Event('change',{bubbles:true})); },id);
+  };
+  const reload = async file => {
+    const start = await js(()=>performance.timeOrigin);
+    await call('Page.reload',{ignoreCache:true});
+    await until(s=>performance.timeOrigin!==s,start);
+    await ready(file);
+  };
+  const rate = async (count,price) => {
+    assert.equal(await text('[data-price]'),price+' €');
+    assert.equal(await text('[data-price-label]'),'Gesamtpreis für '+count+(count===1?' Nacht':' Nächte'));
+  };
+  await go('index.html?zimmer=see&anreise=2032-02-28&abreise=2032-03-01#zimmer');
+  await rate(2,292);
+  assert.deepEqual(await js(()=>[...document.querySelectorAll('[data-rate]')].map(el=>el.innerText)),['236 €','292 €','184 €']);
+  await tap('.room-photo');
+  await until(()=>document.querySelector('#bilder [data-photo-title]').textContent==='Zimmer See');
+  await tap('#bilder [data-close]');
+  assert(await focused('.room-photo'));
+  await tap('.room-actions [data-detail]');
+  await ready('see.html');
+  await rate(2,292);
+  await input('#abreise','31.02.2032');
+  await tap('.detail-task .button');
+  assert(await focused('#abreise'));
+  assert(await visible('#abreise-fehler'));
+  await input('#abreise','03.03.2032');
+  await rate(4,584);
+  await tap('.detail-task .button');
+  await ready('anfrage.html');
+  await rate(4,584);
+  await select('dach');
+  await input('#abreise','02.03.2032');
+  await rate(3,276);
+  await tap('input[value=faehre]');
+  await reload('anfrage.html');
+  assert.equal(await value('#zimmerwahl'),'dach');
+  await rate(3,276);
+  assert(await js(()=>document.querySelector('input[value=faehre]').checked));
+  await tap('#erstellen');
+  const draft = await value('#anfragetext');
+  assert(draft.includes('mir den Fußweg') && draft.includes('Zimmer Dach'));
+  await tap('#bearbeiten');
+  await tap('.back-link');
+  await ready('index.html');
+  await rate(3,276);
+  await tap('.room-rates label:has(input[value=garten])');
+  await rate(3,354);
+  await tap('.room-actions [data-detail]');
+  await ready('garten.html');
+  await input('#abreise','05.03.2032');
+  await rate(6,708);
+  await js(()=>history.back());
+  await ready('index.html');
+  await wait(150);
+  assert.equal(await value('#abreise'),'05.03.2032');
+  await rate(6,708);
+  console.log('PASS',hosted?'hosted':'file','reversed edits, in-place correction, leap day, reload and Back');
+
+  await go('anfrage.html?zimmer=garten&anreise=2032-10-30&abreise=2032-11-01');
+  await rate(2,236);
+  await input('#anreise','31.12.2032');
+  await input('#abreise','01.01.2033');
+  await rate(1,118);
+  await tap('[data-calendar=anreise]');
+  await key('PageUp');
+  await key('PageDown');
+  await key('Escape');
+  assert.equal(await value('#anreise'),'31.12.2032');
+  await go('index.html?zimmer=unbekannt&fragen=unbekannt&anreise=01.01.2000&abreise=0');
+  assert.equal(await value('#zimmerwahl'),'garten');
+  assert.equal(await text('[data-price-label]'),'Preis pro Nacht');
+  assert(!await js(()=>document.querySelector('input[name=frage]:checked')));
+  assert(await visible('#anreise-fehler'));
+  await go('anfrage.html?zimmer=see');
+  await tap('#erstellen');
+  assert(await visible('#anreise-fehler') && !await visible('#entwurf'));
+  assert.deepEqual(t.errors,[]);
+  console.log('PASS',hosted?'hosted':'file','autumn clock change, new year, calendar cancel and invalid link data');
+  await t.close();
+
+  const off = await browser.context(1024,768,{reduced:true});
+  await off.call('Page.addScriptToEvaluateOnNewDocument',{source:`Object.defineProperty(window,'sessionStorage',{get:()=>{throw new Error('Unavailable')}})`});
+  await off.go('index.html');
+  await off.tap('.room-rates label:has(input[value=see])');
+  await off.input('#anreise','27.03.2032');
+  await off.input('#abreise','30.03.2032');
+  await off.tap('.room-actions [data-detail]');
+  await off.ready('see.html');
+  assert.equal(await off.value('#abreise'),'30.03.2032');
+  await off.tap('.detail-task .button');
+  await off.ready('anfrage.html');
+  assert.equal(await off.text('[data-price]'),'438 €');
+  await off.tap('#erstellen');
+  assert((await off.value('#anfragetext')).includes('438 €'));
+  assert.deepEqual(off.errors,[]);
+  console.log('PASS',hosted?'hosted':'file','relative stay links with tab storage unavailable');
+  await off.close();
+} finally {await browser.close();}
+

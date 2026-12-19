@@ -1,0 +1,15 @@
+[
+  ["tap", "#erstellen"],
+  ["see", "#anreise-fehler", "Bitte wählen Sie die Anreise."],
+  ["tap", "#anreise"],
+  ["type", "27.03.2032"],
+  ["tap", "#abreise"],
+  ["type", "30.03.2032"],
+  ["see", "[data-price]", "354 €"],
+  ["tap", "label:has(input[value='fruehstueck'])"],
+  ["tap", "#erstellen"],
+  ["see", "#draft-heading", "Ihre Anfrage"],
+  ["tap", "#bearbeiten"],
+  ["scroll", "[data-price]"],
+  ["see", "[data-price]", "354 €"]
+]

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Zimmer und Reisedaten wählen, Gesamtpreis berechnen und eine Anfrage für Haus Ufer vorbereiten.">
+  <meta name="theme-color" content="#f9f8f1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; style-src 'self' 'unsafe-inline'">
+  <title>Anfrage vorbereiten · Haus Ufer</title>
+  <link rel="icon" href="assets/haus.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="assets/menu.css">
+  <link rel="stylesheet" href="assets/body.css">
+  <link rel="stylesheet" href="assets/stay.css">
+  <link rel="stylesheet" href="assets/viewer.css">
+  <link rel="stylesheet" href="assets/reflow.css">
+  <script defer src="assets/data.js"></script>
+  <script defer src="assets/menu.js"></script>
+  <script defer src="assets/photos.js"></script>
+  <script defer src="assets/calendar.js"></script>
+  <script defer src="assets/stay.js"></script>
+</head>
+<body id="haus" class="request">
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="masthead">
+    <a href="index.html" class="brand" rel="home" aria-label="Haus Ufer, Startseite"><img src="assets/haus.svg" alt="" width="54" height="50">Haus Ufer</a>
+    <nav class="menu" id="navigation" aria-label="Hauptnavigation">
+      <a href="index.html#haus">Das Haus</a>
+      <a href="index.html#zimmer">Zimmer &amp; Preise</a>
+      <a href="index.html#lage">Frühstück &amp; Lage</a>
+    </nav>
+    <a class="quick" href="anfrage.html" data-stay-link aria-current="page"><svg aria-hidden="true" class="icon i-calendar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.1"/><path d="M7.8 3v4m8.4-4v4M4.4 10.2h15.2"/></svg><span>Anfragen</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Menü öffnen" aria-controls="navigation" hidden><svg aria-hidden="true" class="icon i-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M2 16h20"/></svg><svg aria-hidden="true" class="icon i-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </header>
+  <main id="inhalt">
+    <noscript>Für Bildergalerie, Preisberechnung und Entwurf aktivieren Sie bitte JavaScript. Die Zimmer finden Sie auch in der Fußzeile.</noscript>
+    <div class="request-page">
+    <a class="back-link" href="index.html#zimmer"><svg aria-hidden="true" class="icon i-left" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6 6-6-6 6-6"/></svg>Zimmer vergleichen</a>
+    <div class="request-grid">
+      <section id="planung" aria-labelledby="plan-heading">
+        <h1 class="ts-title" id="plan-heading">Anfrage vorbereiten</h1>
+        <p class="request-lead">Hier entsteht Ihr Text zum Kopieren. Es wird nichts verschickt oder reserviert.</p>
+        <div class="request-fields" role="form" aria-label="Zimmeranfrage">
+          <div class="field room-field">
+    <label for="zimmerwahl">Zimmer</label>
+    <div class="field-control">
+      <select id="zimmerwahl" name="zimmer">
+        <option value="garten">Garten · 2 Personen · 118 € pro Nacht</option>
+        <option value="see">See · 2 Personen · 146 € pro Nacht</option>
+        <option value="dach">Dach · 1 Person · 92 € pro Nacht</option>
+      </select><svg aria-hidden="true" class="icon i-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+  </div>
+          <div class="date-fields">
+    <div class="field">
+        <label for="anreise">Anreise</label>
+        <div class="field-control date-control">
+          <input id="anreise" name="anreise" type="text" inputmode="numeric" autocomplete="off" placeholder="TT.MM.JJJJ" required aria-describedby="anreise-fehler" maxlength="10">
+          <button type="button" class="date-open" data-calendar="anreise" aria-haspopup="dialog" aria-label="Kalender für die Anreise öffnen"><svg aria-hidden="true" class="icon i-calendar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.1"/><path d="M7.8 3v4m8.4-4v4M4.4 10.2h15.2"/></svg></button>
+        </div>
+        <p class="error" id="anreise-fehler" role="alert" hidden></p>
+      </div>
+    <div class="field">
+        <label for="abreise">Abreise</label>
+        <div class="field-control date-control">
+          <input id="abreise" name="abreise" type="text" inputmode="numeric" autocomplete="off" placeholder="TT.MM.JJJJ" required aria-describedby="abreise-fehler" maxlength="10">
+          <button type="button" class="date-open" data-calendar="abreise" aria-haspopup="dialog" aria-label="Kalender für die Abreise öffnen"><svg aria-hidden="true" class="icon i-calendar" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.1"/><path d="M7.8 3v4m8.4-4v4M4.4 10.2h15.2"/></svg></button>
+        </div>
+        <p class="error" id="abreise-fehler" role="alert" hidden></p>
+      </div>
+  </div>
+          <div class="cost" role="status" aria-live="polite" aria-atomic="true">
+    <div class="cost-main"><span data-price-label>Preis pro Nacht</span><strong data-price>118 €</strong></div>
+    <p data-calculation>Garten für 2 Personen, Frühstück inklusive.</p>
+  </div>
+          <fieldset class="questions">
+    <legend>Wonach möchten Sie fragen?</legend>
+    <label><input type="checkbox" name="frage" value="ankunft"><span><svg aria-hidden="true" class="icon i-check" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></span>Anreisezeit</label>
+    <label><input type="checkbox" name="frage" value="fruehstueck"><span><svg aria-hidden="true" class="icon i-check" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></span>Frühstückszeit</label>
+    <label><input type="checkbox" name="frage" value="faehre"><span><svg aria-hidden="true" class="icon i-check" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></span>Weg zur Fähre</label>
+  </fieldset>
+          <div class="field">
+            <label for="nachricht">Ihre Nachricht <span>(optional)</span></label>
+            <textarea id="nachricht" rows="3" placeholder="Was möchten Sie uns noch sagen?" maxlength="1800"></textarea>
+          </div>
+          <div class="field">
+            <label for="name">Ihr Name <span>(optional)</span></label>
+            <input id="name" type="text" autocomplete="off" maxlength="120">
+          </div>
+          <button class="button" type="button" id="erstellen">Entwurf erstellen</button>
+          <p class="small-note">Diese Demo prüft keine Verfügbarkeit. Ihre Angaben bleiben in diesem Browser.</p>
+        </div>
+      </section>
+      <section id="entwurf" hidden aria-labelledby="draft-heading">
+        <h1 class="ts-title" id="draft-heading" tabindex="-1">Ihre Anfrage</h1>
+        <p class="request-lead">Ihr Entwurf ist fertig. Es wurde nichts verschickt oder gebucht.</p>
+        <label class="sr-only" for="anfragetext">Text der Anfrage</label>
+        <textarea readonly id="anfragetext" rows="14"></textarea>
+        <div class="form-actions">
+          <button class="button" type="button" id="kopieren"><svg aria-hidden="true" class="icon i-copy" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="7" width="13" height="14" rx="1.8"/><path d="M16 4V3H5a1.5 1.5 0 0 0-1.5 1.5V17h1"/></svg>Text kopieren</button>
+          <button class="text-link" type="button" id="bearbeiten">Angaben ändern</button>
+        </div>
+        <p class="copy-status" role="status"></p>
+      </section>
+      <aside class="stay-preview" aria-label="Ihr Aufenthalt" data-stay-preview>
+    <div class="stay-image" data-stay-image><img src="assets/fotos/maulbeerzimmer.jpg" srcset="assets/fotos/maulbeerzimmer-480.webp 480w, assets/fotos/maulbeerzimmer-800.webp 800w, assets/fotos/maulbeerzimmer-1200.webp 1200w, assets/fotos/maulbeerzimmer-1600.webp 1600w, assets/fotos/maulbeerzimmer.jpg 1920w" sizes="(max-width: 760px) 90vw, 37vw" width="1920" height="1281" alt="Grünes Zimmer mit Holzdielen, einem Schreibtisch am Fenster und einem Bett mit grüner Decke" decoding="async" ></div>
+    <div class="stay-about"><h2 class="ts-title" data-room-name>Zimmer Garten</h2>
+      <p><span data-stay-facts>2 Personen</span><span data-step-free>&nbsp;· Stufenlos</span><span class="includes">Frühstück inklusive</span></p>
+      <a class="text-link" data-detail href="garten.html">Zimmer ansehen</a>
+    </div>
+  </aside>
+    </div>
+  </div>
+  </main>
+  <footer class="ts-end">
+    <div class="ts-identity"><a href="index.html" class="brand" rel="home" aria-label="Haus Ufer, Startseite"><img src="assets/haus.svg" alt="" width="54" height="50">Haus Ufer</a><p>Gmunden am Traunsee<br>Österreich</p></div>
+    <nav class="ts-routes" aria-label="Zimmer">
+      <a href="garten.html" data-room-link="garten">Zimmer Garten</a>
+      <a href="see.html" data-room-link="see">Zimmer See</a>
+      <a href="dach.html" data-room-link="dach">Zimmer Dach</a>
+    </nav>
+    <nav class="ts-service" aria-label="Aufenthalt">
+      <a href="index.html#zimmer">Zimmer &amp; Preise</a>
+      <a href="index.html#lage">Frühstück &amp; Lage</a>
+      <a href="anfrage.html" data-stay-link>Anfrage vorbereiten</a>
+    </nav>
+    <div class="ts-terms"><a href="bildnachweise.html">Bildnachweise</a><span>Lokale Demoversion</span></div>
+    <a href="#haus" class="circle to-top" aria-label="Zurück nach oben"><svg aria-hidden="true" class="icon i-up" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a>
+  </footer>
+  <dialog class="viewer" id="bilder" aria-label="Bilder von Haus Ufer">
+    <div class="viewer-shell">
+      <div class="viewer-top"><p aria-live="polite"><span data-counter></span><span data-photo-title></span></p>
+        <button class="circle" type="button" data-close aria-label="Bilder schließen" autofocus><svg aria-hidden="true" class="icon i-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+      <div class="viewer-stage" data-stage></div>
+      <div class="viewer-bottom"><div class="arrows">
+    <button type="button" class="circle" data-back aria-label="Vorheriges Bild"><svg aria-hidden="true" class="icon i-left" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6 6-6-6 6-6"/></svg></button>
+    <button type="button" class="circle" data-forward aria-label="Nächstes Bild"><svg aria-hidden="true" class="icon i-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+  </div>
+        <div class="thumbs" role="group" aria-label="Bild auswählen"><button type="button" data-thumb="hof-a" aria-label="Im Hof"><img loading="lazy" src="assets/fotos/hof-a-480.webp" width="72" height="48" alt=""></button><button type="button" data-thumb="maulbeerzimmer" aria-label="Zimmer Garten"><img loading="lazy" src="assets/fotos/maulbeerzimmer-480.webp" width="72" height="48" alt=""></button><button type="button" data-thumb="zimmer" aria-label="Zimmer See"><img loading="lazy" src="assets/fotos/zimmer-480.webp" width="72" height="48" alt=""></button><button type="button" data-thumb="garten" aria-label="Die Gartenseite"><img loading="lazy" src="assets/fotos/garten-480.webp" width="72" height="48" alt=""></button><button type="button" data-thumb="kueche" aria-label="In der Küche"><img loading="lazy" src="assets/fotos/kueche-480.webp" width="72" height="48" alt=""></button><button type="button" data-thumb="hof-b" aria-label="Am Eingang"><img loading="lazy" src="assets/fotos/hof-b-480.webp" width="72" height="48" alt=""></button></div>
+        <small>Foto von R.List · <span>CC BY-SA 4.0</span><br><a href="bildnachweise.html">Bildnachweise</a></small>
+      </div>
+      <p role="status" class="viewer-status"></p>
+    </div>
+  </dialog>
+  <dialog id="kalender" class="calendar" aria-labelledby="kalender-titel">
+  <header><h2 class="ts-title" id="kalender-titel" aria-live="polite">Anreise wählen</h2><button type="button" class="circle" aria-label="Kalender schließen" data-close><svg aria-hidden="true" class="icon i-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></header>
+  <div class="month-nav">
+    <button class="circle" data-previous type="button" aria-label="Vorheriger Monat"><svg aria-hidden="true" class="icon i-left" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6 6-6-6 6-6"/></svg></button>
+    <span id="monat" aria-live="polite"></span>
+    <button class="circle" data-next type="button" aria-label="Nächster Monat"><svg aria-hidden="true" class="icon i-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+  </div>
+  <div class="calendar-days" role="grid" aria-labelledby="monat"></div>
+  <div class="calendar-actions"><button type="button" class="text-link" data-clear>Datum löschen</button><button type="button" class="text-link" data-first>Heute</button></div>
+</dialog>
+</body>
+</html>

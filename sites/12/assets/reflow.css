@@ -1,0 +1,85 @@
+/* Keep text readable in hosts that recolour the document background. */
+main,.ts-end,.masthead .brand,.masthead .menu,.masthead .nav-toggle {
+  color: var(--ink);
+  background-color: var(--paper);
+}
+.masthead .quick { background-color: var(--paper); }
+.masthead .quick[aria-current=page] { background-color: var(--ink); color: var(--paper); }
+@media (hover:hover) {
+  .masthead .quick:hover { background-color: var(--ink); color: var(--paper); }
+}
+:where(.request-grid,.detail-hero,.detail-task,.more-rooms,.records,.end-window,.ending,.ts-end,.piece-8,.field) > * { min-width: 0; }
+:where(h1,h2,p,legend,button,.button,.ts-end) { overflow-wrap: anywhere; }
+.button { max-width: 100%; }
+@media (max-width: 22rem) {
+  .work figcaption { flex-wrap: wrap; }
+  .gallery-steps,.counter { flex-flow: row wrap; white-space: nowrap; }
+  .questions label { width: 100%; }
+  .request-page .stay-preview { align-items: flex-start; }
+  .request-grid h1 { font-size: min(2.22rem, 11vw); }
+  .credits h1 { font-size: min(2.25rem, 11.7vw); }
+  .piece-4 .context h2 { font-size: min(2.05rem,10vw); }
+  .detail-intro h1 { font-size: min(2.54rem, 12vw); }
+  .more-rooms h2 { font-size: min(1.92rem,10vw); }
+  .date-fields { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 19.75rem) {
+  :root { --side: 5.5vw; --inset: var(--side); --gap: 1.1rem; --block: 2rem; }
+  body { overflow-wrap: anywhere; hyphens: auto; }
+  .menu a,.brand,.button,.back-link,.room-rates label { hyphens: none; }
+  .quick { margin-left: 0; }
+  .masthead { gap: .62rem; }
+  .masthead .brand { margin-inline-end: auto; }
+  .nav-toggle { margin-right: 0; }
+  .masthead .menu a { margin-left: .44em; }
+  .brand { font-size: min(1.3rem,10.4vw); }
+  .work figcaption { padding: 0; gap: .25rem 0; }
+  .gallery-steps { justify-content: space-between; width: 100%; }
+  .gallery-steps .arrows { gap: .32rem; }
+  .intro .button { gap: .46em; }
+  .button { padding: .84rem 5vw; border-radius: 1.7rem; }
+  .circle { width: clamp(44px,2.5rem,17vw); }
+  .intro .title { font-size: 9.2vw; }
+  .ts-salon .drawing { margin: 0 0 2.7vw; }
+  .ts-salon .intro .context { font-size: 1rem; }
+  h2,.piece-4 .context h2,.piece-7 h2 { font-size: min(2rem, 11vw); }
+  .ts-flow .piece-2 .room-rates label {
+    grid-template-columns: auto minmax(0,1fr) auto;
+    grid-template-areas: "dot name price" ". count count";
+    row-gap: .32rem;
+    column-gap: .4rem;
+  }
+  .room-rates .radio-dot { grid-area: dot; width: .9em; }
+  .room-rates .choice-name { grid-area: name; font-size: 1.1rem; }
+  .room-rates .choice-price { grid-area: price; font-size: 1rem; }
+  .room-rates .choice-detail { grid-area: count; }
+  .room-actions,.form-actions { flex-direction: column; align-items: stretch; }
+  .room-actions .button { padding-inline: .4rem; }
+  .room-actions .text-link,.form-actions .text-link { text-align: center; }
+  .key-art { position: relative; margin-bottom: 1rem; }
+  .tc-copy .steamer { position: static; width: 45%; margin-bottom: .65rem; }
+  .piece-8 .stay-preview,.request-page .stay-preview { flex-direction: column; align-items: stretch; }
+  .piece-8 .stay-preview .stay-image,.request-page .stay-image { width: 100%; aspect-ratio: 1920/1281; }
+  .ts-end { grid-template-areas: "identity" "routes" "service" "terms" "top"; grid-template-columns: minmax(0,1fr); }
+  .ts-end .ts-identity,.ts-end .to-top { justify-self: start; width: fit-content; }
+  .ts-identity .brand { font-size: min(1.4rem, 10.4vw); }
+  .ts-end .to-top { width: 2.5rem; }
+  .other-options a { grid-template-columns: minmax(0,1fr) auto; }
+  .other-options img { grid-column: 1/-1; }
+  .other-options .icon { display: none; }
+  .credits ul { grid-template-columns: 1fr; }
+  .calendar { font-size: min(1rem, 5.1vw); padding: 4vw; }
+  .calendar h2 { font-size: min(1.5rem, 8vw); }
+  .calendar :is(.text-link, .month-nav, [role=columnheader]) { font-size: inherit; }
+  .calendar .circle { width: 13vw; margin: 0; }
+  .calendar :is(header, .month-nav, .calendar-actions) { gap: .5em; }
+  .viewer-shell { padding: .4rem; gap: .5rem; }
+  .viewer-top, .viewer-top p, .viewer-bottom, .thumbs { gap: .36rem; flex-wrap: wrap; }
+  .viewer-bottom { grid-template-columns: 1fr; }
+  .viewer-bottom small { text-align: start; }
+  .viewer-top p { font-size: .85rem; max-width: 66%; }
+  .thumbs { display: none; }
+  .field-control select { padding-inline: .35rem 1.72rem; text-overflow: ellipsis; }
+  .room-field .icon { width: .87em; right: .34em; }
+}
+

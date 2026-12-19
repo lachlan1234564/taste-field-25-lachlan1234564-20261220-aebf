@@ -45,6 +45,10 @@ for(const entry of all.sites){
   else matches[entry.prescribedSeed]=entry.inputs
  }
 }
+if(process.argv.includes('--files')){
+ console.log('Checked '+n+' files, matched inputs and manifest references.')
+ process.exit(0)
+}
 const srv=await serve(results)
 const browser=await chromium.launch({channel:'chrome',headless:true})
 try{

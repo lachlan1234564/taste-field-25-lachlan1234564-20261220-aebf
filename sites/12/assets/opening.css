@@ -1,0 +1,102 @@
+/* Salon. Keep the landscape whole and align the little print with the title. */
+.ts-salon {
+  display: grid;
+  isolation: isolate;
+  margin-inline: var(--side);
+  padding-block: var(--top) clamp(3.7rem,5.3vw,6.8rem);
+  grid-template-columns: 56.5% minmax(0,1fr) 36.35%;
+  grid-template-rows: clamp(11.25rem,14.6vw,16.25rem) auto 1fr;
+  grid-template-areas: "drawing . other" "work . other" "work . intro";
+  align-items: start;
+}
+.ts-salon > * { min-width: 0; }
+.drawing {
+  grid-area: drawing;
+  justify-self: end;
+  align-self: center;
+  width: clamp(11rem, 17.6vw, 20rem);
+  margin: .8vw 10.7% 0 0;
+}
+.steamer { width: 100%; height: auto; }
+.ts-salon .other {
+  grid-area: other;
+  width: 47.3%;
+}
+.portrait { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; }
+.portrait img { object-fit: cover; object-position: 40% center; height: 100%; width: 100%; transform: scale(1.24); transform-origin: 50% 100%; }
+.intro {
+  grid-area: intro;
+  margin-block-start: clamp(1.7rem, 2.65vw, 3.2rem);
+}
+.intro .title {
+  font-size: min(5.52vw,6.28rem);
+  line-height: 1.015;
+}
+.intro .context {
+  font-size: clamp(1.08rem, 1.43vw, 1.58rem);
+  line-height: 1.44;
+  max-width: 35ch;
+  margin-top: clamp(1.05rem, 1.65vw, 1.8rem);
+}
+.intro .button { margin-top: clamp(1.45rem,2.12vw,2.65rem); }
+.ts-salon .work { grid-area: work; }
+.lead { width: 100%; aspect-ratio: 1920 / 1281; }
+.lead > img { width: 100%; height: 100%; }
+.work figcaption,.gallery-steps,.all-photos { display: flex; align-items: center; }
+.work figcaption {
+  justify-content: space-between;
+  margin-top: clamp(1rem,1.38vw,1.56rem);
+  column-gap: 1rem;
+  font-size: var(--small);
+}
+.gallery-steps { gap: 1.3rem; }
+.counter { font-variant-numeric: tabular-nums; word-spacing: .16em; }
+.all-photos { font-size: inherit; min-height: 44px; gap: .56em; }
+.all-photos .icon { width: 1.12em; height: 1.12em; }
+@media (hover:hover) {
+  .all-photos:hover { text-decoration: underline; text-underline-offset: .26em; }
+}
+@media (width > 760px) and (width > 47.5em) and (max-width: 1100px) {
+  .ts-salon { grid-template-columns: 55% minmax(0,1fr) 38.5%; grid-template-rows: 11.7rem auto 1fr; }
+  .intro .title { font-size: 5.92vw; }
+  .ts-salon .other { width: 46%; }
+  .drawing { margin-inline-end: 6%; }
+  .intro .context { font-size: 1.08rem; }
+  .intro .button { min-height: 3.2rem; }
+}
+@media (width > 760px) and (width > 47.5em) and (max-width: 880px) {
+  .ts-salon { grid-template-columns: 53% minmax(0,1fr) 41%; }
+  .ts-salon .other { width: 48%; }
+  .intro .title { font-size: 6.15vw; }
+}
+@media (width > 760px) and (width > 47.5em) and (min-aspect-ratio: 17/10) {
+  .ts-salon { grid-template-rows: clamp(11.1rem, 13.65vw, 16rem) auto 1fr; }
+  .ts-salon .other { width: 43%; }
+  .drawing { width: 16.5vw; max-width: 19rem; }
+  .intro { margin-top: 2.2vw; }
+}
+@media (max-width: 760px), (max-width: 47.5em) {
+  .ts-salon {
+    padding-block: clamp(1.9rem, 6.5vw, 3.8rem) clamp(2.75rem, 9vw, 4.5rem);
+    grid-template-columns: 1fr 36%;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas: "drawing other" "title other" "context context" "button button" "work work";
+  }
+  .drawing { align-self: end; justify-self: start; margin: 0 0 3.25vw; width: 33vw; }
+  .ts-salon .other { width: 100%; align-self: stretch; }
+  .portrait { height: 100%; aspect-ratio: 3/4; }
+  .portrait img { position: absolute; inset: 0; }
+  .intro { display: contents; }
+  .intro .title { grid-area: title; align-self: end; font-size: 9.4vw; line-height: 1.02; }
+  .intro .context { grid-area: context; margin-top: 1.3rem; font-size: clamp(1.052rem, 3.1vw, 1.28rem); max-width: 43ch; }
+  .intro .button { grid-area: button; margin-top: 1.2rem; justify-self: start; }
+  .ts-salon .work { margin-top: clamp(2rem,7vw,3.65rem); }
+  .work figcaption { margin-top: .8rem; }
+  .gallery-steps { gap: 1rem; }
+  .gallery-steps .arrows { gap: .48rem; }
+}
+@media (max-width: 360px) {
+  .work figcaption { gap: .35rem; font-size: .9rem; }
+  .gallery-steps { gap: .65rem; }
+}
+

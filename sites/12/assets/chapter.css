@@ -1,0 +1,65 @@
+/* A shared photograph spread between the price and the arrival questions.
+   The pictures can extend into each other's space, never into the copy. */
+[data-taste-chapter=field] {
+  --lead: 0;
+  --close: 0;
+  --wall: min(83.2vw,94rem);
+  --split: min(6.2vw,6.7rem);
+  --frame: calc(.36 * var(--wall));
+  display: grid;
+  grid-template-columns: 1.19fr 1fr;
+  gap: var(--split);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  padding: calc(var(--block) * .86) var(--inset) var(--block);
+  background: #e9ede7;
+  color: var(--ink);
+}
+[data-taste-chapter=field] section { min-width: 0; position: relative; }
+.tc-art { height: var(--frame); position: relative; }
+.tc-art img { display: block; width: 100%; height: 100%; object-fit: cover; position: absolute; inset-block: 0; }
+.tc-copy { padding-top: clamp(2rem,3.2vw,4rem); }
+.tc-copy h2 { font-size: clamp(2.4rem,3.8vw,4.5rem); }
+.tc-copy h2 br { display: none; }
+.tc-copy p { max-width: 40ch; margin: 1em 0 .65em; }
+.tc-copy .text-link { text-align: start; }
+.tc-copy .text-link[aria-pressed=true] { text-decoration-style: double; }
+@media (width > 760px) and (width > 47.5em) {
+  [data-taste-chapter=field] section:first-child .tc-art img {
+    left: 0;
+    width: calc(100% + (var(--wall) - 100%) * var(--lead));
+    max-width: none;
+    object-position: 53% 57%;
+    z-index: 2;
+  }
+  [data-taste-chapter=field] section + section .tc-art img {
+    right: 0;
+    width: calc(100% + (var(--wall) - 100%) * var(--close));
+    max-width: none;
+    object-position: 50% 52%;
+  }
+  [data-taste-chapter=field][data-out] section + section .tc-art img { z-index: 3; }
+  [data-taste-chapter=field] section + section .tc-copy { position: relative; }
+  .tc-copy .steamer { float: right; width: 29%; margin: .1rem 0 1rem 1rem; }
+}
+@media (width > 760px) and (width > 47.5em) and (max-width: 1050px) {
+  [data-taste-chapter=field] { --wall: 89vw; }
+}
+@media (max-width: 760px), (max-width: 47.5em) {
+  [data-taste-chapter=field] {
+    grid-template-columns: minmax(0,1fr);
+    padding: 0 var(--side);
+    gap: 0;
+  }
+  .tc-art { height: auto; aspect-ratio: 1.38; overflow: hidden; }
+  .tc-art img { position: relative; height: 100%; }
+  .tc-copy { padding: 1.8rem 0 var(--block); }
+  .tc-copy h2 { font-size: clamp(2.12rem,8.85vw,3.7rem); }
+  [data-taste-chapter=field] section:first-child .tc-art { transform-origin: top; transform: scale(calc(1 + .12 * var(--lead))); }
+  [data-taste-chapter=field] section + section { display: flex; flex-direction: column-reverse; }
+  [data-taste-chapter=field] section + section .tc-art { transform-origin: bottom; transform: scale(calc(1 + .12 * var(--close))); }
+  [data-taste-chapter=field] section + section .tc-copy { padding: 0 0 1.8rem; position: relative; }
+  .tc-copy .steamer { position: absolute; width: 32%; right: 0; top: -.35em; }
+}
+
