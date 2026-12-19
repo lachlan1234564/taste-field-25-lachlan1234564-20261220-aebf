@@ -1,0 +1,72 @@
+.paper {
+  --stock: #f9ebd3;
+  position: relative;
+  border-radius: 1.15rem 1.15rem 0 0;
+  background: var(--stock);
+}
+.paper::after {
+  content: "";
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: conic-gradient(from 315deg at 50% 100%, var(--stock) 90deg, transparent 90deg) center top / 20px 10px repeat-x;
+  pointer-events: none;
+}
+.qty {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--red);
+  border: 1.4px solid var(--red);
+  border-radius: 999px;
+  align-self: center;
+  justify-self: end;
+  font-size: 1.125rem;
+}
+.qty button {
+  display: grid;
+  place-items: center;
+  border-radius: 99px;
+  width: 42px;
+  height: 42px;
+  color: var(--red);
+  transition: color .2s, background-color .2s;
+}
+.qty button:active { background-color: var(--red-faint); }
+.qty .icon { width: 19px; height: 19px; stroke-width: 1.9; }
+.qty .number {
+  display: inline-block;
+  min-width: 1.27em;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  font-weight: 560;
+}
+.qty .verb { display: none; }
+.qty.empty .icon { width: 22px; height: 22px; }
+.allergy { color: var(--faded); font-weight: 420; font-size: .96rem; line-height: 1.35; }
+.order-line, .basket-total, .basket-heading { display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+.order-line { padding: 1.2rem 0; }
+.order-info { flex: 1; min-width: 0; }
+.order-info strong { font-size: 1.19rem; line-height: 1.15; font-weight: 590; display: block; }
+.order-info .per-unit { font-size: 1rem; margin-top: .25rem; color: var(--faded); }
+.order-info .allergy { font-size: .95rem; margin-top: .45rem; }
+.line-price { font-size: 1.2rem; font-weight: 590; }
+.line-image { width: 6.4rem; aspect-ratio: 1; object-fit: cover; border-radius: .6rem; }
+.basket-heading { color: var(--red); }
+.basket-heading .display { font-size: clamp(2rem, 2.65vw, 2.9rem); }
+.basket-heading .icon { width: 1.7rem; height: 1.7rem; }
+.basket-total { font-size: 1.55rem; font-weight: 620; line-height: 1.2; }
+@media (hover: hover) {
+  .qty button:hover:not(:disabled) { background: var(--red); color: var(--paper); }
+}
+@media (pointer: coarse) {
+  .qty button { width: 44px; height: 44px; }
+}
+@media (max-width: 620px), (max-width: 38.75em) {
+  .order-info strong { font-size: 1.115rem; }
+  .line-price { font-size: 1.1rem; }
+  .line-image { width: 4.8rem; }
+  .qty { font-size: 1.05rem; }
+}

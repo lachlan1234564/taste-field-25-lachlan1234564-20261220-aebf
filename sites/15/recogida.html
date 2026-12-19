@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7e7">
+  <meta name="description" content="Prepara un desayuno para dos, ajusta las cantidades y elige una hora entre las 08:00 y las 13:00. Pedido de demostración.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self' data:; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Mi pedido para recoger · Suelo</title>
+  <link rel="icon" type="image/svg+xml" href="assets/art/sol.svg">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/pedido.css">
+  <link rel="stylesheet" href="css/desayunos.css">
+  <link rel="stylesheet" href="css/recogida.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/suelo.js" defer></script>
+  <script src="js/pedido.js" defer></script>
+  <script src="js/desayunos.js" defer></script>
+  <script src="js/recogida.js" defer></script>
+</head>
+<body data-page="recogida" id="arriba">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast">
+    <nav class="wrap" data-ts-menu aria-label="Principal">
+      <a class="wordmark" href="index.html" rel="home" aria-label="Suelo, inicio"><img src="assets/art/suelo.svg" width="1746" height="777" alt="Suelo"></a>
+      <button class="ts-fold" hidden type="button" aria-label="Abrir menú" aria-controls="rutas" aria-expanded="false"><span></span></button>
+      <div class="ts-routes" id="rutas">
+        <a href="index.html">Inicio</a>
+        <a href="carta.html">Carta</a>
+        <a href="index.html#obrador">El obrador</a>
+        <a href="index.html#visita">Visítanos</a>
+        <a class="only-mobile" href="recogida.html" aria-current="page">Pedir para recoger</a>
+      </div>
+      <a class="bag-link ts-button outline" href="recogida.html" aria-current="page" data-ts-keep><svg class="icon bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7.5h16l1.3 13a1.2 1.2 0 0 1-1.2 1.4H3.9a1.2 1.2 0 0 1-1.2-1.4L4 7.5Z M8 10V6a4 4 0 1 1 8 0v4"/></svg><span><span class="bag-prefix">Mi pedido </span>(<span data-count>0</span>)</span></a>
+    </nav>
+  </header>
+  <div class="sr-only" role="status" data-status></div>
+  <main id="contenido" tabindex="-1">
+    <div class="pickup wrap">
+      <div class="pickup-intro">
+        <div class="pickup-title">
+          <span class="saved-mark" hidden><svg class="icon check" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 12.5 9.4 18 20 6"/></svg></span>
+          <h1 class="display" data-order-heading tabindex="-1">Para recoger</h1>
+        </div>
+        <p class="pickup-message" aria-live="polite">Recogidas en Ruzafa de 08:00 a 13:00.</p>
+      </div>
+    
+      <noscript><p>Activa JavaScript para preparar un pedido de prueba o consulta <a href="carta.html">la carta</a>.</p></noscript>
+      <section class="start-order" data-empty aria-labelledby="suggestion-heading" hidden>
+        <figure class="duo-photo swap-frame">
+          <img src="assets/img/recogida.webp" alt="Dos cafés para llevar y dos croissants en una bolsa de Suelo."
+            width="1254" height="836" srcset="assets/img/recogida-sm.webp 680w, assets/img/recogida.webp 1254w" sizes="(max-width: 760px) 90vw, 44vw">
+        </figure>
+        <div class="empty-choice">
+          <h2 class="display" id="suggestion-heading">Desayuno para dos</h2>
+          <p>Elige una combinación o <a href="carta.html">pide a la carta</a>. Después podrás ajustar la hora y las cantidades.</p>
+          <div class="duo-select" data-duo></div>
+          <p class="local-only">Pedido de prueba. No se envía a la panadería ni se cobra.</p>
+        </div>
+      </section>
+    
+      <div class="pickup-grid" data-filled hidden>
+        <section class="order" aria-labelledby="order-name">
+          <div class="order-heading">
+            <h2 class="ts-title" id="order-name">Mi pedido</h2>
+            <span class="order-units"></span>
+          </div>
+          <div data-lines="edit" class="edit-lines"></div>
+          <div data-lines="receipt" class="receipt-lines" hidden></div>
+          <div class="order-actions">
+            <a class="text-link" href="carta.html"><svg class="icon plus" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg> Añadir productos</a>
+            <button class="clear" type="button" data-clear>Vaciar pedido</button>
+          </div>
+          <p class="trace-note">En el obrador usamos trigo, leche, huevo, soja y sésamo. Puede haber trazas. La información de alérgenos es de ejemplo.</p>
+        </section>
+    
+        <section class="pickup-card paper" aria-labelledby="summary-title">
+          <h2 class="display" id="summary-title">Recogida en Suelo</h2>
+          <address><svg class="icon place" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg> <span>Carrer de la Farina, 8<br>Ruzafa, Valencia</span></address>
+          <div class="time-field">
+            <label for="hora">Hora de recogida</label>
+            <p id="ventana">De 08:00 a 13:00</p>
+            <div class="time-select">
+              <svg class="icon clock" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M12 6v6l4 2"/></svg>
+              <select id="hora" data-time aria-describedby="ventana" required>
+                <option value="10:00">10:00</option>
+              </select>
+              <svg class="icon chevron" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg>
+            </div>
+            <p class="time-error" role="alert" hidden>Elige una hora entre las 08:00 y las 13:00.</p>
+          </div>
+          <div class="time-result" hidden><svg class="icon clock" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M12 6v6l4 2"/></svg> <span>Recogida a las <strong data-final-time></strong></span></div>
+          <div class="basket-total">
+            <span>Total <small>IVA incluido</small></span>
+            <span class="money" data-total></span>
+          </div>
+          <div class="save-area">
+            <button type="button" class="ts-button" data-save>Guardar pedido de prueba</button>
+            <p class="local-only" data-local>Solo se guarda en este navegador. No se envía a la panadería ni se cobra.</p>
+          </div>
+          <div class="success-area" hidden>
+            <button type="button" class="ts-button" data-edit>Editar pedido</button>
+            <button type="button" class="text-link" data-clear>Empezar otro pedido</button>
+          </div>
+        </section>
+      </div>
+    </div>
+    
+    <dialog class="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-copy">
+      <button type="button" aria-label="Cerrar" data-dismiss><svg class="icon close" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+      <h2 class="display" id="reset-title">¿Vaciar el pedido?</h2>
+      <p id="reset-copy">Se quitarán los productos y la hora que has elegido en este navegador.</p>
+      <div class="reset-actions">
+        <button class="ts-button outline" type="button" data-dismiss autofocus>Cancelar</button>
+        <button class="ts-button" type="button" data-reset>Vaciar pedido</button>
+      </div>
+    </dialog>
+  </main>
+  <footer class="site-foot">
+    <div class="checks" aria-hidden="true"></div>
+    <div class="foot-grid wrap">
+      <a class="wordmark" href="index.html" aria-label="Volver a Suelo"><img src="assets/art/suelo.svg" alt="Suelo" loading="lazy" width="1746" height="777"></a>
+      <div><h2>Panadería y café</h2><address>Carrer de la Farina, 8<br>Ruzafa, Valencia</address></div>
+      <div><h2>Todos los días</h2><p>De 08:00 a 15:00<br>Recogidas de 08:00 a 13:00</p></div>
+      <nav aria-label="Pie de página"><a href="carta.html">Carta y alérgenos</a><a href="recogida.html">Mi pedido</a><a href="index.html#visita">Visítanos</a></nav>
+    </div>
+    <div class="foot-line wrap">
+      <p>Sitio de demostración. Los datos y pedidos son ficticios.</p>
+      <a href="#arriba">Volver arriba <svg class="icon up" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m4 11 8-8 8 8M12 3v18"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

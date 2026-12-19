@@ -1,0 +1,14 @@
+[
+  ["tap","[data-filter='bebidas']"],
+  ["tap",".allergen-toggle"],
+  ["tap",".allergens label:nth-child(2)"],
+  ["see","[data-product='solo']","Café solo"],
+  ["tap",".allergen-filters [data-clear-allergens]"],
+  ["tap",".allergen-toggle"],
+  ["tap","[data-product='leche'] .plus"],
+  ["tap","[data-product='leche'] .plus"],
+  ["tap","[data-filter='bolleria']"],
+  ["tap","[data-product='croissant'] .plus"],
+  ["tap","[data-product='croissant'] .plus"],
+  ["see",".bag-link","4"]
+]

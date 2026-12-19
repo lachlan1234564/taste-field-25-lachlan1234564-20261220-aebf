@@ -1,0 +1,67 @@
+.duo-select { min-width: 0; }
+.duo-select fieldset { border-top: 1px solid var(--line); }
+.duo-option {
+  display: grid;
+  grid-template-columns: 1.15rem minmax(0, 1fr) auto;
+  align-items: start;
+  gap: .8rem;
+  border-bottom: 1px solid var(--line);
+  padding: .95rem 0;
+  cursor: pointer;
+  line-height: 1.3;
+  transition: color .18s;
+}
+.duo-option input { width: 1.15rem; height: 1.15rem; margin-top: .2em; }
+.duo-option strong, .duo-option .money { font-weight: 555; }
+.duo-option small { display: block; margin-top: .21em; color: var(--faded); font-size: .94rem; font-weight: 420; }
+.duo-option:has(input:checked) { color: var(--red); }
+.duo-option:has(input:checked) strong { font-weight: 630; }
+.duo-option:has(input:focus-visible) { outline: 2px solid #085998; outline-offset: 3px; }
+.duo-option input:focus-visible { outline: none; }
+.duo-select .ts-button { margin-top: 1.4rem; }
+.duo-select .duo-error { font-size: 1rem; margin: .7rem 0; color: var(--red-dark); }
+.duo-select + .text-link { margin-left: 1.35rem; }
+.time-select {
+  position: relative;
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  font-size: 1.125rem;
+  font-weight: 540;
+}
+.time-select select {
+  appearance: none;
+  -webkit-appearance: none;
+  font-variant-numeric: tabular-nums;
+  height: 54px;
+  padding: 0 2.9em 0 3em;
+  color: var(--ink);
+  background: transparent;
+  border: 1.5px solid var(--red);
+  border-radius: 999px;
+  width: 9.1em;
+  transition: background-color .2s;
+}
+.time-select .icon { color: var(--red); position: absolute; pointer-events: none; width: 1.2em; height: 1.2em; }
+.time-select .clock { left: 1.05em; }
+.time-select .chevron { right: 1em; }
+@media (hover: hover) {
+  .duo-option:hover { color: var(--red-dark); }
+  .time-select select:hover { background-color: var(--red-faint); }
+}
+@media (max-width: 1090px) {
+  .duo-select + .text-link { margin-left: 0; }
+}
+@media (max-width: 620px), (max-width: 38.75em) {
+  .duo-option { gap: .6rem; }
+  .duo-select .ts-button { width: 100%; }
+  .duo-select + .text-link { width: 100%; }
+  .time-select select { height: 51px; }
+}
+@media (max-width: 17.5em) {
+  .duo-option { grid-template-columns: auto minmax(0,1fr); gap: .3rem .6rem; }
+  .duo-option .money { grid-column: 2; }
+  .duo-select .ts-button { flex-wrap: wrap; gap: .2em .48em; }
+  .time-select { max-width: 100%; }
+  .time-select select { max-width: 100%; }
+}

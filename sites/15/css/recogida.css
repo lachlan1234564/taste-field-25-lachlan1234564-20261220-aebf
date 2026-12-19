@@ -1,0 +1,289 @@
+.pickup { margin-top: clamp(2.35rem, 3.75vw, 4.25rem); min-height: 60vh; }
+.pickup-title { display: flex; gap: clamp(1rem, 2vw, 2rem); align-items: center; }
+.pickup-intro { margin-bottom: clamp(2.2rem, 3.3vw, 3.8rem); }
+.pickup-intro h1 { line-height: 1; }
+.pickup-message { margin-top: 1rem; font-size: clamp(1.12rem, 1.5vw, 1.35rem); }
+.saved-mark {
+  display: grid;
+  place-items: center;
+  color: var(--paper);
+  background: var(--red);
+  width: clamp(3.9rem, 5.85vw, 6rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  flex: none;
+  animation: ink .46s var(--curve) both;
+}
+.saved-mark .icon { width: 62%; height: 62%; stroke-width: 2; }
+@keyframes ink { from { transform: rotate(-30deg) scale(.7); } to { transform: rotate(0) scale(1); } }
+.start-order {
+  display: grid;
+  grid-template-columns: 45% 1fr;
+  gap: min(6vw, 6rem);
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: clamp(2.1rem, 3.4vw, 3.75rem);
+}
+.start-order .duo-photo { width: 100%; aspect-ratio: 1.16; border-radius: 1rem; }
+.start-order h2.display { font-size: clamp(2.2rem, 3.5vw, 3.6rem); margin-bottom: 1rem; }
+.empty-choice p { max-width: 45ch; }
+.empty-choice a { color: var(--red); font-weight: 560; }
+.empty-choice .duo-select { margin-top: 1.4rem; }
+.local-only { font-size: .96rem; color: var(--faded); margin-top: 1rem; }
+.pickup-grid {
+  display: grid;
+  gap: clamp(2rem, 6.5vw, 6.8rem);
+  grid-template-columns: minmax(0, 1fr) minmax(23rem, 34%);
+  align-items: start;
+}
+.order-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  flex-wrap: wrap;
+  padding-top: .8rem;
+  padding-bottom: 1.55rem;
+  border-bottom: 1px solid var(--line);
+}
+.order-heading h2 { font-size: clamp(1.65rem, 2.5vw, 2.55rem); }
+.order-heading span { color: var(--faded); font-size: 1.08rem; }
+.order-line { column-gap: clamp(.95rem, 1.8vw, 2rem); border-bottom: 1px solid var(--line); }
+.line-price { min-width: 4.15em; text-align: right; }
+.order-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.order-actions .text-link { text-decoration: none; }
+.order-actions .text-link .icon { width: 1.05em; height: 1.05em; stroke-width: 2; }
+.order-actions .clear { min-height: 44px; font-size: 1rem; color: var(--faded); text-decoration: underline; text-underline-offset: .23rem; }
+.order-actions .clear:hover { color: var(--red); }
+.trace-note { max-width: 57ch; color: var(--faded); font-size: .985rem; line-height: 1.4; margin-top: 1.4rem; }
+.pickup-card {
+  padding: clamp(1.6rem, 2.75vw, 3rem);
+  align-self: start;
+}
+.pickup-card h2.display { font-size: clamp(2rem, 2.75vw, 2.95rem); margin-bottom: 1.5rem; max-width: 12ch; }
+.pickup-card address, .time-result { display: flex; align-items: start; gap: .75rem; }
+.pickup-card address .icon, .time-result .icon { color: var(--red); margin-top: .14em; }
+.time-field { margin-top: 1.6rem; display: grid; grid-template-columns: 1fr auto; gap: .7rem .45rem; align-items: baseline; }
+.time-field label { font-weight: 555; font-size: 1.12rem; }
+.time-field p { font-size: 1rem; color: var(--faded); }
+.time-field .time-select, .time-error { grid-column: 1/-1; }
+.time-field .time-error { color: var(--red); }
+.pickup-card .time-select, .pickup-card select { width: 100%; }
+.pickup-card select { background-color: var(--paper); color: var(--ink); border-color: #a28066; border-radius: .65rem; }
+.pickup-card .basket-total { margin-block: 1.65rem; padding-top: 1.55rem; border-top: 1.6px dashed #c3a483; }
+.basket-total small { font-size: .94rem; font-weight: 420; color: var(--faded); }
+.pickup-card .ts-button, .pickup-card .text-link { width: 100%; }
+.pickup-card .local-only { text-align: center; margin: .9rem auto 0; max-width: 33ch; }
+.time-result { margin-top: 1.05rem; }
+.time-result strong { font-weight: 630; }
+.success-area .text-link { margin-top: .75rem; }
+.saved .pickup-intro h1 { font-size: clamp(3.1rem, 6vw, 6.7rem); }
+.saved .pickup-card { animation: receipt-in .4s var(--curve); }
+@keyframes receipt-in { from { transform: translateY(9px); opacity: .7; } }
+.reset-dialog {
+  background: var(--paper);
+  border: none;
+  padding: clamp(1.5rem, 3.35vw, 2.9rem);
+  color: var(--ink);
+  border-radius: 1rem;
+  width: min(94vw, 32rem);
+  max-width: calc(100vw - 2rem);
+  overscroll-behavior: contain;
+}
+.reset-dialog::backdrop { background: rgb(43 20 12 / 52%); }
+.reset-dialog h2.display { font-size: clamp(2rem, 3.1vw, 2.5rem); max-width: 90%; }
+.reset-dialog > [data-dismiss] { position: absolute; top: .8rem; right: .8rem; padding: .75rem; color: var(--red); }
+.reset-dialog p { margin-top: 1rem; }
+.reset-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.reset-actions button { font-size: 1.05rem; }
+html:has(dialog[open]) { overflow: hidden; }
+
+@media (min-width: 961px) and (min-height: 660px) { .pickup-card { position: sticky; top: 1.8rem; } }
+@media (max-width: 1150px) {
+  .pickup-grid { gap: 3.5vw; grid-template-columns: minmax(0, 1fr) minmax(20rem, 35%); }
+  .time-field { grid-template-columns: 1fr; gap: .25rem; }
+  .time-select { margin-top: .4rem; }
+  .start-order { grid-template-columns: 41% 1fr; gap: 5vw; }
+  .start-order .duo-photo { aspect-ratio: .91; }
+  .order-line { gap: 1rem; }
+  .line-image { width: 5.3rem; }
+  .edit-lines .order-line {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: auto auto;
+  }
+  .edit-lines .line-image { grid-area: 1/1/3/2; align-self: start; }
+  .edit-lines .order-info { grid-area: 1/2; }
+  .edit-lines .line-price { grid-area: 1/3; align-self: start; }
+  .edit-lines .qty { grid-area: 2/2; justify-self: start; }
+}
+@media (max-width: 960px), (max-width: 60em) {
+  .pickup-grid { grid-template-columns: minmax(0,1fr); gap: 1.7rem; }
+  .order .basket-total { font-size: 1.35rem; padding-block: 1rem; border-bottom: 1px dashed var(--line); }
+  .save-area, .success-area { padding-top: 1.3rem; }
+  .pickup-grid, .pickup-intro { max-width: 45rem; margin-inline: auto; }
+  .pickup-card { padding: clamp(1.35rem, 5.5vw, 2.5rem); }
+  .pickup-card h2.display, .pickup-card .local-only { max-width: none; }
+  .time-field { grid-template-columns: 1fr auto; }
+  .start-order { grid-template-columns: 34% auto; align-items: start; }
+  .start-order .duo-photo { aspect-ratio: 1; }
+  .edit-lines .line-image { width: 7.5rem; }
+  .pickup-message { text-wrap: pretty; }
+  .order-heading { padding-top: 0; }
+}
+@media (max-width: 760px), (max-width: 47.5em) {
+  .start-order { grid-template-columns: minmax(0,1fr); gap: 1.45rem; padding: 0; border: 0; }
+  .start-order .duo-photo { aspect-ratio: 2; border-radius: .7rem; }
+  .pickup { margin-top: 1.95rem; }
+  .pickup-intro { margin-bottom: 1.85rem; }
+  .pickup-message { margin-top: .75rem; font-size: 1.05rem; }
+  .start-order h2.display { font-size: clamp(1.8rem, 8.48vw, 2.7rem); margin-bottom: .7rem; }
+  .empty-choice .duo-select { margin-top: 1.1rem; }
+  .empty-choice .local-only { text-align: center; margin: .8rem auto 0; }
+  .order-heading { padding-bottom: 1.1rem; }
+  .order-heading h2 { font-size: 1.5rem; }
+  .order-heading span { font-size: 1rem; }
+  .order-actions { margin-top: .5rem; gap: .5rem; }
+  .trace-note { margin-top: .65rem; font-size: .93rem; }
+  .edit-lines .line-image { width: 5.7rem; }
+  .order-line { padding-block: 1rem; }
+  .saved .pickup-intro h1 { font-size: clamp(2.5rem, 10vw, 4rem); }
+  .time-field .time-select { margin-top: .5rem; }
+  .pickup-card h2.display { font-size: 1.95rem; margin-bottom: 1.15rem; }
+  .pickup-card .basket-total { margin-block: 1.25rem; padding-top: 1.15rem; }
+  .saved-mark { width: 3rem; }
+}
+@media (max-width: 545px) {
+  .edit-lines .line-image, .receipt-lines .line-image { width: 17.5vw; max-width: 4.7rem; }
+  .order-line { gap: .65rem .83rem; }
+  .edit-lines .line-image { grid-area: 1/1; }
+  .edit-lines .order-info { grid-area: 1/2/2/-1; }
+  .edit-lines .line-price { grid-area: 2/3; align-self: center; }
+  .order-info .allergy { margin-top: .26rem; }
+  .order-info .per-unit { margin-top: .2rem; }
+  .order-actions .text-link { font-size: 1rem; }
+  .receipt-lines .order-line { align-items: flex-start; }
+  .time-field label { font-size: 1.06rem; }
+  .time-field p { font-size: .96rem; }
+  .local-only { font-size: .94rem; }
+  .reset-actions button { width: 100%; }
+}
+@media (max-width: 390px) {
+  .time-field { grid-template-columns: 1fr; gap: .15rem; }
+}
+@media (max-width: 355px) {
+  .saved .receipt-lines .line-image { display: none; }
+  .pickup-card .ts-button { padding-inline: .6rem; font-size: 1rem; }
+  .basket-total small { display: block; margin-top: .15rem; }
+}
+
+@media (max-width: 22em) {
+  .pickup-title { align-items: start; flex-wrap: wrap; gap: .45rem; }
+  .pickup-title .saved-mark { width: 2.2rem; }
+  .saved .pickup-intro h1 { font-size: min(2.5rem, 15vw); }
+  .edit-lines .order-line { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .edit-lines .qty { grid-column: 1/3; }
+  .pickup-grid, .order { min-width: 0; }
+  .order-heading { gap: .4rem; }
+  .order-info, .order-info > * { min-width: 0; }
+  .order-actions { gap: .2rem .6rem; }
+  .basket-total { flex-wrap: wrap; gap: .32em; }
+  .time-field { grid-template-columns: minmax(0, 1fr); }
+  .pickup-card .time-select { font-size: min(1.125rem, 7.5vw); }
+  .pickup-card .time-select select { padding-right: 2.25em; padding-left: 2.4em; }
+  .pickup-card { padding: 1.15rem; }
+  .pickup-card .basket-total { flex-wrap: wrap; }
+  .line-price { min-width: 0; }
+}
+@media (max-width: 15em) {
+  .pickup-intro h1 { font-size: 18.5vw; }
+  .pickup-card { padding: .7rem; }
+  .pickup-card h2.display { font-size: 11vw; }
+  .order .line-image, .pickup-card .icon.place { display: none; }
+  .edit-lines .order-info { grid-column: 1/4; }
+  .order-line, .order-info .per-unit { flex-wrap: wrap; }
+  .receipt-lines .order-info { flex-basis: 100%; }
+  .receipt-lines .line-price { text-align: left; }
+  .clear, .order-actions .text-link { width: auto; }
+  .time-select { max-width: 100%; }
+  .reset-dialog h2.display { font-size: 13vw; }
+}
+
+/* La copia impresa usa el mismo pedido y los mismos importes que la pantalla. */
+@page comprobante { size: A5; margin: 10mm; }
+@media print {
+  html:has(body.saved) { background: white; }
+  body.saved {
+    page: comprobante;
+    --paper: white;
+    font-size: 11pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .saved .mast :is(.ts-routes, .bag-link, .ts-fold),
+  .saved :is(.skip, .site-foot, .success-area, .pickup-title, dialog) { display: none !important; }
+  .saved .wrap { width: 100%; max-width: none; }
+  .saved .mast { border: 0; }
+  .saved .mast nav { display: flex; justify-content: space-between; padding: 0 0 4mm; }
+  .saved .mast .wordmark { width: 38mm; }
+  .saved .mast nav::after {
+    content: "";
+    width: 31mm;
+    height: 19mm;
+    background: url("../assets/art/pareja.svg") no-repeat center / contain;
+  }
+  .saved .mast::after {
+    content: "";
+    display: block;
+    height: 4mm;
+    background: conic-gradient(var(--red) 25%, white 25% 50%, var(--red) 50% 75%, white 75%) center / 4mm 4mm;
+  }
+  .saved .pickup { margin: 6mm 0 0; min-height: 0; display: flex; flex-direction: column; }
+  .saved .pickup-intro { order: 2; max-width: none; margin: 6mm 0 0; }
+  .saved .pickup-message { font-size: 10.5pt; margin: 0; font-weight: 520; text-align: center; }
+  .saved .pickup-grid { display: block; max-width: none; margin: 0; }
+  .saved .order-heading { padding: 0 0 4mm; break-after: avoid; }
+  .saved .order-heading h2 {
+    font: 710 20pt/1.1 "Fraunces", Georgia, serif;
+    font-variation-settings: "SOFT" 95, "WONK" 1, "opsz" 70;
+    letter-spacing: -.03em;
+    color: var(--red);
+  }
+  .saved .order-heading span { font-size: 10.5pt; }
+  .saved .receipt-lines .order-line { display: flex; gap: 4mm; padding-block: 4mm; break-inside: avoid; align-items: center; }
+  .saved .receipt-lines .line-image { display: block; width: 19mm; border-radius: 2mm; }
+  .saved .order-info strong { font-size: 12pt; }
+  .saved .per-unit { font-size: 10.5pt; margin-top: .75mm; }
+  .saved .order-info .allergy { font-size: 9.5pt; margin-top: .75mm; }
+  .saved .line-price { font-size: 12pt; }
+  .saved .basket-total {
+    padding: 4mm 0;
+    margin: 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 15pt;
+    break-inside: avoid;
+  }
+  .saved .basket-total small { font-size: 10pt; }
+  .saved .trace-note { margin: 3mm 0 5mm; max-width: none; font-size: 9.5pt; }
+  .saved .pickup-card {
+    position: relative;
+    top: auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 5mm 6mm;
+    gap: 3mm 4mm;
+    border-radius: 3mm 3mm 0 0;
+    break-inside: avoid;
+    animation: none;
+  }
+  .saved .pickup-card h2.display { grid-column: 1/-1; font-size: 17pt; margin: 0; }
+  .saved .time-result { margin: 0; }
+  .saved .pickup-card .basket-total { grid-column: 1/-1; padding-bottom: 0; border-bottom: 0; }
+}

@@ -1,0 +1,239 @@
+/* Suelo · papel, tinta y tipos */
+:root {
+  color-scheme: light;
+  --paper: #fff7e7;
+  --ink: #382219;
+  --red: #bf321c;
+  --red-dark: #982610;
+  --red-faint: #fbe6d5;
+  --butter: #fbeccb;
+  --faded: #6d5244;
+  --line: #d7bfa5;
+  --side: clamp(1.2rem, 4.8vw, 6rem);
+  --column: 90rem;
+  --gutter: clamp(1.25rem, 2vw, 2.5rem);
+  --space: clamp(3.75rem, 7.4vw, 8.5rem);
+  --curve: cubic-bezier(.22,.7,.24,1);
+  font-family: "Familjen Grotesk", system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); scroll-padding-top: 1.4rem; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 1.125rem;
+  font-weight: 440;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+body, button, input, select { font-family: "Familjen Grotesk", system-ui, sans-serif; }
+main, .mast, .site-foot { color: var(--ink); background: var(--paper); }
+::selection { color: var(--paper); background: var(--red-dark); }
+[hidden] { display: none !important; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-underline-offset: .21em; text-decoration-thickness: .07em; }
+a, button, summary, select { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+button, input, select { margin: 0; font: inherit; color: inherit; }
+button {
+  border: 0;
+  border-radius: 0;
+  background: none;
+  padding: 0;
+  text-align: inherit;
+  cursor: pointer;
+}
+button:disabled { opacity: .5; cursor: default; }
+select, summary, input[type="radio"], input[type="checkbox"] { cursor: pointer; }
+input[type="radio"], input[type="checkbox"] { accent-color: var(--red); }
+figure, h1, h2, h3, h4, p, ul, ol, dl, dd, fieldset { margin: 0; }
+fieldset, legend { border: 0; min-width: 0; padding: 0; }
+address { font-style: normal; }
+p { text-wrap: pretty; }
+:is(h1, h2, h3) { text-wrap: balance; }
+h2 { font-size: 2rem; line-height: 1.1; }
+li::marker { color: var(--red); }
+:focus-visible { outline: 3px solid #085998; outline-offset: 5px; }
+:focus:not(:focus-visible), [tabindex="-1"]:focus { outline: none; }
+.sr-only, .skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  padding: 0;
+  white-space: nowrap;
+}
+.skip:focus {
+  position: fixed;
+  inset: .75rem auto auto .75rem;
+  padding: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  z-index: 40;
+}
+.wrap { width: min(var(--column), 100% - 2 * var(--side)); margin-inline: auto; }
+.display {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 710;
+  font-variation-settings: "SOFT" 95, "WONK" 1, "opsz" 70;
+  letter-spacing: -.031em;
+  word-spacing: .02em;
+  color: var(--red);
+  line-height: .99;
+}
+h1.display { font-size: clamp(3.35rem, 7vw, 7rem); }
+h2.display { font-size: clamp(2.65rem, 4.8vw, 5rem); }
+.ts-title { line-height: 1.1; font-weight: 590; }
+.money { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.ts-button, .circle, .text-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6em;
+  min-height: 44px;
+  font-weight: 600;
+  line-height: 1.18;
+  text-decoration: none;
+  text-align: center;
+  transition: color .2s, background-color .2s, border-color .2s, transform .25s var(--curve);
+}
+.ts-button, .circle {
+  background: var(--red);
+  border: 1.5px solid var(--red);
+  color: var(--paper);
+  border-radius: 999px;
+}
+.ts-button { min-height: 54px; padding: .82em 1.35em; font-size: 1.125rem; }
+.circle, .ts-button.outline { color: var(--red); background: transparent; }
+.circle {
+  height: 44px;
+  width: 44px;
+  font-size: 1.16rem;
+  flex: none;
+}
+.text-link {
+  color: var(--red);
+  text-underline-offset: .32em;
+  text-decoration: underline;
+  text-decoration-thickness: 1.4px;
+  text-decoration-color: var(--red);
+}
+.ts-button:active:not(:disabled), .circle:active:not(:disabled) { transform: scale(.96); }
+@media (hover: hover) {
+  .ts-button:hover:not(:disabled) { background: var(--red-dark); border-color: var(--red-dark); }
+  .circle:hover:not(:disabled), .ts-button.outline:hover { background: var(--red); color: var(--paper); }
+  .text-link:hover { color: var(--red-dark); text-decoration-thickness: 2px; }
+  .ts-routes a:hover, .site-foot nav a:hover { color: var(--red); }
+}
+.checks {
+  --tile: clamp(1.4rem, 2.1vw, 2.45rem);
+  width: 100%;
+  height: var(--tile);
+  background: conic-gradient(var(--red) 25%, transparent 25% 50%, var(--red) 50% 75%, transparent 75%) center / var(--tile) var(--tile);
+}
+.swap-frame { position: relative; overflow: hidden; }
+.swap-frame > img { width: 100%; height: 100%; object-fit: cover; }
+.swap-frame .previous {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  animation: leave .42s var(--curve) both;
+}
+@keyframes leave { to { opacity: 0; transform: scale(1.035); } }
+
+.site-foot { margin-top: var(--space); }
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1.1fr auto;
+  gap: var(--gutter);
+  padding-block: clamp(2rem, 4vw, 4.75rem);
+  align-items: start;
+}
+.foot-grid .wordmark { width: clamp(9rem, 14vw, 13.5rem); }
+.foot-grid .wordmark img { width: 100%; }
+.foot-grid h2 { color: var(--red); font-size: 1.2rem; font-weight: 630; margin-bottom: .6rem; }
+.foot-grid address, .foot-grid p { font-size: 1.06rem; line-height: 1.48; }
+.foot-grid nav { display: grid; gap: .45rem; justify-items: end; font-weight: 540; font-size: 1.05rem; }
+.foot-grid nav a { text-decoration: none; }
+.foot-line {
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  font-size: .96rem;
+  color: var(--faded);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0 1.25rem;
+}
+.foot-line a {
+  display: inline-flex;
+  gap: .55rem;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 545;
+}
+.foot-line .icon { width: 1rem; height: 1rem; }
+
+@media (max-width: 1000px) {
+  :root { --side: clamp(1.25rem, 4.2vw, 3rem); }
+  .foot-grid { grid-template-columns: 1fr 1fr; gap: 2.2rem; }
+  .foot-grid nav { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; align-items: center; }
+  .foot-grid .wordmark { align-self: center; }
+}
+@media (max-width: 620px), (max-width: 38.75em) {
+  :root { --side: clamp(15px, 5.1vw, 28px); --gutter: 1.15rem; }
+  body { font-size: 1.0625rem; }
+  .ts-button { font-size: 1.0625rem; min-height: 51px; padding: .8em 1.22em; }
+  h1.display { font-size: clamp(2.95rem, 13vw, 4rem); }
+  h2.display { font-size: clamp(2.25rem, 10vw, 3.6rem); }
+  .foot-grid { grid-template-columns: 1fr; gap: 1.6rem; padding-block: 2.4rem 1rem; }
+  .foot-grid .wordmark { width: 8.5rem; }
+  .foot-grid nav a { min-height: 44px; display: flex; align-items: center; }
+  .foot-grid h2 { margin-bottom: .35rem; }
+  .foot-line { font-size: .9rem; padding: 1rem 0 1.5rem; align-items: center; }
+  .foot-line p { max-width: 25ch; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
+@media (forced-colors: active) {
+  .ts-button, .circle, input, select { border: 1px solid ButtonText; }
+}
+
+/* Text zoom on narrow displays. Keep quantities together, wrap prose. */
+@media (max-width: 20em) {
+  body { overflow-wrap: anywhere; }
+  .foot-line { gap: .45em; }
+  .foot-line a { white-space: normal; }
+  .foot-grid { grid-template-columns: minmax(0,1fr); }
+  .ts-button { flex-wrap: wrap; }
+  h1.display { font-size: min(2.9rem, 19vw); }
+  h2.display { font-size: min(2.5rem, 15vw); }
+  .money { font-size: min(1em, 9vw); }
+}
+@media (max-width: 15em) {
+  .ts-button { padding-inline: .6em; }
+  .foot-grid .wordmark { width: min(8.5rem, 60vw); }
+  .foot-line { align-items: flex-start; flex-direction: column; }
+}

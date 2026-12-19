@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 6,
-    "incomplete": 4,
+    "unstarted": 5,
+    "incomplete": 5,
     "failed": 0,
     "complete": 15
   },
@@ -15000,16 +15000,26 @@
       "briefSHA256": "ffce12857ff11868427ada739efdca4ff301081ec88d0ee137f36b7c070671d4",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"neighbourhood bakery and coffee bar in Valencia with sunlit breakfast photography sourdough bread butter croissants freshly brewed coffee and pickup orders for two from eight to one\" --media photo --from auto --start --type --story --views 8 --pool 4 --scene auto --words .taste-skill/labels.json --count 3 --sheet",
+      "seed": 2018711745,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/15/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/15/",
+        "source": "source/15/",
+        "website": "sites/15/index.html",
+        "brief": "source/15/brief.txt"
+      },
+      "subpages": [
+        "sites/15/carta.html",
+        "sites/15/recogida.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -15019,8 +15029,106 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+      "hashes": {
+        "sites/15/assets/art/espiga.svg": "f93acac2acad9f2589056e238220433732fafb1d43bc4524f9d800b2652a6d2a",
+        "sites/15/assets/art/pareja.svg": "28a755117b73d262f204bb3ed242b67738e4c325614ab18b65f81e3917ca365c",
+        "sites/15/assets/art/rayos.svg": "dfab1e702a8ae571b4b66491d5cd1c2403149c01f61b15ad3da0a9e373b8f183",
+        "sites/15/assets/art/sol.svg": "5807b098433948205653bcbb00ba37c56e0dc42f90b12b1134caaa156bc5a87b",
+        "sites/15/assets/art/suelo.svg": "76e13eac71ba3dfcb3ff4bf11f72af7f7e9a0a95985f198975e9bbd16326ddbc",
+        "sites/15/assets/fonts/Fraunces-OFL.txt": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e",
+        "sites/15/assets/fonts/OFL.txt": "3775f2441de413d148650ae0c5688c1065fe9db6cfc54d99eeeb92d97f832cc4",
+        "sites/15/assets/fonts/font.css": "3cbee21013dfff30155ab17467a7d37630d5b0bdb465cf7db9d878c81853f53d",
+        "sites/15/assets/img/amasado.webp": "d7032b396aac48c7794d9d4976c3dd8fa020ff0f2b39bcf573bdc0d1e0eb45aa",
+        "sites/15/assets/img/barra-sm.webp": "ec5977265e85507b542b83305b3918697dbb5bb79cec19efa603199095ae804e",
+        "sites/15/assets/img/barra.webp": "6f7ce5756b112acd626c33b22ac7ac1dfd485d06c939c1ea34846fcbea8d547b",
+        "sites/15/assets/img/canela-sm.webp": "83f136645a2a7a08704e2f86dd8dbe0d8810e533d900da341a6855688dbffd69",
+        "sites/15/assets/img/canela.webp": "0cb53e24bf63f7d179e1f0f390968a22242921f8de4e139fcb25a11699767394",
+        "sites/15/assets/img/coca.webp": "1cbfa1a8c801932e0dc27cb49cf13b77781fe730c8759133257026794b39b813",
+        "sites/15/assets/img/cortado.webp": "32b6e620a6485bf5106f67dedc3c1aaae2ecde33aabbe451221a83a199fb37ed",
+        "sites/15/assets/img/croissant.webp": "0371f1332a8b129a3180439f2f301ffeb750bf0282e7117a38ca94338771341c",
+        "sites/15/assets/img/desayuno-sm.webp": "82d572d9a67770a1c60622f8a0a56806d91cedfb6e685230865c53c92b565526",
+        "sites/15/assets/img/desayuno.webp": "42d5949583634701c0a10927c008c08a2fa7fc602f405853307602b9ef13eb3f",
+        "sites/15/assets/img/fachada-sm.webp": "b6b3c17425dc67a2a5f92cfb4415a107a996cb4c5a7b07a9b7fb7ee242865c1f",
+        "sites/15/assets/img/fachada.webp": "dc090e456df559f7c345cc0fc98853c22ffbaca6d79b110d3ecf4dafb874204a",
+        "sites/15/assets/img/hogaza.webp": "18dc1bd41f66472d7c4da79505978ea6878aa9f426c434c9c091c10bb786c595",
+        "sites/15/assets/img/leche.webp": "407107eb45789312367f87da07e5a06ea6fda86711fbc0440d756b56541ce593",
+        "sites/15/assets/img/madre.webp": "282b639c7dbaf55bbe43ec37071e140d0f0ddb98b3539d2c74c79f5c2e67a115",
+        "sites/15/assets/img/napolitana.webp": "b2b38212ae3d324a49efa7bf779db74c794317749f0a09db26884828129e437e",
+        "sites/15/assets/img/recogida-sm.webp": "03712b3029472fca1f9fc3d43237ba72459f640d1fcb1f2fcf720788437defc5",
+        "sites/15/assets/img/recogida.webp": "2c65fe9c82c152745b1315175f2eea3cb7fb3573f7daf92f8c0058da75b6fb48",
+        "sites/15/assets/img/rollo.webp": "65ee8b867a686d4fc7f59fac6f58c9a6db602d300acc63888110ffc7c8ee9e9c",
+        "sites/15/assets/img/semillas.webp": "da9f7b99c9b37080f16545c1c4745b268d893acff73eb5564b891930db7be115",
+        "sites/15/assets/img/solo.webp": "c7d2c8901aca96a641958ef4d74c26a0fd4cc0ab8171ef0245bf81c4726a9d2e",
+        "sites/15/assets/img/tomate.webp": "8d2e4d7bc71e6018986978db3f3a6813f5c90cc941a131aec11434767c379b2b",
+        "sites/15/assets/img/tostada-sm.webp": "1e39931f3748ccbf196e7e63b9426378eec30434a640f8627e43184f8fec0804",
+        "sites/15/assets/img/tostada.webp": "8f4187929c46b90728e80ee988b039d6ce18834c92c6882d069af404df99bfd0",
+        "sites/15/assets/img/zumo.webp": "3b66c6e2ab18c174a15b8dbb7efb893d6f33a055f05584872c7ccb4b3bcc6c20",
+        "sites/15/assets/licencia-taste.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+        "sites/15/carta.html": "a2c7b6bed371b6c7685405fa46d60f13eafaece4d8f95ed5ae534dc7eb33c24d",
+        "sites/15/css/base.css": "9ad2e3925b84ca68763cc5b9ada4aea341b6fcb6fbf23a51adb1301ce68ee1ba",
+        "sites/15/css/carta.css": "e7777a9c4e60489cf3b7eb0effbae089da4e4b6d2cf8d923fa32e91ae6332ca3",
+        "sites/15/css/chapter.css": "ff8ea01110aea2210c2c926106f38427090b7b9bad5bbcaac69294bc01b2dd04",
+        "sites/15/css/desayunos.css": "578733b0a58d12e099b83f860c9f514af5ab5db7398a67f5a09be7603ae2db00",
+        "sites/15/css/inicio.css": "0a9bfbec31f33fbcb84da1706fbe38d757fa5890a92c4679b85ebbc197babce4",
+        "sites/15/css/menu.css": "85312c0fa096bcfbe01f5d5b0e4c8b221c2b0820e5ac74aea8d3537e3c5de4ca",
+        "sites/15/css/pedido.css": "f6ca19098293b1f5d2d5a4ebbc5bf89ad8d04d3d84ef10b4d1c693896d199c74",
+        "sites/15/css/recogida.css": "b79823fe1aa5b5083a35b26d0da3acc42442e96c24e86532f6eef3d4410c3492",
+        "sites/15/css/scene.css": "8b3fb9b56ebbc17b67e218567411018f5101a30ed6f14560b2fd7f9a635cb823",
+        "sites/15/index.html": "8c6a27dea45f73dfad589956a6b26acf6537330aea2cfbca880c6b8b87de0b5f",
+        "sites/15/js/carta.js": "7800318bcde21e3413aaecc7379da051c28520a6b849deb41e3d83f80d613bd2",
+        "sites/15/js/catalogo.js": "c93a887d9aa9127fe9d04e00a98f2464767031a60a8a6919bc72e86c7e9fe175",
+        "sites/15/js/chapter.js": "210eda78c910006bdca87a59c28df0e1433a51193f30124e65b37293fc6d1479",
+        "sites/15/js/desayunos.js": "19479f7d3484b1e504725fc37fa4c8b340b00318aa28c4fa68a4975d0ffbce9f",
+        "sites/15/js/inicio.js": "d7a1489aacaab87ba5a63da39523589ca1594371623ebe16154552fc6faa95e6",
+        "sites/15/js/menu.js": "11eba0262aa2e14607a8972ebf9d663e3027425bf0d98ea9026bf17a0003ef03",
+        "sites/15/js/pedido.js": "b060f8c7bef732b461b3be5423606eb4524b9b3065c570622f05be4587c3c6d2",
+        "sites/15/js/recogida.js": "86761da5d26e09fd1b52f22d45d4ee99bd869e1b2619e9712d44da0a7a9dfbc8",
+        "sites/15/js/scene.js": "0ffc9dfcb95c107caf7a9c3f9b2816f775081d6b6571acd741f9d444ca45030e",
+        "sites/15/js/suelo.js": "0e48556cfeb093a863d71576d939ebd4d6cc9c6d6bbb3dd2d520866ecad5066a",
+        "sites/15/recogida.html": "48c3be7297eab95ad14a92cd7385ab02b3346640a74bdbb74d28d5d9fa971784",
+        "source/15/CREDITS.md": "e527ff6721fbf181dc47a4e81c30c67a8bf26e88dcfee67da8a553a53c01b43f",
+        "source/15/NOTES.md": "46c31f9e655d6e9b5f880f187a66bcb8572c3a784f9c640f42fd62fd1f5f9aa8",
+        "source/15/PEDIDO.pdf": "845833747c8d0fbe959c94ff38f436f3aad342ff7d6a054a10e0e0d6f32d63e5",
+        "source/15/brief.txt": "ffce12857ff11868427ada739efdca4ff301081ec88d0ee137f36b7c070671d4",
+        "source/15/checks/browser.mjs": "12d1490090b2fc65b0c751087a46db6cf1785e1a0e734a9b0e1d03dba39e5a84",
+        "source/15/checks/carta.json": "73dc2ca6c241d1519433dc2f628c6b4a42ef03cec91a53df065bd91012eabad0",
+        "source/15/checks/inicio.json": "c7976ca50bfe588dd66e4b8b283802eabc1d8344996e2d872ab47745d576216a",
+        "source/15/checks/package.json": "28389a426013aa2c0a037a05a21fcaf2b008bf7cfa11c6bb05f9154cb532dc5f",
+        "source/15/checks/recogida.json": "569c61b998da47ab67c878de12497a8cc3a0baff0969d699490d103a461e6898",
+        "source/15/checks/verify.mjs": "7f59a3c8c68c486e82b70eda4960b3d7d04a31adfba8080105ad84369cf73bfe"
+      },
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "frozenAt": "2026-12-19T17:07:55+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "direction": "Edition",
+      "reproductionCommand": "node ../../../.agents/skills/design-taste-frontend/scripts/style.mjs place \"neighbourhood bakery and coffee bar in Valencia with sunlit breakfast photography sourdough bread butter croissants freshly brewed coffee and pickup orders for two from eight to one\" --media photo --from edition --seed 2018711745 --start --type --story --views 8 --pool 4 --scene auto --words ../../labels.json",
+      "rawHandoffFiles": 65,
+      "siteBytesPreserved": true,
+      "linkAudit": {
+        "sourceFiles": 56,
+        "htmlFiles": 3,
+        "localReferences": 112,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [
+          [
+            "sites/15/index.html",
+            "sites/15/carta.html",
+            "pan"
+          ],
+          [
+            "sites/15/index.html",
+            "sites/15/carta.html",
+            "bebidas"
+          ],
+          [
+            "sites/15/index.html",
+            "sites/15/carta.html",
+            "bolleria"
+          ]
+        ],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "16",
@@ -16164,7 +16272,7 @@
     },
     {
       "id": "20",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -16177,10 +16285,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -16190,7 +16298,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "21",

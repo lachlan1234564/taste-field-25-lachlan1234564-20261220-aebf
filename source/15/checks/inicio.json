@@ -1,0 +1,16 @@
+[
+  ["tap","[data-next]"],
+  ["see",".current-caption","Tostada con tomate y zumo"],
+  ["tap","[data-next]"],
+  ["see",".current-caption","Rollo de canela y cortado"],
+  ["scroll",".add-duo"],
+  ["see",".add-duo","9,60"],
+  ["tap","[data-prev]"],
+  ["scroll",".add-duo"],
+  ["see",".add-duo","12,00"],
+  ["tap",".duo-option:first-of-type"],
+  ["scroll",".current-caption"],
+  ["see",".current-caption","Croissant y café con leche"],
+  ["scroll",".add-duo"],
+  ["see",".add-duo","9,20"]
+]

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7e7">
+  <meta name="description" content="Precios y alérgenos de los panes, tostadas, dulces, cafés y zumos de Suelo. Prepara tu pedido para recoger.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self' data:; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>La carta · Suelo, panadería y café</title>
+  <link rel="icon" type="image/svg+xml" href="assets/art/sol.svg">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/pedido.css">
+  <link rel="stylesheet" href="css/carta.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/catalogo.js" defer></script>
+  <script src="js/suelo.js" defer></script>
+  <script src="js/pedido.js" defer></script>
+  <script src="js/carta.js" defer></script>
+</head>
+<body data-page="carta" id="arriba">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="mast">
+    <nav class="wrap" data-ts-menu aria-label="Principal">
+      <a class="wordmark" href="index.html" rel="home" aria-label="Suelo, inicio"><img src="assets/art/suelo.svg" width="1746" height="777" alt="Suelo"></a>
+      <button class="ts-fold" hidden type="button" aria-label="Abrir menú" aria-controls="rutas" aria-expanded="false"><span></span></button>
+      <div class="ts-routes" id="rutas">
+        <a href="index.html">Inicio</a>
+        <a href="carta.html" aria-current="page">Carta</a>
+        <a href="index.html#obrador">El obrador</a>
+        <a href="index.html#visita">Visítanos</a>
+        <a class="only-mobile" href="recogida.html">Pedir para recoger</a>
+      </div>
+      <a class="bag-link ts-button outline" href="recogida.html" data-ts-keep><svg class="icon bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7.5h16l1.3 13a1.2 1.2 0 0 1-1.2 1.4H3.9a1.2 1.2 0 0 1-1.2-1.4L4 7.5Z M8 10V6a4 4 0 1 1 8 0v4"/></svg><span><span class="bag-prefix">Mi pedido </span>(<span data-count>0</span>)</span></a>
+    </nav>
+  </header>
+  <div class="sr-only" role="status" data-status></div>
+  <main id="contenido" tabindex="-1">
+    <div class="menu-layout wrap">
+      <div class="menu-intro">
+        <div class="menu-heading">
+          <h1 class="display">La carta</h1>
+          <img src="assets/art/pareja.svg" alt="" width="1490" height="930">
+        </div>
+        <p class="menu-hours"><svg class="icon clock" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M12 6v6l4 2"/></svg> Recogidas de 08:00 a 13:00</p>
+      </div>
+      <aside class="menu-aside" aria-label="Pedido para recoger" hidden>
+        <div class="feature paper">
+          <div class="feature-photo"><img src="assets/img/recogida-sm.webp" alt="Dos croissants en una bolsa y dos cafés para llevar." width="680" height="453"></div>
+          <div class="feature-copy">
+            <h2 class="display">Desayuno para dos</h2>
+            <p>2 croissants de mantequilla y 2 cafés con leche.</p>
+            <p class="allergy">Contiene gluten (trigo), leche y huevo.</p>
+            <button class="ts-button" type="button" data-add-two>Añadir para dos · 9,20 €</button>
+          </div>
+        </div>
+        <div class="custom paper" hidden>
+          <div class="basket-heading"><h2 class="display">Mi pedido</h2><svg class="icon bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7.5h16l1.3 13a1.2 1.2 0 0 1-1.2 1.4H3.9a1.2 1.2 0 0 1-1.2-1.4L4 7.5Z M8 10V6a4 4 0 1 1 8 0v4"/></svg></div>
+          <p>No hay desayunos para dos con estos filtros. Puedes combinar los productos de la carta por separado.</p>
+          <p class="allergy">El filtro se aplica a la receta de cada producto. Los alimentos pueden contener trazas.</p>
+        </div>
+        <div class="basket paper" data-filled hidden>
+          <div class="basket-heading"><h2 class="display">Mi pedido</h2><svg class="icon bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7.5h16l1.3 13a1.2 1.2 0 0 1-1.2 1.4H3.9a1.2 1.2 0 0 1-1.2-1.4L4 7.5Z M8 10V6a4 4 0 1 1 8 0v4"/></svg></div>
+          <div class="basket-lines" data-lines></div>
+          <div class="basket-total"><span>Total</span><span class="money" data-total></span></div>
+          <a class="ts-button" href="recogida.html" data-checkout>Elegir recogida</a>
+          <p class="basket-help">Pedido de prueba, sin envío ni cobro.</p>
+        </div>
+      </aside>
+    
+      <div class="catalogue">
+        <div class="catalogue-tools" hidden>
+          <div class="categories" role="group" aria-label="Mostrar por categoría">
+            <button type="button" aria-pressed="true" data-filter="todo">Todo</button>
+            <button type="button" aria-pressed="false" data-filter="bolleria">Bollería</button>
+            <button type="button" aria-pressed="false" data-filter="bebidas">Bebidas</button>
+            <button type="button" aria-pressed="false" data-filter="pan">Pan</button>
+          </div>
+          <button class="allergen-toggle" type="button" aria-expanded="false" aria-controls="alergenos">
+            <svg class="icon filter" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.1"/><circle cx="15" cy="17" r="2.1"/></svg> <span>Alérgenos</span><b data-filter-count hidden></b>
+          </button>
+        </div>
+        <div id="alergenos" class="allergen-filters" hidden>
+          <fieldset>
+            <legend>Ocultar recetas que contengan</legend>
+            <div class="allergens"></div>
+          </fieldset>
+          <p>El filtro solo tiene en cuenta los ingredientes. Trabajamos con todos estos alérgenos en el mismo obrador y puede haber trazas.</p>
+          <button type="button" class="text-link" data-clear-allergens>Quitar filtros</button>
+        </div>
+        <div class="filter-summary" hidden>
+          <p aria-live="polite"></p>
+          <button class="text-link" type="button" data-clear-allergens>Quitar filtros</button>
+        </div>
+        <div class="products"></div>
+        <div class="no-matches" hidden>
+          <h2 class="ts-title">No hay productos con esta selección</h2>
+          <p>Prueba otra categoría o cambia los alérgenos que has marcado.</p>
+          <button class="text-link" type="button" data-reset-filters>Ver toda la carta</button>
+        </div>
+        <noscript>
+          <p>Activa JavaScript para preparar un pedido de prueba.</p>
+          <h2>Bollería</h2><ul><li>Croissant de mantequilla · 2,40 €. Contiene gluten (trigo), leche y huevo.</li><li>Rollo de canela · 3,00 €. Contiene gluten (trigo), leche y huevo.</li><li>Napolitana de chocolate · 2,90 €. Contiene gluten (trigo), leche, huevo y soja.</li><li>Coca de llanda · 2,50 €. Contiene gluten (trigo), leche y huevo.</li></ul><h2>Café y zumos</h2><ul><li>Café con leche · 2,20 €. Contiene leche.</li><li>Café solo · 1,60 €. Sin alérgenos declarados en la receta.</li><li>Cortado · 1,80 €. Contiene leche.</li><li>Zumo de naranja · 2,80 €. Sin alérgenos declarados en la receta.</li></ul><h2>Pan y tostadas</h2><ul><li>Tostada con tomate · 3,20 €. Contiene gluten (trigo).</li><li>Hogaza de masa madre · 4,50 €. Contiene gluten (trigo).</li><li>Hogaza de semillas · 5,20 €. Contiene gluten (trigo) y sésamo.</li></ul>
+        </noscript>
+        <p class="menu-note">Precios por unidad, con IVA incluido. En el obrador usamos trigo, leche, huevo, soja y sésamo. Puede haber trazas en cualquier producto. Los datos de esta carta son de ejemplo.</p>
+      </div>
+    
+    
+    </div>
+    <div class="mobile-checkout" hidden>
+      <a class="ts-button" href="recogida.html"><svg class="icon bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 7.5h16l1.3 13a1.2 1.2 0 0 1-1.2 1.4H3.9a1.2 1.2 0 0 1-1.2-1.4L4 7.5Z M8 10V6a4 4 0 1 1 8 0v4"/></svg> <span>Ver mi pedido (<span data-count>0</span>)</span>
+        <span class="money" data-total></span>
+      </a>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <div class="checks" aria-hidden="true"></div>
+    <div class="foot-grid wrap">
+      <a class="wordmark" href="index.html" aria-label="Volver a Suelo"><img src="assets/art/suelo.svg" alt="Suelo" loading="lazy" width="1746" height="777"></a>
+      <div><h2>Panadería y café</h2><address>Carrer de la Farina, 8<br>Ruzafa, Valencia</address></div>
+      <div><h2>Todos los días</h2><p>De 08:00 a 15:00<br>Recogidas de 08:00 a 13:00</p></div>
+      <nav aria-label="Pie de página"><a href="carta.html">Carta y alérgenos</a><a href="recogida.html">Mi pedido</a><a href="index.html#visita">Visítanos</a></nav>
+    </div>
+    <div class="foot-line wrap">
+      <p>Sitio de demostración. Los datos y pedidos son ficticios.</p>
+      <a href="#arriba">Volver arriba <svg class="icon up" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m4 11 8-8 8 8M12 3v18"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

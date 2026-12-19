@@ -1,0 +1,18 @@
+[
+  ["tap",".add-duo"],
+  ["see","#order-name","Desayuno para dos"],
+  ["see",".basket-total","9,20"],
+  ["tap",".edit-lines [data-item='croissant'] .plus"],
+  ["see",".basket-total","11,60"],
+  ["tap",".edit-lines [data-item='croissant'] .minus"],
+  ["tap","[data-save]"],
+  ["see","h1","Pedido guardado"],
+  ["scroll","[data-final-time]"],
+  ["see","[data-final-time]","10:00"],
+  ["reopen"],
+  ["see","h1","Pedido guardado"],
+  ["tap","[data-edit]"],
+  ["tap",".order-actions [data-clear]"],
+  ["key","Escape"],
+  ["see",".order-actions [data-clear]:focus"]
+]
