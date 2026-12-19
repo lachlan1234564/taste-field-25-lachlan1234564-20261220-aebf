@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120f0e">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Deine Auswahl · Kino Nord Bremen</title>
+  <meta name="description" content="Prüfe Vorstellung, Ticketarten, Sitzplätze und Gesamtbetrag. Lokale Demo ohne Buchung.">
+  <link rel="icon" type="image/svg+xml" href="assets/stern.svg">
+  <link rel="stylesheet" href="assets/schrift/font.css">
+  <link rel="stylesheet" href="assets/body.css">
+  <link rel="stylesheet" href="assets/tickets.css">
+  <script defer src="assets/programm.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/tickets.js"></script>
+</head>
+<body data-page="auswahl">
+  <a href="#inhalt" class="skip">Zum Inhalt</a>
+  <header class="site-header" id="anfang">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Kino Nord Bremen, Startseite"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><svg class="lettering" fill="currentColor" viewBox="0 0 184 32" aria-hidden="true">
+  <path d="M0 1h7.5v12L13 1h8l-7.3 14L21 31h-8.4L7.5 18v13H0zm23 0h7.6v30H23zm11 0h7.4l6.5 15V1H55v30h-7.4L41 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M58 10Q58 .4 68.7.4T79.4 10v12q0 9.6-10.7 9.6T58 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0z"/>
+  <path d="M90 1h7.4l6.5 15V1h7.1v30h-7.4L97 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M114 10q0-9.6 10.7-9.6t10.7 9.6v12q0 9.6-10.7 9.6T114 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0zM138.4 1H149q10 0 10 9.2 0 6.3-4.6 8.5l5.6 12.3h-8.3l-4.4-11h-1.5v11h-7.4zm7.4 6v7h2q3.6 0 3.6-3.5T147.8 7zM162 1h10.7q10.6 0 10.6 10.2v9.6Q183.3 31 172.7 31H162zm7.5 6.3v17.4h2.7q3.5 0 3.5-3.6V10.9q0-3.6-3.5-3.6z"/>
+</svg></a>
+      <nav id="menu" aria-label="Hauptmenü">
+        <a  href="index.html#programm">Programm</a>
+        <a  data-kino-link href="kino.html">Unser Kino</a>
+        <a data-price-link href="kino.html#preise">Preise &amp; Infos</a>
+      </nav>
+      <a class="nav-tickets" href="tickets.html" data-resume><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg><span>Meine Auswahl</span><span class="selection-n" hidden></span></a>
+      <button type="button" class="nav-toggle" aria-label="Menü öffnen" aria-controls="menu" aria-expanded="false" hidden><svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 8h20M2 16h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </header>
+  <main id="inhalt"><div class="wrap review" id="review" hidden>
+    <h1 class="ts-title">Deine Auswahl</h1>
+    <div class="ticket-review">
+      <div class="stub-head"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><span>Kino Nord · Bremen</span></div>
+      <div class="booking-film">
+    <a data-film-url tabindex="-1" aria-hidden="true"><img alt="" width="320" height="480" data-current-poster></a>
+    <div>
+      <h2 class="ts-title"><a data-film-url data-title></a></h2>
+      <p data-date></p><p data-time></p>
+      <p data-cc hidden><span class="captions"><svg class="icon icon-cc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1.75" y="4.5" width="20.5" height="15" rx="2"/><path d="M10 10a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 10 14m8-4a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 18 14"/></svg>Mit deutschen Untertiteln</span></p>
+      <p data-language>Deutsch ohne Untertitel</p>
+    </div>
+  </div>
+      <p class="review-seats" data-seats-long></p>
+      <dl class="breakdown">
+    <div data-row="regular"><dt><span data-n="regular">0</span> × Regulär</dt><dd data-price="regular">0&nbsp;€</dd></div>
+    <div data-row="reduced"><dt><span data-n="reduced">0</span> × Ermäßigt</dt><dd data-price="reduced">0&nbsp;€</dd></div>
+    <div class="chosen-places"><dt>Plätze</dt><dd data-chosen>Keine</dd></div>
+    <div class="total"><dt>Gesamt</dt><dd data-total>0&nbsp;€</dd></div>
+  </dl>
+      <div class="review-commands">
+        <a class="btn btn-dark" data-edit href="tickets.html"><svg class="icon icon-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 5 4 4M4 16l12-12a2.83 2.83 0 0 1 4 4L8 20l-5 1z"/></svg>Auswahl ändern</a>
+        <a class="text-action" href="tickets.html#programm">Andere Vorstellung</a>
+      </div>
+    </div>
+    <p class="demo-notice"><svg class="icon icon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.25"/></svg><span>Dies ist eine Demo. Es wird nichts gebucht oder bezahlt.</span></p>
+    <div class="after-review"><a class="line-link" href="index.html#programm">Zurück zum Programm<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><button class="text-action" data-remove type="button">Auswahl löschen</button></div>
+    <dialog aria-labelledby="delete-title">
+      <h2 class="ts-title" id="delete-title">Auswahl löschen?</h2>
+      <p>Damit entfernst du die Tickets und Plätze für diese Vorstellung.</p>
+      <div class="confirm-buttons">
+        <button type="button" data-keep class="btn btn-outline" autofocus>Abbrechen</button>
+        <button type="button" data-confirm class="btn btn-dark">Löschen</button>
+      </div>
+    </dialog>
+  </div>
+  <section class="empty-review wrap" id="no-selection">
+    <h1 class="ts-title">Deine Auswahl</h1>
+    <p data-message>Du hast noch keine Tickets ausgewählt.</p>
+    <a class="btn btn-dark" data-recover href="tickets.html">Vorstellung wählen</a>
+  </section></main>
+  <footer class="footer curtain"><div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html" rel="home" aria-label="Kino Nord Bremen, Startseite"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><svg class="lettering" fill="currentColor" viewBox="0 0 184 32" aria-hidden="true">
+  <path d="M0 1h7.5v12L13 1h8l-7.3 14L21 31h-8.4L7.5 18v13H0zm23 0h7.6v30H23zm11 0h7.4l6.5 15V1H55v30h-7.4L41 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M58 10Q58 .4 68.7.4T79.4 10v12q0 9.6-10.7 9.6T58 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0z"/>
+  <path d="M90 1h7.4l6.5 15V1h7.1v30h-7.4L97 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M114 10q0-9.6 10.7-9.6t10.7 9.6v12q0 9.6-10.7 9.6T114 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0zM138.4 1H149q10 0 10 9.2 0 6.3-4.6 8.5l5.6 12.3h-8.3l-4.4-11h-1.5v11h-7.4zm7.4 6v7h2q3.6 0 3.6-3.5T147.8 7zM162 1h10.7q10.6 0 10.6 10.2v9.6Q183.3 31 172.7 31H162zm7.5 6.3v17.4h2.7q3.5 0 3.5-3.6V10.9q0-3.6-3.5-3.6z"/>
+</svg></a><p>Stadtteilkino in Bremen</p></div>
+      <nav aria-label="Weitere Links">
+        <a href="index.html#programm">Programm</a>
+        <a href="kino.html">Unser Kino</a>
+        <a data-price-link href="kino.html#preise">Preise &amp; Infos</a>
+        <a href="tickets.html" data-resume>Meine Auswahl</a>
+      </nav>
+      <a class="circle" href="#anfang" aria-label="Nach oben"><svg class="icon icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <p class="footer-note">Demoprogramm für den 15. und 16. Januar 2027. Alle Filme und Vorstellungen sind frei erfunden.</p>
+  </div></footer>
+</body>
+</html>

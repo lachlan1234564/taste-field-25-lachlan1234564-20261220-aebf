@@ -16,6 +16,8 @@ Middle view unavailable.
 
 Middle view unavailable.
 
+[Files](../sites/03/) · [Brief](../source/03/brief.txt)
+
 ## 04 · complete
 
 [![Site 04, middle section](04/middle.jpg)](04/middle.jpg)

@@ -1,0 +1,283 @@
+/* Choose a screening, match the ticket counts to actual seats, and review. */
+.booking {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(19rem,26%); align-items:start;
+  gap:2.7rem clamp(2.1rem,4.2vw,4.7rem); padding:2.95rem 0 var(--space);
+}
+.booking-head {
+  grid-column:1/-1;
+  display:grid; grid-template-columns:1fr auto; grid-template-areas:"back film" "title film"; align-items:center;
+  gap:.8rem 2.25rem; padding-bottom:2.2rem; border-bottom:1px solid var(--faint)
+}
+.plain-back { grid-area:back; justify-self:start; align-self:end; min-height:2.5rem; font-size:1rem; font-weight:530 }
+.plain-back .icon { width:1.15rem; height:1.15rem }
+.booking-head h1 { grid-area:title; font-size:clamp(2.7rem,4.3vw,4.4rem); align-self:start }
+.booking-film { grid-area:film; display:flex; align-items:center; gap:1.2rem }
+.booking-film> a { width:5.15rem; flex:none }
+.booking-film img { width:100%; border-radius:.15rem; background:#32302d }
+.booking-film h2 { font-size:clamp(1.4rem,1.95vw,2rem); letter-spacing:-.035em; margin:0 0 .45rem; font-weight:670 }
+.booking-film h2 a { text-decoration:none }
+.booking-film p { font-size:.98rem; line-height:1.5 }
+.booking-film [data-time] { color:var(--sub) }
+.booking-film [data-cc],.booking-film [data-language] { margin-top:.3rem; font-size:.9rem }
+.booking-film .captions { margin-top:0; font-size:inherit }
+.booking-controls { display:grid; grid-template-columns:.8fr 1.25fr; gap:clamp(2.1rem,4.2vw,4.7rem) }
+.booking-controls h2, .card-summary h2 { font-size:clamp(1.45rem,1.92vw,1.92rem); letter-spacing:-.037em }
+.fare-heading { margin-bottom:.72rem; display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.6rem }
+.mobile-price { display:none; font-size:1.18rem; font-weight:670; font-variant-numeric:tabular-nums }
+.fare-line { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.3rem 0; border-bottom:1px solid var(--faint) }
+.fare-line h3 { font-size:1.15rem; font-weight:630; letter-spacing:-.021em; margin-bottom:.3rem }
+.fare-line span { color:var(--sub); font-size:.92rem }
+.quantity { display:flex; gap:.3rem; align-items:center; line-height:1 }
+.quantity output { width:2rem; font-weight:630; font-size:1.25rem; text-align:center; font-variant-numeric:tabular-nums }
+.quantity button { width:2.75rem; height:2.75rem; border-color:#888279 }
+.quantity button:disabled { border-color:#d2cfc6; color:#aba69e }
+.quantity .icon { width:1.15rem; height:1.15rem; stroke-width:2.3px }
+details { margin-top:1rem; font-size:.955rem }
+summary { display:flex; cursor:pointer; list-style:none; justify-content:space-between; align-items:center; gap:.5rem; min-height:2.75rem; font-weight:540 }
+summary::-webkit-details-marker { display:none }
+summary .icon { transition:transform .25s; width:1.1rem; height:1.1rem }
+details[open] .icon { transform:rotate(180deg) }
+details p { color: var(--sub); line-height:1.55; margin-top:.6rem }
+#seat-hint { min-height:1.5rem; margin-top:.73rem; font-size:.99rem; color:var(--sub) }
+#sitzplan {
+  --gap:clamp(.26rem,.55vw,.52rem);
+  --letter:1.5rem;
+  margin:1.5rem auto 0; width:100%; max-width:28rem;
+}
+.screen { margin:0 2% 1.25rem calc(var(--letter) + 2%); text-align:center; line-height:1.2; font-size:.85rem; color:var(--sub) }
+.screen svg { width:100%; color:#aaa59b; margin-bottom:-.55rem }
+#seat-rows { display:grid; gap:.42rem }
+.seat-row {
+  display:grid; grid-template-columns:var(--letter) repeat(4,minmax(0,1fr)) calc(var(--letter)*.55) repeat(4,minmax(0,1fr)); column-gap:var(--gap); align-items:center;
+}
+.seat-row>span { font-size:.85rem; font-weight:680 }
+.seat-row>:nth-child(6) { grid-column:7 }
+.seat { display:block; position:relative; isolation:isolate; aspect-ratio:1 / 1.04; width:100%; min-height:2rem; max-height:3.1rem; font-weight:600; font-size:.9rem; text-align:center; border-radius:.35rem }
+.seat { --chair-ink:#756f63; }
+.seat:disabled { --chair-ink:#ccc7ba }
+.seat[aria-pressed=true] { --chair-ink:#302b21 }
+.seat::after {
+  content:""; position:absolute; height:39%; box-sizing:content-box;
+  bottom:1px; left:0; right:0; border-width:0 4px 4px; border-style:solid;
+  border-color:var(--chair-ink); border-radius:2px 2px 7px 7px;
+  transition:transform .25s var(--ease); pointer-events:none;
+}
+.seat span, .seat-key i {
+  box-sizing:border-box; display:grid; place-items:center; position:absolute; inset:1px 3px 4px;
+  background:#fffef9; border:1px solid #79766e; border-radius:9px 9px 4px 4px;
+  font-style:normal;
+  transition:background-color .18s,border-color .18s,box-shadow .18s,transform .25s var(--ease)
+}
+.seat[aria-pressed=true] span, .seat-key .picked {
+  background:var(--gold); border:1.5px solid var(--ink);
+  font-weight:800;
+}
+.seat[aria-pressed=true] span::after {
+  content:""; position:absolute; height:.19rem; width:.35rem; border-bottom:1.5px solid; border-left:1.5px solid;
+  transform:rotate(-45deg); top:11%; right:8%;
+}
+.seat:disabled span, .seat-key .taken { background:#e2e0d8; color:#817e78; border:1px solid #d6d1c7; box-shadow:none }
+.seat:disabled span::before, .seat:disabled span::after, .seat-key .taken::before, .seat-key .taken::after {
+  content:""; position:absolute; width:37%; height:1.4px; background:currentColor; transform:rotate(45deg)
+}
+.seat:disabled span::after, .seat-key .taken::after { transform:rotate(-45deg) }
+.seat:disabled span::before,.seat:disabled span::after { background:#928d85 }
+.seat-key { display:flex; justify-content:center; align-items:center; flex-wrap:wrap; gap:.65rem 1.2rem; font-size:.88rem; margin-top:1.75rem }
+.seat-key span { display:inline-flex; align-items:center; gap:.45rem }
+.seat-key i { position:relative; inset:auto; box-shadow:inset 0 -3px 0 #c0bcb4; width:1.15rem; height:1.15rem; border-radius:.26rem; padding:0 }
+.seat-key .picked { border:1px solid var(--ink); box-shadow:inset 0 -3px 0 #9c7322 }
+#sitzplan:has(.seat:focus-visible) #seat-keys { position:static; width:auto; height:auto; overflow:visible; clip-path:none; white-space:normal; text-align:center; margin-top:1rem; font-size:.88rem; color:var(--sub) }
+.card-summary { position:sticky; top:1.75rem; padding:clamp(1.5rem,2.15vw,2.15rem); border-radius:.6rem }
+.breakdown { margin-top:1.5rem }
+.breakdown>div { display:flex; justify-content:space-between; gap:1rem; padding:.38rem 0; font-variant-numeric:tabular-nums }
+.breakdown dd { text-align:right; font-weight:610 }
+.breakdown .chosen-places { padding-top:1.3rem; margin-top:.8rem; border-top:1px solid #fffcf43b }
+.breakdown .total { font-size:1.45rem; font-weight:650; letter-spacing:-.037em; padding-top:1.25rem }
+.total dd { font-weight:690 }
+#check { width:100%; margin-top:1.25rem; padding-inline:.7rem; gap:.75rem }
+#check:disabled { background:#534f48; color:#dedad2 }
+#check:focus-visible { outline-color:var(--gold) }
+#check .icon { width:1.2rem; height:1.2rem }
+.requirements { font-size:.9rem; color:#f8dfa5; margin-top:.875rem; line-height:1.5 }
+.requirements:empty { display:none }
+.demo-notice { display:flex; gap:.6rem; font-size:.9rem; line-height:1.5; margin-top:1.4rem; color:var(--sub) }
+.demo-notice .icon { margin-top:.08rem; width:1.2rem; height:1.2rem }
+.card-summary .demo-notice { color:#cec9bf; font-size:.86rem }
+.error-text { margin-top:1.8rem; font-weight:560 }
+.noscript { padding:2rem 0 }
+
+/* Ticket stub used for review. */
+[data-page=auswahl] #inhalt {
+  min-height:34rem; background-color:var(--paper);
+  background-image:linear-gradient(180deg,#ebe6da 0,#f7f5ee);
+}
+.review,.empty-review { max-width:37.8rem; margin-inline:auto; padding-block:3.2rem 5rem }
+.review h1,.empty-review h1 { font-size:clamp(2.25rem,3.6vw,3.35rem); margin-bottom:2.1rem; text-align:center }
+.ticket-review {
+  --inset:clamp(1.35rem,3.1vw,2.5rem);
+  background:#fffef9; border-radius:.55rem; box-shadow:0 18px 38px -25px #2d211949,0 4px 15px #301f1208;
+  padding-bottom:var(--inset); overflow:hidden;
+}
+.ticket-review>*:not(.stub-head) { margin-inline:var(--inset) }
+.stub-head { display:flex; align-items:center; gap:.65rem; padding:.85rem var(--inset); color:var(--light); background:var(--ink); font-weight:630; font-size:1.05rem }
+.stub-head .burst { width:1.9rem; height:1.9rem }
+.ticket-review .booking-film { padding-block:1.65rem; gap:1.45rem }
+.ticket-review .booking-film h2 { font-size:1.95rem; margin-bottom:.6rem }
+.ticket-review .booking-film > a { width:6.65rem }
+.ticket-review .booking-film p { font-size:1.04rem }
+.ticket-review .booking-film [data-cc],.ticket-review .booking-film [data-language] { font-size:.96rem }
+.review-seats { display:grid; gap:.5rem; font-size:1.15rem; letter-spacing:-.018em; font-weight:650; border-top:1px dashed #bbb7ae; padding-top:1.4rem; position:relative }
+.review-seats::before,.review-seats::after { content:""; position:absolute; width:1.8rem; height:1.8rem; border-radius:50%; background:#f1ede4; top:-.9rem; left:calc(-1 * var(--inset) - .9rem) }
+.review-seats::after { left:auto; right:calc(-1 * var(--inset) - .9rem) }
+.review .breakdown { margin-top:1.1rem }
+.review .breakdown .total { border-top:1px solid var(--faint); margin-top:.85rem; font-size:1.6rem; padding:1rem 0 .6rem }
+.review .breakdown .chosen-places { display:none }
+.review-commands,.after-review,.confirm-buttons { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1.25rem; margin-top:1rem }
+.review-commands .text-action, .after-review .text-action { font-weight:520 }
+.after-review { justify-content:space-between; font-size:.95rem }
+.review .demo-notice { margin-block:1.65rem 0; justify-content:center; color:var(--ink); font-size:.96rem }
+.empty-review { text-align:center }
+.empty-review p { font-size:1.18rem; margin-bottom:1.5rem }
+dialog { background:var(--paper); color:var(--ink); padding:2rem; border:0; border-radius:.65rem; width:min(90vw,28rem) }
+dialog h2.ts-title { font-size:1.7rem; margin-bottom:.9rem }
+dialog p { line-height:1.5 }
+dialog::backdrop { background:#15100daf }
+.confirm-buttons { margin-top:1.65rem; gap:.75rem }
+@media (hover:hover) {
+  .quantity button:not(:disabled):hover { background:var(--ink); color:var(--paper) }
+  .seat:not(:disabled):hover::after { transform:translateY(-2px) }
+  .seat:not(:disabled):hover span { border-color:var(--ink); transform:translateY(-2px); background:#ffebb0 }
+  .seat[aria-pressed=true]:hover span { background:var(--gold) }
+  .booking-film a:hover, .plain-back:hover { text-decoration:underline }
+}
+
+@media (max-width:1220px) {
+  .booking,.booking-controls { column-gap:2.25rem }
+  .booking { grid-template-columns:minmax(0,1fr) minmax(17.5rem,27%) }
+  .booking-controls { grid-template-columns:.78fr 1.1fr }
+  .quantity { gap:0 }
+  .quantity output { width:1.75rem }
+  .fare-line { gap:.4rem }
+  .card-summary { padding:1.4rem }
+  .seat-key { gap:.5rem .85rem }
+}
+@media (max-width:1090px) {
+  .booking { grid-template-columns:minmax(0,1fr) minmax(18.5rem,35%); row-gap:2.25rem }
+  .booking-controls { grid-template-columns:minmax(0,1fr); row-gap:2.4rem }
+  .fares { width:100% }
+  .fare-line { padding-block:1rem }
+  .quantity { gap:.5rem }
+  .quantity output { width:2rem }
+  #sitzplan { max-width:27rem }
+  .seat-section h2, #seat-hint { text-align:center }
+  .card-summary { padding:1.7rem }
+}
+@media (max-width:800px) {
+  .booking { column-gap:1.5rem; grid-template-columns:minmax(0,1fr) minmax(16.8rem,38%); padding-top:2rem }
+  .card-summary { padding:1.25rem }
+  .quantity { gap:.1rem }
+  .seat-key { font-size:.84rem }
+  .booking-head { gap:.7rem 1.5rem }
+  .booking-head .booking-film { gap:1rem }
+  .booking-head .booking-film>a { width:4.7rem }
+  .booking-head h1 { font-size:2.5rem }
+  .seat-section h2, #seat-hint { text-align:start }
+  #sitzplan { --letter:1.2rem }
+}
+@media (max-width:740px) {
+  .booking,.review,.empty-review { padding-block:1.6rem 3.25rem }
+  .booking { display:flex; flex-direction:column; gap:2rem; max-width:31rem }
+  .booking>*, .booking-controls>* { width:100% }
+  .booking-head { display:flex; flex-direction:column; gap:.65rem; align-items:start; padding-bottom:1.6rem }
+  .booking-head h1 { font-size:clamp(2.2rem,9.5vw,3rem) }
+  .booking-head .booking-film { margin-top:.65rem }
+  .plain-back { align-self:start; font-size:.96rem }
+  .booking-controls { row-gap:1.9rem }
+  .booking .booking-film>a { width:4.8rem }
+  .booking-film p,.booking-film [data-cc],.booking-film [data-language] { font-size:.91rem }
+  .booking-film h2 { font-size:1.45rem; margin-bottom:.35rem }
+  .quantity { gap:.45rem }
+  .fare-heading { margin-bottom:.4rem }
+  .mobile-price { display:inline }
+  .fare-line { padding:1rem 0 }
+  .fare-line span,.fare-line h3 { display:inline }
+  .fare-line span { margin-left:.33rem }
+  .fare-line h3 { font-size:1.06rem }
+  details { margin-top:.4rem }
+  summary { font-size:.93rem }
+  #sitzplan { margin-top:1.1rem; --letter:1.15rem; --gap:clamp(3.5px,1.2vw,7px) }
+  .seat { min-height:2.35rem; max-height:3rem; font-size:.875rem; aspect-ratio:1/1.1 }
+  .seat span { inset-inline:2px; border-radius:7px 7px 3px 3px }
+  .seat::after { border-width:0 3px 4px }
+  .seat[aria-pressed=true] span::after { width:.3rem; height:.15rem; top:12% }
+  .seat-key { margin-top:1.35rem; font-size:.88rem }
+  .screen { margin-bottom:1rem }
+  .screen svg { margin-bottom:-.35rem }
+  .card-summary { position:static; padding:1.5rem }
+  .breakdown { margin-top:1.2rem }
+  #seat-hint { margin-top:.6rem }
+  .review { padding-top:2.15rem }
+  .review h1 { margin-bottom:1.6rem }
+  .ticket-review .booking-film { gap:1rem; padding-block:1.35rem }
+  .ticket-review .booking-film>a { width:4.8rem }
+  .ticket-review .booking-film h2 { font-size:1.4rem }
+  .ticket-review .booking-film p { font-size:.93rem }
+  .ticket-review .booking-film [data-cc],.ticket-review .booking-film [data-language] { font-size:.87rem }
+  .review-seats { font-size:1.06rem }
+  .review-commands { display:grid; justify-items:stretch }
+  .review-commands .text-action { justify-content:center }
+  .after-review { display:grid; justify-items:start; gap:.25rem }
+  .review .demo-notice { margin-top:1.3rem }
+  .stub-head { font-size:1rem }
+}
+@media (max-width:425px) {
+  .fare-line span,.fare-line h3 { display:block; margin-left:0 }
+  .card-summary { padding:1.4rem }
+  .ticket-review { --inset:1.15rem }
+  .ticket-review .booking-film>a { width:4.4rem }
+}
+@media (max-width:375px) {
+  .seat-key { font-size:.8rem; gap:.6rem }
+  .seat-key span { gap:.31rem }
+  .seat-key i { width:1rem; height:1rem }
+  #sitzplan { --letter:1rem; --gap:3px }
+  .seat { font-size:.815rem; min-height:2.1rem }
+  .booking-head .booking-film { gap:.8rem }
+  .booking .booking-film>a { width:4.3rem }
+  .booking-film p { font-size:.88rem }
+  .booking-film [data-cc],.booking-film [data-language] { font-size:.81rem }
+  .ticket-review .booking-film { gap:.8rem }
+  .ticket-review .booking-film>a { width:3.65rem }
+  .ticket-review .booking-film p,.ticket-review .booking-film [data-cc],.ticket-review .booking-film [data-language] { font-size:.82rem }
+  .ticket-review .booking-film h2 { font-size:1.25rem }
+  .review-seats { font-size:1rem }
+  .quantity { gap:.15rem }
+  .confirm-buttons .btn { padding-inline:1.1rem }
+}
+@media (forced-colors:active) {
+  .seat[aria-pressed=true] span,.seat-key .picked { outline:3px solid Highlight; outline-offset:-4px }
+  .seat:disabled span::after, .seat:disabled span::before { border:1px solid }
+  .seat:disabled span,.seat-key .taken { border-style:dashed }
+}
+@container (width < 19rem) {
+  .booking-film { flex-wrap:wrap; max-width:100% }
+  .booking-film>div,.breakdown dd,.review-commands>* { min-width:0 }
+  .booking-film h2,.ticket-review .booking-film h2 { font-size:min(1.4rem,10vw) }
+  .booking-head h1,.review h1,.empty-review h1 { font-size:min(2.15rem,12vw) }
+  .fare-line { flex-wrap:wrap }
+  .quantity { flex:none }
+  .breakdown>div { flex-wrap:wrap; gap:.4rem .7rem }
+  .breakdown .total { font-size:1.25rem }
+  .review-commands { grid-template-columns:minmax(0,1fr) }
+  .review-commands .btn, #check { padding-inline:.7rem; flex-wrap:wrap }
+  .ticket-review,.card-summary { overflow-wrap:anywhere; hyphens:auto }
+  .seat { font-size:min(.825rem,5.3vw); min-height:40px }
+  #sitzplan { --letter:16px; --gap:3px }
+  .seat-row>span { font-size:min(.85rem,5.6vw) }
+  .screen svg { margin-bottom:.2rem }
+  .seat-key { font-size:.9rem; gap:.42rem .72rem }
+  .ticket-review { --inset:min(1.2rem,6.5vw) }
+  .card-summary { padding-inline:min(1.3rem,6.5vw) }
+  .review-seats::before,.review-seats::after { display:none }
+  .btn { padding-inline:1rem }
+}

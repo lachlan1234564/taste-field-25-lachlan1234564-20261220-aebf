@@ -1,0 +1,443 @@
+/* Kino Nord · shared type, navigation and programme */
+:root {
+  color-scheme: light;
+  --ink: #191715;
+  --deep: #120f0e;
+  --paper: #f7f5ee;
+  --sub: #625e59;
+  --faint: #d9d6cd;
+  --light: #fffcf4;
+  --gold: #ffda52;
+  --edge: clamp(1.25rem, 5.55vw, 6.25rem);
+  --measure: 84rem;
+  --space: clamp(3.5rem, 6.3vw, 7rem);
+  --ease: cubic-bezier(.2,.8,.28,1);
+}
+* { box-sizing: border-box }
+[hidden] { display:none !important }
+html { scroll-padding-top: 1rem; -webkit-text-size-adjust: 100% }
+body {
+  container-type:inline-size; margin: 0; background: var(--paper); color: var(--ink);
+  font-family: 'Public Sans', Arial, sans-serif;
+  font-size: 1rem; font-weight: 440; line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+main { background-color:var(--paper); color:var(--ink) }
+h1,h2,h3,p,ul,li,figure,dt,dd,dl { margin: 0; padding: 0 }
+h1,h2,h3 { line-height:1.07; text-wrap: balance }
+li { list-style:none }
+a { color:inherit; text-underline-offset:.25em; text-decoration-thickness:.075em }
+button, input, summary { font: inherit; color: inherit }
+button { padding:0; border:0; background:transparent; cursor:pointer; text-align:inherit }
+button, a, label, summary { touch-action:manipulation; -webkit-tap-highlight-color:transparent }
+button:disabled { cursor:default }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible,
+.cc-only:has(:focus-visible) { outline:3px solid #1687b7; outline-offset:5px }
+.curtain :focus-visible, .site-header :focus-visible, .special :focus-visible, .film-times :focus-visible { outline-color:var(--gold) }
+img, svg { display:block; max-width:100%; height:auto }
+img { object-fit:cover }
+svg.icon { width:1.35em; height:1.35em; flex-shrink:0 }
+.icon-ticket { transform:rotate(-11deg) }
+::selection { color:var(--deep); background:#ffdc69 }
+.ts-title { font-family:'Public Sans',Arial,sans-serif; font-weight:650; line-height:1.03; letter-spacing:-.047em }
+h1.ts-title { font-size:clamp(2.8rem,5.7vw,5.65rem) }
+h2.ts-title, .programme h1.ts-title { font-size:clamp(2.2rem,4.1vw,4.15rem) }
+.wrap { width:min(var(--measure), 100% - 2 * var(--edge)); margin-inline:auto }
+.visually-hidden, .skip:not(:focus) { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.skip:focus { position:fixed; z-index:100; top:1rem; left:1rem; padding:.8rem; background:var(--gold) }
+.curtain {
+  background-color:var(--deep);
+  background-image:linear-gradient(90deg,rgba(18,15,14,.92) 0%,rgba(18,15,14,.75) 28%,rgba(18,15,14,.14) 64%,rgba(12,7,6,.14)),
+    url("fotos/vorhang-1920.webp");
+  background-position:50% 50%; background-size:cover; color:var(--light);
+}
+/* A gold ticket, a text link and the circular controls have different jobs. */
+.btn, .circle, .nav-tickets, .line-link, .text-action, .plain-back {
+  display:inline-flex; align-items:center; justify-content:center;
+  font-weight:620; line-height:1.25; text-decoration:none; gap:.65rem;
+  transition:background-color .18s,color .18s,border-color .18s,transform .2s var(--ease);
+}
+.btn, .nav-tickets { min-height:3.125rem; padding:.85rem 1.45rem; border-radius:100px; border:1px solid transparent }
+.btn-gold { color:var(--ink); background:var(--gold) }
+.btn-dark { color:var(--paper); background:var(--ink) }
+.btn-outline { border-color:var(--ink); color:var(--ink) }
+.btn:active:not(:disabled),.circle:active:not(:disabled),.nav-tickets:active { transform:scale(.96) }
+.circle { width:2.875rem; height:2.875rem; border:1px solid currentColor; flex:none; border-radius:50% }
+.circle .icon { width:1.325rem; height:1.325rem }
+.line-link { justify-content:start; min-height:2.75rem; }
+.line-link .icon { width:1.17em; height:1.17em; transition:transform .24s var(--ease) }
+.text-action { text-decoration:underline; text-underline-offset:.25em; justify-content:start; min-height:2.75rem }
+.middot { opacity:.8 }
+.site-header {
+  background:var(--deep); color:var(--light); position:relative; z-index:5;
+  --head-h:5.5rem;
+}
+.header-inner { display:flex; justify-content:space-between; align-items:center; gap:1.8rem; min-height:var(--head-h) }
+.brand { display:inline-flex; gap:.66rem; align-items:center; flex:none; text-decoration:none; line-height:1 }
+.burst { width:2.7rem; color:var(--gold); transition:transform .6s var(--ease) }
+.lettering { width:10.45rem; height:auto }
+.site-header nav { display:flex; align-items:center; gap:clamp(1.5rem,3vw,3.25rem) }
+.site-header nav a { font-weight:500; position:relative; padding:.85rem 0; text-decoration:none }
+.site-header nav a::after { content:""; position:absolute; left:0; bottom:.38rem; height:2px; width:100%; background:var(--gold); transform:scaleX(0); transform-origin:left; transition:transform .2s }
+.site-header nav a:is(.current,[aria-current])::after { transform:none }
+.nav-tickets { min-height:2.75rem; padding:.65rem 1.16rem; font-size:.96rem; font-weight:560; border-color:#8a8582 }
+.nav-tickets .icon-ticket { width:1.45rem; height:1.45rem }
+.selection-n { background:var(--gold); color:var(--ink); border-radius:2rem; min-width:1.4rem; padding:.15rem .38rem; text-align:center; font-size:.85rem; font-weight:700 }
+.nav-toggle { width:2.75rem; height:2.75rem; display:grid; place-items:center; margin-right:-.45rem }
+.nav-toggle .icon { width:1.65rem; height:1.65rem }
+.nav-toggle[aria-expanded=false] .icon-x,.nav-toggle[aria-expanded=true] .icon-menu { display:none }
+
+/* One chronological list, aligned by the start time and the ticket action. */
+.programme { padding-block:clamp(2.5rem,4.1vw,4.75rem) var(--space) }
+.programme:target { scroll-margin-top:-.75rem }
+.filter-bar {
+  display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap;
+  gap:1rem 2rem; margin:1.8rem 0 1.35rem;
+}
+.days { display:flex; align-items:center; gap:.65rem }
+.days button {
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:3rem; padding:.62rem 1.35rem; font-weight:580; border:1px solid #b0ada6; border-radius:5rem;
+  transition:background-color .22s,color .22s,border-color .22s;
+}
+.days button[aria-pressed=true] { background:var(--ink); color:var(--light); border-color:var(--ink) }
+.short-date { display:none }
+.cc-only {
+  cursor:pointer; display:inline-flex; align-items:center; gap:.48rem;
+  position:relative; min-height:2.75rem; font-size:.98rem; font-weight:520;
+}
+.cc-only input { width:100%; height:100%; position:absolute; inset:0; margin:0; opacity:0; cursor:pointer }
+.switch { display:flex; align-items:center; width:2.7rem; height:1.55rem; border-radius:100px; border:1.35px solid #76736b; padding:.2rem; margin-right:.24rem; transition:background .25s }
+.switch::before { content:""; width:1.02rem; height:1.02rem; border-radius:50%; background:#6a6761; transition:transform .24s var(--ease), background .15s }
+.cc-only :checked + .switch { border-color:var(--ink); background:var(--ink) }
+.cc-only :checked + .switch::before { transform:translateX(1.1rem); background:var(--gold) }
+.cc-only .icon { width:1.45rem; height:1.45rem }
+.day-name { font-size:1.5rem; margin-block:2.5rem 1.2rem }
+.filter-bar:not([hidden]) ~ .day .day-name { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; margin:0 }
+.day ul { border-top:1px solid var(--faint) }
+.screening {
+  display:grid; align-items:center; grid-template-columns: minmax(7rem,.74fr) minmax(8rem,1fr) 3.6fr auto;
+  gap:clamp(1.5rem,2.3vw,2.45rem); padding:1.55rem 0; border-bottom:1px solid var(--faint);
+}
+.run-time { display:flex; flex-direction:column; gap:.25rem; font-variant-numeric:tabular-nums }
+.run-time time { line-height:1.1; font-size:clamp(1.4rem,1.88vw,1.9rem); letter-spacing:-.04em; font-weight:670 }
+.run-time > span { font-size:.91rem; color:var(--sub) }
+.scene-link { display:block; aspect-ratio:1.84; overflow:hidden; border-radius:.28rem }
+.scene-link img { width:100%; height:100%; transition:transform .42s var(--ease) }
+.scene-link img[src*="gegenstrom"] { object-position:75% 50% }
+.show-info h3 { font-size:clamp(1.35rem,2vw,2rem); letter-spacing:-.035em; font-weight:660 }
+.show-info h3 a { display:inline-flex; align-items:center; text-decoration:none; gap:.3em }
+.show-info h3 .icon { height:.7em; width:.7em; stroke-width:2.2px; transition:transform .2s }
+.meta { display:inline-flex; align-items:center; flex-wrap:wrap; gap:0; color:var(--sub) }
+.meta span { display:inline-flex; align-items:center; white-space:nowrap }
+.meta span:not(:last-child)::after { content:""; display:inline-block; width:3px; height:3px; background:currentColor; border-radius:50%; margin-inline:.7em }
+.row-data { margin-top:.36rem }
+.row-data,.captions,.plain-language { font-size:.95rem }
+.captions { display:flex; align-items:center; gap:.4rem; font-weight:560; margin-top:.3rem; line-height:1.35 }
+.screening .btn { min-width:8.5rem; padding:.68rem 1.24rem; min-height:2.85rem }
+.at-a-glance { display:grid; grid-template-columns:.83fr 1.17fr; gap:4rem; margin-top:2.65rem }
+.at-a-glance h3,.venue-intro h3 { font-weight:670; font-size:1.35rem; letter-spacing:-.035em; margin-bottom:.75rem }
+.at-a-glance a,.at-a-glance p { font-size:clamp(1rem,1.18vw,1.17rem) }
+.at-a-glance b { font-weight:660 }
+.entry-prices p span { color:var(--sub); margin-inline:.6em }
+.door-pair { display:flex; flex-wrap:wrap; column-gap:1.35rem; row-gap:.22rem }
+.door-pair span { position:relative }
+.door-pair span+span::before { content:'·'; position:absolute; left:-.8rem; color:var(--sub) }
+.at-a-glance a,.at-a-glance p+p { display:inline-block; font-size:.96rem; color:var(--sub); margin-top:.43rem }
+.at-a-glance a { color:var(--ink) }
+.at-a-glance .open-times b { white-space:nowrap }
+.nothing { padding:2rem 0; border-bottom:1px solid var(--faint) }
+.nothing p { font-size:1.18rem; margin-bottom:.8rem }
+.nothing .text-action { margin-right:1.6rem }
+.chooser-note { margin-top:1rem; font-size:1.125rem; color:var(--sub) }
+
+/* The visit */
+.venue-intro, .kino-home { display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:8vw; padding-block:var(--space) }
+.venue-images { display:grid; grid-template-columns:30% 56% 14%; align-items:end }
+.front-view { grid-column:1/3; grid-row:1; margin-bottom:29% }
+.room-view { grid-column:2/4; grid-row:1; border:clamp(.45rem,.65vw,.7rem) solid var(--paper); border-right:0; border-bottom:0; align-self:end }
+.venue-images img,.kino-home img { width:100%; border-radius:.2rem }
+.venue-intro-copy section+section { margin-top:1.8rem }
+.venue-intro-copy section+section p { font-size:clamp(1rem,1.15vw,1.15rem); margin-top:.52rem; max-width:43ch; color:#4a4640 }
+.venue-intro-copy h3 { font-size:1.28rem; margin-bottom:0 }
+.auditorium-view img { width:100%; height:clamp(18rem,38vw,38rem); object-position:50% 62% }
+.venue-intro-copy p, .kino-home p { margin-top:1.35rem; font-size:clamp(1.125rem,1.4vw,1.38rem); line-height:1.55; max-width:38ch }
+.venue-intro-copy .line-link,.admission .line-link,.visit .line-link { margin-top:1.35rem; border-bottom:1px solid }
+.kino-home { grid-template-columns:.93fr 1.07fr; padding-top:clamp(2.75rem,5vw,6rem); gap:6vw }
+.kino-home h1.ts-title { font-size:clamp(3.25rem,6vw,6rem) }
+.kino-home .lede { font-size:clamp(1.35rem,1.8vw,1.8rem); line-height:1.38; letter-spacing:-.02em }
+.kino-home .address { display:flex; gap:.55rem; align-items:center; margin-top:2.2rem; font-size:1.1rem; font-weight:660 }
+.kino-home .demo-label { margin-top:.45em; font-size:.875rem; color:var(--sub) }
+.visitor { display:grid; grid-template-columns:.92fr 1fr; gap:10vw; border-top:1px solid var(--faint); padding-block: var(--space) }
+.admission h2 { font-size:clamp(2.25rem,3.2vw,3.3rem); letter-spacing:-.035em }
+.admission dl { margin:1.6rem 0; font-size:clamp(1.25rem,1.6vw,1.65rem) }
+.admission dl div { display:flex; justify-content:space-between; padding:.7rem 0; border-bottom:1px solid var(--faint) }
+.admission dd { font-weight:670 }
+.visitor p { font-size:1.125rem; line-height:1.6; max-width:47ch }
+.visit section+section { margin-top:2.4rem }
+.visit h2 { font-size:1.65rem; margin-bottom:.7rem; letter-spacing:-.025em }
+.visit .line-link { margin-top:.75rem }
+
+/* Individual films */
+.film-still { position:relative; overflow:hidden; height:clamp(19rem,32vw,38rem); background:var(--deep) }
+.film-still img { width:100%; height:100%; object-position:50% 42% }
+.film-still .wrap { position:absolute; inset:0; padding-top:2rem }
+.back-program { border:0; color:var(--light); background:#151312ce; width:3.1rem; height:3.1rem }
+.film-content { padding-block:clamp(2.7rem,4.2vw,5rem) var(--space); display:grid; grid-template-columns:minmax(0,1fr) minmax(25rem,.73fr); gap:7.2vw; align-items:start }
+.story { max-width:42.5rem }
+.story h1 { font-size:clamp(2.9rem,5.3vw,5.2rem) }
+.story>p { font-size:clamp(1.075rem,1.28vw,1.31rem); line-height:1.58; margin-top:1.25rem }
+.story .film-meta { margin-top:1rem; font-size:1.05rem }
+.story .lede { font-size:clamp(1.35rem,1.72vw,1.8rem); line-height:1.42; letter-spacing:-.021em; margin-top:2rem }
+.credits { margin-top:2.1rem; padding-top:1rem; border-top:1px solid var(--faint) }
+.credits div { display:grid; gap:1rem; grid-template-columns:5rem 1fr; margin-top:.6rem }
+.credits dt { color:var(--sub) }
+.credits dd { font-weight:570 }
+.film-times, .card-summary { padding:clamp(1.5rem,2.6vw,2.875rem); background:var(--ink); color:var(--light); border-radius:.5rem }
+.film-times h2 { font-size:clamp(1.75rem,2.2vw,2.15rem); letter-spacing:-.035em }
+.film-times ul { margin:.6rem 0 1.6rem }
+.film-show { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem .5rem; padding:1.5rem 0; border-bottom:1px solid #ffffff36 }
+.screening-date { font-size:1rem; font-weight:570 }
+.screening-hour { margin:.22rem 0 .48rem; font-weight:640; font-size:1.2rem; letter-spacing:-.015em }
+.screening-hour span { font-weight:420; font-size:.91rem; color:#d4cfc6 }
+.film-show .captions,.plain-language { color:#ede8de; font-size:.875rem; line-height:1.4 }
+.film-show .btn { min-height:2.8rem; padding:.75rem 1.05rem; gap:.5rem; font-size:.95rem }
+.film-times > a { display:inline-block; font-size:.9rem; margin-top:.5rem; color:#ded9d2 }
+.film-note .wrap { display:flex; align-items:center; justify-content:center; gap:clamp(3rem,7vw,8rem); padding-block:clamp(3rem,5vw,5.5rem) }
+.film-note h2 { font-size:1.35rem; letter-spacing:-.02em; font-weight:540; color:var(--gold) }
+.film-note p { font-size:clamp(1.5rem,2.25vw,2.4rem); line-height:1.35; letter-spacing:-.028em; margin-block:1.25rem; max-width:31ch }
+.film-note img { width:min(23%,15.9rem); box-shadow:0 14px 25px #0006 }
+
+/* Footer */
+.footer { padding:3.75rem 0 2.4rem }
+.footer-main { display:flex; align-items:flex-start; justify-content:space-between; gap:2rem }
+.footer-main nav { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem 2.4rem }
+.footer-main nav a { padding:.6rem 0; text-decoration:none }
+.footer-brand p { margin-top:.6rem; color:#ddd5ce }
+.footer-note { font-size:.86rem; color:#c9c3bc; border-top:1px solid #ffffff30; padding-top:1.5rem; margin-top:2.6rem }
+.footer .circle { border-color:#aca39c }
+main:has(.film-note) + .footer { background-image:none }
+@media (hover:hover) {
+  .brand:hover .burst { transform:rotate(45deg) }
+  .site-header nav a:hover::after { transform:none }
+  .btn-outline:not(:disabled):hover { background:var(--ink); color:var(--light) }
+  .btn-dark:hover { background:#393530 }
+  .btn-gold:not(:disabled):hover { background:#ffe780; transform:translateY(-2px) }
+  .nav-tickets:hover, .curtain .circle:hover { border-color:var(--paper); background:var(--paper); color:var(--ink) }
+  .line-link:hover .icon,.show-info a:hover .icon { transform:translateX(.25rem) }
+  .scene-link:hover img { transform:scale(1.045) }
+  .days button:hover { border-color:var(--ink) }
+  .text-action:hover, .footer-main nav a:hover { text-decoration:underline; text-underline-offset:.25em }
+  .back-program:hover { background:var(--ink) }
+}
+
+@media (max-width:1100px) {
+  :root { --edge:4.7vw }
+  .header-inner { gap:1rem }
+  .site-header nav { gap:1.75rem }
+  .brand { gap:.55rem }
+  .burst { width:2.3rem }
+  .lettering { width:9.3rem }
+  .film-content { gap:4.4vw; grid-template-columns:minmax(0,1fr) minmax(23.5rem,.82fr) }
+  .footer-main nav { gap:.5rem 1.6rem }
+  .film-show .btn { padding:.65rem .9rem }
+  .film-times { padding:1.5rem }
+}
+@media (max-width:900px) {
+  :root { --edge:4.2vw }
+  .site-header { --head-h:5rem }
+  .site-header nav { gap:1.35rem; font-size:.95rem }
+  .nav-tickets { padding:.62rem .95rem; font-size:.9rem }
+  .site-header .brand { gap:.45rem }
+  .site-header .lettering { width:8.4rem }
+  .site-header .burst { width:2.05rem }
+  .days button { padding:.58rem 1rem }
+  .filter-bar { gap:1rem }
+  .screening { grid-template-columns:6.8rem 8.8rem 1fr auto; gap:1rem; padding-block:1.35rem }
+  .screening .btn { min-width:auto; padding-inline:.95rem }
+  .row-data,.captions { font-size:.9rem }
+  .film-content { grid-template-columns:minmax(0,1fr) minmax(18rem,.8fr) }
+  .film-times { padding:1.45rem }
+  .film-show { align-items:flex-start; flex-direction:column }
+  .film-show .btn { min-width:7rem }
+  .footer-main { display:grid; grid-template-columns:1fr auto; column-gap:1rem }
+  .footer-main > nav { grid-area:2 / 1 / auto / -1 }
+  .footer-note { margin-top:1.5rem }
+  .venue-intro { gap:5vw }
+  .front-view img, .kino-home img { aspect-ratio:1.05 }
+  .front-view { margin-bottom:42% }
+  .room-view img { aspect-ratio:1.2 }
+  .visitor { gap:6vw }
+}
+@media (max-width:800px) {
+  .site-header { --head-h:4.6rem }
+  .header-inner { gap:.6rem; flex-wrap:wrap }
+  .header-inner .nav-tickets { margin-left:auto }
+  .header-inner nav {
+    order:5; width:100%; flex-direction:column; align-items:stretch; gap:0;
+    padding-bottom:.875rem;
+  }
+  .header-inner:has(.nav-toggle:not([hidden])) nav {
+    position:absolute; z-index:10; top:100%; left:0; right:0; padding:1rem var(--edge) 1.45rem;
+    background:var(--deep); box-shadow:0 14px 24px #13080836;
+  }
+  .header-inner nav a { font-size:1.2rem; border-top:1px solid #ffffff45; padding:.9rem 0 }
+  .header-inner nav a::after { display:none }
+  .header-inner nav a:is(.current,[aria-current]) { color:var(--gold) }
+  .short-date { display:inline }
+  .long-date { display:none }
+}
+@media (max-width:740px) {
+  :root { --edge:clamp(1.125rem,5.3vw,2.25rem); --space:3.4rem }
+  .curtain { background-image:linear-gradient(90deg,rgba(18,15,14,.62),rgba(18,15,14,.12)),url("fotos/vorhang-960.webp"); background-position:65% center }
+  .brand { gap:.5rem }
+  .lettering { width:8.7rem }
+  .site-header .lettering { width:7.95rem }
+  .nav-tickets { gap:.45rem }
+  .site-header .burst { width:min(1.95rem,10vw) }
+  .programme { padding-top:1.95rem }
+  .filter-bar { gap:.55rem; margin:1.1rem 0 .8rem }
+  .days button { min-height:2.75rem; padding:.6rem 1.2rem }
+  .cc-only { font-size:.92rem }
+  .cc-only .icon { margin-left:.12rem }
+  .screening {
+    display:grid; grid-template-columns: minmax(6.5rem, .7fr) 1fr auto;
+    grid-template-areas:"photo info info" "time action action"; gap:1rem;
+    align-items:center; padding-block:1.35rem;
+  }
+  .scene-link { grid-area:photo; aspect-ratio:1.25 }
+  .run-time { grid-area:time; gap:.2rem }
+  .run-time time { font-size:1.28rem }
+  .run-time > span { font-size:.82rem }
+  .show-info { grid-area:info }
+  .show-info h3 { font-size:1.45rem }
+  .screening .btn { grid-area:action; justify-self:start; min-height:2.75rem; border-color:#514d46; font-size:.95rem; padding:.55rem 1.1rem }
+  .row-data { line-height:1.45 }
+  .row-data .meta > :last-child, .row-data .meta > :nth-child(2)::after { display:none }
+  .captions { font-size:.87rem }
+  .at-a-glance { grid-template-columns:1fr; gap:1.8rem; margin-top:2.15rem }
+  .at-a-glance h3 { margin-bottom:.55rem; font-size:1.25rem }
+  .at-a-glance p,.at-a-glance a { font-size:1rem }
+  .door-pair { column-gap:1.1rem }
+  .door-pair span+span::before { left:-.7rem }
+  .venue-intro-copy section+section { margin-top:1.25rem }
+  .nothing .text-action { margin-right:0 }
+  .venue-intro,.visitor,.kino-home,.film-content { grid-template-columns:minmax(0,1fr); gap:1.9rem }
+  .venue-images { grid-template-columns:37% 50% 13% }
+  .front-view { margin-bottom:30% }
+  .venue-images img,.kino-home img { aspect-ratio:1.5 }
+  .venue-intro-copy p { margin-top:1rem; font-size:1.1rem; max-width:45ch }
+  .venue-intro-copy .line-link { margin-top:1rem }
+  .visitor { gap:3rem }
+  .visitor p { font-size:1.05rem }
+  .kino-home { padding-top:2.25rem }
+  .kino-home .address { margin-top:1.5rem }
+  .admission dl { margin-top:1rem }
+  .film-still { height:clamp(14.5rem,60vw,21.5rem) }
+  .film-still img[src*="gegenstrom"] { object-position:71% center }
+  .film-still .wrap { padding-top:1.25rem }
+  .back-program { width:2.75rem; height:2.75rem }
+  .film-content { display:contents }
+  body[data-page=film] main { display:flex; flex-direction:column }
+  .story { display:contents }
+  .story > *, .film-times { width:calc(100% - 2 * var(--edge)); margin-inline:auto }
+  .story h1 { margin-top:1.9rem; font-size:clamp(2.25rem,10.5vw,3.8rem) }
+  .story .film-meta { margin-top:.75rem; font-size:.98rem }
+  .story .lede { margin-top:1.25rem; font-size:1.16rem }
+  .story p:not(.lede,.film-meta),.credits,.film-note { order:2 }
+  .film-times { margin-block:1.6rem .4rem; padding:1.35rem }
+  .film-times h2 { font-size:1.65rem }
+  .film-times ul { margin:.1rem 0 1.2rem }
+  .film-show { flex-direction:row; align-items:center; padding:1.2rem 0 }
+  .screening-hour { font-size:1.1rem }
+  .film-show .btn { font-size:.91rem; padding:.65rem .8rem; min-width:auto; gap:.42rem }
+  .film-show .btn .icon { width:1.15rem; height:1.15rem }
+  .film-show .captions,.plain-language { font-size:.86rem }
+  .credits { margin-block:1.5rem 2.5rem; padding-top:.7rem }
+  .film-note .wrap { align-items:start; padding-block:2.6rem; gap:1.8rem; flex-direction:column }
+  .film-note h2 { font-size:1.1rem }
+  .film-note p { margin:.8rem 0; font-size:1.45rem }
+  .film-note img { width:38%; max-width:11rem }
+  .footer { padding:2.8rem 0 1.7rem }
+  .footer-main { row-gap:1.4rem }
+  .footer-brand p { font-size:.95rem }
+  .footer-main nav { display:grid; grid-template-columns:1fr 1fr; gap:.2rem .6rem; font-size:.95rem }
+  .footer-note { font-size:.83rem; line-height:1.55; padding-top:1.2rem; margin-top:1.2rem }
+}
+@media (max-width:540px) {
+  .filter-bar { display:grid; justify-content:stretch; gap:.45rem }
+  .days button { flex:1 }
+  .cc-only { justify-self:start }
+  .site-header .nav-tickets { gap:.35rem; border-color:transparent; padding:.45rem; margin-right:-.15rem }
+  .site-header .nav-tickets > span:not(.selection-n) { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden }
+  .nav-tickets .icon { height:1.65rem; width:1.65rem }
+  .selection-n { min-width:1.12rem; font-size:.72rem; padding:.1rem .27rem }
+  .site-header { --head-h:4.25rem }
+  .header-inner { gap:.55rem }
+  .site-header .lettering { width:7.7rem }
+  .header-inner:has(.nav-toggle[hidden]) { gap:1rem }
+}
+@media (max-width:375px) {
+  .site-header .lettering { width:min(6.8rem,36vw) }
+  .door-pair { flex-direction:column }
+  .door-pair span+span::before { display:none }
+  .header-inner { gap:.25rem }
+  .site-header .brand { gap:.35rem }
+  .days button { padding:.62rem .65rem; font-size:.93rem }
+  .film-show { gap:.85rem }
+  .screening { gap:.85rem; grid-template-columns:6.25rem 1fr auto }
+  .row-data,.captions { font-size:.835rem }
+  .show-info h3 { font-size:1.25rem }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::after, *::before { transition-duration:0s!important; scroll-behavior:auto!important; animation:none!important }
+}
+@media (forced-colors:active) {
+  .switch::before { border:1px solid }
+  .days button[aria-pressed=true] { outline:2px solid Highlight }
+  .curtain { background-image:none }
+}
+/* Recompose at large default type sizes even when the viewport stays fixed. */
+@container (width < 18rem) {
+  .wrap { width:calc(100% - 36px) }
+  .site-header .lettering,.footer .lettering { width:clamp(98px,34vw,143px) }
+  .header-inner { gap:5px; min-height:max(68px,2.6rem) }
+  .brand, .site-header .brand { gap:6px }
+  .burst { width:min(10vw,2rem) }
+  .site-header .nav-tickets { margin-right:0; gap:.15rem; min-width:44px; padding:.2rem }
+  .site-header .nav-tickets .icon { width:1.24em; height:1.24em }
+  .nav-toggle { width:44px; height:44px; margin-right:0 }
+  .nav-toggle .icon { width:30px; height:30px }
+  .screening { gap:.8rem; grid-template-columns:37% 1fr; grid-template-areas:"photo info" "time action"; align-items:start }
+  .screening .btn { min-width:0; max-width:100%; padding:.5rem .85rem }
+  .show-info h3 { font-size:min(6.6vw,1.22rem) }
+  .captions, .screening .btn { overflow-wrap:anywhere; hyphens:auto }
+  .screening .run-time time { font-size:min(1.2rem,6.6vw) }
+  .days button { padding:.5rem .65rem; min-width:0 }
+  .days { flex-wrap:wrap }
+  .cc-only { max-width:100%; min-width:0; flex-wrap:wrap; row-gap:.35rem }
+  .cc-only .switch { flex-shrink:0 }
+  .filter-bar { grid-template-columns:minmax(0,1fr) }
+  .programme #program-title,.venue-intro h2,.kino-home h1.ts-title,.admission h2,.story h1 { font-size:min(2.2rem,12vw) }
+  .film-times h2 { font-size:min(1.65rem,10vw) }
+  .credits div { grid-template-columns:minmax(0,1fr); gap:.15rem }
+  .film-show { padding-block:1.1rem }
+  .film-show .btn { padding-inline:1rem }
+  .film-times { padding-inline:1rem }
+  .footer-main { grid-template-columns:minmax(0,1fr) auto; column-gap:.65rem }
+  .footer-main nav { grid-template-columns:1fr; gap:.35rem }
+  .footer-main .circle { width:clamp(44px,15vw,60px); height:auto; aspect-ratio:1 }
+  p,dd,dt,h1,h2,h3,summary,.line-link,.btn,.footer a { hyphens:auto; overflow-wrap:anywhere }
+}
+@container (width < 15rem) {
+  .screening { display:flex; flex-direction:column }
+  .scene-link { order:-1; width:100%; aspect-ratio:1.9 }
+  .screening h3 { font-size:min(1.3rem,11vw) }
+  .screening .run-time time { font-size:min(1.25rem,10vw) }
+  .days button { flex-basis:100% }
+  .kino-home .address { flex-wrap:wrap }
+  .meta { flex-wrap:wrap }
+  .line-link { flex-wrap:wrap; gap:.3rem }
+  .film-show>* { min-width:0 }
+  .visit h2,.story .lede,.film-note p { font-size:1.2rem }
+}

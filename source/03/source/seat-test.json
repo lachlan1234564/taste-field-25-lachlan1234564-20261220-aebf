@@ -1,0 +1,19 @@
+[
+  ["tap", "[data-kind='regular'][data-adjust='1']"],
+  ["tap", "[data-kind='reduced'][data-adjust='1']"],
+  ["scroll", "[data-total]"],
+  ["see", "[data-total]", "17 €"],
+  ["scroll", "#seat-hint"],
+  ["tap", "[data-seat='C3']"],
+  ["see", "#seat-hint", "Wähle noch einen Platz."],
+  ["tap", "[data-seat='C4']"],
+  ["scroll", "[data-chosen]"],
+  ["see", "[data-chosen]", "C3, C4"],
+  ["tap", "[data-seat='C4']"],
+  ["scroll", "#check"],
+  ["see", "#check:disabled"],
+  ["tap", "[data-seat='C4']"],
+  ["scroll", "#check"],
+  ["see", "#check:enabled"],
+  ["see", ".card-summary", "17 €"]
+]

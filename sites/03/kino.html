@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120f0e">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Unser Kino und Preise · Kino Nord Bremen</title>
+  <meta name="description" content="Adresse, Einlass, Ticketpreise und Zugang zum Kinosaal in Bremen-Walle.">
+  <link rel="icon" type="image/svg+xml" href="assets/stern.svg">
+  <link rel="stylesheet" href="assets/schrift/font.css">
+  <link rel="stylesheet" href="assets/body.css">
+  
+  <script defer src="assets/programm.js"></script>
+  <script defer src="assets/app.js"></script>
+  
+</head>
+<body data-page="kino">
+  <a href="#inhalt" class="skip">Zum Inhalt</a>
+  <header class="site-header" id="anfang">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Kino Nord Bremen, Startseite"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><svg class="lettering" fill="currentColor" viewBox="0 0 184 32" aria-hidden="true">
+  <path d="M0 1h7.5v12L13 1h8l-7.3 14L21 31h-8.4L7.5 18v13H0zm23 0h7.6v30H23zm11 0h7.4l6.5 15V1H55v30h-7.4L41 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M58 10Q58 .4 68.7.4T79.4 10v12q0 9.6-10.7 9.6T58 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0z"/>
+  <path d="M90 1h7.4l6.5 15V1h7.1v30h-7.4L97 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M114 10q0-9.6 10.7-9.6t10.7 9.6v12q0 9.6-10.7 9.6T114 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0zM138.4 1H149q10 0 10 9.2 0 6.3-4.6 8.5l5.6 12.3h-8.3l-4.4-11h-1.5v11h-7.4zm7.4 6v7h2q3.6 0 3.6-3.5T147.8 7zM162 1h10.7q10.6 0 10.6 10.2v9.6Q183.3 31 172.7 31H162zm7.5 6.3v17.4h2.7q3.5 0 3.5-3.6V10.9q0-3.6-3.5-3.6z"/>
+</svg></a>
+      <nav id="menu" aria-label="Hauptmenü">
+        <a  href="index.html#programm">Programm</a>
+        <a aria-current="page" data-kino-link href="kino.html">Unser Kino</a>
+        <a data-price-link href="kino.html#preise">Preise &amp; Infos</a>
+      </nav>
+      <a class="nav-tickets" href="tickets.html" data-resume><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg><span>Meine Auswahl</span><span class="selection-n" hidden></span></a>
+      <button type="button" class="nav-toggle" aria-label="Menü öffnen" aria-controls="menu" aria-expanded="false" hidden><svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 8h20M2 16h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </header>
+  <main id="inhalt"><section class="kino-home wrap">
+    <div>
+      <h1 class="ts-title">Kino Nord</h1>
+      <p class="lede">Unser Stadtteilkino liegt in Bremen-Walle, gleich um die Ecke vom Waller Ring.</p>
+      <p>Hinter den roten Türen liegt unser Saal mit 48 Plätzen. Durch das kleine Fenster neben der Kasse kannst du vor dem Film einen Blick in den Vorführraum werfen.</p>
+      <p class="address"><svg class="icon icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></svg> Lichthof 8, 28219 Bremen</p>
+      <p class="demo-label">Fiktive Adresse für dieses Demoprogramm.</p>
+    </div>
+    <img src="assets/fotos/kino-nord-768.webp" srcset="assets/fotos/kino-nord-768.webp 768w, assets/fotos/kino-nord-1536.webp 1536w" sizes="(max-width: 740px) 100vw, 54vw" alt="Die roten Leuchtbuchstaben von Kino Nord über dem Eingang und der Kinokasse." width="1536" height="1024" fetchpriority="high">
+  </section>
+  <div class="visitor wrap" id="preise">
+    <section class="admission">
+      <h2 class="ts-title">Eintrittspreise</h2>
+      <dl>
+        <div><dt>Regulär</dt><dd>10&nbsp;€</dd></div>
+        <div><dt>Ermäßigt</dt><dd>7&nbsp;€</dd></div>
+      </dl>
+      <p>Die Ermäßigung gilt, wenn du zur Schule gehst, studierst oder eine Ausbildung machst. Bring bitte deinen Nachweis mit.</p>
+      <a class="line-link" href="index.html#programm">Zum Programm<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+    </section>
+    <div class="visit">
+      <section>
+        <h2 class="ts-title">Einlass</h2>
+        <p>Am Freitag öffnen wir um 16:30 Uhr, am Samstag um 14:30 Uhr. Im Foyer kannst du deine Jacke an der Garderobe abgeben.</p>
+      </section>
+      <section>
+        <h2 class="ts-title">Zugang zum Saal</h2>
+        <p>Vom Gehweg kommst du stufenlos ins Foyer und zur ersten Reihe. Die barrierefreie Toilette liegt links neben der Kasse.</p>
+      </section>
+      <section>
+        <h2 class="ts-title">Untertitel</h2>
+        <p>Bei „Gegenstrom“ am Freitag um 17 Uhr kannst du Dialoge, Musik und Geräusche auf Deutsch mitlesen. Die anderen Vorstellungen laufen ohne Untertitel.</p>
+        <a class="line-link" href="gegenstrom.html">Mehr zu Gegenstrom<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+      </section>
+    </div>
+  </div>
+  <figure class="auditorium-view"><img src="assets/fotos/saal-768.webp" srcset="assets/fotos/saal-768.webp 768w, assets/fotos/saal-1536.webp 1536w" sizes="100vw" alt="Rote Samtsessel am Mittelgang vor dem geschlossenen Kinovorhang." width="1536" height="1024" loading="lazy"></figure></main>
+  <footer class="footer curtain"><div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html" rel="home" aria-label="Kino Nord Bremen, Startseite"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><svg class="lettering" fill="currentColor" viewBox="0 0 184 32" aria-hidden="true">
+  <path d="M0 1h7.5v12L13 1h8l-7.3 14L21 31h-8.4L7.5 18v13H0zm23 0h7.6v30H23zm11 0h7.4l6.5 15V1H55v30h-7.4L41 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M58 10Q58 .4 68.7.4T79.4 10v12q0 9.6-10.7 9.6T58 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0z"/>
+  <path d="M90 1h7.4l6.5 15V1h7.1v30h-7.4L97 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M114 10q0-9.6 10.7-9.6t10.7 9.6v12q0 9.6-10.7 9.6T114 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0zM138.4 1H149q10 0 10 9.2 0 6.3-4.6 8.5l5.6 12.3h-8.3l-4.4-11h-1.5v11h-7.4zm7.4 6v7h2q3.6 0 3.6-3.5T147.8 7zM162 1h10.7q10.6 0 10.6 10.2v9.6Q183.3 31 172.7 31H162zm7.5 6.3v17.4h2.7q3.5 0 3.5-3.6V10.9q0-3.6-3.5-3.6z"/>
+</svg></a><p>Stadtteilkino in Bremen</p></div>
+      <nav aria-label="Weitere Links">
+        <a href="index.html#programm">Programm</a>
+        <a href="kino.html">Unser Kino</a>
+        <a data-price-link href="kino.html#preise">Preise &amp; Infos</a>
+        <a href="tickets.html" data-resume>Meine Auswahl</a>
+      </nav>
+      <a class="circle" href="#anfang" aria-label="Nach oben"><svg class="icon icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <p class="footer-note">Demoprogramm für den 15. und 16. Januar 2027. Alle Filme und Vorstellungen sind frei erfunden.</p>
+  </div></footer>
+</body>
+</html>

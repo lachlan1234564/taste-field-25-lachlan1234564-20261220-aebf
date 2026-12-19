@@ -1,0 +1,18 @@
+[
+  ["tap", "[data-next]"],
+  ["see", "[data-feature='1'] h1", "Hitzefrei"],
+  ["tap", "[data-next]"],
+  ["see", "[data-feature='2'] h1", "Null Uhr"],
+  ["tap", "[data-next]"],
+  ["see", "[data-feature='0'] h1", "Gegenstrom"],
+  ["scroll", "[data-day='sa']"],
+  ["tap", "[data-day='sa']"],
+  ["scroll", "[data-show='sa-gegenstrom']"],
+  ["see", "[data-show='sa-gegenstrom']", "17:30 Uhr"],
+  ["tap", ".cc-only"],
+  ["scroll", ".nothing"],
+  ["see", ".nothing", "Am Samstag"],
+  ["tap", "[data-caption-day]"],
+  ["scroll", "[data-show='fr-gegenstrom']"],
+  ["see", "[data-show='fr-gegenstrom']", "Mit deutschen Untertiteln"]
+]

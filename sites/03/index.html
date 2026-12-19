@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120f0e">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+  <title>Programm · Kino Nord Bremen</title>
+  <meta name="description" content="Drei Filme an zwei Tagen im Kino Nord in Bremen-Walle. Entdecke das Programm für Freitag und Samstag und wähle deine Sitzplätze.">
+  <link rel="icon" type="image/svg+xml" href="assets/stern.svg">
+  <link rel="stylesheet" href="assets/schrift/font.css">
+  <link rel="stylesheet" href="assets/body.css">
+  <link rel="stylesheet" href="assets/edition.css">
+  <script defer src="assets/programm.js"></script>
+  <script defer src="assets/app.js"></script>
+  <script defer src="assets/edition.js"></script>
+</head>
+<body data-page="start">
+  <a href="#inhalt" class="skip">Zum Inhalt</a>
+  <header class="site-header" id="anfang">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Kino Nord Bremen, Startseite"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><svg class="lettering" fill="currentColor" viewBox="0 0 184 32" aria-hidden="true">
+  <path d="M0 1h7.5v12L13 1h8l-7.3 14L21 31h-8.4L7.5 18v13H0zm23 0h7.6v30H23zm11 0h7.4l6.5 15V1H55v30h-7.4L41 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M58 10Q58 .4 68.7.4T79.4 10v12q0 9.6-10.7 9.6T58 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0z"/>
+  <path d="M90 1h7.4l6.5 15V1h7.1v30h-7.4L97 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M114 10q0-9.6 10.7-9.6t10.7 9.6v12q0 9.6-10.7 9.6T114 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0zM138.4 1H149q10 0 10 9.2 0 6.3-4.6 8.5l5.6 12.3h-8.3l-4.4-11h-1.5v11h-7.4zm7.4 6v7h2q3.6 0 3.6-3.5T147.8 7zM162 1h10.7q10.6 0 10.6 10.2v9.6Q183.3 31 172.7 31H162zm7.5 6.3v17.4h2.7q3.5 0 3.5-3.6V10.9q0-3.6-3.5-3.6z"/>
+</svg></a>
+      <nav id="menu" aria-label="Hauptmenü">
+        <a class="current" href="#programm">Programm</a>
+        <a  data-kino-link href="kino.html">Unser Kino</a>
+        <a data-price-link href="kino.html#preise">Preise &amp; Infos</a>
+      </nav>
+      <a class="nav-tickets" href="tickets.html" data-resume><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg><span>Meine Auswahl</span><span class="selection-n" hidden></span></a>
+      <button type="button" class="nav-toggle" aria-label="Menü öffnen" aria-controls="menu" aria-expanded="false" hidden><svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 8h20M2 16h20"/></svg><svg class="icon icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+  </header>
+  <main id="inhalt"><section class="edition curtain" aria-label="Filme im Programm" aria-roledescription="Karussell">
+    <div class="wrap stage">
+      <div class="covers" role="group" aria-label="Filmplakate">
+        <a class="poster" data-poster="0" data-slot="0" href="gegenstrom.html" aria-label="Gegenstrom, zum Film">
+          <img src="assets/fotos/gegenstrom-320.webp" srcset="assets/fotos/gegenstrom-320.webp 320w, assets/fotos/gegenstrom-640.webp 640w, assets/fotos/gegenstrom-1024.webp 1024w" sizes="(max-width: 720px) 42vw, (max-width: 1520px) 24vw, 365px" alt="Jule im roten Ölzeug über einer Fähre vor den Hafenkränen." width="1024" height="1536" fetchpriority="high">
+        </a>
+<a class="poster" data-poster="1" data-slot="1" href="hitzefrei.html" aria-label="Hitzefrei anzeigen">
+          <img src="assets/fotos/hitzefrei-320.webp" srcset="assets/fotos/hitzefrei-320.webp 320w, assets/fotos/hitzefrei-640.webp 640w, assets/fotos/hitzefrei-1024.webp 1024w" sizes="(max-width: 720px) 42vw, (max-width: 1520px) 24vw, 365px" alt="Zwei lachende Schwestern im blauen Cabrio unter dem roten Schriftzug Hitzefrei." width="1024" height="1536" >
+        </a>
+<a class="poster" data-poster="2" data-slot="2" href="null-uhr.html" aria-label="Null Uhr anzeigen">
+          <img src="assets/fotos/null-uhr-320.webp" srcset="assets/fotos/null-uhr-320.webp 320w, assets/fotos/null-uhr-640.webp 640w, assets/fotos/null-uhr-1024.webp 1024w" sizes="(max-width: 720px) 42vw, (max-width: 1520px) 24vw, 365px" alt="Ein Nachtwächter auf einem tiefblauen Bahnsteig vor den Lichtspuren eines Zuges." width="1024" height="1536" >
+        </a>
+      </div>
+      <div class="bill">
+        <div class="bill-details" aria-live="polite" aria-atomic="true"><div class="feature-copy" data-feature="0" >
+    <p class="feature-date"><svg class="icon icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span data-feature-day>Freitag, 15. Januar</span><span class="middot">·</span><time datetime="2027-01-15T17:00">17:00 Uhr</time></p>
+    <h1 class="ts-title">Gegenstrom</h1>
+    <p class="feature-meta"><span class="meta"><span>Drama</span><span>102 Min.</span><span data-feature-format><svg class="icon icon-cc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1.75" y="4.5" width="20.5" height="15" rx="2"/><path d="M10 10a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 10 14m8-4a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 18 14"/></svg>Mit Untertiteln</span></span></p>
+    <p class="synopsis">Jule soll die Fähre ihres Vaters verkaufen. Auf der letzten Fahrt über die Weser steigt ihr Bruder ein, den sie seit zehn Jahren nicht gesehen hat.</p>
+    <div class="feature-actions">
+      <a class="btn btn-gold" href="tickets.html?vorstellung=fr-gegenstrom" aria-label="Tickets wählen für Gegenstrom, Freitag, 17:00 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets wählen</a>
+      <a class="line-link" href="gegenstrom.html">Zum Film<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+    </div>
+  </div><div class="feature-copy" data-feature="1" inert aria-hidden="true">
+    <p class="feature-date"><svg class="icon icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span data-feature-day>Freitag, 15. Januar</span><span class="middot">·</span><time datetime="2027-01-15T19:15">19:15 Uhr</time></p>
+    <h1 class="ts-title">Hitzefrei</h1>
+    <p class="feature-meta"><span class="meta"><span>Komödie</span><span>94 Min.</span><span data-feature-format>Deutsch</span></span></p>
+    <p class="synopsis">Zwei Schwestern, ein geliehenes Cabrio und eine Straßenkarte von 1987. Bis zur Hochzeit ihrer Mutter in Italien bleiben noch sechs Stunden.</p>
+    <div class="feature-actions">
+      <a class="btn btn-gold" href="tickets.html?vorstellung=fr-hitzefrei" aria-label="Tickets wählen für Hitzefrei, Freitag, 19:15 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets wählen</a>
+      <a class="line-link" href="hitzefrei.html">Zum Film<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+    </div>
+  </div><div class="feature-copy" data-feature="2" inert aria-hidden="true">
+    <p class="feature-date"><svg class="icon icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span data-feature-day>Freitag, 15. Januar</span><span class="middot">·</span><time datetime="2027-01-15T21:30">21:30 Uhr</time></p>
+    <h1 class="ts-title">Null Uhr</h1>
+    <p class="feature-meta"><span class="meta"><span>Thriller</span><span>98 Min.</span><span data-feature-format>Deutsch</span></span></p>
+    <p class="synopsis">Jede Nacht liegt im letzten Zug ein roter Koffer. Heute steckt im Gepäckanhänger ein Foto von Nachtwächter Farid.</p>
+    <div class="feature-actions">
+      <a class="btn btn-gold" href="tickets.html?vorstellung=fr-null-uhr" aria-label="Tickets wählen für Null Uhr, Freitag, 21:30 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets wählen</a>
+      <a class="line-link" href="null-uhr.html">Zum Film<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+    </div>
+  </div></div>
+        <div class="gallery-controls" hidden>
+          <button class="circle" type="button" data-prev aria-label="Vorheriger Film"><svg class="icon icon-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+          <button class="circle" type="button" data-next aria-label="Nächster Film"><svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+          <div class="progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </section><section class="programme wrap" id="programm" aria-labelledby="program-title">
+    <h2 class="ts-title" id="program-title">Programm</h2>
+    
+    <div class="filter-bar" hidden>
+      <div class="days" role="group" aria-label="Spieltag auswählen"><button type="button" data-day="fr" aria-pressed="true" aria-controls="tag-fr">
+        <span class="long-date">Freitag, 15. Januar</span><span class="short-date">Fr, 15.01.</span>
+      </button><button type="button" data-day="sa" aria-pressed="false" aria-controls="tag-sa">
+        <span class="long-date">Samstag, 16. Januar</span><span class="short-date">Sa, 16.01.</span>
+      </button></div>
+      <label class="cc-only"><input id="untertitel" type="checkbox"><span class="switch" aria-hidden="true"></span><svg class="icon icon-cc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1.75" y="4.5" width="20.5" height="15" rx="2"/><path d="M10 10a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 10 14m8-4a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 18 14"/></svg>Nur mit Untertiteln</label>
+    </div>
+    <p class="visually-hidden" role="status" data-results></p>
+    <div class="day" id="tag-fr" data-schedule="fr">
+      <h3 class="day-name">Freitag, 15. Januar 2027</h3>
+      <ul aria-label="Freitag, 15. Januar"><li class="screening" data-show="fr-gegenstrom" data-captions="true">
+    <div class="run-time"><time datetime="2027-01-15T17:00">17:00 Uhr</time><span>bis 18:42 Uhr</span></div>
+    <a class="scene-link" href="gegenstrom.html" aria-hidden="true" tabindex="-1"><img src="assets/fotos/gegenstrom-szene-480.webp" srcset="assets/fotos/gegenstrom-szene-480.webp 480w, assets/fotos/gegenstrom-szene-960.webp 960w, assets/fotos/gegenstrom-szene-1920.webp 1920w" sizes="(max-width: 740px) 33vw, 188px" alt="Jule steht im Wind an der Reling. Sie schaut zu den Hafenkränen auf der anderen Weserseite." width="1920" height="818" loading="lazy"></a>
+    <div class="show-info">
+      <h3><a href="gegenstrom.html">Gegenstrom<svg class="icon icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></a></h3>
+      <p class="row-data"><span class="meta"><span>Drama</span><span>102 Min.</span><span>Deutsch</span></span></p>
+      <span class="captions"><svg class="icon icon-cc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1.75" y="4.5" width="20.5" height="15" rx="2"/><path d="M10 10a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 10 14m8-4a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 18 14"/></svg>Mit deutschen Untertiteln</span>
+    </div>
+    <a class="btn btn-outline" href="tickets.html?vorstellung=fr-gegenstrom" aria-label="Tickets für Gegenstrom, Freitag, 17:00 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets</a>
+  </li><li class="screening" data-show="fr-hitzefrei" data-captions="false">
+    <div class="run-time"><time datetime="2027-01-15T19:15">19:15 Uhr</time><span>bis 20:49 Uhr</span></div>
+    <a class="scene-link" href="hitzefrei.html" aria-hidden="true" tabindex="-1"><img src="assets/fotos/hitzefrei-szene-480.webp" srcset="assets/fotos/hitzefrei-szene-480.webp 480w, assets/fotos/hitzefrei-szene-960.webp 960w, assets/fotos/hitzefrei-szene-1920.webp 1920w" sizes="(max-width: 740px) 33vw, 188px" alt="Lina sucht auf einer zerknitterten Karte den Weg, während Ada am Steuer des Cabrios lacht." width="1920" height="818" loading="lazy"></a>
+    <div class="show-info">
+      <h3><a href="hitzefrei.html">Hitzefrei<svg class="icon icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></a></h3>
+      <p class="row-data"><span class="meta"><span>Komödie</span><span>94 Min.</span><span>Deutsch</span></span></p>
+      
+    </div>
+    <a class="btn btn-outline" href="tickets.html?vorstellung=fr-hitzefrei" aria-label="Tickets für Hitzefrei, Freitag, 19:15 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets</a>
+  </li><li class="screening" data-show="fr-null-uhr" data-captions="false">
+    <div class="run-time"><time datetime="2027-01-15T21:30">21:30 Uhr</time><span>bis 23:08 Uhr</span></div>
+    <a class="scene-link" href="null-uhr.html" aria-hidden="true" tabindex="-1"><img src="assets/fotos/null-uhr-szene-480.webp" srcset="assets/fotos/null-uhr-szene-480.webp 480w, assets/fotos/null-uhr-szene-960.webp 960w, assets/fotos/null-uhr-szene-1920.webp 1920w" sizes="(max-width: 740px) 33vw, 188px" alt="Farid blickt durch das Fenster eines leeren Zuges auf einen kleinen roten Koffer." width="1920" height="818" loading="lazy"></a>
+    <div class="show-info">
+      <h3><a href="null-uhr.html">Null Uhr<svg class="icon icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></a></h3>
+      <p class="row-data"><span class="meta"><span>Thriller</span><span>98 Min.</span><span>Deutsch</span></span></p>
+      
+    </div>
+    <a class="btn btn-outline" href="tickets.html?vorstellung=fr-null-uhr" aria-label="Tickets für Null Uhr, Freitag, 21:30 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets</a>
+  </li></ul>
+    </div><div class="day" id="tag-sa" data-schedule="sa">
+      <h3 class="day-name">Samstag, 16. Januar 2027</h3>
+      <ul aria-label="Samstag, 16. Januar"><li class="screening" data-show="sa-hitzefrei" data-captions="false">
+    <div class="run-time"><time datetime="2027-01-16T15:00">15:00 Uhr</time><span>bis 16:34 Uhr</span></div>
+    <a class="scene-link" href="hitzefrei.html" aria-hidden="true" tabindex="-1"><img src="assets/fotos/hitzefrei-szene-480.webp" srcset="assets/fotos/hitzefrei-szene-480.webp 480w, assets/fotos/hitzefrei-szene-960.webp 960w, assets/fotos/hitzefrei-szene-1920.webp 1920w" sizes="(max-width: 740px) 33vw, 188px" alt="Lina sucht auf einer zerknitterten Karte den Weg, während Ada am Steuer des Cabrios lacht." width="1920" height="818" loading="lazy"></a>
+    <div class="show-info">
+      <h3><a href="hitzefrei.html">Hitzefrei<svg class="icon icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></a></h3>
+      <p class="row-data"><span class="meta"><span>Komödie</span><span>94 Min.</span><span>Deutsch</span></span></p>
+      
+    </div>
+    <a class="btn btn-outline" href="tickets.html?vorstellung=sa-hitzefrei" aria-label="Tickets für Hitzefrei, Samstag, 15:00 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets</a>
+  </li><li class="screening" data-show="sa-gegenstrom" data-captions="false">
+    <div class="run-time"><time datetime="2027-01-16T17:30">17:30 Uhr</time><span>bis 19:12 Uhr</span></div>
+    <a class="scene-link" href="gegenstrom.html" aria-hidden="true" tabindex="-1"><img src="assets/fotos/gegenstrom-szene-480.webp" srcset="assets/fotos/gegenstrom-szene-480.webp 480w, assets/fotos/gegenstrom-szene-960.webp 960w, assets/fotos/gegenstrom-szene-1920.webp 1920w" sizes="(max-width: 740px) 33vw, 188px" alt="Jule steht im Wind an der Reling. Sie schaut zu den Hafenkränen auf der anderen Weserseite." width="1920" height="818" loading="lazy"></a>
+    <div class="show-info">
+      <h3><a href="gegenstrom.html">Gegenstrom<svg class="icon icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></a></h3>
+      <p class="row-data"><span class="meta"><span>Drama</span><span>102 Min.</span><span>Deutsch</span></span></p>
+      
+    </div>
+    <a class="btn btn-outline" href="tickets.html?vorstellung=sa-gegenstrom" aria-label="Tickets für Gegenstrom, Samstag, 17:30 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets</a>
+  </li><li class="screening" data-show="sa-null-uhr" data-captions="false">
+    <div class="run-time"><time datetime="2027-01-16T20:00">20:00 Uhr</time><span>bis 21:38 Uhr</span></div>
+    <a class="scene-link" href="null-uhr.html" aria-hidden="true" tabindex="-1"><img src="assets/fotos/null-uhr-szene-480.webp" srcset="assets/fotos/null-uhr-szene-480.webp 480w, assets/fotos/null-uhr-szene-960.webp 960w, assets/fotos/null-uhr-szene-1920.webp 1920w" sizes="(max-width: 740px) 33vw, 188px" alt="Farid blickt durch das Fenster eines leeren Zuges auf einen kleinen roten Koffer." width="1920" height="818" loading="lazy"></a>
+    <div class="show-info">
+      <h3><a href="null-uhr.html">Null Uhr<svg class="icon icon-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></a></h3>
+      <p class="row-data"><span class="meta"><span>Thriller</span><span>98 Min.</span><span>Deutsch</span></span></p>
+      
+    </div>
+    <a class="btn btn-outline" href="tickets.html?vorstellung=sa-null-uhr" aria-label="Tickets für Null Uhr, Samstag, 20:00 Uhr"><svg class="icon icon-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5h18v4.3a2.7 2.7 0 0 0 0 5.4V19H3v-4.3a2.7 2.7 0 0 0 0-5.4z"/><path d="M15 5v2m0 4v2m0 4v2"/></svg>Tickets</a>
+  </li></ul>
+    </div>
+    <div class="nothing" hidden>
+      <p>Am Samstag gibt es keine Vorstellung mit Untertiteln.</p>
+      <button type="button" class="text-action" data-caption-day>Gegenstrom am Freitag anzeigen</button>
+      <button type="button" class="text-action" data-clear-filter>Alle Filme am Samstag anzeigen</button>
+    </div>
+    <div class="at-a-glance">
+    <section class="entry-prices">
+      <h3>Eintritt</h3>
+      <p>Regulär <b>10&nbsp;€</b><span>·</span>Ermäßigt <b>7&nbsp;€</b></p>
+      <a href="kino.html#preise">Wer bekommt eine Ermäßigung?</a>
+    </section>
+    <section class="open-times">
+      <h3>Einlass</h3>
+      <p class="door-pair"><span>Freitag ab <b>16:30 Uhr</b></span><span>Samstag ab <b>14:30 Uhr</b></span></p>
+      <p>Kasse und Foyer öffnen 30 Minuten vor dem ersten Film.</p>
+    </section>
+  </div>
+  </section><section class="special" aria-labelledby="special-title">
+    <div class="scene-wide"><img src="assets/fotos/gegenstrom-szene-480.webp" srcset="assets/fotos/gegenstrom-szene-480.webp 480w, assets/fotos/gegenstrom-szene-960.webp 960w, assets/fotos/gegenstrom-szene-1920.webp 1920w" sizes="100vw" alt="Jule steht im Wind an der Reling. Sie schaut zu den Hafenkränen auf der anderen Weserseite." width="1920" height="818" loading="lazy"></div>
+    <div class="wrap">
+      <div class="special-copy">
+        <svg class="icon icon-cc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="1.75" y="4.5" width="20.5" height="15" rx="2"/><path d="M10 10a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 10 14m8-4a2.25 2.25 0 0 0-4.25 1v2A2.25 2.25 0 0 0 18 14"/></svg><h2 class="ts-title" id="special-title">Gegenstrom<br>mit Untertiteln</h2>
+        <p>Am Freitag um 17 Uhr zeigen wir den Film mit deutschen Untertiteln. Neben den Dialogen beschreiben sie auch Geräusche und Musik.</p>
+        <a class="line-link" href="tickets.html?vorstellung=fr-gegenstrom">Zur Vorstellung<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+      </div>
+    </div>
+  </section><div class="venue-intro wrap">
+  <div class="venue-images">
+    <div class="front-view"><img src="assets/fotos/kino-nord-768.webp" srcset="assets/fotos/kino-nord-768.webp 768w, assets/fotos/kino-nord-1536.webp 1536w" sizes="(max-width: 740px) 78vw, 44vw" alt="Die roten Leuchtbuchstaben von Kino Nord über dem Eingang und der Kinokasse." width="1536" height="1024" loading="lazy"></div>
+    <div class="room-view"><img src="assets/fotos/saal-768.webp" srcset="assets/fotos/saal-768.webp 768w, assets/fotos/saal-1536.webp 1536w" sizes="(max-width: 740px) 58vw, 31vw" alt="Rote Samtsessel am Mittelgang vor dem geschlossenen Kinovorhang." width="1536" height="1024" loading="lazy"></div>
+  </div>
+  <div class="venue-intro-copy">
+    <section>
+      <h2 class="ts-title">Unser Kino</h2>
+      <p>Du findest uns in Bremen-Walle, gleich um die Ecke vom Waller Ring. Dein Rad kannst du direkt vor der Tür abstellen.</p>
+    </section>
+    <section>
+      <h3>Im Saal</h3>
+      <p>Sechs Reihen mit je acht roten Sesseln. Der Mittelgang trennt die Plätze 4 und 5.</p>
+    </section>
+    <section>
+      <h3>Stufenlos ins Kino</h3>
+      <p>Vom Gehweg kommst du ohne Stufen durch das Foyer bis in Reihe A.</p>
+    </section>
+    <a class="line-link" href="kino.html">Mehr zum Kino<svg class="icon icon-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+  </div>
+</div></main>
+  <footer class="footer curtain"><div class="wrap">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html" rel="home" aria-label="Kino Nord Bremen, Startseite"><svg class="burst" viewBox="0 0 48 48" aria-hidden="true" fill="currentColor"><path transform="rotate(0 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(22.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(45 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(67.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(90 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(112.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(135 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><path transform="rotate(157.5 24 24)" d="M21.85 1h4.3L25 24l1.15 23h-4.3L23 24Z"/><circle cx="24" cy="24" r="6"/></svg><svg class="lettering" fill="currentColor" viewBox="0 0 184 32" aria-hidden="true">
+  <path d="M0 1h7.5v12L13 1h8l-7.3 14L21 31h-8.4L7.5 18v13H0zm23 0h7.6v30H23zm11 0h7.4l6.5 15V1H55v30h-7.4L41 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M58 10Q58 .4 68.7.4T79.4 10v12q0 9.6-10.7 9.6T58 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0z"/>
+  <path d="M90 1h7.4l6.5 15V1h7.1v30h-7.4L97 15.8V31h-7z"/>
+  <path fill-rule="evenodd" d="M114 10q0-9.6 10.7-9.6t10.7 9.6v12q0 9.6-10.7 9.6T114 22zm7.6-.5v13c0 4.1 6.2 4.1 6.2 0v-13c0-4.1-6.2-4.1-6.2 0zM138.4 1H149q10 0 10 9.2 0 6.3-4.6 8.5l5.6 12.3h-8.3l-4.4-11h-1.5v11h-7.4zm7.4 6v7h2q3.6 0 3.6-3.5T147.8 7zM162 1h10.7q10.6 0 10.6 10.2v9.6Q183.3 31 172.7 31H162zm7.5 6.3v17.4h2.7q3.5 0 3.5-3.6V10.9q0-3.6-3.5-3.6z"/>
+</svg></a><p>Stadtteilkino in Bremen</p></div>
+      <nav aria-label="Weitere Links">
+        <a href="index.html#programm">Programm</a>
+        <a href="kino.html">Unser Kino</a>
+        <a data-price-link href="kino.html#preise">Preise &amp; Infos</a>
+        <a href="tickets.html" data-resume>Meine Auswahl</a>
+      </nav>
+      <a class="circle" href="#anfang" aria-label="Nach oben"><svg class="icon icon-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <p class="footer-note">Demoprogramm für den 15. und 16. Januar 2027. Alle Filme und Vorstellungen sind frei erfunden.</p>
+  </div></footer>
+</body>
+</html>
