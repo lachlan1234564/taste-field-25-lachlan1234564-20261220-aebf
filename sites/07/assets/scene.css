@@ -1,0 +1,72 @@
+/* The pack already stands beside the food in these photographs. Keep the
+   serving view intact instead of placing a second bottle over the dish. */
+[data-taste-scene="pairing"] {
+  --tp-style: 1;
+  --distance: clamp(2.4rem,6vw,7.4rem);
+  isolation: isolate; max-width: 135rem; width: 100%; margin-inline: auto;
+}
+[data-taste-scene] > article, [data-taste-scene][data-tp-on] {
+  display: grid; align-items: center;
+  grid-template-columns: minmax(0,1.68fr) minmax(0,1fr);
+  grid-template-areas: "art ." "art name" "art text" "art .";
+  grid-template-rows: 1fr auto auto 1fr;
+  gap: 0 var(--distance); padding-right: var(--distance);
+}
+[data-taste-scene] > article { min-width: 0; }
+[data-taste-scene]:not([data-tp-on]) > article + article { margin-top: 4rem; }
+[data-taste-scene][data-tp-on] > article { display: contents; }
+[data-taste-scene][data-tp-on] .tp-name { display: none; }
+[data-taste-scene][data-tp-on] article:not([data-tp-current]) > * { visibility: hidden; pointer-events: none; }
+.tp-choose,.tp-name { grid-area: name; }
+#pairings .photo-error { grid-area: art; }
+.tp-choose { position: relative; display: flex; flex-wrap: wrap; gap: .18em 1.76em; margin-bottom: clamp(1.5rem,2.5vw,3rem); }
+.tp-choose button {
+  position: relative; display: inline-flex; gap: .55em; align-items: center; font-weight: 540;
+  font-size: clamp(1rem, .79rem + .43vw,1.35rem); text-align: left; padding: .43em 0; min-height: 44px;
+}
+.tp-choose button::before {
+  content: ""; width: .8em; height: .8em; border-radius: 50%; background-color: var(--hue);
+  border: 1px solid #152d1024;
+}
+.tp-choose button::after {
+  content: ""; position: absolute; inset: auto 0 0; height: 1.5px;
+  background-color: var(--ink); transform-origin: left; transform: scaleX(0); transition: transform .25s ease-out;
+}
+.tp-choose button:hover::after { transform: scaleX(.35); }
+.tp-choose button[aria-pressed="true"]::after { transform: scaleX(1); }
+.tp-name { margin: 0 0 1rem; font: inherit; }
+.tp-text { grid-area: text; position: relative; min-width: 0; align-self: start; }
+.tp-text h2 { font-size: clamp(2.2rem,4.7vw,6.2rem); line-height: 1.02; max-width: 11ch; text-wrap: balance; }
+.tp-text p { font-size: clamp(1.05rem,.78rem + .57vw,1.63rem); margin: 1.45em 0; max-width: 34ch; line-height: 1.48; }
+.tp-text .text-link { gap: .45em; font-size: clamp(1rem,.735rem + .55vw,1.35rem); }
+.tp-stage { position: relative; grid-area: art; width: 100%; min-width: 0; height: 100%; overflow: hidden; }
+.tp-order { height: 100%; width: 100%; min-height: min(42vw,59rem); }
+.tp-plate { position: absolute; inset: 0; overflow: hidden; }
+.tp-plate img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
+.lemon .tp-plate img { object-position: 54% 100%; }
+@media(max-width: 980px) and (min-width: 761px) {
+  [data-taste-scene="pairing"] { --distance: 4vw; }
+  [data-taste-scene] > article,[data-taste-scene][data-tp-on] { grid-template-columns: 1.35fr 1fr; }
+  .tp-choose { margin-bottom: 1.3em; }
+  .tp-text p { margin: 1.1em 0; }
+  .tp-order { min-height: 52vw; }
+  .tp-plate img { object-position: 51% center; }
+}
+@media(max-width:760px) {
+  [data-taste-scene="pairing"] { --distance: var(--edge); }
+  [data-taste-scene] > article, [data-taste-scene][data-tp-on] {
+    padding: 0; grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "name" "art" "text"; grid-template-rows: auto auto auto; justify-items: center;
+  }
+  .tp-choose { justify-content: center; margin-inline: var(--edge); margin-bottom: 1.33rem; }
+  .tp-stage { margin-bottom: 0; width: 100%; }
+  .tp-order { min-height: 78vw; }
+  .tp-plate img { object-position: 50% 100%; }
+  .tp-text { margin-top: 2rem; padding-inline: var(--distance); text-align: center; }
+  .tp-text p { margin: 1em auto .75em; }
+  .tp-text h2 { font-size: clamp(1.87rem,7.64vw,3rem); max-width: 100%; }
+}
+@media (forced-colors:active) {
+  .tp-choose button[aria-pressed="true"] { text-decoration: underline; }
+}
+#pairings { scroll-margin-block: 1.5rem; }

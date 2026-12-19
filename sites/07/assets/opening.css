@@ -1,0 +1,168 @@
+/* A tilted opening, with the high edge framing the bottle necks. */
+.opening {
+  --space: var(--edge);
+  min-height: clamp(41rem, min(96svh,70vw), 82rem); position: relative; isolation: isolate;
+  background: var(--forest); color: var(--lit);
+  display: grid; grid-template-columns: 20fr 50fr 30fr; grid-template-rows: auto 1fr auto;
+  grid-template-areas: "menu menu menu" ". . copy" ". . freight";
+  padding: clamp(1.8rem,3.25vw,5rem) var(--space) clamp(1.5rem,2.3vw,3.4rem);
+  overflow: clip;
+}
+.opening::before {
+  content: ""; position: absolute; inset: 0; z-index: -2; pointer-events: none;
+  background: url(paper.svg) repeat; opacity: .079;
+}
+.opening::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: -1;
+  background: radial-gradient(ellipse at 75% 54%,#55613735,transparent 50%),linear-gradient(70deg, #090d000f,transparent 60%);
+}
+.opening > .menu {
+  grid-area: menu; align-self: start; width: 100%; position: relative; z-index: 2;
+  pointer-events: none;
+}
+.opening .menu > *, .opening .menu a { pointer-events: auto; }
+.opening .menu a.wordmark { width: clamp(7rem, 10.6vw, 15rem); }
+.opening .menu :is(a,button):focus-visible { outline-color: currentColor; }
+.opening .offer {
+  grid-area: copy; align-self: center; justify-self: end; width: 94%;
+  padding-block: clamp(2.5rem,4.5vw,6.2rem); position: relative;
+}
+.opening .title {
+  font-family: Figtree, system-ui, sans-serif; font-size: clamp(min(3.6rem,7.5vw),5.93vw,8.7rem);
+  line-height: .99; font-weight: 560; letter-spacing: -.015em;
+}
+.opening .measure {
+  margin: clamp(1.45rem,2.2vw,3.4rem) 0 .6em; font-size: clamp(1rem,.86rem + .27vw,1.4rem);
+  color: #e3e3d1; font-weight: 435;
+}
+.opening .context { max-width: min(100%, 18em); font-size: clamp(1rem,.65rem + .66vw,1.65rem); }
+.hero-oil {
+  display: flex; align-items: center; gap: .66em; min-height: 2.12em;
+  width: 100%; font-weight: 480; padding-block: .25em; line-height: 1.3;
+}
+.hero-oil .swatch { width: .66em; height: .66em; transition: transform .3s var(--spring); }
+.hero-oil span:last-child { margin-left: auto; font-variant-numeric: tabular-nums; }
+.hero-oil:is(:hover,:focus-visible) span:nth-child(2) { text-decoration: underline; text-underline-offset: .22em; }
+.hero-oil:is(:hover,:focus-visible) .swatch { transform: scale(1.24); }
+.opening .action { margin-top: clamp(1.6rem,2.4vw,3rem); }
+.opening .ts-button {
+  --button-color: var(--lit); --button-text: var(--ink);
+  font-size: clamp(1rem,.72rem + .53vw,1.55rem);
+  min-height: 3.18em; gap: 1.6em; padding-inline: 1.52em 1.36em;
+}
+.opening .ts-button:hover { background: #eee9d8; }
+.opening .delivery-link { grid-area: freight; justify-self: end; font-size: clamp(.9375rem,.75rem + .34vw,1.25rem); }
+.woodcut {
+  position: absolute; left: -.8%; bottom: -2%; width: min(17.6vw, 32%); aspect-ratio: 301/450;
+  background: url(bough.svg) left bottom / contain no-repeat; pointer-events: none; opacity: .75; z-index: -1;
+}
+/* The four photographs stay intact. The tabletop and wall are framed pieces of
+   the two serving views. The bottles sit in front as separate product links. */
+.opening .still {
+  position: absolute; inset: 0 29.8% 0 11.6%; clip-path: polygon(23.2% 0,100% 0,79.5% 100%,0 100%);
+  isolation: isolate; overflow: hidden; background: #e8ccb1;
+}
+.still .wall, .still .stone { position: absolute; inset: 0; pointer-events:none; }
+.still :is(.wall,.stone) img { position: absolute; max-width: none; object-fit: fill; }
+.still .wall img { width: 178%; height: 160%; left: -4.5%; top: -25%; }
+.still .stone {
+  mask-image: linear-gradient(175deg, transparent 62%, black 70%);
+  -webkit-mask-image: linear-gradient(175deg, transparent 62%, black 70%);
+  inset: 0;
+}
+.still .stone img { width: 321%; height: 149%; left: -49%; top: .5%; }
+.still .bottle {
+  display: block; position: absolute; width: auto; height: min(69%,44vw); aspect-ratio: 322/1256;
+  bottom: 19.5%; left: 59.8%; transform: translateX(-50%); outline-offset: 7px;
+}
+.still .bottle.sky { height: min(73%,47vw); bottom: 11.5%; left: 37.4%; z-index: 1; }
+.still .pack { height: 100%; margin: 0; transition: filter .35s ease; }
+.still .bottle::before {
+  content: ""; position: absolute; width: 116%; height: 5%; left: -6%; bottom: -1.6%;
+  border-radius: 50%; pointer-events: none; background: radial-gradient(ellipse, #3e1d04c9 0 40%, #4220049e 55%, transparent 70%);
+  filter: blur(2px);
+}
+.still .cast {
+  position: absolute; pointer-events: none; left: 45%; bottom: -.1%; width: 330%; height: 6.8%;
+  transform: skewY(-8deg); transform-origin: left center; border-radius: 14% 30% 24% 18%;
+  background: linear-gradient(92deg, #2b1603b0 0%, #542e1085 32%, #52331367 65%, #41270647 100%);
+  filter: blur(1.6px);
+}
+.still .cast::before {
+  content: ""; position: absolute; inset: 5% 40% 0 -2%;
+  background: radial-gradient(ellipse 30% 7% at 37% 54%,#ffcf2577,transparent);
+}
+.still .bottle:focus-visible { outline: 2px solid var(--ink); outline-offset: .45rem; }
+@media (hover:hover) {
+  .bottle:hover .pack, .opening:has(.hero-oil.sky:hover) .sky .pack,
+  .opening:has(.hero-oil.lemon:hover) .lemon .pack { filter: brightness(1.095); }
+  .opening:has(.bottle.sky:hover) .hero-oil.sky span:nth-child(2),
+  .opening:has(.bottle.lemon:hover) .hero-oil.lemon span:nth-child(2) { text-decoration: underline; text-underline-offset: .22em; }
+}
+@media (min-width:761px) and (width > 37em) {
+  .opening > .menu { height: clamp(2.65rem,3.93vw,5.56rem); flex-flow: column nowrap; align-items: start; justify-content: flex-start; gap: 0; }
+  .opening .wordmark { margin-bottom: clamp(1.6rem,2.8vw,4rem); }
+  .opening .nav-bag { position: absolute; right: 0; top: 0; }
+  .opening .menu :where(a) { flex-shrink: 0; min-height: clamp(2.2rem,2.8vw,3.9rem); }
+}
+@media (min-width:761px) and (width > 37em) and (max-width:1090px) {
+  .opening { --space: 3.25vw; grid-template-columns: 18fr 49fr 33fr; }
+  .opening .still { inset-inline: 10% 32.25%; }
+  .opening .offer { width: 93%; }
+  .opening .title { font-size: 6.4vw; }
+  .opening .ts-button { gap: 1.1em; }
+  .opening .delivery-link { font-size: .91rem; }
+  .still .bottle.sky { left: 36.5%; height: min(68%,53vw); }
+  .still .bottle.lemon { left: 62%; height: min(64%,50vw); }
+}
+@media (min-width:761px) and (width > 37em) and (max-width:880px) {
+  .opening .still { inset-inline: 11% 33%; }
+  .opening .menu a.wordmark { width: 6rem; }
+  .still .bottle.sky { left: 35%; height: min(62%,54vw); }
+  .still .bottle.lemon { left: 63%; height: min(59%,51vw); }
+  .opening .context { font-size: .957rem; }
+  .hero-oil { gap: .5em; min-height: 2.8em; }
+  .opening .offer { width: 97%; }
+}
+@media (max-width:760px), (max-width:37em) {
+  .opening {
+    display: flex; flex-direction: column; align-items: center;
+    min-height: 0; padding: .33rem 0 2.5rem;
+  }
+  .opening > .menu { width: 100%; padding-inline:var(--space); position: relative; }
+  .opening .menu a.wordmark { width: clamp(4.8rem,22vw,6.5rem); }
+  .opening .menu > .ts-routes[popover] { background: var(--paper); color: var(--ink); }
+  .opening .still {
+    position: relative; inset: auto; width: 100%; flex: none;
+    height: clamp(17rem, min(46svh,103vw), 36rem);
+    margin-block: .55rem 0;
+    clip-path: polygon(15% 0,100% 0,84% 100%,0 100%);
+  }
+  .still .bottle.sky { height: min(73%,81vw); }
+  .still .bottle.lemon { height: min(69%,76vw); }
+  .opening .offer { align-self: center; text-align: center; padding: clamp(1.7rem,7vw,2.45rem) var(--space) 0; width: 100%; }
+  .opening .title { font-size: clamp(2.05rem,11.4vw,4.15rem); line-height: 1.03; }
+  .opening .title br { display:none; }
+  .opening .measure { font-size: 1rem; margin: .56rem 0 .93rem; }
+  .opening .context { margin-inline: auto; width: 100%; max-width: 18rem; font-size: 1.015625rem; }
+  .hero-oil { min-height: 2.25em; padding: .38em 0; }
+  .opening .action { margin-top: 1.25rem; }
+  .opening .ts-button { padding-inline: 1.6em 1.35em; gap: 1.42em; font-size: 1.04rem; }
+  .opening .delivery-link { margin-top: 1rem; font-size: .91rem; }
+  .woodcut { display: none; }
+}
+@media (max-width:540px) and (max-height:650px) {
+  .opening .menu { min-height: 3.85rem; }
+  .opening .still { height: min(86vw,43svh); margin-top: .2rem; }
+  .opening .offer { padding-top: 1.3rem; }
+  .opening .measure { margin: .5rem 0; }
+  .opening .action { margin-top: 1rem; }
+}
+@media (max-width:15em) {
+  .opening .menu a.wordmark { width: 24vw; }
+  .opening .still { height: 99vw; }
+  .opening .offer { padding-top: .85rem; }
+  .opening .title { font-size: min(17.5vw,2rem); }
+  .hero-oil { gap: .36em; text-align: start; font-size: .98em; }
+  .opening .ts-button { gap: .5em; padding-inline: .9em; }
+}

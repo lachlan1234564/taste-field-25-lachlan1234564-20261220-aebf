@@ -26,11 +26,11 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 [Middle](04/middle.jpg) · [Home](04/home.jpg) · [End](04/end.jpg) · [Inside](04/inside.jpg) · [Phone](04/phone.jpg) · Frames [1](04/interaction-1.jpg) / [2](04/interaction-2.jpg) / [3](04/interaction-3.jpg) · [Checks](04/checks.json) · [Files](../sites/04/) · [Brief](../source/04/brief.txt)
 
-## 05 · incomplete
+## 05 · complete
 
-Middle view unavailable.
+[![Site 05, middle section](05/middle.jpg)](05/middle.jpg)
 
-[Files](../sites/05/) · [Brief](../source/05/brief.txt)
+[Middle](05/middle.jpg) · [Home](05/home.jpg) · [End](05/end.jpg) · [Inside](05/inside.jpg) · [Phone](05/phone.jpg) · Frames [1](05/interaction-1.jpg) / [2](05/interaction-2.jpg) / [3](05/interaction-3.jpg) · [Checks](05/checks.json) · [Files](../sites/05/) · [Brief](../source/05/brief.txt)
 
 ## 06 · incomplete
 
@@ -40,6 +40,8 @@ Middle view unavailable.
 
 Middle view unavailable.
 
+[Files](../sites/07/) · [Brief](../source/07/brief.txt)
+
 ## 08 · incomplete
 
 Middle view unavailable.
@@ -48,7 +50,7 @@ Middle view unavailable.
 
 Middle view unavailable.
 
-## 10 · unstarted
+## 10 · incomplete
 
 Middle view unavailable.
 
