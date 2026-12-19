@@ -58,6 +58,8 @@ Middle view unavailable.
 
 Middle view unavailable.
 
+[Files](../sites/10/) · [Brief](../source/10/brief.txt)
+
 ## 11 · incomplete
 
 Middle view unavailable.
@@ -66,7 +68,7 @@ Middle view unavailable.
 
 Middle view unavailable.
 
-## 13 · unstarted
+## 13 · incomplete
 
 Middle view unavailable.
 

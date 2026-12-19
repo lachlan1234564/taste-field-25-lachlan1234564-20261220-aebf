@@ -1,0 +1,1 @@
+[["tap","#pick-SP-1048"],["see",".inspector","Resolve delay"],["tap","[data-action='resolve']"],["see","dialog[open]","What happened?"],["tap","#resolve-confirm"],["see",".inspector","Delivered"]]

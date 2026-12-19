@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 13,
-    "incomplete": 4,
+    "unstarted": 12,
+    "incomplete": 5,
     "failed": 0,
     "complete": 8
   },
@@ -8358,16 +8358,26 @@
       "briefSHA256": "703a5935eb979bbb145658b377eba79d8406a4bfa55ca96399c43607fe136e38",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs dashboard \"Bike delivery dispatch queue, route map and detail, exception history, assign riders, resolve late deliveries and reconcile filtered totals\" --media data --from auto --count 3 --sheet --start --type --words .taste-skill/labels.json --story",
+      "seed": 2733000185,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/10/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/10/",
+        "source": "source/10/",
+        "website": "sites/10/index.html",
+        "brief": "source/10/brief.txt"
+      },
+      "subpages": [
+        "sites/10/exceptions.html",
+        "sites/10/routes.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -8377,8 +8387,63 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+      "hashes": {
+        "sites/10/assets/font/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
+        "sites/10/assets/font/font.css": "096e4a673c359506ee98f958472254ca7885c380034bb72302ec300345573fd9",
+        "sites/10/assets/font/latin.woff2": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+        "sites/10/assets/people/ada.svg": "f52e8e4bd0d75914a84d70af0ec737f9721339377820e43a462211c06ffd7b0a",
+        "sites/10/assets/people/alex.svg": "31ec651fd1e2b80e43a6dace013a8f9f2020c854cc45fd17ff1dd6a87d8ce69b",
+        "sites/10/assets/people/ines.svg": "8dcb3e8be093fd40b5e6e640593d0a131df3c2158cddb6f41dda52b413440d75",
+        "sites/10/assets/people/jay.svg": "3d2186bd3acc91241f683ca86312a637d67f8b3c39241bf29174e00b1edb3161",
+        "sites/10/assets/people/leo.svg": "d75d0f026201d1d5210135cc395d39834eb5d696e3ef0b95e2bf4717508821eb",
+        "sites/10/assets/people/maya.svg": "c4e90d47566ae1e7f3912525202a185dd7f423645905aa03bea6540aff093a32",
+        "sites/10/assets/people/nina.svg": "4cfa92d8ea4da6b431a652efe3c18cd4f28926eea608e88bc53566e5cfa31715",
+        "sites/10/assets/people/noah.svg": "86016aa88d552e833da38751889172adb510351b2b7b8bfb39c9614afc53a218",
+        "sites/10/assets/people/sam.svg": "9f76df1158eab530a61dc69200d3f2e82e2cb7c8e249b36c0f36171e0117ab71",
+        "sites/10/assets/people/theo.svg": "493486ad182684a2fc9c985331ec14906a9de99b6dc92c4795de7af11527dba3",
+        "sites/10/assets/spindle.svg": "e36aecf7fee5b322c5eef3204870fe5d0d237d9aad19444247e76ecf8e6e31a9",
+        "sites/10/css/base.css": "9a21539efc6f441f81bf9b9f590d765f06ba445819daec14e8c9d9e0ac085514",
+        "sites/10/css/dispatch.css": "ccd098cea58f74f074c2ccd8774cbadd113d663959cc4982aa76d7c842a221eb",
+        "sites/10/css/exceptions.css": "15b262f501cac39418b3095e450c193fd2d158ccb2e4e2288a910096bbe72cb8",
+        "sites/10/css/map.css": "08fa814dd2e116ed323caeebf17a565d94165f58f7c50b73d89c03e793aaf2ee",
+        "sites/10/css/routes.css": "dc39fd3e40629991fda604bbd3a53b5754588490c4351ed6024d54a1062521e9",
+        "sites/10/exceptions.html": "fd6e14e560f0ed9cdd026b8b76f6cd554653b11c3102880b9aefddfd898a985c",
+        "sites/10/index.html": "90addf4b581c9557e117d6ea1b4205e220a9969711b71fc0cbbef1b5af4bf457",
+        "sites/10/js/city.js": "0b3823f3be2d5311f3564fd31b45690247f96c935ec97ffcc22417f8f9c58619",
+        "sites/10/js/common.js": "8428f76db98cbbd39fb3a086b7a5bfa2f1d0a3cc9b372a971b2bf7f603008877",
+        "sites/10/js/dispatch.js": "0d9c4259409b08cca8bb8b5cab95691161dbaa6455565aa55920e6d58ff025d5",
+        "sites/10/js/exceptions.js": "f1a5f468df916cb20bebfd39192ef448ff48820f23a172ea9a570e914b29ca3a",
+        "sites/10/js/map.js": "e6ff44962edfaed380f73406c16ea0283855c9e4dc98023ae3f614e86ac61a86",
+        "sites/10/js/routes.js": "566f01b5e5c458b62e5703e7900f5f2fbe2e60f1c641eb813b04485312165930",
+        "sites/10/js/shift.js": "656902c3cb740b2479e04207858a5b2dead8b485867e7cf219c7330163de7ffd",
+        "sites/10/js/store.js": "b7eb5c9f0293ce684b60eb09097aad29fc5bc568aa02e8f86f30d68a8cddedd9",
+        "sites/10/js/ui.js": "8d4248f620084e237df95d800c8d7c81d8ca3cb2d35d1c3d625cf5d30b0964d0",
+        "sites/10/routes.html": "70cfff24053c2571715706c6fad8fbbac4f074bea526c414b6f865da0c9e622a",
+        "source/10/CREDITS.md": "94faa22d5a033c782dffe01cca4ccaf85d88632f07b59fed75b21a6ae5a4921b",
+        "source/10/NOTES.md": "24f4c8610af6f61aafafad71c0ae36265310d5c1a6a2f5afb37539dc257a49b1",
+        "source/10/brief.txt": "703a5935eb979bbb145658b377eba79d8406a4bfa55ca96399c43607fe136e38",
+        "source/10/checks/assign.json": "6a9c75366a38323e383be2bdb42305eccb27dcd0b9a1fdf1b4013f75b72eb781",
+        "source/10/checks/coverage.mjs": "eda80d7f9b7a28bfc11ea748b78759f031506720a0b8673680e4361f6bd4115a",
+        "source/10/checks/layout.mjs": "398aba8a9c7a287ecfc8d18536c0c046a0d6f9d2b9d1f4055c92c7f659f5b3ac",
+        "source/10/checks/mobile-map.json": "e75d3d3086cf36f592de62c49628ee09d0d4096f5037a2384a84ba2fd974e973",
+        "source/10/checks/session.mjs": "551facbe0291f82232c97289b03186a749da45f5f87ce110dd135997a48d9822",
+        "source/10/checks/workflow.mjs": "38e2cc87287c0985a3ab09c77a9913ab462be2044e72e30271b4729b16ad2b32"
+      },
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "frozenAt": "2026-12-19T16:00:05+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "direction": "Inspector",
+      "rawHandoffFiles": 39,
+      "siteBytesPreserved": true,
+      "linkAudit": {
+        "sourceFiles": 31,
+        "htmlFiles": 3,
+        "localReferences": 37,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "11",
@@ -8456,7 +8521,7 @@
     },
     {
       "id": "13",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -8469,10 +8534,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -8482,7 +8547,9 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "workspaceNote": "The first immediate worktree file inventory did not match. The second inventory matched all 210 bundled files without edits or intervention. The parent material commit was verified before launch. No site retry."
     },
     {
       "id": "14",

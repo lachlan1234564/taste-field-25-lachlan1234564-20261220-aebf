@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Review open and resolved delivery issues from this sample shift.">
+  <title>Exception history · Spindle</title>
+  <link rel="icon" href="assets/spindle.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/font/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/font/font.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/exceptions.css">
+  <script defer src="js/shift.js"></script>
+  <script defer src="js/ui.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/exceptions.js"></script>
+</head>
+<body data-page="exceptions">
+  <a href="#main" class="skip">Skip to exception history</a>
+  <header class="topbar"></header>
+  <main id="main" class="history-page">
+    <section class="history-heading" aria-labelledby="history-title">
+      <div class="title-line">
+        <h1 class="ts-title" id="history-title">Exception history</h1>
+        <span class="scope-count"></span>
+      </div>
+      <div class="search-line"></div>
+      <div class="tabs" role="group" aria-label="Exception status"></div>
+      <div class="history-scope">Sample shift · Tue, 16 Jun</div>
+    </section>
+    <ol class="events" aria-label="Exceptions, newest first"></ol>
+    <div class="history-footer"></div>
+  </main>
+  <div class="sr-only announcements" role="status" aria-live="polite"></div>
+  <dialog class="dialog" aria-labelledby="dialog-title"></dialog>
+  <div class="toast-host"></div>
+  <noscript>Enable JavaScript to open this page.</noscript>
+</body>
+</html>

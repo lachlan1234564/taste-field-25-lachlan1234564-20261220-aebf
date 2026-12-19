@@ -1,0 +1,1 @@
+[["scroll",".quick-assign[data-id='SP-1052']"],["tap",".quick-assign[data-id='SP-1052']"],["see","dialog[open]","SP-1052"],["tap",".rider-option:has(input[value='leo'])"],["see","#assign-confirm","Assign Leo"],["tap","#assign-confirm"],["see","#pick-SP-1052","Leo Park"],["tap",".undo"],["see","#pick-SP-1052","Unassigned"]]
