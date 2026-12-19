@@ -30,12 +30,12 @@
  "status": "Fieldwork is in progress.",
  "counts": {
   "unstarted": 2,
-  "incomplete": 5,
+  "incomplete": 4,
   "failed": 0,
-  "complete": 18
+  "complete": 19
  },
- "completeSubpages": 61,
- "views": 90,
+ "completeSubpages": 70,
+ "views": 95,
  "sites": [
   {
    "id": "01",
@@ -19341,7 +19341,7 @@
   },
   {
    "id": "19",
-   "status": "incomplete",
+   "status": "complete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -19357,33 +19357,1667 @@
    "links": {
     "sites": "sites/19/",
     "source": "source/19/",
+    "proof": "proof/19/",
+    "scenario": "review/cases/19.mjs",
     "website": "sites/19/index.html",
-    "brief": "source/19/brief.txt"
+    "brief": "source/19/brief.txt",
+    "home": "proof/19/home.jpg",
+    "middle": "proof/19/middle.jpg",
+    "end": "proof/19/end.jpg",
+    "phone": "proof/19/phone.jpg",
+    "inside": "proof/19/inside.jpg",
+    "interaction": [
+     "proof/19/interaction-1.jpg",
+     "proof/19/interaction-2.jpg",
+     "proof/19/interaction-3.jpg"
+    ]
    },
    "subpages": [
-    "sites/19/eri-fold.html",
-    "sites/19/evening.html",
-    "sites/19/glass-index.html",
-    "sites/19/kito-vale.html",
+    "sites/19/sola-venn.html",
     "sites/19/lineup.html",
     "sites/19/mara-hush.html",
+    "sites/19/glass-index.html",
+    "sites/19/kito-vale.html",
+    "sites/19/eri-fold.html",
     "sites/19/soft-relay.html",
-    "sites/19/sola-venn.html",
-    "sites/19/timetable.html"
+    "sites/19/timetable.html",
+    "sites/19/evening.html"
    ],
    "checks": {
-    "independentReview": "pending"
+    "id": "19",
+    "browser": "Chrome 159.0.8154.108",
+    "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+    "date": "2026-12-19T17:55:01.416Z",
+    "views": {
+     "home": {
+      "path": "home.jpg",
+      "url": "/sites/19/index.html",
+      "title": "Needlework | Independent music festival in Bristol",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 4263,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.704,
+      "activeAnimations": 0,
+      "sha256": "e03fa896c667466b507dfd203a6ea51f0b01972db9592adbd3a0e1900ebaddfc"
+     },
+     "end": {
+      "path": "end.jpg",
+      "url": "/sites/19/index.html",
+      "title": "Needlework | Independent music festival in Bristol",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 4263,
+      "maxScroll": 4263,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.704,
+      "activeAnimations": 0,
+      "sha256": "7c5bbeff602a96f339586bb72a52b3a9efee4bd574ea7d76eec27ce1ccad11b7"
+     },
+     "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/19/index.html",
+      "title": "Needlework | Independent music festival in Bristol",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2132,
+      "maxScroll": 4263,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16.704,
+      "activeAnimations": 0,
+      "sha256": "fd37087397e7e33ae051832fc8512b5b64865e21274bbe59a5c11de6d1358a7b"
+     },
+     "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/19/sola-venn.html",
+      "title": "Sola Venn | Needlework",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 740,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 17.28,
+      "activeAnimations": 0,
+      "sha256": "c359b8fe03f5928ad062a34e031697bd73a2f8b2d513363d3a1fe762b644b3a9"
+     },
+     "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/19/index.html",
+      "title": "Needlework | Independent music festival in Bristol",
+      "viewport": [
+       390,
+       844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2042,
+      "maxScroll": 4083,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.36,
+      "activeAnimations": 0,
+      "sha256": "4e9959ca523785cb7b02e8f909a2aa2cb3657cc9e7849cafb70a38fcee634cbf"
+     }
+    },
+    "interaction": {
+     "label": "Adding Kito Vale displays a 20-minute conflict with Soft Relay",
+     "from": "/sites/19/timetable.html",
+     "to": "/sites/19/timetable.html",
+     "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+     ],
+     "sequence": "Immediately before input, after the action, then after the view settles."
+    },
+    "checks": [
+     {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Linked profile sola-venn",
+        "evidence": "Sat 12 June 2027\n\n21:30–22:45\nThe Hall",
+        "url": "/sites/19/sola-venn.html"
+       },
+       {
+        "action": "Play the local sample for sola-venn",
+        "evidence": {
+         "file": "/sites/19/assets/audio/sola-venn.mp3",
+         "duration": 23.133333,
+         "playing": true
+        },
+        "url": "/sites/19/sola-venn.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/sola-venn.html"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/19/sola-venn.html",
+         "after": "/sites/19/index.html",
+         "ok": true
+        },
+        "url": "/sites/19/index.html"
+       },
+       {
+        "action": "Filter lineup by Yard",
+        "evidence": [
+         "Yard",
+         "Yard",
+         "Yard"
+        ],
+        "url": "/sites/19/lineup.html"
+       },
+       {
+        "action": "Filter lineup by Hall",
+        "evidence": [
+         "Hall",
+         "Hall",
+         "Hall"
+        ],
+        "url": "/sites/19/lineup.html"
+       },
+       {
+        "action": "Filter lineup by all",
+        "evidence": [
+         "Hall",
+         "Yard",
+         "Hall",
+         "Yard",
+         "Yard",
+         "Hall"
+        ],
+        "url": "/sites/19/lineup.html"
+       },
+       {
+        "action": "Linked profile mara-hush",
+        "evidence": "Sat 12 June 2027\n\n17:00–17:40\nThe Yard",
+        "url": "/sites/19/mara-hush.html"
+       },
+       {
+        "action": "Play the local sample for mara-hush",
+        "evidence": {
+         "file": "/sites/19/assets/audio/mara-hush.mp3",
+         "duration": 24.657143,
+         "playing": true
+        },
+        "url": "/sites/19/mara-hush.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/mara-hush.html"
+       },
+       {
+        "action": "Linked profile glass-index",
+        "evidence": "Sat 12 June 2027\n\n19:40–20:30\nThe Yard\n\n30 min overlap with Eri Fold from 20:00 to 20:30.",
+        "url": "/sites/19/glass-index.html"
+       },
+       {
+        "action": "Play the local sample for glass-index",
+        "evidence": {
+         "file": "/sites/19/assets/audio/glass-index.mp3",
+         "duration": 21.939864,
+         "playing": true
+        },
+        "url": "/sites/19/glass-index.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/glass-index.html"
+       },
+       {
+        "action": "Linked profile kito-vale",
+        "evidence": "Sat 12 June 2027\n\n18:25–19:15\nThe Yard\n\n20 min overlap with Soft Relay from 18:25 to 18:45.",
+        "url": "/sites/19/kito-vale.html"
+       },
+       {
+        "action": "Play the local sample for kito-vale",
+        "evidence": {
+         "file": "/sites/19/assets/audio/kito-vale.mp3",
+         "duration": 21.193946,
+         "playing": true
+        },
+        "url": "/sites/19/kito-vale.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/kito-vale.html"
+       },
+       {
+        "action": "Linked profile eri-fold",
+        "evidence": "Sat 12 June 2027\n\n20:00–21:00\nThe Hall\n\n30 min overlap with Glass Index from 20:00 to 20:30.",
+        "url": "/sites/19/eri-fold.html"
+       },
+       {
+        "action": "Play the local sample for eri-fold",
+        "evidence": {
+         "file": "/sites/19/assets/audio/eri-fold.mp3",
+         "duration": 23.618186,
+         "playing": true
+        },
+        "url": "/sites/19/eri-fold.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/eri-fold.html"
+       },
+       {
+        "action": "Linked profile soft-relay",
+        "evidence": "Sat 12 June 2027\n\n18:00–18:45\nThe Hall\n\n20 min overlap with Kito Vale from 18:25 to 18:45.",
+        "url": "/sites/19/soft-relay.html"
+       },
+       {
+        "action": "Play the local sample for soft-relay",
+        "evidence": {
+         "file": "/sites/19/assets/audio/soft-relay.mp3",
+         "duration": 24.84,
+         "playing": true
+        },
+        "url": "/sites/19/soft-relay.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/soft-relay.html"
+       },
+       {
+        "action": "Two conflicts computed from all six displayed times",
+        "evidence": {
+         "times": [
+          {
+           "id": "mara-hush",
+           "times": [
+            "17:00",
+            "17:40"
+           ]
+          },
+          {
+           "id": "soft-relay",
+           "times": [
+            "18:00",
+            "18:45"
+           ]
+          },
+          {
+           "id": "kito-vale",
+           "times": [
+            "18:25",
+            "19:15"
+           ]
+          },
+          {
+           "id": "glass-index",
+           "times": [
+            "19:40",
+            "20:30"
+           ]
+          },
+          {
+           "id": "eri-fold",
+           "times": [
+            "20:00",
+            "21:00"
+           ]
+          },
+          {
+           "id": "sola-venn",
+           "times": [
+            "21:30",
+            "22:45"
+           ]
+          }
+         ],
+         "pairs": [
+          {
+           "a": "soft-relay",
+           "b": "kito-vale",
+           "start": "18:25",
+           "end": "18:45",
+           "minutes": 20
+          },
+          {
+           "a": "glass-index",
+           "b": "eri-fold",
+           "start": "20:00",
+           "end": "20:30",
+           "minutes": 30
+          }
+         ]
+        },
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Adding Kito Vale displays a 20-minute conflict with Soft Relay",
+        "evidence": "/sites/19/timetable.html",
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Dialog matches computed overlap",
+        "evidence": "Kito Vale and Soft Relay overlap for 20 minutes, from 18:25 to 18:45.",
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Dialog matches computed overlap",
+        "evidence": "Eri Fold and Glass Index overlap for 30 minutes, from 20:00 to 20:30.",
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · 2 clashes",
+        "evidence": "4 sets · 2 clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Draft after removing two overlaps and adding two artists",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · 2 clashes",
+        "evidence": "4 sets · 2 clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Draft after removing two overlaps and adding two artists",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · No clashes",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Reload keeps the edited plan in chronological order",
+        "evidence": [
+         "Mara Hush",
+         "Soft Relay",
+         "Glass Index",
+         "Sola Venn"
+        ],
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 3 sets · No clashes",
+        "evidence": "3 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · No clashes",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/19/index.html",
+        "title": "Needlework | Independent music festival in Bristol",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 4263,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16.704,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/19/index.html",
+        "title": "Needlework | Independent music festival in Bristol",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2132,
+        "maxScroll": 4263,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16.704,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/19/sola-venn.html",
+        "title": "Sola Venn | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 740,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 17.28,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Lineup",
+        "url": "/sites/19/lineup.html",
+        "title": "Lineup | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1139,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16.56,
+        "activeAnimations": 1
+       },
+       {
+        "label": "Artist mara-hush",
+        "url": "/sites/19/mara-hush.html",
+        "title": "Mara Hush | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 740,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 17.28,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist glass-index",
+        "url": "/sites/19/glass-index.html",
+        "title": "Glass Index | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 740,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist kito-vale",
+        "url": "/sites/19/kito-vale.html",
+        "title": "Kito Vale | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 740,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist eri-fold",
+        "url": "/sites/19/eri-fold.html",
+        "title": "Eri Fold | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 740,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist soft-relay",
+        "url": "/sites/19/soft-relay.html",
+        "title": "Soft Relay | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 740,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Festival timetable",
+        "url": "/sites/19/timetable.html",
+        "title": "Timetable | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 784,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.36,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Saved evening",
+        "url": "/sites/19/evening.html",
+        "title": "My evening | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 645,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/19/evening.html",
+        "title": "My evening | Needlework",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 594,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 16,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/19/index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/sola-venn.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/lineup.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/mara-hush.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/glass-index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/kito-vale.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/eri-fold.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/soft-relay.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/timetable.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/evening.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/19/sola-venn.html"
+      },
+      "back": {
+       "before": "/sites/19/sola-venn.html",
+       "after": "/sites/19/index.html",
+       "ok": true
+      },
+      "changedChoice": {
+       "before": "4 sets, 2 conflicts",
+       "cancelRestored": true,
+       "after": [
+        "Mara Hush",
+        "Soft Relay",
+        "Glass Index",
+        "Sola Venn"
+       ],
+       "undoRestored": true
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to content",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Needlework home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Lineup",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Timetable",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Lineup"
+      }
+     },
+     {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Linked profile sola-venn",
+        "evidence": "Sat 12 June 2027\n\n21:30–22:45\nThe Hall",
+        "url": "/sites/19/sola-venn.html"
+       },
+       {
+        "action": "Play the local sample for sola-venn",
+        "evidence": {
+         "file": "/sites/19/assets/audio/sola-venn.mp3",
+         "duration": 23.133333,
+         "playing": true
+        },
+        "url": "/sites/19/sola-venn.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/sola-venn.html"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/19/sola-venn.html",
+         "after": "/sites/19/index.html",
+         "ok": true
+        },
+        "url": "/sites/19/index.html"
+       },
+       {
+        "action": "Filter lineup by Yard",
+        "evidence": [
+         "Yard",
+         "Yard",
+         "Yard"
+        ],
+        "url": "/sites/19/lineup.html"
+       },
+       {
+        "action": "Filter lineup by Hall",
+        "evidence": [
+         "Hall",
+         "Hall",
+         "Hall"
+        ],
+        "url": "/sites/19/lineup.html"
+       },
+       {
+        "action": "Filter lineup by all",
+        "evidence": [
+         "Hall",
+         "Yard",
+         "Hall",
+         "Yard",
+         "Yard",
+         "Hall"
+        ],
+        "url": "/sites/19/lineup.html"
+       },
+       {
+        "action": "Linked profile mara-hush",
+        "evidence": "Sat 12 June 2027\n\n17:00–17:40\nThe Yard",
+        "url": "/sites/19/mara-hush.html"
+       },
+       {
+        "action": "Play the local sample for mara-hush",
+        "evidence": {
+         "file": "/sites/19/assets/audio/mara-hush.mp3",
+         "duration": 24.657143,
+         "playing": true
+        },
+        "url": "/sites/19/mara-hush.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/mara-hush.html"
+       },
+       {
+        "action": "Linked profile glass-index",
+        "evidence": "Sat 12 June 2027\n\n19:40–20:30\nThe Yard\n\n30 min overlap with Eri Fold from 20:00 to 20:30.",
+        "url": "/sites/19/glass-index.html"
+       },
+       {
+        "action": "Play the local sample for glass-index",
+        "evidence": {
+         "file": "/sites/19/assets/audio/glass-index.mp3",
+         "duration": 21.939864,
+         "playing": true
+        },
+        "url": "/sites/19/glass-index.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/glass-index.html"
+       },
+       {
+        "action": "Linked profile kito-vale",
+        "evidence": "Sat 12 June 2027\n\n18:25–19:15\nThe Yard\n\n20 min overlap with Soft Relay from 18:25 to 18:45.",
+        "url": "/sites/19/kito-vale.html"
+       },
+       {
+        "action": "Play the local sample for kito-vale",
+        "evidence": {
+         "file": "/sites/19/assets/audio/kito-vale.mp3",
+         "duration": 21.193946,
+         "playing": true
+        },
+        "url": "/sites/19/kito-vale.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/kito-vale.html"
+       },
+       {
+        "action": "Linked profile eri-fold",
+        "evidence": "Sat 12 June 2027\n\n20:00–21:00\nThe Hall\n\n30 min overlap with Glass Index from 20:00 to 20:30.",
+        "url": "/sites/19/eri-fold.html"
+       },
+       {
+        "action": "Play the local sample for eri-fold",
+        "evidence": {
+         "file": "/sites/19/assets/audio/eri-fold.mp3",
+         "duration": 23.618186,
+         "playing": true
+        },
+        "url": "/sites/19/eri-fold.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/eri-fold.html"
+       },
+       {
+        "action": "Linked profile soft-relay",
+        "evidence": "Sat 12 June 2027\n\n18:00–18:45\nThe Hall\n\n20 min overlap with Kito Vale from 18:25 to 18:45.",
+        "url": "/sites/19/soft-relay.html"
+       },
+       {
+        "action": "Play the local sample for soft-relay",
+        "evidence": {
+         "file": "/sites/19/assets/audio/soft-relay.mp3",
+         "duration": 24.84,
+         "playing": true
+        },
+        "url": "/sites/19/soft-relay.html"
+       },
+       {
+        "action": "Close stops playback",
+        "evidence": true,
+        "url": "/sites/19/soft-relay.html"
+       },
+       {
+        "action": "Two conflicts computed from all six displayed times",
+        "evidence": {
+         "times": [
+          {
+           "id": "mara-hush",
+           "times": [
+            "17:00",
+            "17:40"
+           ]
+          },
+          {
+           "id": "soft-relay",
+           "times": [
+            "18:00",
+            "18:45"
+           ]
+          },
+          {
+           "id": "kito-vale",
+           "times": [
+            "18:25",
+            "19:15"
+           ]
+          },
+          {
+           "id": "glass-index",
+           "times": [
+            "19:40",
+            "20:30"
+           ]
+          },
+          {
+           "id": "eri-fold",
+           "times": [
+            "20:00",
+            "21:00"
+           ]
+          },
+          {
+           "id": "sola-venn",
+           "times": [
+            "21:30",
+            "22:45"
+           ]
+          }
+         ],
+         "pairs": [
+          {
+           "a": "soft-relay",
+           "b": "kito-vale",
+           "start": "18:25",
+           "end": "18:45",
+           "minutes": 20
+          },
+          {
+           "a": "glass-index",
+           "b": "eri-fold",
+           "start": "20:00",
+           "end": "20:30",
+           "minutes": 30
+          }
+         ]
+        },
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Adding Kito Vale displays a 20-minute conflict with Soft Relay",
+        "evidence": "/sites/19/timetable.html",
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Dialog matches computed overlap",
+        "evidence": "Kito Vale and Soft Relay overlap for 20 minutes, from 18:25 to 18:45.",
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Dialog matches computed overlap",
+        "evidence": "Eri Fold and Glass Index overlap for 30 minutes, from 20:00 to 20:30.",
+        "url": "/sites/19/timetable.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · 2 clashes",
+        "evidence": "4 sets · 2 clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Draft after removing two overlaps and adding two artists",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · 2 clashes",
+        "evidence": "4 sets · 2 clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Draft after removing two overlaps and adding two artists",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · No clashes",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Reload keeps the edited plan in chronological order",
+        "evidence": [
+         "Mara Hush",
+         "Soft Relay",
+         "Glass Index",
+         "Sola Venn"
+        ],
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 3 sets · No clashes",
+        "evidence": "3 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       },
+       {
+        "action": "Saved count matches 4 sets · No clashes",
+        "evidence": "4 sets · No clashes",
+        "url": "/sites/19/evening.html"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/19/index.html",
+        "title": "Needlework | Independent music festival in Bristol",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 4083,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.36,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/19/index.html",
+        "title": "Needlework | Independent music festival in Bristol",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2042,
+        "maxScroll": 4083,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.36,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/19/sola-venn.html",
+        "title": "Sola Venn | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 754,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Lineup",
+        "url": "/sites/19/lineup.html",
+        "title": "Lineup | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 830,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.2,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist mara-hush",
+        "url": "/sites/19/mara-hush.html",
+        "title": "Mara Hush | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 728,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist glass-index",
+        "url": "/sites/19/glass-index.html",
+        "title": "Glass Index | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 786,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist kito-vale",
+        "url": "/sites/19/kito-vale.html",
+        "title": "Kito Vale | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 811,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist eri-fold",
+        "url": "/sites/19/eri-fold.html",
+        "title": "Eri Fold | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 786,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Artist soft-relay",
+        "url": "/sites/19/soft-relay.html",
+        "title": "Soft Relay | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 786,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Festival timetable",
+        "url": "/sites/19/timetable.html",
+        "title": "Timetable | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 760,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.76,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Saved evening",
+        "url": "/sites/19/evening.html",
+        "title": "My evening | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 349,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.4,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/19/evening.html",
+        "title": "My evening | Needlework",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 301,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.4,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/19/index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/sola-venn.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/lineup.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/mara-hush.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/glass-index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/kito-vale.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/eri-fold.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/soft-relay.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/timetable.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/19/evening.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/19/sola-venn.html"
+      },
+      "back": {
+       "before": "/sites/19/sola-venn.html",
+       "after": "/sites/19/index.html",
+       "ok": true
+      },
+      "changedChoice": {
+       "before": "4 sets, 2 conflicts",
+       "cancelRestored": true,
+       "after": [
+        "Mara Hush",
+        "Soft Relay",
+        "Glass Index",
+        "Sola Venn"
+       ],
+       "undoRestored": true
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to content",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Needlework home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "My evening, 0 saved sets",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "button",
+         "name": "Open menu",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "My evening, 0 saved sets"
+      }
+     }
+    ],
+    "exceptions": []
    },
    "errors": [],
    "withheld": [],
-   "missingEvidence": [
-    "home",
-    "middle",
-    "end",
-    "phone",
-    "inside",
-    "interaction"
-   ],
+   "missingEvidence": [],
    "hashes": {
     "sites/19/assets/NOTICE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
     "sites/19/assets/access.css": "1d87e6a68bdde922f9fdc1a78330cf5dd6ec05b7d6f8603b827685c66d6bfb3f",
@@ -19438,7 +21072,17 @@
     "source/19/source/home.mjs": "95c4670c6617b1fc33002c0fae926ddbfd4eead3d09b2936b2e0c92ba5f39091",
     "source/19/source/programme.mjs": "94714814627b00098cae6155a1cbcb0ffb571df824e894f989ddaacb05786764",
     "source/19/source/score.mjs": "9da5ee901072747529f97d9066da53228fe562d4fff7ec725caf83bae578be88",
-    "source/19/source/shared.mjs": "a9f9f2d60ff112e5a327a4b4aaead1971c0f96dd9d72cca9c8e37ff50f713cb4"
+    "source/19/source/shared.mjs": "a9f9f2d60ff112e5a327a4b4aaead1971c0f96dd9d72cca9c8e37ff50f713cb4",
+    "proof/19/checks.json": "d1ad75048735510661109f2b7ae0b3938be6baebdc55e62f566ff53d4bcf5c78",
+    "proof/19/end.jpg": "7c5bbeff602a96f339586bb72a52b3a9efee4bd574ea7d76eec27ce1ccad11b7",
+    "proof/19/home.jpg": "e03fa896c667466b507dfd203a6ea51f0b01972db9592adbd3a0e1900ebaddfc",
+    "proof/19/inside.jpg": "c359b8fe03f5928ad062a34e031697bd73a2f8b2d513363d3a1fe762b644b3a9",
+    "proof/19/interaction-1.jpg": "9818b992488450e8fc4693ac55891edec5d2733ce95816e3cc49dbdeb890d9fc",
+    "proof/19/interaction-2.jpg": "c59a73fec331b397bad4c4545384ce17d2bd73d293a92ad1c67a590980949b6b",
+    "proof/19/interaction-3.jpg": "18c81feb7ae0c644a50ee23970e821a4efcc4934e2f86fec7308abbbea2f6a28",
+    "proof/19/middle.jpg": "fd37087397e7e33ae051832fc8512b5b64865e21274bbe59a5c11de6d1358a7b",
+    "proof/19/phone.jpg": "4e9959ca523785cb7b02e8f909a2aa2cb3657cc9e7849cafb70a38fcee634cbf",
+    "review/cases/19.mjs": "12cdd79b37d43c5c0ca2f72cb4f11053b487bc1c7adeab09950db17a72baf575"
    },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T17:53:19+00:00",
@@ -19449,6 +21093,23 @@
    "drawNote": "First viable result of three. The builder retained the high-right position and tide pattern.",
    "rawHandoffFiles": 53,
    "siteBytesPreserved": true,
+   "reviewNotes": [
+    "Read all six time ranges from the displayed timetable and compared every pair. The desktop and phone visits each included the six profiles and all three planning pages. No horizontal overflow or unreadable text observed.",
+    "The browser close call timed out after the review contexts closed and the checks were saved."
+   ],
+   "measured": "All six artist previews played. The timetable warnings matched the two calculated overlaps of 20 and 30 minutes at both widths. Cancel restored both conflicts. The saved alternative retained four acts in chronological order after reload and undo.",
+   "reviewerImpression": "The stage photographs and timings sit together in the middle. The three-minute walk helps plan a switch. The phone stacks the two stages, which makes clashes harder to spot before the warning. The footer links back to the saved plan.",
+   "verifiedPages": [
+    "sites/19/sola-venn.html",
+    "sites/19/lineup.html",
+    "sites/19/mara-hush.html",
+    "sites/19/glass-index.html",
+    "sites/19/kito-vale.html",
+    "sites/19/eri-fold.html",
+    "sites/19/soft-relay.html",
+    "sites/19/timetable.html",
+    "sites/19/evening.html"
+   ],
    "linkAudit": {
     "sourceFiles": 39,
     "htmlFiles": 10,
