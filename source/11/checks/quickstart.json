@@ -1,0 +1,18 @@
+[
+  ["tap","[data-format=markdown]"],
+  ["see","[data-request-code]","markdown"],
+  ["tap","[data-language=curl]"],
+  ["see","[data-request-code]","exports.md"],
+  ["tap","[data-language=js]"],
+  ["tap","#test-request"],
+  ["see","#result-title","Example response"],
+  ["tap","#expand"],
+  ["scroll","#expand"],
+  ["see","[data-response-code]","Updated 12 May 2026"],
+  ["tap","[data-inspect=description]"],
+  ["see","#inspect[open]","Download a copy of your workspace as CSV or JSON."],
+  ["tap","[data-field=updated]"],
+  ["see","#field-source","2026-05-12"],
+  ["tap","#inspect-source"],
+  ["see","#guide-source[open]","<h1>Export your workspace</h1>"]
+]

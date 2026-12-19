@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#dcecff">
+  <meta name="description" content="Convert a public help article to Markdown or JSON. Test two local examples, copy a request and estimate monthly usage.">
+  <title>Rill · Help pages to Markdown or JSON</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/body.css">
+  <noscript><link rel="stylesheet" href="assets/static.css"></noscript>
+  <link rel="stylesheet" href="assets/chapter.css">
+  <script src="assets/articles.js" defer></script>
+  <script src="assets/rill.js" defer></script>
+  <script src="assets/ui.js" defer></script>
+  <script src="assets/demo.js" defer></script>
+  <script src="assets/chapter.js" defer></script>
+  <script src="assets/cost.js" defer></script>
+</head>
+<body class="index">
+  <div class="site-canvas">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-head" id="top">
+    <nav class="menu" aria-label="Main">
+      <a class="brand" href="index.html" rel="home" aria-label="Rill home" data-route><img src="assets/mark.svg" alt="" width="37" height="34"><span>Rill</span></a>
+      <div class="nav-links"><a href="#playground" data-route>Playground</a>
+        <a href="quickstart.html" data-route>Quickstart</a>
+        <a href="usage.html" data-route>Usage</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="ts-instrument" aria-labelledby="main-title">
+      <h1 class="title ts-title" id="main-title">Turn help pages into<br>Markdown or JSON<span class="stop">.</span></h1>
+      <p class="context">Convert public help articles for your support team with one API request.</p>
+      <p class="rate"><a href="usage.html" data-route>500 pages free each month</a>, then $0.002 per page.</p>
+    </section>
+    <div class="ts-flow first-flow"><section class="piece-2 playground" id="playground" aria-label="Request playground" tabindex="-1">
+      <noscript><section class="static-note">
+      <h2>Saved responses</h2>
+      <p>Enable JavaScript to run the playground, inspect fields or copy a request. You can open the saved results directly.</p>
+      <h3>Export your workspace</h3>
+      <a href="api/help.example.org/exports.json">Exports JSON</a>
+      <a href="api/help.example.org/exports.md">Exports Markdown</a>
+      <h3>Account roles</h3>
+      <p>The source has no description or update date. Both fields return null in JSON.</p>
+      <a href="api/help.example.org/roles.json">Roles JSON</a>
+      <a href="api/help.example.org/roles.md">Roles Markdown</a>
+    </section></noscript>
+      <div class="work console">
+        <div class="controls"><div class="sample-choice">
+    <label class="visually-hidden" for="sample-page">Sample page URL</label>
+    <div class="combo">
+      <svg aria-hidden="true" class="icon i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><ellipse cx="12" cy="12" rx="4.1" ry="9.2"/><path d="M3 12h18"/></svg>
+      <input id="sample-page" role="combobox" aria-autocomplete="none" aria-controls="page-options" aria-expanded="false" aria-haspopup="listbox" aria-describedby="sample-help" type="text" inputmode="url" spellcheck="false" autocapitalize="none" autocomplete="off" value="https://help.example.org/exports">
+      <button class="combo-toggle icon-btn" type="button" aria-controls="page-options" aria-label="Choose a sample page" aria-expanded="false"><svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 9 6.5 6.5L18.5 9"/></svg></button>
+    </div>
+    <span id="sample-help" class="visually-hidden">Choose a local sample with the arrow keys, or enter its URL. Press Enter to run.</span>
+    <div class="option-sheet" hidden>
+      <div class="option-heading" id="page-list-heading">Local sample pages</div>
+      <ul role="listbox" id="page-options" aria-labelledby="page-list-heading">
+        <li data-sample="exports" id="option-exports" role="option" aria-selected="true">
+          <svg aria-hidden="true" class="icon i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16c0 1.2.8 2 2 2h12c1.2 0 2-.8 2-2V9l-7-7Z"/><path d="M13 2v7h7M8 13h8m-8 4h6"/></svg><span><strong>Export your workspace</strong><span>help.example.org/exports</span></span><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>
+        </li><li data-sample="roles" id="option-roles" role="option" aria-selected="false">
+          <svg aria-hidden="true" class="icon i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16c0 1.2.8 2 2 2h12c1.2 0 2-.8 2-2V9l-7-7Z"/><path d="M13 2v7h7M8 13h8m-8 4h6"/></svg><span><strong>Account roles</strong><span>help.example.org/roles</span><small class="field-note">Missing description and date</small></span><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>
+        </li>
+      </ul>
+    </div>
+  </div><div class="format" role="group" aria-label="Response format">
+    <button type="button" data-format="json" aria-pressed="true">JSON</button>
+    <button type="button" data-format="markdown" aria-pressed="false">Markdown</button>
+  </div><button type="button" class="ts-button run" id="run"><svg aria-hidden="true" class="icon i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4.75c0-1.1 1.2-1.7 2.1-1.14l11.5 7.2a1.4 1.4 0 0 1 0 2.38l-11.5 7.2C7.2 21 6 20.35 6 19.25z" fill="currentColor" stroke="none"/></svg><span>Run request</span></button></div>
+        <div class="output">
+          <div class="tab-row">
+            <div role="tablist" aria-label="Playground views"><button type="button" role="tab" aria-selected="true" aria-controls="response-panel" tabindex="0" id="response-tab">Response</button><button type="button" role="tab" aria-selected="false" aria-controls="request-panel" tabindex="-1" id="request-tab">Request</button><button type="button" role="tab" aria-selected="false" aria-controls="source-panel" tabindex="-1" id="source-tab">Source</button></div>
+            <div class="status"><span class="ok" data-status>200 OK</span><span class="dot-divider" aria-hidden="true">·</span><span data-charge>1 credit</span></div>
+          </div>
+          <section role="tabpanel" id="response-panel" aria-labelledby="response-tab">
+            <div id="result">
+              <div class="output-body">
+    <pre class="response-code"><code data-response-code></code></pre>
+    <button type="button" class="copy-btn icon-copy" data-copy="response" aria-label="Copy response" title="Copy response"><svg aria-hidden="true" class="icon i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.5 8V5.2A2.2 2.2 0 0 0 13.3 3H5.2A2.2 2.2 0 0 0 3 5.2v8.6A2.2 2.2 0 0 0 5.2 16H8"/></svg><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Copy response</span></button>
+  </div>
+              <div class="panel-actions">
+                <button type="button" id="expand" aria-expanded="false" class="subtle-action"><span>Show full response</span><svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 9 6.5 6.5L18.5 9"/></svg></button>
+                <button type="button" class="copy-btn " data-copy="request" aria-label="Copy request" title="Copy request"><svg aria-hidden="true" class="icon i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.5 8V5.2A2.2 2.2 0 0 0 13.3 3H5.2A2.2 2.2 0 0 0 3 5.2v8.6A2.2 2.2 0 0 0 5.2 16H8"/></svg><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Copy request</span></button>
+              </div>
+            </div>
+            <div class="error-state" hidden>
+              <h2 id="error-name">Page unavailable</h2>
+              <p id="error-explanation"></p>
+              <div class="recovery"><button data-choose="exports" type="button">Export your workspace</button><button data-choose="roles" type="button">Account roles</button></div>
+            </div>
+          </section>
+          <section role="tabpanel" id="request-panel" aria-labelledby="request-tab" hidden><div class="request-content">
+    <div class="request-row"><div class="language" role="group" aria-label="Request language">
+    <button type="button" data-language="js" aria-pressed="true">JavaScript</button>
+    <button type="button" data-language="curl" aria-pressed="false">cURL</button>
+  </div><button type="button" class="copy-btn " data-copy="request" aria-label="Copy request" title="Copy request"><svg aria-hidden="true" class="icon i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.5 8V5.2A2.2 2.2 0 0 0 13.3 3H5.2A2.2 2.2 0 0 0 3 5.2v8.6A2.2 2.2 0 0 0 5.2 16H8"/></svg><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Copy request</span></button></div>
+    <pre class="request-code"><code data-request-code></code></pre>
+    <p class="code-guide" data-request-help></p>
+  </div></section>
+          <section role="tabpanel" id="source-panel" aria-labelledby="source-tab" hidden><div class="source-content">
+    <div class="source-row">
+      <div class="language" role="group" aria-label="Source view">
+        <button type="button" data-source-mode="page" aria-pressed="true">Article</button>
+        <button type="button" data-source-mode="html" aria-pressed="false">HTML</button>
+      </div>
+      <button type="button" data-inspect="description" class="subtle-action"><svg aria-hidden="true" class="icon i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.8"/><path d="m15.2 15 5.6 5.6"/></svg>Inspect fields</button>
+    </div>
+    <article class="sample-text" data-original></article>
+    <pre class="original-code" hidden><code data-original-html></code></pre>
+  </div></section>
+          <div class="missing-note" hidden><span>This page has no description or update date.</span><button type="button" class="missing-action" data-inspect="description" hidden><svg aria-hidden="true" class="icon i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.1"/></svg><span>Inspect missing fields</span></button></div>
+        </div>
+      </div>
+      <p class="demo-note">Two local samples. No credits spent.</p>
+      <div class="visually-hidden" role="status" id="run-status"></div>
+    </section></div>
+    <div class="chapter-wrap content-width">
+      <div class="chapter-heading"><h2 class="ts-title">From help article to reply</h2></div>
+      <div data-taste-chapter="drawer" data-stage="index">
+        <section>
+          <div class="tc-copy">
+            <h3><button type="button" data-step="index" aria-expanded="true" aria-controls="step-index">Find the right passage <svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 9 6.5 6.5L18.5 9"/></svg></button></h3>
+            <div id="step-index">
+              <p>Choose a customer question to find the answer in <strong data-article></strong>.</p>
+              <label for="question" class="visually-hidden">Customer question</label>
+              <div class="select-wrap"><select id="question"></select><svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 9 6.5 6.5L18.5 9"/></svg></div>
+              <button class="link-btn" type="button" data-next="reply">Read the reply</button>
+            </div>
+          </div>
+          <div class="tc-art" data-title="Help desk" aria-hidden="true">
+            <ol><li>Export access</li><li>File formats</li><li data-current>Download links</li></ol>
+          </div>
+        </section>
+        <section>
+          <div class="tc-copy">
+            <h3><button type="button" data-step="reply" aria-expanded="false" aria-controls="step-reply">Preview a support reply <svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 9 6.5 6.5L18.5 9"/></svg></button></h3>
+            <div id="step-reply" hidden>
+              <p class="customer-question"></p>
+              <p>The excerpt comes straight from <strong data-article></strong>. You can copy it into a reply.</p>
+              <button type="button" class="copy-btn " data-copy="reply" aria-label="Copy reply" title="Copy reply"><svg aria-hidden="true" class="icon i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.5 8V5.2A2.2 2.2 0 0 0 13.3 3H5.2A2.2 2.2 0 0 0 3 5.2v8.6A2.2 2.2 0 0 0 5.2 16H8"/></svg><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Copy reply</span></button>
+            </div>
+          </div>
+          <div class="tc-art reply-art" hidden><article><h4 data-article></h4><p class="reply"></p></article></div>
+        </section>
+        <section>
+          <div class="tc-copy">
+            <h3><button type="button" data-step="missing" aria-expanded="false" aria-controls="step-missing">Check a missing field <svg aria-hidden="true" class="icon i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 9 6.5 6.5L18.5 9"/></svg></button></h3>
+            <div id="step-missing" hidden>
+              <p id="field-story"></p>
+              <button class="link-btn" type="button" id="try-missing">Inspect Account roles</button>
+              <label class="fallback-choice" hidden><input type="checkbox" id="fallback">Use the opening paragraph as a preview</label>
+            </div>
+          </div>
+          <div class="tc-art detail-art" hidden><article><h4>Article preview</h4><p class="fallback-text"></p><code class="field-raw"></code></article></div>
+        </section>
+      </div>
+    </div>
+    <div class="ts-flow content-width lower-flow">
+      <section class="piece-6">
+        <div class="heading"><h2 class="ts-title">Use the result in your app</h2>
+          <p>Choose Markdown for a readable article, or JSON to get the same text with its title, URL, description and update date.</p>
+          <a href="quickstart.html" data-route class="link-btn"><svg aria-hidden="true" class="icon i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6v14M2 4c4-1.5 7-1 10 2 3-3 6-3.5 10-2v14c-4-1.5-7-1-10 2-3-3-6-3.5-10-2Z"/></svg>Developer quickstart</a>
+        </div>
+        <div class="work integration-art" aria-hidden="true" data-taste-shift="draw">
+          <div class="ts-scene">
+            <div class="ts-base">
+              <div class="paper-stack"><svg aria-hidden="true" class="icon i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16c0 1.2.8 2 2 2h12c1.2 0 2-.8 2-2V9l-7-7Z"/><path d="M13 2v7h7M8 13h8m-8 4h6"/></svg></div>
+              <img src="assets/mark.svg" alt="" width="44" height="40">
+              <div class="output-sheet" data-format-text>JSON</div>
+            </div>
+            <svg class="ts-trail" viewBox="0 0 480 160" preserveAspectRatio="none"><path pathLength="1" d="M62 104 C132 104 148 49 241 49 S340 104 422 104" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+        </div>
+      </section>
+      <section class="piece-7">
+        <div class="heading"><h2 class="ts-title">Estimate your monthly cost</h2>
+          <p>Each successful page costs one credit. The first 500 credits each month are free. Each additional page costs USD 0.002.</p>
+          <a href="usage.html" data-route class="link-btn">See usage breakdown</a>
+        </div>
+        <div class="records cost-mini">
+          <div class="number-field">
+    <label for="page-count">Successful pages per month</label>
+    <div class="number-controls">
+      <button type="button" class="icon-btn" id="subtract" aria-label="Subtract one page"><svg aria-hidden="true" class="icon i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+      <input type="text" id="page-count" inputmode="numeric" value="10,000" spellcheck="false" aria-describedby="count-error" autocomplete="off">
+      <button type="button" class="icon-btn" id="add" aria-label="Add one page"><svg aria-hidden="true" class="icon i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+    </div>
+    <p id="count-error" role="alert" hidden></p>
+  </div>
+          <div class="mini-total"><span>Monthly cost</span><output for="page-count" data-total>$19.00</output></div>
+          <p class="cost-math" data-math>9,500 paid pages × $0.002</p>
+        </div>
+      </section>
+      <section class="piece-8 finish" aria-label="Selected request">
+        <div class="work"><svg aria-hidden="true" class="icon i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16c0 1.2.8 2 2 2h12c1.2 0 2-.8 2-2V9l-7-7Z"/><path d="M13 2v7h7M8 13h8m-8 4h6"/></svg><span data-article>Export your workspace</span><span class="finish-format" data-format-text>JSON</span></div>
+        <div class="action"><button type="button" class="copy-btn ts-button" data-copy="request" aria-label="Copy request" title="Copy request"><svg aria-hidden="true" class="icon i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.5 8V5.2A2.2 2.2 0 0 0 13.3 3H5.2A2.2 2.2 0 0 0 3 5.2v8.6A2.2 2.2 0 0 0 5.2 16H8"/></svg><svg aria-hidden="true" class="icon i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg><span>Copy request</span></button><a href="#playground">Edit request</a></div>
+      </section>
+    </div>
+  </main>
+  <footer class="ts-end">
+    <div class="footer-inner">
+      <div class="ts-identity"><a class="brand" href="index.html" rel="home" aria-label="Rill home" data-route><img src="assets/mark.svg" alt="" width="37" height="34"><span>Rill</span></a></div>
+      <nav class="ts-routes" aria-label="Footer"><a href="#playground" data-route>Playground</a>
+        <a href="quickstart.html" data-route>Quickstart</a>
+        <a href="usage.html" data-route>Usage</a></nav>
+      <a class="back-top" href="#top">Back to top <svg aria-hidden="true" class="icon i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+  </div>
+  <dialog id="inspect" aria-labelledby="inspect-title" class="sheet-dialog">
+    <header><h2 class="ts-title" id="inspect-title">Inspect fields</h2><button type="button" class="icon-btn" data-close aria-label="Close inspector"><svg aria-hidden="true" class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14m0-14L5 19"/></svg></button></header>
+    <div class="dialog-body">
+      <p class="inspect-article" data-article></p>
+      <div class="field-options" role="group" aria-label="Field to inspect">
+        <button type="button" data-field="description" aria-pressed="true">description</button>
+        <button type="button" data-field="updated" aria-pressed="false">updated</button>
+      </div>
+      <p class="field-output"><code id="field-value"></code></p>
+      <p id="field-cause"></p>
+      <div class="source-preview">
+        <h3 id="source-fragment-title"></h3>
+        <pre><code id="field-source"></code></pre>
+      </div>
+      <p id="field-hint"></p>
+      <button type="button" class="link-btn" id="inspect-source"><svg aria-hidden="true" class="icon i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H6a2 2 0 0 0-2 2v16c0 1.2.8 2 2 2h12c1.2 0 2-.8 2-2V9l-7-7Z"/><path d="M13 2v7h7M8 13h8m-8 4h6"/></svg>View full source</button>
+    </div>
+  </dialog><dialog id="manual-copy" aria-labelledby="manual-title" class="sheet-dialog copy-dialog">
+    <header><h2 class="ts-title" id="manual-title">Copy text</h2><button type="button" class="icon-btn" data-close aria-label="Close copy window"><svg aria-hidden="true" class="icon i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14m0-14L5 19"/></svg></button></header>
+    <div class="dialog-body">
+      <p>Your browser couldn’t copy automatically. Copy the selected text using your device’s copy command.</p>
+      <textarea readonly aria-label="Text to copy" rows="7" spellcheck="false"></textarea>
+    </div>
+  </dialog>
+  <div id="notice" class="notice" role="status"></div>
+</body>
+</html>

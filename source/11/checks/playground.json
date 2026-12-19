@@ -1,0 +1,23 @@
+[
+  ["tap",".combo-toggle"],
+  ["see","#option-roles","Account roles"],
+  ["tap","#option-roles"],
+  ["tap","#run"],
+  ["see","[data-response-code]","Account roles"],
+  ["tap","button.null[data-inspect=description]"],
+  ["see","#inspect[open]","meta description"],
+  ["tap","[data-field=updated]"],
+  ["see","#field-value","null"],
+  ["key","Escape"],
+  ["tap","#source-tab"],
+  ["tap","[data-source-mode=html]"],
+  ["scroll","[data-original-html]"],
+  ["see","[data-original-html]","Who can do what?"],
+  ["tap","[data-format=markdown]"],
+  ["tap","#expand"],
+  ["see","[data-response-code]","## Change a role"],
+  ["tap","#request-tab"],
+  ["see","[data-request-code]","markdown"],
+  ["tap","[data-language=curl]"],
+  ["see","[data-request-code]","roles.md"]
+]

@@ -1,0 +1,14 @@
+Use .agents/skills/design-taste-frontend/SKILL.md and its bundled writing guide. Use the supplied local skill only. Work in this directory.
+
+Build a website to help people test a request and check its cost.
+
+Rill converts public help pages to Markdown or JSON for support teams. English site. Use a local demo with the same two short source pages about exports and account roles. Include a developer quickstart and a usage page. Each successful page costs one credit. First 500 per month free, then USD 0.002 per page. A customer needs to try a page, inspect a missing field, copy a usable request and estimate the monthly cost.
+
+Build the complete responsive site, including the home page and at least two distinct linked pages with their own URLs. Make the main task work on desktop and phone. Use local demonstration data. No external actions, real payments, submissions or tracking.
+
+Deliver a static site in site/ starting at site/index.html, with relative links and local assets. Support hosting under a subfolder. Include editable source if a build step is needed. Use original or redistributable assets. List sources and licences in CREDITS.md. Keep the supplied skill and its working files outside site/.
+
+Use the supplied material in inputs/. Start with this exact style draw.
+node .agents/skills/design-taste-frontend/scripts/style.mjs software "web data API for documents, web requests, JSON and Markdown, trial and usage pricing" --from auto --start --type --story --media ui --seed 41603
+
+Check your own build before handoff. Write NOTES.md outside site/ with commands, selected direction and seed, pages, task steps, expected result and known limitations. Leave the finished files in place. Do not publish or use Git.

@@ -1,0 +1,17 @@
+File URL, phone, dark preference, reduced motion 168 checks passed
+Subfolder, desktop, light preference 168 checks passed
+338 checks passed. 51 loopback reads. No external requests.
+814 views, 0 layouts with warnings, 79 with longer input values.
+index 16 0 warnings at  []
+quickstart 16 0 warnings at  []
+usage 16 0 warnings at  []
+index 20 0 warnings at  []
+quickstart 20 0 warnings at  []
+usage 20 0 warnings at  []
+index 32 0 warnings at  []
+quickstart 32 0 warnings at  []
+usage 32 0 warnings at  []
+Default type, initial screen input fit: []
+index passed with scripts disabled. Linked resources and local anchors exist.
+quickstart passed with scripts disabled. Linked resources and local anchors exist.
+usage passed with scripts disabled. Linked resources and local anchors exist.

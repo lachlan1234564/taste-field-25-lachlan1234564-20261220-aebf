@@ -1,0 +1,9 @@
+/* Linked inside noscript. Keep saved articles and the comparison table available. */
+.playground .console,.demo-note,.chapter-wrap,.lower-flow,.guide .doc-work,.guide .guide-result,
+.guide .fields,#guide-source,.guide .calculator,.usage-page .guide-last {display:none}
+.static-note {margin-inline:auto;max-width:42rem;padding:clamp(1.25rem,4vw,2.5rem);border-radius:16px;background:white;box-shadow:0 8px 28px #17345722}
+.static-note h2 {margin-bottom:.8rem}
+.static-note h3 {font-size:1.1rem;margin-top:1.5rem}
+.static-note a {color:var(--link);display:inline-block;padding-block:.59rem;margin-inline-end:1.15rem}
+.static-note p,.static-note a {overflow-wrap:anywhere}
+.usage-page .price-examples {margin-top:2.8rem;background:#fff;border-radius:12px;padding:1rem}

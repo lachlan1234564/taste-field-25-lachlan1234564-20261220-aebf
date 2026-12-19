@@ -1,0 +1,658 @@
+{
+  "total": 814,
+  "findings": [],
+  "inputs": [
+    {
+      "page": "index",
+      "font": 16,
+      "width": 320,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 233 needs 214"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 292 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 292 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 268 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "inspector",
+      "inputs": [
+        "INPUT sample-page 241 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 268 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 268 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 320,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 268 needs 212"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 375,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 294 needs 251"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 375,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 294 needs 251"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 375,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 270 needs 251"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 390,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 294 needs 266"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 390,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 270 needs 266"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 390,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 270 needs 266"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 390,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 270 needs 266"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 390,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 270 needs 266"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 430,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 294 needs 271"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 20,
+      "width": 430,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 294 needs 271"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 420 needs 189"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 467 needs 189"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 429 needs 189"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "inspector",
+      "inputs": [
+        "INPUT sample-page 386 needs 189"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 429 needs 189"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 429 needs 189"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 320,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 429 needs 189",
+        "INPUT page-count 336 needs 214"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 471 needs 237"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 471 needs 237"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 433 needs 237"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "inspector",
+      "inputs": [
+        "INPUT sample-page 389 needs 237"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 389 needs 237"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 389 needs 237"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 375,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 389 needs 237",
+        "INPUT page-count 336 needs 269"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 424 needs 252"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 471 needs 252"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 433 needs 252"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "inspector",
+      "inputs": [
+        "INPUT sample-page 389 needs 252"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 389 needs 252"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 389 needs 252"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 390,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 389 needs 252",
+        "INPUT page-count 336 needs 284"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 424 needs 292"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 471 needs 292"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 433 needs 292"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "inspector",
+      "inputs": [
+        "INPUT sample-page 389 needs 292"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 389 needs 292"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 389 needs 292"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 430,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 389 needs 292",
+        "INPUT page-count 336 needs 324"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 424 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 471 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 433 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "inspector",
+      "inputs": [
+        "INPUT sample-page 389 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 433 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 433 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 500,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 433 needs 362"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 600,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 471 needs 426"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 600,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 471 needs 426"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 600,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 433 needs 426"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 700,
+      "kind": "initial",
+      "inputs": [
+        "INPUT sample-page 471 needs 433"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 700,
+      "kind": "options",
+      "inputs": [
+        "INPUT sample-page 485 needs 433"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 700,
+      "kind": "roles",
+      "inputs": [
+        "INPUT sample-page 446 needs 433"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 700,
+      "kind": "curl",
+      "inputs": [
+        "INPUT sample-page 446 needs 433"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 700,
+      "kind": "source",
+      "inputs": [
+        "INPUT sample-page 446 needs 433"
+      ]
+    },
+    {
+      "page": "index",
+      "font": 32,
+      "width": 700,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT sample-page 446 needs 433"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 20,
+      "width": 320,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 294 needs 238"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 20,
+      "width": 375,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 294 needs 281"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 320,
+      "kind": "initial",
+      "inputs": [
+        "INPUT page-count 170 needs 119"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 320,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 470 needs 207"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 375,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 470 needs 262"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 390,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 470 needs 277"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 430,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 470 needs 317"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 500,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 470 needs 387"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 600,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 470 needs 451"
+      ]
+    },
+    {
+      "page": "usage",
+      "font": 32,
+      "width": 1440,
+      "kind": "extreme",
+      "inputs": [
+        "INPUT page-count 521 needs 503"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+Looked at 1440, 390, 1024, 768, 320px in 40.1s. Open .taste-skill/look/finished-home/overview.jpg and story.jpg.
+Open page.jpg. Cover the hero and check the rest.
+Task 1 · 1440px 21/21, 390px 21/21. Review task-1.jpg.
+Task 2 · 1440px 20/20, 390px 20/20. Review task-2.jpg.
+REVIEW depth 1440/390 page · Under eight sections? Exclude credits. Count each form, gallery or comparison once.
+Looked at 1440, 390, 1024, 768, 320px in 30.9s. Open .taste-skill/look/finished-quickstart/overview.jpg and story.jpg.
+Open page.jpg. Cover the hero and check the rest.
+Task 1 · 1440px 16/16, 390px 16/16. Review task-1.jpg.
+REVIEW depth 1440/390 page · Under eight sections? Exclude credits. Count each form, gallery or comparison once.
+REVIEW scattered-copy 1440/390/1024/768/320 #main > article:nth-of-type(1) · 12 small text groups. Use one paragraph. Move details below.
+Looked at 1440, 390, 1024, 768, 320px in 25.4s. Open .taste-skill/look/finished-usage/overview.jpg and story.jpg.
+Open page.jpg. Cover the hero and check the rest.
+Task 1 · 1440px 21/21, 390px 21/21. Review task-1.jpg.
+REVIEW depth 1440/390 page · Under eight sections? Exclude credits. Count each form, gallery or comparison once.
+REVIEW busy-opening 1440/1024 page · 19 visible text groups up front. Group the offer. Move controls to the demo.
+REVIEW scattered-copy 390/768/320 #main > article:nth-of-type(1) · 15 small text groups. Use one paragraph. Move details below.
+Looked at 320px in 18.9s. Open .taste-skill/look/finished-usage-type/320x720.jpg and story.jpg.
+Open page.jpg. Cover the hero and check the rest.
+REVIEW depth 320 page · Under eight sections? Exclude credits. Count each form, gallery or comparison once.
+REVIEW scattered-copy 320 #main > article:nth-of-type(1) · 8 small text groups. Use one paragraph. Move details below.
+File URL, phone, dark preference, reduced motion 168 checks passed
+Subfolder, desktop, light preference 168 checks passed
+338 checks passed. 68 loopback reads. No external requests.
+814 views, 0 layouts with warnings, 72 with longer input values.
+index 16 0 warnings at  []
+quickstart 16 0 warnings at  []
+usage 16 0 warnings at  []
+index 20 0 warnings at  []
+quickstart 20 0 warnings at  []
+usage 20 0 warnings at  []
+index 32 0 warnings at  []
+quickstart 32 0 warnings at  []
+usage 32 0 warnings at  []
+Default type, initial screen input fit: []
+index passed with scripts disabled. Linked resources and local anchors exist.
+quickstart passed with scripts disabled. Linked resources and local anchors exist.
+usage passed with scripts disabled. Linked resources and local anchors exist.

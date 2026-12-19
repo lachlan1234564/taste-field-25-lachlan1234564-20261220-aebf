@@ -1,0 +1,189 @@
+/* The guide and estimate share the same valley as the playground. */
+.site-canvas::before {height:clamp(45rem,55vw,57rem);background-image:linear-gradient(to bottom,transparent 64%,var(--paper) 100%),url("river-wide.webp");background-size:100% 100%,cover;background-position:center,center 46%}
+.guide {max-width:65rem}
+.guide-intro {text-align:center;margin:clamp(3.45rem,5vw,5.25rem) auto clamp(2.75rem,4vw,4.5rem);display:grid;justify-items:center;gap:1.1rem}
+.guide-intro h1 {font-size:clamp(3.125rem,4.75vw,4.95rem);line-height:1.05}
+.guide-intro p {font-size:clamp(1.065rem,1.31vw,1.28rem);line-height:1.52;max-width:59ch;color:#2b3c53;text-wrap:balance}
+.doc-work,.calculator,.fields,.price-examples {display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center;gap:clamp(2rem,5vw,5.625rem)}
+.doc-work,.calculator {background:#fff;border-radius:22px;box-shadow:0 0 0 6px #f8fbff59,0 0 0 7px #ffffff80,0 1px 4px #193a6914,0 12px 25px -9px #17345736,0 32px 78px -30px #153c7c46;gap:clamp(1.75rem,3vw,2.875rem);padding:clamp(2rem,3.35vw,3.325rem)}
+.guide .section-lead h2,.guide h2 {font-size:clamp(1.75rem,2.38vw,2.22rem)}
+.guide .section-lead p,.guide-last p {font-size:1.05rem;line-height:1.57;margin-top:.83rem}
+.guide label,.format-label {margin-top:1.19rem}
+.guide .format {max-width:19rem}
+.guide .format button {flex:1}
+.guide-console {align-self:stretch;display:flex;flex-direction:column;background:#f7f9fd;border-radius:15px;box-shadow:none;border:1px solid var(--line)}
+.guide-console .request-content {padding:1rem 1.5rem;background:transparent}
+.guide-console .request-code {margin-block:1rem 1.66rem;font-size:.9275rem}
+.guide-console .code-guide {font-size:.958rem;line-height:1.52;max-width:46ch}
+.guide-bottom {justify-content:flex-start;margin-top:auto;padding:1rem 1.5rem 1.5rem;flex-wrap:wrap;gap:1.25rem}
+.guide-bottom a {font-size:.934rem;font-weight:550;color:var(--link)}
+.guide-result {margin:clamp(6rem,10vw,11.8rem) auto 0;scroll-margin-top:2rem}
+.result-title {flex-wrap:wrap}
+.guide-result-text {font-size:1.064rem;color:var(--text);max-width:67ch;line-height:1.59;margin-top:1rem}
+.guide-response {margin-top:1.65rem;background:white;border-radius:var(--radius);border:1px solid #d1dfee;overflow:clip}
+.guide-response .output-body {background:#eff4fb}
+.guide-response .output-body:not(.full)::after {background:linear-gradient(transparent,#eff4fb 80%)}
+.guide-response .missing-action {color:#91410d}
+.inline-status:not(:empty) {margin-top:1rem;color:#186643}
+.fields {margin-top:clamp(4rem,6vw,6rem);align-items:start}
+.field-list>div {display:grid;grid-template-columns:8.4rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.field-list>div:first-child {padding-top:.19rem}
+.field-list dt {color:#123eb2;font-weight:550}
+.field-list code {font-size:.9375em}
+.field-list dd {color:var(--text)}
+#guide-source {margin-top:2.5rem;background:#fff;border:1px solid var(--line);border-radius:16px}
+#guide-source summary {list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:1.17rem 1.38rem;font-size:1.035rem;font-weight:560;cursor:pointer}
+#guide-source summary::-webkit-details-marker {display:none}
+#guide-source[open] summary .icon {transform:rotate(180deg)}
+#guide-source .source-content {border-top:1px solid var(--line)}
+.guide-last {margin-top:clamp(4rem,7vw,7rem)}
+.guide-last p {max-width:68ch}
+.guide-last a {font-size:1.04rem}
+.guide .source-content {scroll-margin-top:2rem}
+/* Monthly estimate and expanded price comparison */
+.usage-page {max-width:62rem}
+.calculator {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,4vw,4.45rem);font-variant-numeric:tabular-nums;padding:clamp(1.75rem,3.15vw,3rem)}
+.guide .calc-controls label {margin-top:1.6rem}
+.calc-controls .number-controls input {font-size:1.55rem}
+.calc-controls .number-controls {padding:.5rem}
+.presets {display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;margin-top:1rem}
+.presets button {font-size:.94rem;min-height:2.52rem;flex:1 0 auto;text-align:center;padding:.55rem .54rem;border:1px solid #ccd7e8;border-radius:8px;background:#fff;color:var(--text);font-weight:535}
+.presets [aria-pressed=true] {color:#1746c7;border-color:#91aef9;background:#ecf2ff}
+.presets button:hover {color:var(--link);border-color:var(--link)}
+.calc-controls>p {margin-top:1.4rem;font-size:1rem;line-height:1.54;color:var(--mute);max-width:40ch}
+.receipt {align-self:stretch;background:linear-gradient(142deg,#e8f1ff,#edf4ff 62%,#e4efff);border-radius:16px;padding:clamp(1.35rem,2.458vw,2.35rem);display:flex;flex-direction:column;justify-content:center}
+.total-name {color:var(--text);font-size:1rem;font-weight:540}
+.total-line {display:flex;flex-wrap:wrap;gap:.07rem .67rem;align-items:baseline;margin-top:.48rem;font-weight:540;color:#435678;container-type:inline-size}
+.total-line output {font-size:min(16.5cqi,4.25rem);font-weight:625;line-height:1.12;color:#13346b;max-width:100%;overflow-wrap:anywhere}
+.total-line output[data-size=long] {font-size:10.9cqi}
+.total-line output[data-size=longest] {font-size:7.36cqi}
+.breakdown {margin-top:1.37rem;padding-top:1.15rem;border-top:1px solid #c6d8f0}
+.breakdown>div {display:flex;justify-content:space-between;align-items:baseline;gap:0 1rem;flex-wrap:wrap}
+.breakdown>div+div {margin-top:.59rem}
+.breakdown dt {color:var(--text)}
+.breakdown dd {font-weight:590;overflow-wrap:anywhere}
+.receipt p[data-math] {color:#465978;font-size:.95rem;margin-top:1.18rem}
+.price-examples {margin-top:clamp(7rem,11.8vw,12rem);align-items:start}
+.price-examples table {width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right}
+.price-examples thead {color:var(--mute);font-size:.925rem}
+.price-examples :is(th,td) {font-weight:490;white-space:nowrap;padding:.8rem .8rem;border-bottom:1px solid var(--line)}
+.price-examples th:first-child {text-align:left;padding-left:0}
+.price-examples :is(th,td):last-child {padding-right:0;font-weight:610}
+.price-examples td:last-child {color:#1646b5}
+.price-examples thead th {padding-top:.5rem}
+@media(max-width:1000px) {
+  .doc-work {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);padding:1.7rem}
+  .guide-bottom {gap:.9rem}
+  .guide-bottom .ts-button {padding-inline:1rem}
+  .guide-console .request-content,.guide-bottom {padding-inline:1.18rem}
+  .guide .format button {padding-inline:.7rem}
+  .guide .guide-intro p {max-width:54ch}
+  .price-examples :is(th,td) {padding-inline:.55rem}
+  .guide .section-lead p {font-size:1rem}
+  .calc-controls .number-controls input {font-size:1.27rem}
+  .presets {gap:.47rem}
+  .presets button {padding-inline:.39rem}
+  .fields,.price-examples {gap:1.85rem}
+}
+@media(max-width:800px) {
+  .doc-work,.calculator,.fields,.price-examples {grid-template-columns:1fr;gap:1.75rem}
+  .guide {max-width:37rem}
+  .guide-intro {margin:2rem 0 3.2rem}
+  .guide-intro h1 {font-size:2.93rem}
+  .guide-intro p {max-width:48ch}
+  .doc-work,.calculator {padding:1.85rem}
+  .guide .format {max-width:none}
+  .guide .format button {min-height:2.55rem}
+  .guide-result,.price-examples {margin-top:5rem}
+  .guide-bottom {gap:1.25rem}
+  .guide .section-lead p,.calc-controls>p {max-width:none}
+  .calc-controls .number-controls input {font-size:1.4rem}
+  .presets button {min-height:44px}
+  .guide-response .panel-actions {flex-wrap:wrap}
+  .guide .ts-button {min-height:2.875rem}
+  .price-examples :is(th,td) {padding-inline:.7rem}
+}
+@media(max-width:660px) {
+  .site-canvas::before {background-image:linear-gradient(to bottom,transparent 66%,var(--paper) 100%),url("river-phone.webp");background-size:100% 100%,100% 100%;background-position:center;height:clamp(42rem,169vw,53rem)}
+  .guide-intro {margin:2rem 0 clamp(3.6rem,19vw,6rem);gap:.9rem}
+  .guide-intro h1 {font-size:clamp(1.875rem,8.43vw,2.8rem)}
+  .guide-intro p {font-size:1rem;max-width:38ch;line-height:1.47}
+  .guide .section-lead h2,.guide h2 {font-size:1.64rem}
+  .guide .doc-work,.guide .calculator {border-radius:17px;box-shadow:0 0 0 4px #ffffff75,0 1px 3px #10255112,0 18px 42px -16px #143a7342;gap:1.3rem;padding:1.3rem 1.15rem}
+  .guide .section-lead p,.guide-result-text,.guide-last p {font-size:1rem}
+  .guide-console {margin-inline:-.4rem}
+  .guide-console .request-content,.guide-bottom {padding-inline:1rem}
+  .guide-console .request-content {padding-top:.63rem}
+  .guide-console .request-code {font-size:.85rem}
+  .guide-bottom {padding-top:0;gap:.72rem 1rem}
+  .guide .ts-button {font-size:.92rem;padding-inline:.76rem}
+  .guide-bottom a {font-size:.9rem}
+  .result-title {gap:.64rem}
+  .guide-result,.price-examples {margin-top:4.4rem}
+  .guide-response .panel-actions {gap:.1rem 1rem}
+  .field-list>div {grid-template-columns:6.8rem minmax(0,1fr);gap:.5rem}
+  .field-list dd {font-size:.95rem}
+  #guide-source summary {padding:1.1rem;font-size:1rem}
+  .calc-controls .number-controls {padding:.32rem}
+  .presets {gap:.42rem}
+  .presets button {font-size:.842rem;padding-inline:.3rem}
+  .calc-controls>p {font-size:.947rem;margin-top:.97rem}
+  .receipt {margin-inline:-.42rem;padding:1.25rem}
+  .price-examples table {font-size:.935rem}
+  .price-examples :is(th,td) {padding-inline:.37rem}
+  .price-examples thead {font-size:.867rem}
+}
+@media(max-width:374px) {
+  .guide .doc-work,.guide .calculator {padding-inline:.9rem}
+  .guide-bottom {gap:.72rem}
+  .guide-bottom .ts-button,.guide-bottom a {font-size:.83rem}
+  .guide-bottom .ts-button {padding-inline:.55rem}
+  .guide .calculator .presets {display:grid;grid-template-columns:1fr 1fr}
+  .guide .calculator .presets button {font-size:.92rem}
+  .price-examples table,.price-examples thead {font-size:.84rem}
+  .price-examples :is(th,td) {padding-inline:.29rem}
+  .guide-console .request-content {padding-inline:.75rem}
+  .field-list>div {grid-template-columns:1fr}
+}
+@media(min-width:661px) and (max-width:1099px) {
+  .site-canvas::before {background-image:linear-gradient(transparent 61%,var(--paper) 99%),url("river-tablet.webp");background-position: center,center 48%;height:clamp(42rem,80vw,52rem)}
+}
+@media(max-width:660px) {
+  .site-canvas::before {height:clamp(39.5rem,163vw,51rem)}
+  .guide-intro {margin-bottom:clamp(4.25rem,21vw,7rem)}
+}
+@container site (max-width:20rem) {
+  .doc-work,.calculator,.fields,.price-examples {grid-template-columns:minmax(0,1fr)}
+  .guide-intro h1 {overflow-wrap:anywhere}
+  .guide-console .request-row,.guide-response .panel-actions,.source-row {flex-wrap:wrap;row-gap:0}
+  .guide-bottom .ts-button {padding:.7rem}
+  .guide .doc-work,.guide .calculator {padding-inline:.76rem}
+  .guide .doc-work .format {flex-wrap:wrap}
+  .receipt {margin:0;padding:1rem .85rem}
+  .guide .section-lead h2,.guide h2 {font-size:1.45rem;overflow-wrap:anywhere}
+  .guide .section-lead p,.guide .guide-intro p {overflow-wrap:anywhere}
+  .format button {min-width:fit-content}
+}
+@container site (max-width:17rem) {
+  .price-examples table,.price-examples tbody {display:block}
+  .price-examples thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .price-examples tr {display:grid;grid-template-columns:1fr;border-bottom:1px solid #cbd7e8;padding-block:.86rem}
+  .price-examples :is(td,th) {display:flex;justify-content:space-between;border:0;padding:.24rem 0;gap:1rem;flex-wrap:wrap}
+  .price-examples th::before {content:"Pages"}
+  .price-examples td:nth-child(2)::before {content:"Free"}
+  .price-examples td:nth-child(3)::before {content:"Paid"}
+  .price-examples td:last-child::before {content:"USD"}
+  .guide .format button {min-width:0;flex:1 1 100%}
+  .guide .calculator .presets {grid-template-columns:repeat(auto-fit,minmax(min(6rem,100%),1fr))}
+}
+.receipt {overflow-wrap:anywhere;min-width:0}
+.breakdown dd {min-width:0;max-width:100%}
+@container site (max-width:44rem) {
+  .doc-work,.calculator,.fields,.price-examples {grid-template-columns:minmax(0,1fr);gap:1.75rem}
+  .guide-bottom,.guide-console .request-row,.guide-response .panel-actions,.source-row,.request-row .language {flex-wrap:wrap}
+  .guide-console,.section-lead,.calc-controls,.guide .format,.guide .select-wrap {min-width:0}
+  .guide .section-lead h2,.guide .guide-last h2 {overflow-wrap:anywhere}
+  .guide-intro h1 {font-size:min(8.7vw,3.125rem)}
+  .guide .doc-work .format,.presets,.guide .calculator .number-controls {max-width:100%}
+  .guide .format button {min-width:0}
+}

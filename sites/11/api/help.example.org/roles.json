@@ -1,0 +1,7 @@
+{
+  "title": "Account roles",
+  "url": "https://help.example.org/roles",
+  "description": null,
+  "updated": null,
+  "markdown": "# Account roles\n\nEvery workspace member has one role. Open Settings and select People to see yours.\n\n## Who can do what?\n\n- Owners manage billing, transfer ownership and export workspace data.\n- Admins invite members, manage projects and export workspace data.\n- Members create and edit projects. They can only download individual files.\n\n## Change a role\n\nAn owner can select a person, choose a different role and save the change. A workspace must always have one owner.\n\nRead [Export your workspace](https://help.example.org/exports) to create an archive."
+}

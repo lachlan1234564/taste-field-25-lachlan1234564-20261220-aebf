@@ -1,0 +1,23 @@
+[
+  ["see","[data-total]","$19.00"],
+  ["tap","[data-count='500']"],
+  ["see","[data-total]","$0.00"],
+  ["tap","#add"],
+  ["see","[data-total]","$0.002"],
+  ["tap","#subtract"],
+  ["tap","[data-count='1000']"],
+  ["see","[data-total]","$1.00"],
+  ["tap","#page-count"],
+  ["type","2500"],
+  ["key","Enter"],
+  ["see","[data-total]","$4.00"],
+  ["tap","#page-count"],
+  ["type","0"],
+  ["key","Enter"],
+  ["see","[data-total]","$0.00"],
+  ["tap","#page-count"],
+  ["type","-12"],
+  ["see","#count-error","whole number"],
+  ["tap","[data-count='100000']"],
+  ["see","[data-total]","$199.00"]
+]

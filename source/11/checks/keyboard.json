@@ -1,0 +1,22 @@
+[
+  ["tap","#sample-page"],
+  ["key","ArrowDown"],
+  ["key","ArrowDown"],
+  ["key","Enter"],
+  ["see","[data-response-code]","Account roles"],
+  ["tap","button.null[data-inspect=description]"],
+  ["key","Escape"],
+  ["see","button.null:focus"],
+  ["tap","#response-tab"],
+  ["key","ArrowRight"],
+  ["see","#request-tab:focus"],
+  ["key","End"],
+  ["see","#source-tab:focus"],
+  ["key","Home"],
+  ["see","#response-tab:focus"],
+  ["tap","[data-step=missing]"],
+  ["tap","#fallback"],
+  ["see",".fallback-text","Every workspace member has one role"],
+  ["tap","[data-step=reply]"],
+  ["see",".reply","Members create and edit projects."]
+]
