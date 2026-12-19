@@ -1,0 +1,12 @@
+{
+  "name": "low-tide-checks",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node static.mjs && node walkthrough.mjs && node landscape.mjs && node interaction.mjs && node accessibility.mjs && node layout.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.3",
+    "playwright-core": "1.56.1"
+  }
+}

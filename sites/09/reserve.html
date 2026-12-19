@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-GB" data-walk="bay">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Choose a guided walk and see the total for your party. Preview only, with no payment or submission.">
+  <title>Reserve a walk | Low Tide</title>
+  <meta name="theme-color" content="#f8f7ef">
+  <link rel="icon" href="assets/icons/sun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="assets/css/body.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/chapter.css">
+  <link rel="stylesheet" href="assets/css/scene.css">
+  <link rel="stylesheet" href="assets/css/reflow.css">
+  <script type="application/json" id="guide-data">{"walks":[{"id":"bay","name":"Barafundle Bay","price":32,"distance":6,"arrive":"09:45","start":"10:00","finish":"13:00","shortDate":"Sat 12 June","date":"Saturday 12 June 2027","duration":"3 hours","type":"Out and back","briefTime":"3 hrs","image":"bay","alt":"Pale sand curving around a sheltered bay below a wooded slope"},{"id":"loop","name":"Stackpole Head","price":56,"distance":14,"arrive":"08:45","start":"09:00","finish":"15:30","shortDate":"Sun 13 June","date":"Sunday 13 June 2027","duration":"6½ hours","type":"Circular walk","briefTime":"6½ hrs","image":"arch","alt":"A natural limestone arch on a green headland above breaking waves"}],"kit":["boots","shell","warm","drink","snack","sun","phone","lunch"],"limit":8}</script>
+  <script defer src="assets/js/menu.js"></script>
+  <script defer src="assets/js/planner.js"></script>
+  <script defer src="assets/js/scene.js"></script>
+  <script defer src="assets/js/chapter.js"></script>
+</head>
+<body class="page-reserve">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead " id="top">
+    <nav class="menu wrap" aria-label="Main">
+      <a class="brand" rel="home" href="index.html" aria-label="Low Tide home" data-go><svg class="brand-sun " aria-hidden="true" viewBox="0 0 54 43" width="54" height="43" fill="none">
+  <path fill="var(--sun,currentColor)" d="M12.4 23.9a14.4 14.4 0 0 1 28.8-1.5c-4.2-.1-5.7 2.5-10.9 2.5-5.8 0-9.1-5.1-17.9-1Z"/>
+  <g stroke="var(--sun,currentColor)" stroke-width="2.5" stroke-linecap="round">
+    <path d="m3.4 22.7 4.4.2M5.3 13.6l4.3 1.9m2-9.1 3.2 3.7m6.5-7.5 1.1 4.6m10-4.7-1.3 4.7m10.7-.8-3.1 3.7m9.9 3.4-4.3 2m6.6 6.9-4.7.3"/>
+  </g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3.2">
+    <path d="M2.5 29.7c7.9 3.5 11.4-4.9 20.3-1.5 5.7 2.3 7.4 3.3 14.1.3 7.6-3.4 10-1.1 14.6.3"/>
+    <path d="M3.3 36.9c7.4 3.5 11.5-4.6 19.6-1.5 5.3 2 8.4 3.1 14.3.2 6.3-3.1 10-1.1 13.5.1"/>
+  </g>
+</svg>Low Tide</a>
+      <div class="menu-pages" id="site-pages">
+        <a href="index.html#walks" data-go>Our walks</a>
+        <a href="route.html" data-go>Route guide</a>
+        <a href="packing.html" data-go>What to bring</a>
+      </div>
+      <a href="reserve.html" class="nav-reserve" data-go aria-current="page"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="16.8" x="3" y="4.7" rx="2.7"/><path d="M7.5 2.5v4M16.5 2.5v4M3 10h18"/></svg><span>Reserve<span class="wide-only"> a walk</span></span></a>
+      <button type="button" class="menu-toggle" aria-label="Open menu" aria-controls="site-pages" aria-expanded="false"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.7 8h18.6M2.7 16h18.6"/></svg><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="subpage wrap compact-page">
+    <a href="index.html#walks" data-go class="back-link"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7.2-7.2L3 12l7.2 7.2"/></svg>All walks</a>
+    <h1 class="ts-title">Reserve a walk</h1>
+    <div class="reservation-layout booking-layout">
+      <div class="booking-details">
+        <fieldset class="departures">
+          <legend class="sr-only">Choose your departure</legend>
+          <div class="departure-head"><h2>Departure</h2><button type="button" class="compare-button" aria-haspopup="dialog" data-compare><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="7.5" height="17.5" x="2" y="3.25" rx="1.5"/><rect width="7.5" height="17.5" x="14.5" y="3.25" rx="1.5"/></svg><span>Compare</span></button></div>
+          <label class="departure">
+  <input type="radio" name="walk" value="bay" autocomplete="off" checked>
+  <span class="radio-marker"></span>
+  <span class="departure-copy"><strong>Barafundle Bay</strong>
+    <span>Sat 12 June 2027 · 10:00</span>
+    <span>6 km · 3 hours</span>
+  </span>
+  <span class="rate">£32<small>per person</small></span>
+</label><label class="departure">
+  <input type="radio" name="walk" value="loop" autocomplete="off" >
+  <span class="radio-marker"></span>
+  <span class="departure-copy"><strong>Stackpole Head</strong>
+    <span>Sun 13 June 2027 · 09:00</span>
+    <span>14 km · 6½ hours</span>
+  </span>
+  <span class="rate">£56<small>per person</small></span>
+</label>
+        </fieldset>
+        <div class="party-row">
+  <div><label for="party">Party size</label><p id="party-help">1 to 8 walkers</p></div><div class="stepper">
+    <button type="button" aria-label="Remove one walker" data-step="-1"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 12h15.6"/></svg></button>
+    <input id="party" type="number" inputmode="numeric" min="1" max="8" step="1" value="2" required aria-describedby="party-help party-error" autocomplete="off">
+    <button type="button" aria-label="Add one walker" data-step="1"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 12h15.6M12 4.2v15.6"/></svg></button>
+  </div>
+  <p role="alert" id="party-error" hidden>Enter a whole number from 1 to 8.</p>
+</div>
+        <p class="demo-note"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.5v6m0-10v.6"/></svg><span>This is a demo. No places will be booked and no payment will be taken.</span></p>
+      </div>
+      <section class="ticket choice-ticket" aria-labelledby="ticket-title">
+        <div class="ticket-details">
+        <div class="photo-pair"><div class="photo-frame current-frame" data-picture="bay" ><img class="route-photo " src="assets/images/bay-medium.webp" srcset="assets/images/bay-small.webp 640w, assets/images/bay-medium.webp 1120w, assets/images/bay.webp 1860w" sizes="(max-width: 800px) 95vw, 450px" width="1860" height="846" alt="Pale sand curving around a sheltered bay below a wooded slope" decoding="async" ></div><div class="photo-frame" data-picture="loop" aria-hidden="true"><img class="route-photo " src="assets/images/arch-medium.webp" srcset="assets/images/arch-small.webp 640w, assets/images/arch-medium.webp 1120w, assets/images/arch.webp 1860w" sizes="(max-width: 800px) 95vw, 450px" width="1860" height="846" alt="A natural limestone arch on a green headland above breaking waves" decoding="async" ></div></div>
+        <div class="ticket-copy">
+          <h2 id="ticket-title" aria-live="polite"><span data-field="name">Barafundle Bay</span></h2>
+          <p class="ticket-fact"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="16.8" x="3" y="4.7" rx="2.7"/><path d="M7.5 2.5v4M16.5 2.5v4M3 10h18"/></svg><span data-field="date">Saturday 12 June 2027</span></p>
+          <p class="ticket-fact"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6.2v6l4.1 2.2"/></svg><span><span data-field="start">10:00</span>–<span data-field="finish">13:00</span> · <span data-field="distance">6</span> km</span></p>
+          <p class="ticket-fact"><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5.7-8 12-8 12S4 15.7 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><span>Stackpole Quay at <span data-field="arrive">09:45</span></span></p>
+        </div>
+        </div>
+        <div class="ticket-cost">
+          <div class="price-row" aria-live="polite" aria-atomic="true">
+   <div><span class="total-label">Total</span><p data-equation>2 walkers × £32</p></div><strong data-total>£64</strong>
+</div>
+          <a class="btn gold review-link" href="review.html" data-go>Review reservation<svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7.2-7.2L21 12l-7.2 7.2"/></svg></a>
+        </div>
+      </section>
+    </div>
+    <dialog class="comparison" aria-labelledby="compare-title">
+    <div class="sheet-head"><h2 class="ts-title" id="compare-title">Compare walks</h2><button type="button" class="round" data-close aria-label="Close comparison" autofocus><svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+    <div class="sheet-scroll" tabindex="0" role="region" aria-label="Walk comparison">
+      <p>Both walks start and finish at Stackpole Quay.</p>
+      <table>
+        <thead><tr><td></td><th scope="col"><span>Barafundle</span> <span>Bay</span></th><th scope="col"><span>Stackpole</span> <span>Head</span></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Distance</th><td>6 km</td><td>14 km</td></tr><tr><th scope="row">Price per person</th><td>£32</td><td>£56</td></tr><tr><th scope="row">Departure</th><td>Sat 12 Jun 2027</td><td>Sun 13 Jun 2027</td></tr><tr><th scope="row">Walk time</th><td>10:00–13:00</td><td>09:00–15:30</td></tr><tr><th scope="row">Duration</th><td>3 hours</td><td>6½ hours</td></tr><tr><th scope="row">Route</th><td>Out and back</td><td>Circular walk</td></tr><tr><th scope="row">Pace</th><td>Gentle pace</td><td>Steady pace</td></tr><tr><th scope="row">Terrain</th><td>Sand, steps and grassy clifftops</td><td>Cliffs, beach steps and lakeside paths</td></tr><tr><th scope="row">Food to pack</th><td>A snack</td><td>Lunch and snacks</td></tr>
+        </tbody>
+        <tfoot><tr><th scope="row">Reserve</th><td><a class="btn dark small" href="reserve.html?walk=bay" data-go data-for="bay">Choose 6 km</a></td><td><a class="btn dark small" href="reserve.html?walk=loop" data-go data-for="loop">Choose 14 km</a></td></tr></tfoot>
+      </table>
+      <p class="small-print">Sample departures. Prices include a guide for the walk.</p>
+    </div>
+  </dialog>
+  </div>
+  </main>
+  <footer class="ts-end">
+  <div class="wrap foot">
+    <div class="foot-links">
+      <a class="brand" rel="home" href="index.html" aria-label="Low Tide home" data-go><svg class="brand-sun " aria-hidden="true" viewBox="0 0 54 43" width="54" height="43" fill="none">
+  <path fill="var(--sun,currentColor)" d="M12.4 23.9a14.4 14.4 0 0 1 28.8-1.5c-4.2-.1-5.7 2.5-10.9 2.5-5.8 0-9.1-5.1-17.9-1Z"/>
+  <g stroke="var(--sun,currentColor)" stroke-width="2.5" stroke-linecap="round">
+    <path d="m3.4 22.7 4.4.2M5.3 13.6l4.3 1.9m2-9.1 3.2 3.7m6.5-7.5 1.1 4.6m10-4.7-1.3 4.7m10.7-.8-3.1 3.7m9.9 3.4-4.3 2m6.6 6.9-4.7.3"/>
+  </g>
+  <g stroke="currentColor" stroke-linecap="round" stroke-width="3.2">
+    <path d="M2.5 29.7c7.9 3.5 11.4-4.9 20.3-1.5 5.7 2.3 7.4 3.3 14.1.3 7.6-3.4 10-1.1 14.6.3"/>
+    <path d="M3.3 36.9c7.4 3.5 11.5-4.6 19.6-1.5 5.3 2 8.4 3.1 14.3.2 6.3-3.1 10-1.1 13.5.1"/>
+  </g>
+</svg>Low Tide</a>
+      <nav aria-label="Footer">
+        <a href="index.html#walks" data-go>Our walks</a>
+        <a href="route.html" data-go>Route guide</a>
+        <a href="packing.html" data-go>What to bring</a>
+        <a href="reserve.html" data-go>Plan a walk</a>
+      </nav>
+      <a href="#top" class="back-top">Back to top <svg aria-hidden="true" class="icon " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5v-17m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="fine-print"><span>Low Tide · Pembrokeshire, Wales</span><span>Sample walks and illustrative views. No live bookings.</span></div>
+  </div>
+</footer>
+</body>
+</html>

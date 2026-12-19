@@ -1,0 +1,14 @@
+[
+ ["see","#pack-progress","0 of 7"],
+ ["tap",".checklist li:first-child label"],
+ ["see","#pack-progress","1 of 7"],
+ ["tap",".route-switch label:nth-of-type(2)"],
+ ["see","#pack-progress","1 of 8"],
+ ["scroll","[data-only=loop] label"],
+ ["tap","[data-only=loop] label"],
+ ["scroll","#pack-progress"],
+ ["see","#pack-progress","2 of 8"],
+ ["tap",".clear-packing"],
+ ["scroll","#pack-progress"],
+ ["see","#pack-progress","0 of 8"]
+]

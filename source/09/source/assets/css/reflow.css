@@ -1,0 +1,94 @@
+/* When the user's preferred type is large relative to the screen,
+   stack the controls and use the space normally left for gutters. */
+@media(max-width:46em) {
+  .wrap {--side:clamp(16px,5.2vw,36px)}
+  .walk-actions,.walk-name,.check-heading,.departure-head,.price-row,.meeting-times div,.lightbox-foot,.foot-links,.compare-head {flex-wrap:wrap}
+  .ts-flow,.guide-heading,.route-intro,.itinerary,.pack-layout,.subpage,.ticket-copy {overflow-wrap:anywhere}
+  .trip-builder,.guide-ending,.split,.route-intro,.pack-layout,.itinerary,.reservation-layout,.walk-pair {grid-template-columns:minmax(0,1fr)}
+  .foot-links nav {display:grid;grid-template-columns:1fr 1fr;gap:.4rem 1rem}
+  .packing-about,.itinerary-overview {position:static}
+  .guide-heading {flex-wrap:wrap}
+  .route-switch label>span {white-space:normal;text-wrap:balance;overflow-wrap:normal}
+  .walk-price {white-space:normal}
+  .ticket-details {grid-template-columns:1fr}
+  .subpage h1 {font-size:min(3rem,13vw)}
+  .page-reserve h1 {font-size:min(2.8rem,12.1vw)}
+  .foot-links .brand {max-width:100%}
+}
+@media(max-width:28em) {
+  .hero-foot,.hero-copy,.hero-content {min-width:0}
+  .hero-copy p {overflow-wrap:anywhere}
+  .menu .brand,.ts-end .brand {flex-shrink:0;font-size:min(1.62rem,6.55vw)}
+  .menu .brand {gap:.4em}
+  .menu .nav-reserve {padding:10px min(.92rem,3.8vw);min-height:44px}
+  .guide-heading .route-switch {display:flex}
+  .route-switch label {min-width:0;flex-grow:1}
+  .guide-heading .route-switch label>span {flex-direction:column}
+  .lightbox-head {padding:.5rem;gap:.25rem}
+  .sheet-head,.sheet-scroll {padding-inline:min(4vw,1rem)}
+  .review-lines div {text-wrap:balance;overflow-wrap:normal}
+  .review-lines div dd {min-width:0}
+}
+@media(max-width:19.9em) {
+  .menu {gap:5px;grid-template-columns:auto 1fr auto auto}
+  .menu .brand {gap:.25em}
+  .menu .nav-reserve {font-size:min(.94rem,6.1vw);padding:9px 10px}
+  .menu .nav-reserve svg,.menu .wide-only,.place-region,.slide-steps,.copy-break {display:none}
+  .menu-pages {padding:6px 18px}
+  .menu-pages a {overflow-wrap:anywhere;padding:.8rem 0;font-size:1rem}
+  .hero-content {padding:90px 0 32px}
+  .hero-copy {padding-top:20px;padding-bottom:110px}
+  .hero-copy p {margin-top:26px}
+  .hero-foot {flex-wrap:wrap;column-gap:.4rem;row-gap:1rem}
+  .hero-controls {gap:.35rem}
+  .hero-foot .location {font-size:.91rem}
+  .ts-diptych .title {font-size:14.5vw}
+  .seascape::after {background:linear-gradient(rgba(4,25,31,.57) 0 50%,rgba(5,25,31,.29) 76%,rgba(4,25,31,.7) 100%)}
+  .btn,.walk-actions .btn {min-width:0;max-width:100%;padding:.75rem .6rem;font-size:.95rem;gap:.55rem;overflow-wrap:normal}
+  .compare-head h2, .field-view h2, .story-copy h2, .builder-intro h2, .guide-ending h2,
+  .walk-name h3,.walk-heading,.packing-about h2,.review-detail h2,.itinerary-overview h2 {font-size:min(1.75rem,10.3vw)}
+  .field-view {width:100%}
+  .gulls {display:none}
+  .walk-meta > * {flex-wrap:wrap}
+  .walk-actions {gap:.5rem 1rem}
+  .walk-price small {display:inline;margin-left:10px}
+  .compact label>span {min-width:0;padding:.62rem .95rem}
+  .split {gap:1.4rem}
+  .map-open.round {bottom:6px;right:6px}
+  .meeting-times div {gap:.25rem}
+  .meeting-times div dt {width:100%}
+  .trip-builder {padding:24px 15px}
+  .party-row,.price-row {gap:.75rem}
+  .price-row strong {font-size:1.5rem}
+  .trip-builder .select-wrap select {font-size:.9rem;padding-inline:12px 36px}
+  .stepper, .booking-layout .stepper {grid-template-columns:48px 2.8rem 48px}
+  .foot-links nav {display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+  .foot-links {align-items:flex-start;flex-direction:column;gap:1rem}
+  .foot-links nav a {line-height:1.25}
+  .fine-print {overflow-wrap:anywhere}
+  .subpage .route-switch {flex-direction:column}
+  .subpage .route-switch label>span {padding:15px 12px;gap:.25rem}
+  .switch-name {overflow-wrap:anywhere}
+  .checklist label {gap:14px}
+  .check-marker {margin-top:.15rem}
+  .itinerary .trail-stops li {padding-left:30px}
+  .trail-stops h3 {font-size:min(1.3rem,9vw)}
+  .guide-ending {padding:22px 14px}
+  .departure {grid-template-columns:24px 1fr;gap:.45rem;padding:15px 12px}
+  .departure-copy {min-width:0}
+  .departure-copy strong {font-size:min(1.08rem,7.1vw)}
+  .departure .rate {grid-column:2;justify-self:start;letter-spacing:-.02em}
+  .departure .rate small {display:inline;margin-left:.28rem}
+  .review-lines div {display:block;overflow-wrap:anywhere}
+  .review-lines dd {text-align:left;margin-top:.24rem}
+  .ticket-copy {padding:1rem .55rem}
+  .review-ticket .return-link {width:auto}
+  .review-ticket .price-row {padding:1rem 0}
+  .ticket-copy > h2 {font-size:min(1.7rem,10vw)}
+  dialog,.photo-dialog,.lightbox {width:calc(100% - 16px)}
+  .comparison table {min-width:19.6rem}
+  .comparison .sheet-head h2,.lightbox-head strong {font-size:min(1.5rem,9vw)}
+  .comparison td,.comparison th {white-space:normal;overflow-wrap:normal}
+  .comparison tr>:nth-child(2) {padding-right:.32rem}
+  .lightbox-foot {padding:10px 14px;gap:.3rem}
+}

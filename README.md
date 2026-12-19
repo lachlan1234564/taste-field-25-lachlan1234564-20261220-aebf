@@ -32,7 +32,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 06 | complete | [Open](sites/06/index.html) | [Source](source/06/) | [Evidence](proof/06/) |
 | 07 | complete | [Open](sites/07/index.html) | [Source](source/07/) | [Evidence](proof/07/) |
 | 08 | complete | [Open](sites/08/index.html) | [Source](source/08/) | [Evidence](proof/08/) |
-| 09 | incomplete | — | — | — |
+| 09 | incomplete | [Open](sites/09/index.html) | [Source](source/09/) | — |
 | 10 | complete | [Open](sites/10/index.html) | [Source](source/10/) | [Evidence](proof/10/) |
 | 11 | complete | [Open](sites/11/index.html) | [Source](source/11/) | [Evidence](proof/11/) |
 | 12 | incomplete | — | — | — |

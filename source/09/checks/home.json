@@ -1,0 +1,18 @@
+[
+ ["scroll","[data-compare]"],
+ ["tap","[data-compare]"],
+ ["see","dialog[open]","Stackpole"],
+ ["key","Escape"],
+ ["see","[data-compare]:focus"],
+ ["scroll",".compact"],
+ ["tap",".compact label:nth-of-type(2)"],
+ ["see",".switch-copy [data-only=loop]","Bosherston"],
+ ["tap",".map-open"],
+ ["tap",".magnify-btn"],
+ ["see",".large-map.zoom"],
+ ["key","Escape"],
+ ["see",".map-open:focus"],
+ ["scroll",".stepper"],
+ ["tap","[data-step='1']"],
+ ["see","[data-total]","£168"]
+]
