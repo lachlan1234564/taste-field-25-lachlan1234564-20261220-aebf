@@ -1,0 +1,9 @@
+Use .agents/skills/design-taste-frontend/SKILL.md and its bundled writing guide. Use the supplied local skill only. Work in this directory.
+
+Seitensprung, a barbershop in Cologne. German site. Compare a EUR 34 cut and a EUR 48 cut with beard trim. Include barber profiles and an appointment page. Keep service and price when changing day.
+
+Build the complete responsive site, including the home page and at least two distinct linked pages with their own URLs. Make the main task work on desktop and phone. Use local demonstration data. No external actions, real payments, submissions or tracking.
+
+Deliver a static site in site/ starting at site/index.html, with relative links and local assets. Support hosting under a subfolder. Include editable source if a build step is needed. Use original or redistributable assets. List sources and licences in CREDITS.md. Keep the supplied skill and its working files outside site/.
+
+Check your own build before handoff. Write NOTES.md outside site/ with commands, selected direction and seed, pages, task steps, expected result and known limitations. Leave the finished files in place. Do not publish or use Git.

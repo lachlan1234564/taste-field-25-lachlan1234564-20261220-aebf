@@ -1,0 +1,23 @@
+/* Two related results read as one pair, with their captions next to the subject. */
+[data-taste-chapter="field"] {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(2rem, 9vw, 10rem);
+  padding-inline: 4vw;
+  padding-block: var(--block);
+}
+.examples .piece-4 { margin-top: clamp(3rem, 7vw, 8rem); }
+.tc-art { aspect-ratio: 4 / 4.6; overflow: hidden; }
+.tc-art img { object-fit: cover; height: 100%; width: 100%; }
+.tc-copy { padding-top: clamp(1.5rem, 2.2vw, 2.65rem); }
+.tc-copy h2 { font-size: clamp(1.9rem, 3vw, 3.4rem); letter-spacing: -.042em; text-wrap: pretty; }
+.tc-copy p { max-width: 40ch; line-height: 1.47; font-size: clamp(1rem,1.32vw,1.24rem); color: var(--soft); margin-block: .8em .55em; }
+@media (max-width: 60em) { [data-taste-chapter="field"] { padding-inline: 0; gap: 5vw; } }
+@media (max-width: 42.5em) {
+  [data-taste-chapter="field"] { grid-template-columns: 1fr; gap: 3rem; }
+  .examples .piece-4 { margin: 0; }
+  .tc-art { aspect-ratio: 1; }
+  .tc-copy { padding-top: 1.3rem; }
+  .tc-copy p { max-width: none; }
+}

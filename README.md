@@ -36,11 +36,11 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 10 | complete | [Open](sites/10/index.html) | [Source](source/10/) | [Evidence](proof/10/) |
 | 11 | complete | [Open](sites/11/index.html) | [Source](source/11/) | [Evidence](proof/11/) |
 | 12 | complete | [Open](sites/12/index.html) | [Source](source/12/) | [Evidence](proof/12/) |
-| 13 | incomplete | — | — | — |
+| 13 | incomplete | [Open](sites/13/index.html) | [Source](source/13/) | — |
 | 14 | incomplete | — | — | — |
 | 15 | incomplete | — | — | — |
 | 16 | incomplete | — | — | — |
-| 17 | unstarted | — | — | — |
+| 17 | incomplete | — | — | — |
 | 18 | unstarted | — | — | — |
 | 19 | unstarted | — | — | — |
 | 20 | unstarted | — | — | — |
@@ -68,6 +68,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 10 | Assigning SP-1049 emptied the filtered queue. Undo returned its 1.8 km. Resolving SP-1048 left four resolved exceptions. Individual route distances summed to 31.9 km across 12 deliveries before and after both changes at each width. | Seeing the outstanding delay beside the route makes the first action clear. The rider choice shows who is available. On the phone the sort control loses its written label, leaving its icon and accessible name. |
 | 11 | Roles returned two null fields. The copied local cURL target returned HTTP 200 and the displayed Markdown exactly. Quickstart ran the JavaScript example. At both widths 500, 501 and 10,000 pages cost $0, $0.002 and $19. | The open question invites a support task. The answer takes another step. The inspector ties missing values directly to the original HTML, and the last row lets a visitor copy the current request. |
 | 12 | The same dates carried from Garten (€354) through See (€438) to Dach (€276). Editing the draft to one night in Dach changed the price to €92, used singular wording and dropped the step-free claim. The copy matched the draft at both widths. | The €28 saving and step-free access appear beside the date section. The last section lets guests prepare specific questions before opening the draft. |
+| 13 | No task result recorded. | — |
 
 ## Method and rights
 

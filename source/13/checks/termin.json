@@ -1,0 +1,23 @@
+[
+  ["tap",".service-choice-label:has([value='bart'])"],
+  ["tap",".barber-options label:has([value='malik'])"],
+  ["tap",".days button:nth-child(2)"],
+  ["see",".service-choice-label:has([value='bart']:checked)","48"],
+  ["see",".barber-options label:has([value='malik']:checked)","Malik"],
+  ["tap",".time-slots button:first-child"],
+  ["tap",".next-days"],
+  ["tap",".days button:nth-child(4)"],
+  ["see",".service-choice-label:has([value='bart']:checked)","48"],
+  ["tap",".time-slots button:last-child"],
+  ["tap",".book-demo, .mobile-next"],
+  ["see",".booking-page[data-step='review'] [data-name]","Haarschnitt + Bart"],
+  ["see","[data-price]","48"],
+  ["tap",".edit-demo"],
+  ["see",".time-slots button[aria-pressed='true']"],
+  ["tap",".days button:first-child"],
+  ["tap",".time-slots button:first-child"],
+  ["tap",".book-demo, .mobile-next"],
+  ["tap",".book-demo"],
+  ["see",".booking-page[data-step='done'] [data-who]","Malik"],
+  ["see",".ticket-line","48"]
+]

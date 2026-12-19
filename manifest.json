@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 9,
-    "incomplete": 4,
+    "unstarted": 8,
+    "incomplete": 5,
     "failed": 0,
     "complete": 12
   },
@@ -12787,16 +12787,26 @@
       "briefSHA256": "256d9f58544cfd0732b6d5d5defb768f35336b374f85c18ad313cf0f65cc11b5",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Barbershop in Köln, Haarschnitt 34 Euro und Haarschnitt mit Barttrimmen 48 Euro, Scherenschnitt, Barbiere bei der Arbeit, Porträts, Termin wählen\" --media photo --from auto --start --type --story --scene auto --views 8 --pool 3 --words .work/labels.json --count 3 --sheet",
+      "seed": 4188172465,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/13/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/13/",
+        "source": "source/13/",
+        "website": "sites/13/index.html",
+        "brief": "source/13/brief.txt"
+      },
+      "subpages": [
+        "sites/13/team.html",
+        "sites/13/termin.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -12806,9 +12816,82 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
+      "hashes": {
+        "sites/13/assets/NOTICE.txt": "6c5bc9c4387480d04c88a3ac2c1a2eb9d5aa7bac0eaba5926bdebffab349227c",
+        "sites/13/assets/css/appointment.css": "93c86720858227b478912dd72cde78b23434fdaac22ed13cd6f87eb81f0491c5",
+        "sites/13/assets/css/body.css": "017b8e5698d0a72d452484687ba05d99dfcabc28c0e67992607da121188fcb50",
+        "sites/13/assets/css/chapter.css": "0d5a6c3a9ce04332199680997e3ac143f5a42be306db60be640cfe35374a2b09",
+        "sites/13/assets/css/home.css": "68258a1bb269124e38977e0fc0870af02bac3a038691194b6cfbcc5f83325a30",
+        "sites/13/assets/css/menu.css": "54f73f3fcb325fba3a9cb89bdf4c563d7a71a2fc71fda0d0e65f2777b9b6c963",
+        "sites/13/assets/css/opening.css": "9020d262426bb6d168e6897937a69fd3011ad73f9eec986425138ba98314172a",
+        "sites/13/assets/css/scene.css": "8b3fb9b56ebbc17b67e218567411018f5101a30ed6f14560b2fd7f9a635cb823",
+        "sites/13/assets/css/team.css": "96b755fc8ac82c4831619bb70a07544533232d60e6258a2ae6eb64ea3175f957",
+        "sites/13/assets/fonts/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
+        "sites/13/assets/fonts/font.css": "02d57a55c09ce3cec16200f39ec91d8c233f2100e0f2f7b1a616265a6fe5f485",
+        "sites/13/assets/images/bart-300.webp": "875fd146358b0736df37dda149b8d271f5ac840cec460930106c2be2c55c1dc5",
+        "sites/13/assets/images/bart-820.webp": "a5dfe0921c0f1040a0949a7b7ed07786a38ae36b86236220dd45586b265e9ab2",
+        "sites/13/assets/images/bart.webp": "851763087c6f820dd55a8ffc3c8d55aef81e133e8198edf7d928d9c0ee785aee",
+        "sites/13/assets/images/favicon.svg": "11e5ba825ba94ac9b9b49ca3596ab63cf05249663b63b98b06feff8352a26de3",
+        "sites/13/assets/images/front-640.webp": "2b6fa9d010d99f9d691cad45fadb8ba45aba78b97bbf9fcd714196a3b7b41ce2",
+        "sites/13/assets/images/front.webp": "6c94bb872cc51668b4799cff698b8bad2d29649324bef42c91e44d2005fab3c7",
+        "sites/13/assets/images/kamm.svg": "81dbafabdc18f3f6589b52d1b070fd55e48073c0dd0556f0bc3eb04d30415f94",
+        "sites/13/assets/images/kontur-640.webp": "1824557d6731cb75a16c475f86c5affedc215f017fbf1d1fd332de59f63088e9",
+        "sites/13/assets/images/kontur.webp": "cd4cf7f8e1c436c6413851e22c130c9c8843c8b2efc756ec2d8578885ca16498",
+        "sites/13/assets/images/laden-820.webp": "12041eb78ade74f147ec74262e5de3f20cda2c458d218388d9c4302c74c78ffc",
+        "sites/13/assets/images/laden.webp": "64f063a0f9fd18a8f77e9b938bb59ada1e8028cd2171b61a64976610b9855ffd",
+        "sites/13/assets/images/locken-640.webp": "3c6e0ced2bafe43717814300969564a81f3d483a5bed6847011b553eb71c2469",
+        "sites/13/assets/images/locken.webp": "32c354aa3e56fb3f51c75c11211c40bbbbd0615f1114a275b069db2635327b5a",
+        "sites/13/assets/images/malik-160.webp": "7d42631a35e523ccdde951566983e8d93912969333a01c87242b52b1fdac0672",
+        "sites/13/assets/images/malik-540.webp": "00299e209f31b87ff38b9cde86e3043e07c3cea23f922241a23fa8b9d777ba3b",
+        "sites/13/assets/images/malik.webp": "8bd5958d8c6aac7783c6ff520adc0091969f549e21947e6e0999bc39503213f8",
+        "sites/13/assets/images/schere.svg": "a553ccddc91cbb477a93337e59c398fd547f0cd8a0329bdab47dd13dfc83ffe0",
+        "sites/13/assets/images/schnitt-300.webp": "59163cd151454f30aad66c3bc3d67e9e096cf2183fe81d449b4ad5fb27bc6c1c",
+        "sites/13/assets/images/schnitt-820.webp": "e7983e5c7227a2cff99046950941019d0e5b9c313a54786371b90fb5cc6e7db0",
+        "sites/13/assets/images/schnitt.webp": "d153ec09a7fa7c8c53191a57f63c15e4d3821c068a326a4e67441798313bb5eb",
+        "sites/13/assets/images/seitensprung.webp": "bd63f2980d6b74c33d0e8e25cc6ec20152ae95d619fcfd4f87d6fa9136450d2a",
+        "sites/13/assets/images/toni-160.webp": "f4dd94891deb7ecf39d2b4475bb6f01f6cdd73478849011becbe482b2b587f7c",
+        "sites/13/assets/images/toni-540.webp": "da32e63bb86c72f481e55e2e00297efce6ed334c832ab87a304ef52c46d8abcc",
+        "sites/13/assets/images/toni.webp": "31a7ba98b41f8f01da6e0b5b06663a76f935176c075403b18e40b32803652928",
+        "sites/13/assets/js/appointment.js": "dfbf5f1a49f068b8f70bec5e0320160a29c0b1a584b90913f68c64151d1901cb",
+        "sites/13/assets/js/chapter.js": "b32f90366c4d7451a9138783b7997b8e65aedba76f544179a3dfc2fe61ab438e",
+        "sites/13/assets/js/data.js": "f4b804f46142def31bce816c84e9d4a611efdcaae0d71b3078e6224d267fb3f3",
+        "sites/13/assets/js/gallery.js": "a7e366950c4dab31f11834b8185180d2c68650f7952bb58fd22977196ec26d66",
+        "sites/13/assets/js/home.js": "01ff321ccbdc81cba3f19c990ecad7239c1eff8b49faf7ca53dc46f1cda0a612",
+        "sites/13/assets/js/menu.js": "2c5492d85817a178dba8f706b5c86d23089f28812e79dbea96bd4a8422e686d5",
+        "sites/13/assets/js/scene.js": "0ffc9dfcb95c107caf7a9c3f9b2816f775081d6b6571acd741f9d444ca45030e",
+        "sites/13/assets/js/site.js": "ac325e50de70df2ade9b06afccb5fa6ecf02bc8981c60217a0f6848a6d7d560d",
+        "sites/13/index.html": "c471f42c396797483ed713e81993ccb7d58a1a3fd0d4defa1b8b6aa199d5e3a1",
+        "sites/13/team.html": "5ce52c523583faa84c43348ba2b42892d206d004165a41e1e4df6f79e9718df3",
+        "sites/13/termin.html": "457c153785e693a71ae5129f104f7108ad6eeb57c4a892302faa6734ec5ee4b8",
+        "source/13/CREDITS.md": "439ddc23a4c3bbe738d6a0ee3490acb3dc6d151b160f08dd4b0757f66126a111",
+        "source/13/NOTES.md": "ce786e04c2c47630b8c00fd083763a9b5d37d63ee79b0de78a38f5795763bf52",
+        "source/13/brief.txt": "256d9f58544cfd0732b6d5d5defb768f35336b374f85c18ad313cf0f65cc11b5",
+        "source/13/checks/browser.cjs": "783f8e148574e26f102d78e759f1af26094e3917dad5372b3ff191f2d32672db",
+        "source/13/checks/site.mjs": "1f2acd9511201efd3b0a0ae9829aebb45bd77a5dd37a57d839677395a1605a72",
+        "source/13/checks/termin.json": "ab10bfb558f4b4a68ee4c96e7c2edb64f12789d16db4b9cbdeeb36f2a58a40fc",
+        "source/13/src/build.mjs": "df69b63a46010568fa03ee136ac6847d693091b474d38da127e387d395791a49",
+        "source/13/src/home.mjs": "7d2af61e78bb09f9668975b5bbaff0021ab4ed41fa6209b77faff060d7d8e077",
+        "source/13/src/team.mjs": "8d4654e782cdb65ac69930bfc841f24d050db4e81481a03b63b23c53362708ab",
+        "source/13/src/termin.mjs": "092e77d78d1f8e6c28d9540f93981d52b1ce39303d26c7196bdec9e99ee89b51",
+        "source/13/src/ui.mjs": "f191137dd4f3e98b41bdb2a959e03fc9c03f4eb51aec0b22f4c5a3acfca2d364"
+      },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
-      "workspaceNote": "The first immediate worktree file inventory did not match. The second inventory matched all 210 bundled files without edits or intervention. The parent material commit was verified before launch. No site retry."
+      "workspaceNote": "The first immediate worktree file inventory did not match. The second inventory matched all 210 bundled files without edits or intervention. The parent material commit was verified before launch. No site retry.",
+      "frozenAt": "2026-12-19T16:42:21+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "direction": "Proofs",
+      "drawNotes": "The observed initial command used .work/labels.json. NOTES.md refers to the private copy under .taste-skill. Neither working directory is distributed.",
+      "rawHandoffFiles": 56,
+      "siteBytesPreserved": true,
+      "linkAudit": {
+        "sourceFiles": 46,
+        "htmlFiles": 3,
+        "localReferences": 120,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "14",
@@ -12911,7 +12994,7 @@
     },
     {
       "id": "17",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -12924,10 +13007,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -12937,7 +13020,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "18",
