@@ -30,12 +30,12 @@
  "status": "Fieldwork is in progress.",
  "counts": {
   "unstarted": 0,
-  "incomplete": 4,
+  "incomplete": 3,
   "failed": 0,
-  "complete": 21
+  "complete": 22
  },
- "completeSubpages": 75,
- "views": 105,
+ "completeSubpages": 78,
+ "views": 110,
  "sites": [
   {
    "id": "01",
@@ -23500,7 +23500,7 @@
   },
   {
    "id": "23",
-   "status": "incomplete",
+   "status": "complete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -23516,8 +23516,20 @@
    "links": {
     "sites": "sites/23/",
     "source": "source/23/",
+    "proof": "proof/23/",
+    "scenario": "review/cases/23.mjs",
     "website": "sites/23/index.html",
-    "brief": "source/23/brief.txt"
+    "brief": "source/23/brief.txt",
+    "home": "proof/23/home.jpg",
+    "middle": "proof/23/middle.jpg",
+    "end": "proof/23/end.jpg",
+    "phone": "proof/23/phone.jpg",
+    "inside": "proof/23/inside.jpg",
+    "interaction": [
+     "proof/23/interaction-1.jpg",
+     "proof/23/interaction-2.jpg",
+     "proof/23/interaction-3.jpg"
+    ]
    },
    "subpages": [
     "sites/23/pasta-von-hand.html",
@@ -23525,20 +23537,882 @@
     "sites/23/wiener-klassiker.html"
    ],
    "checks": {
-    "independentReview": "pending"
+    "id": "23",
+    "browser": "Chrome 159.0.8154.108",
+    "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+    "date": "2026-12-19T18:42:56.211Z",
+    "views": {
+     "home": {
+      "path": "home.jpg",
+      "url": "/sites/23/index.html",
+      "title": "Kochkurse in Wien · Morgenrot",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 4664,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "18bb5c03a548b97112e00497ed3d9303f5285ba43fde9a978f0c61c4f7eb2493"
+     },
+     "end": {
+      "path": "end.jpg",
+      "url": "/sites/23/index.html",
+      "title": "Kochkurse in Wien · Morgenrot",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 4962,
+      "maxScroll": 4962,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "6a7ea524ed33e30b9e29bd4abab5492e0e4a7bf960dba89bf26c69e684c5d112"
+     },
+     "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/23/index.html",
+      "title": "Kochkurse in Wien · Morgenrot",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2481,
+      "maxScroll": 4962,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "26417f4e776e95f6a71741d234b4ac51915925a3ea393acf4a80c58d439f8b3c"
+     },
+     "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/23/pasta-von-hand.html",
+      "title": "Pasta von Hand – Kochkurs in Wien · Morgenrot",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 911,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "27ae2c5940c14cfc27d4c22e960f678c2e0202fae27f8fd64d9272bd393c1bd5"
+     },
+     "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/23/index.html",
+      "title": "Kochkurse in Wien · Morgenrot",
+      "viewport": [
+       390,
+       844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2679,
+      "maxScroll": 5358,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "fa1fbc409da6b58cce208bb8be6d23a0b875ecea837a996a1f9d9aefab4e1d82"
+     }
+    },
+    "interaction": {
+     "label": "Increase the party to two on a date with just one place",
+     "from": "/sites/23/pasta-von-hand.html?plaetze=1&termin=2027-02-04",
+     "to": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04",
+     "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+     ],
+     "sequence": "Immediately before input, after the action, then after the view settles."
+    },
+    "checks": [
+     {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Two courses to compare",
+        "evidence": true,
+        "url": "/sites/23/index.html#kurse"
+       },
+       {
+        "action": "Open the vegetarian course using Enter",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html"
+       },
+       {
+        "action": "One remaining place is selectable for one visitor",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html?plaetze=1&termin=2027-02-04"
+       },
+       {
+        "action": "Increase the party to two on a date with just one place",
+        "evidence": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04"
+       },
+       {
+        "action": "Insufficient capacity blocks the enquiry without silently moving the group",
+        "evidence": "Am 4. Februar 2027 ist 1 Platz frei. Wähle einen anderen Termin für 2 Plätze.",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04"
+       },
+       {
+        "action": "Open pasta ingredients before preparing the enquiry",
+        "evidence": "Zutaten und Allergene\n\nEnthält Weizen (Gluten), Eier und Milch.\n\nWir nutzen dieselbe Küche für beide Kurse. Spuren weiterer Allergene sind möglich.\n\nNudelteig für beide Gerichte\nWeizenmehl, Hartweizengrieß, Eier, Olivenöl und Salz.\nTagliatelle mit Paradeisersauce\nParadeiser, Knoblauch, Basilikum, Olivenöl, Salz, Pfeffer und Hartkäse mit mikrob",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Enquiry for two retains chosen date and price",
+        "evidence": {
+         "date": "Samstag, 23. Jänner 2027",
+         "time": "11:00–14:00 Uhr",
+         "places": "2 Plätze",
+         "price": "136 €"
+        },
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Ingredients available before simulation",
+        "evidence": "Enthält Weizen (Gluten), Eier und Milch.\n\nWir nutzen dieselbe Küche für beide Kurse. Spuren weiterer Allergene sind möglich.\n\nNudelteig für beide Gerichte\nWeizenmehl, Hartweizengrieß, Eier, Olivenöl und Salz.\nTagliatelle mit Paradeisersauce\nParadeiser, Knoblauch, Basilikum, Olivenöl, Salz, Pfeffer und Hartkäse mit mikrobiellem Lab.\nRavioli in Salbeibutter\nRicotta mit mikrobiellem Lab, Bl",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Escape returns focus to the enquiry action",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Reload retains the corrected date and total",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23",
+         "after": "/sites/23/index.html#kurse",
+         "ok": true
+        },
+        "url": "/sites/23/index.html#kurse"
+       },
+       {
+        "action": "Six dates fit a party of two",
+        "evidence": "6 Termine für 2 Plätze",
+        "url": "/sites/23/termine.html?plaetze=2"
+       },
+       {
+        "action": "Three available Vienna classics dates",
+        "evidence": "3 Termine für 2 Plätze · Wiener Klassiker",
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien"
+       },
+       {
+        "action": "Check the ingredients for the second course",
+        "evidence": true,
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "Enquiry for two retains chosen date and price",
+        "evidence": {
+         "date": "Samstag, 6. Februar 2027",
+         "time": "11:00–15:00 Uhr",
+         "places": "2 Plätze",
+         "price": "164 €"
+        },
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "Ingredients available before simulation",
+        "evidence": "Enthält Weizen (Gluten), Eier, Milch, Sellerie und Senf.\n\nWir nutzen dieselbe Küche für beide Kurse. Spuren weiterer Allergene sind möglich.\n\nWiener Schnitzel\nKalbfleisch, Weizenmehl, Eier, Semmelbrösel aus Weizen, Butterschmalz, Petersilie, Zitrone und Salz.\nErdäpfelsalat\nErdäpfel, rote Zwiebeln, Rindsuppe mit Sellerie, Apfelessig, Senf, Rapsöl, Schnittlauch, Salz und Pfeffer.\nApfelstru",
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "The result explicitly confirms a local simulation",
+        "evidence": "Die Simulation ist abgeschlossen. Es wurde nichts verschickt oder reserviert.",
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+         "after": "/sites/23/termine.html?plaetze=2&kurs=wien",
+         "ok": true
+        },
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien"
+       },
+       {
+        "action": "Back restores the filtered calendar",
+        "evidence": "3 Termine für 2 Plätze · Wiener Klassiker",
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/23/index.html",
+        "title": "Kochkurse in Wien · Morgenrot",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 4664,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/23/index.html",
+        "title": "Kochkurse in Wien · Morgenrot",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2481,
+        "maxScroll": 4962,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/23/pasta-von-hand.html",
+        "title": "Pasta von Hand – Kochkurs in Wien · Morgenrot",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 911,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Dates with two places",
+        "url": "/sites/23/termine.html?plaetze=2",
+        "title": "Alle Termine · Morgenrot",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1131,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Viennese menu",
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+        "title": "Wiener Klassiker – Kochkurs in Wien · Morgenrot",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 911,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien",
+        "title": "Alle Termine · Morgenrot",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 587,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/23/index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/23/pasta-von-hand.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/23/termine.html?plaetze=2",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/23/pasta-von-hand.html"
+      },
+      "back": {
+       "before": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+       "after": "/sites/23/termine.html?plaetze=2&kurs=wien",
+       "ok": true
+      },
+      "changedChoice": {
+       "insufficient": "2027-02-04",
+       "alternative": "2027-01-23",
+       "places": 2,
+       "vegetarian": 136,
+       "secondCourse": 164
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Zum Inhalt",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Morgenrot, Startseite",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Kochkurse",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Termine",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Kochkurse"
+      }
+     },
+     {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Two courses to compare",
+        "evidence": true,
+        "url": "/sites/23/index.html#kurse"
+       },
+       {
+        "action": "Open the vegetarian course using Enter",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html"
+       },
+       {
+        "action": "One remaining place is selectable for one visitor",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html?plaetze=1&termin=2027-02-04"
+       },
+       {
+        "action": "Increase the party to two on a date with just one place",
+        "evidence": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04"
+       },
+       {
+        "action": "Insufficient capacity blocks the enquiry without silently moving the group",
+        "evidence": "Am 4. Februar 2027 ist 1 Platz frei. Wähle einen anderen Termin für 2 Plätze.",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-02-04"
+       },
+       {
+        "action": "Open pasta ingredients before preparing the enquiry",
+        "evidence": "Zutaten und Allergene\n\nEnthält Weizen (Gluten), Eier und Milch.\n\nWir nutzen dieselbe Küche für beide Kurse. Spuren weiterer Allergene sind möglich.\n\nNudelteig für beide Gerichte\nWeizenmehl, Hartweizengrieß, Eier, Olivenöl und Salz.\nTagliatelle mit Paradeisersauce\nParadeiser, Knoblauch, Basilikum, Olivenöl, Salz, Pfeffer und Hartkäse mit mikrob",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Enquiry for two retains chosen date and price",
+        "evidence": {
+         "date": "Samstag, 23. Jänner 2027",
+         "time": "11:00–14:00 Uhr",
+         "places": "2 Plätze",
+         "price": "136 €"
+        },
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Ingredients available before simulation",
+        "evidence": "Enthält Weizen (Gluten), Eier und Milch.\n\nWir nutzen dieselbe Küche für beide Kurse. Spuren weiterer Allergene sind möglich.\n\nNudelteig für beide Gerichte\nWeizenmehl, Hartweizengrieß, Eier, Olivenöl und Salz.\nTagliatelle mit Paradeisersauce\nParadeiser, Knoblauch, Basilikum, Olivenöl, Salz, Pfeffer und Hartkäse mit mikrobiellem Lab.\nRavioli in Salbeibutter\nRicotta mit mikrobiellem Lab, Bl",
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Escape returns focus to the enquiry action",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Reload retains the corrected date and total",
+        "evidence": true,
+        "url": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/23/pasta-von-hand.html?plaetze=2&termin=2027-01-23",
+         "after": "/sites/23/index.html#kurse",
+         "ok": true
+        },
+        "url": "/sites/23/index.html#kurse"
+       },
+       {
+        "action": "Six dates fit a party of two",
+        "evidence": "6 Termine für 2 Plätze",
+        "url": "/sites/23/termine.html?plaetze=2"
+       },
+       {
+        "action": "Three available Vienna classics dates",
+        "evidence": "3 Termine für 2 Plätze · Wiener Klassiker",
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien"
+       },
+       {
+        "action": "Check the ingredients for the second course",
+        "evidence": true,
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "Enquiry for two retains chosen date and price",
+        "evidence": {
+         "date": "Samstag, 6. Februar 2027",
+         "time": "11:00–15:00 Uhr",
+         "places": "2 Plätze",
+         "price": "164 €"
+        },
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "Ingredients available before simulation",
+        "evidence": "Enthält Weizen (Gluten), Eier, Milch, Sellerie und Senf.\n\nWir nutzen dieselbe Küche für beide Kurse. Spuren weiterer Allergene sind möglich.\n\nWiener Schnitzel\nKalbfleisch, Weizenmehl, Eier, Semmelbrösel aus Weizen, Butterschmalz, Petersilie, Zitrone und Salz.\nErdäpfelsalat\nErdäpfel, rote Zwiebeln, Rindsuppe mit Sellerie, Apfelessig, Senf, Rapsöl, Schnittlauch, Salz und Pfeffer.\nApfelstru",
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "The result explicitly confirms a local simulation",
+        "evidence": "Die Simulation ist abgeschlossen. Es wurde nichts verschickt oder reserviert.",
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+         "after": "/sites/23/termine.html?plaetze=2&kurs=wien",
+         "ok": true
+        },
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien"
+       },
+       {
+        "action": "Back restores the filtered calendar",
+        "evidence": "3 Termine für 2 Plätze · Wiener Klassiker",
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/23/index.html",
+        "title": "Kochkurse in Wien · Morgenrot",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 5358,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/23/index.html",
+        "title": "Kochkurse in Wien · Morgenrot",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2679,
+        "maxScroll": 5358,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/23/pasta-von-hand.html",
+        "title": "Pasta von Hand – Kochkurs in Wien · Morgenrot",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1478,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.44,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Dates with two places",
+        "url": "/sites/23/termine.html?plaetze=2",
+        "title": "Alle Termine · Morgenrot",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1832,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Viennese menu",
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+        "title": "Wiener Klassiker – Kochkurs in Wien · Morgenrot",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1478,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.44,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/23/termine.html?plaetze=2&kurs=wien",
+        "title": "Alle Termine · Morgenrot",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 553,
+        "maxScroll": 1042,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/23/index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/23/pasta-von-hand.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/23/termine.html?plaetze=2",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/23/pasta-von-hand.html"
+      },
+      "back": {
+       "before": "/sites/23/wiener-klassiker.html?termin=2027-02-06&plaetze=2",
+       "after": "/sites/23/termine.html?plaetze=2&kurs=wien",
+       "ok": true
+      },
+      "changedChoice": {
+       "insufficient": "2027-02-04",
+       "alternative": "2027-01-23",
+       "places": 2,
+       "vegetarian": 136,
+       "secondCourse": 164
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Zum Inhalt",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Morgenrot, Startseite",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "button",
+         "name": "Menü",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Kurse entdecken",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Menü"
+      }
+     }
+    ],
+    "exceptions": []
    },
    "errors": [],
    "withheld": [
     "The builder’s generated image masters were inside the excluded hidden skill working directory. All delivered WebP assets and the editable site source are preserved."
    ],
-   "missingEvidence": [
-    "home",
-    "middle",
-    "end",
-    "phone",
-    "inside",
-    "interaction"
-   ],
+   "missingEvidence": [],
    "hashes": {
     "sites/23/assets/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
     "sites/23/assets/art/favicon.svg": "3f228cd92efa41c3edec2056631d67ab5f92f1047a3cb42fc1e4ff2fae3dc4d2",
@@ -23592,7 +24466,17 @@
     "source/23/source/build.mjs": "2d40e5c9d335f35e0d047fa3b78fbe59c3e8add701ffc54eac9445ef63df9c8a",
     "source/23/source/data.mjs": "5de72cbabb09540509131001e8337092ba1ef428668a2316e26441f41b4da7df",
     "source/23/source/verify-webkit.mm": "835ba84fc69003fac045f3861f868dbc9e03c0f1cb7cda0f403c548062a398fe",
-    "source/23/source/verify.mjs": "9ab16a6809ae2561367b041ea22fee7b29a2195e248a9ab12d0e64231bc7025f"
+    "source/23/source/verify.mjs": "9ab16a6809ae2561367b041ea22fee7b29a2195e248a9ab12d0e64231bc7025f",
+    "proof/23/checks.json": "08965b9f7d4b4aab6738c6573ab4e500fd37a966713db9ed207d0fd590046e47",
+    "proof/23/end.jpg": "6a7ea524ed33e30b9e29bd4abab5492e0e4a7bf960dba89bf26c69e684c5d112",
+    "proof/23/home.jpg": "18bb5c03a548b97112e00497ed3d9303f5285ba43fde9a978f0c61c4f7eb2493",
+    "proof/23/inside.jpg": "27ae2c5940c14cfc27d4c22e960f678c2e0202fae27f8fd64d9272bd393c1bd5",
+    "proof/23/interaction-1.jpg": "b1a23fc0f7d68d83ca1ed4e372b67a5a9916b2d938476491677eefd0c5c81adf",
+    "proof/23/interaction-2.jpg": "5d2de1d81d2df35d40772c2d3c48f4c1cd33b661e9d7b00b5e1c0d266f5515db",
+    "proof/23/interaction-3.jpg": "b485d5dc207e7fe936307d2c187e02e299a9c4f24ef7b72f3666a290853769fc",
+    "proof/23/middle.jpg": "26417f4e776e95f6a71741d234b4ac51915925a3ea393acf4a80c58d439f8b3c",
+    "proof/23/phone.jpg": "fa1fbc409da6b58cce208bb8be6d23a0b875ecea837a996a1f9d9aefab4e1d82",
+    "review/cases/23.mjs": "d438df82e92bb4af69eccb07154a35068ea2c6550606e14d427c99d8097f4ab1"
    },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T18:41:05+00:00",
@@ -23601,6 +24485,17 @@
    "direction": "Courtyard",
    "rawHandoffFiles": 52,
    "siteBytesPreserved": true,
+   "reviewNotes": [
+    "The initial browser assertion required an ordinary space before the euro sign. The site used a nonbreaking space. The coordinator normalised whitespace and ran the checks again on the frozen handoff.",
+    "Only the local simulation was exercised. No horizontal overflow or unreadable text observed. The browser close call timed out after the review contexts closed and the checks were saved."
+   ],
+   "measured": "Increasing one place to two on 4 February cleared the date and blocked the enquiry. The two suitable dates tested kept both places and their ingredient lists through review, with totals of €136 and €164. Back restored the three filtered dates.",
+   "reviewerImpression": "The kitchen in the middle puts the eight-person class size in context. The price calculator before the footer makes it easy to compare both courses for a group. The ingredient lists are also available during review.",
+   "verifiedPages": [
+    "sites/23/pasta-von-hand.html",
+    "sites/23/termine.html",
+    "sites/23/wiener-klassiker.html"
+   ],
    "linkAudit": {
     "sourceFiles": 46,
     "htmlFiles": 4,

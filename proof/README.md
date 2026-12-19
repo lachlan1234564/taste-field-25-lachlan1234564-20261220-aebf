@@ -132,11 +132,11 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 Middle view unavailable.
 
-## 23 · incomplete
+## 23 · complete
 
-Middle view unavailable.
+[![Site 23, middle section](23/middle.jpg)](23/middle.jpg)
 
-[Files](../sites/23/) · [Brief](../source/23/brief.txt)
+[Middle](23/middle.jpg) · [Home](23/home.jpg) · [End](23/end.jpg) · [Inside](23/inside.jpg) · [Phone](23/phone.jpg) · Frames [1](23/interaction-1.jpg) / [2](23/interaction-2.jpg) / [3](23/interaction-3.jpg) · [Checks](23/checks.json) · [Scenario](../review/cases/23.mjs) · [Files](../sites/23/) · [Brief](../source/23/brief.txt)
 
 ## 24 · incomplete
 
