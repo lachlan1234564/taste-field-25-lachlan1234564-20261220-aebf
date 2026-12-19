@@ -18,6 +18,8 @@ Middle view unavailable.
 
 Middle view unavailable.
 
+[Home](04/home.jpg) · [Files](../sites/04/) · [Brief](../source/04/brief.txt)
+
 ## 05 · unstarted
 
 Middle view unavailable.

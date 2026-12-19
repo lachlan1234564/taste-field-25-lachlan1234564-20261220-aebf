@@ -1,0 +1,311 @@
+.booking-inner {
+  margin-inline: auto;
+  max-width: 75rem;
+  padding-top: clamp(2.25rem,3.4vw,3.85rem);
+}
+.booking .interior-title { font-size: clamp(3rem,5.2vw,5.4rem); }
+.booking .brushed::after { bottom: -.105em; }
+.demo-message { margin-top: 1.2rem; max-width: 62ch; font-size: clamp(1rem,1.25vw,1.18rem); }
+.script-notice { margin-top: 2rem; }
+.editor, .booking-result {
+  margin-top: clamp(1.9rem,2.5vw,3rem);
+  display: grid;
+  grid-template-columns: minmax(0, .91fr) minmax(0, 1.2fr);
+  align-items: start;
+  column-gap: clamp(2.8rem,7.3vw,8.2rem);
+  font-size: clamp(1rem, 1.14vw, 1.14rem);
+}
+.editor { grid-template-rows: auto 1fr auto; grid-template-areas: "repair times" "notes times" "next next"; }
+.choose-repair { grid-area: repair; }
+.choose-time { grid-area: times; position: relative; }
+.notes { grid-area: notes; padding-top: 1.1rem; }
+.booking-next { grid-area: next; }
+.panel-heading {
+  display: block;
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 675;
+  font-size: clamp(1.75rem,2.32vw,2.45rem);
+  letter-spacing: -.017em;
+  line-height: 1.1;
+}
+.repairs { margin-top: 1.25rem; display: grid; gap: .8rem; }
+.job {
+  position: relative;
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto 4rem minmax(0,1fr) auto;
+  gap: 1.1rem;
+  border: 1.2px solid var(--thread);
+  border-radius: .62rem;
+  padding: .8rem 1.35rem;
+  transition: background-color .18s;
+}
+.job input {
+  appearance: none;
+  border: 1px solid var(--thread);
+  width: 1.28rem;
+  height: 1.28rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  cursor: pointer;
+}
+.job input:checked { border-color: var(--ink); }
+.job input:checked::after {
+  content: "";
+  width: .8rem; height: .8rem;
+  border-radius: 50%; background: var(--ink);
+  animation: select-ink .21s both;
+}
+@keyframes select-ink { from { transform: scale(.55); } }
+.job img { width: 100%; }
+.job-label { display: grid; line-height: 1.4; gap: .18rem; }
+.job-label strong, .job-price, .ticket-job h2, #review-price, .result-next h2 {
+  font-family: var(--display);
+  font-size: clamp(1.45rem,1.84vw,1.95rem);
+  font-weight: 665;
+  font-stretch: 78%;
+  line-height: 1.14;
+  letter-spacing: -.012em;
+}
+.job-label span, .ticket-job span { font-size: .96em; }
+.job-price { font-stretch: 86%; }
+.job:has(input:checked) {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+  background: #ffead9;
+}
+.job:has(input:focus-visible), .date-list label:has(:focus-visible), .slots label:has(:focus-visible) {outline: 3px solid #126184; outline-offset: 3px;}
+.job input:focus-visible {outline: none;}
+.included { margin-top: .65rem; }
+.included summary, .notes label {
+  font-weight: 630;
+  display: flex;
+  align-items: center;
+  gap: .48em;
+  line-height: 1.3;
+}
+.included summary {
+  list-style: none;
+  min-height: 2.75rem;
+  width: fit-content;
+  text-decoration: underline;
+  text-underline-offset: .28em;
+}
+.included summary .icon { height: 1.05em; width: 1.05em; transition: transform .18s; }
+.included[open] .icon.plus { transform: rotate(45deg); }
+.included p { margin-block: .45rem .85rem; }
+.notes label {flex-wrap: wrap;}
+.notes label span {font-weight: 450;}
+.notes textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: .8rem;
+  border-radius: .55rem;
+  border: 1px solid var(--thread);
+  padding: .8rem 1rem;
+  line-height: 1.5;
+  font-size: 1rem;
+  color: var(--ink);
+  background-color: #fffdf6;
+  resize: vertical;
+  min-height: 6rem;
+}
+.notes textarea::placeholder { color: #58666a; opacity: 1; }
+#note-hint { margin-top: .58rem; font-size: .9rem; line-height: 1.45; color: var(--muted); }
+.week-mover {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: .6rem;
+  margin-block: 1rem .8rem;
+}
+#week-title { text-align: center; font-weight: 610; font-size: 1.1em; line-height: 1.2; }
+.week-change {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--thread);
+  background: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+}
+.week-change .icon { width: 1.1rem; height: 1.1rem; }
+.week-change:disabled { opacity: .38; }
+.date-list, .slots { display: grid; gap: .68rem; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.date-list label, .slots label {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  border: 1px solid var(--thread);
+  border-radius: .55rem;
+  font-weight: 540;
+  line-height: 1.2;
+  padding: .55rem .18rem;
+  gap: .28rem;
+  transition: background-color .16s, color .16s;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+  position: relative;
+}
+.date-list label { min-height: 5.35rem; }
+.date-list .weekday { font-size: .93em; }
+.date-list .day-number {
+  font-family: var(--display);
+  font-stretch: 78%;
+  font-weight: 635;
+  font-size: 1.78rem;
+  letter-spacing: -.01em;
+  line-height: 1;
+  margin-top: .1rem;
+}
+.date-list .reason { font-size: .75em; line-height: 1; text-align: center; }
+.date-list label:has(:disabled) { color: #58686b; background: #ecebe3; border-color: #d7dad1; }
+.date-list label:has(:disabled) .day-number { font-size: 1.45rem; font-weight: 560; }
+.date-list label:has(:checked) { color: var(--paper); background-color: var(--ink); border-color: var(--ink); }
+.slot-list { margin-top: 1.65rem; }
+#slot-info { margin-block: .65rem .9rem; font-size: .96em; color: var(--muted); }
+#change-note:not(:empty) {
+  margin-top: 1.15rem;
+  padding: .15rem 0 .15rem .95rem;
+  border-left: .23rem solid var(--orange);
+  font-weight: 520;
+  line-height: 1.45;
+}
+.slots { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.slots:not(:has(label)) { display: block; }
+.slots label { min-height: 3.05rem; font-weight: 610; }
+.slots label:has(:checked) {
+  background-color: var(--orange);
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+.slots .start-time { animation: slot-in .18s both; }
+@keyframes slot-in { from { transform: translateY(4px); } }
+@media (hover:hover) {
+  :is(.job,.date-list label,.slots label):has(input:enabled:not(:checked)):hover, .week-change:enabled:hover {
+    border-color: var(--ink); background-color: #eeebdf;
+  }
+}
+.booking-next {
+  margin-top: 1.65rem;
+  border-top: 1.5px solid var(--ink);
+  padding-top: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+.chosen { display: grid; gap: .14rem; font-variant-numeric: tabular-nums; }
+.chosen strong { font-size: 1.22em; font-weight: 645; }
+.booking-result { grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); }
+.ticket {
+  position: relative;
+  padding: clamp(1.45rem,2.7vw,2.75rem);
+  border: 1.5px solid var(--ink);
+  border-radius: .68rem;
+  background: #fffdf6;
+}
+.ticket-job {
+  display: grid;
+  grid-template-columns: 5rem 1fr auto;
+  gap: 1.35rem;
+  align-items: center;
+  padding-bottom: 1.6rem;
+  border-bottom: 1px dashed var(--thread);
+}
+.ticket-job h2, #review-price, .result-next h2 { font-size: clamp(1.92rem,2.8vw,2.9rem); }
+.ticket-job h2 { margin-bottom: .28rem; }
+.ticket-details { display: grid; gap: 1.15rem; margin-top: 1.6rem; }
+.ticket-details div { display: flex; gap: .8rem; justify-content: space-between; align-items: baseline; }
+.ticket-details dt { color: var(--muted); min-width: 5.2rem; }
+.ticket-details dd { text-align: right; font-weight: 585; }
+.ticket-details #note-row {display: grid; grid-template-columns: minmax(0,1fr); gap:.5rem;}
+#review-notes { text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 500; }
+.result-next { display: flex; flex-direction: column; align-items: flex-start; gap: 1.05rem; max-width: 42ch; padding-top: 1.1rem; }
+.result-next .result-help { font-size: .95em; color: var(--muted); }
+.result-next .ts-button { margin-top: .7rem; }
+.booking-result:not([hidden]) { animation: slot-in .2s ease-out; }
+@media (max-width:68rem) {
+  .editor, .booking-result { column-gap: 3.2rem; }
+  .job { gap: .8rem; padding: 1rem; grid-template-columns: auto 3rem minmax(0,1fr) auto; }
+  .date-list, .slots { gap: .5rem; }
+}
+@media (max-width:56rem) {
+  .editor, .booking-result { column-gap: 2rem; }
+  .job { gap: .55rem; padding: .93rem .65rem; grid-template-columns: auto 2rem minmax(0,1fr) auto; }
+  .job-label strong, .job-price { font-size: 1.28rem; }
+  .job-label span { font-size: .88rem; }
+  .ticket-job { grid-template-columns: 3.4rem 1fr auto; gap: .75rem; }
+  .ticket-job h2, #review-price {font-size: 1.72rem;}
+  .ticket-details div {display:grid;gap:.25rem;}
+  .ticket-details dd {text-align:left;}
+}
+@media (max-width: 47.5rem) {
+  .booking-inner { max-width: 35rem; padding-top: 2.15rem; }
+  .booking .interior-title { font-size: clamp(2.65rem,10.8vw,3.9rem); }
+  .demo-message { margin-top: 1.03rem; line-height: 1.42; }
+  .editor,.booking-result { margin-top: 1.95rem; grid-template-columns: minmax(0,1fr); }
+  .editor { grid-template-areas: "repair" "times" "notes" "next"; grid-template-rows: auto; }
+  .repairs { margin-top: 1rem; gap: .55rem; }
+  .job { grid-template-columns: auto 3rem minmax(0,1fr) auto; padding: .75rem 1rem; gap: .85rem; }
+  .job-label strong, .job-price { font-size: 1.44rem; }
+  .job-label span { font-size: .92rem; }
+  .included { margin-top: .28rem; }
+  .choose-time { margin-top: 1.45rem; }
+  .panel-heading { font-size: 1.72rem; }
+  .week-mover { margin-block: .75rem .72rem; }
+  #week-title { font-size: 1rem; }
+  .date-list, .slots {gap: .42rem;}
+  .date-list label { min-height: 4.65rem; padding: .42rem .06rem; gap: .22rem; }
+  .date-list .day-number { font-size: 1.52rem; }
+  .date-list label:has(:disabled) .day-number { font-size: 1.25rem; }
+  .date-list .reason { font-size: .68rem; }
+  .slot-list { margin-top: 1.85rem; }
+  .slots label { min-height: 2.9rem; }
+  #slot-info { margin-block: .55rem 1rem; line-height: 1.4; }
+  .notes { padding-top: 2rem; }
+  .booking-next { flex-direction: column; align-items: stretch; margin-top: 1.8rem; padding-top: 1.35rem; }
+  .ticket { padding: 1.25rem; }
+  .ticket-job { gap: .89rem; padding-bottom: 1rem; }
+  .ticket-job h2, #review-price {font-size: 1.68rem;}
+  .ticket-details { margin-top: 1.1rem; gap: .85rem; }
+  .ticket-details div { display: flex; gap: .55rem; flex-wrap: wrap; }
+  .ticket-details dt {min-width: 0;}
+  .ticket-details dd {text-align: left;}
+  .result-next { margin-top: 1rem; gap: .8rem; padding-top: 1.5rem; }
+  .result-next .ts-button { width: 100%; align-self: stretch; }
+}
+@media (max-width: 23rem) {
+  .job { gap: .57rem; padding: .78rem .68rem; grid-template-columns: auto 2.38rem minmax(0,1fr) auto; }
+  .job-label strong,.job-price {font-size: 1.29rem;}
+  .ticket { padding: 1rem; }
+  .ticket-job { grid-template-columns: 2.65rem 1fr auto; gap: .63rem; }
+  .ticket-job h2,#review-price {font-size: 1.47rem;}
+  .date-list .weekday { font-size: .84rem; }
+  .date-list, .slots {gap:.32rem;}
+}
+@media (max-width:18rem) {
+  .job { grid-template-columns: auto minmax(0,1fr) auto; }
+  .job img, .job-art {display:none;}
+  .date-list,.slots {grid-template-columns: repeat(auto-fit,minmax(min(100%,3em),1fr));}
+  .ticket-job {grid-template-columns: 1fr;}
+}
+@media (forced-colors:active) {
+  .job input { appearance: auto; }
+  :is(.job,.date-list label,.slots label):has(input:checked) { outline: 3px solid Highlight; outline-offset: -4px; }
+}
+@media (max-width:18rem) {
+  .week-mover {grid-template-columns: 1fr 1fr;}
+  #week-title {grid-column:1/-1;grid-row:1;}
+  #next-week {justify-self:end;}
+}
+@media (min-width:47.501rem) and (max-height:960px) {
+  .booking-inner { padding-top: 2.2rem; }
+  .booking .interior-title { font-size: clamp(3rem,4.6vw,4.4rem); }
+  .editor { margin-top: 1.8rem; }
+  .booking-next { margin-top: 1.3rem; padding-top: 1.125rem; }
+}

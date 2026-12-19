@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**0 of 25 complete** · 0 linked subpages in complete sites · 0 of 125 requested views.
+**0 of 25 complete** · 0 linked subpages in complete sites · 1 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -27,7 +27,7 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 | 01 | incomplete | — | — | — |
 | 02 | incomplete | — | — | — |
 | 03 | incomplete | — | — | — |
-| 04 | incomplete | — | — | — |
+| 04 | incomplete | [Open](sites/04/index.html) | [Source](source/04/) | — |
 | 05 | unstarted | — | — | — |
 | 06 | unstarted | — | — | — |
 | 07 | unstarted | — | — | — |
@@ -60,4 +60,4 @@ The briefs, generated gallery and relevant skill material are covered by the [Ta
 
 Private working state, agent folders, credentials, dependencies, browser data and workflows are excluded. Any other omissions are recorded by ID. The gallery comes from the generator's UTF-8 stdout, with missing views and unavailable sites labelled.
 
-The coordinator saw the generator while preparing the inputs. Builders received no variant key, comparison results or sibling files. Two initial workspace requests failed before generation. For 01–04, T3 briefly included clean copies of the upstream tree and the initial empty gallery. The protocol was accessible. These extra mounts were removed, and the coordinator repositories were moved outside the project before 05. The study used isolated worktrees from a local materials repository. Evidence was collected with separate temporary Chrome sessions because the host browser used a 2× display.
+The coordinator saw the generator while preparing the inputs. The submitted prompts included the generator's final newline. The delegation interface trimmed that newline when storing message text. The source briefs keep the original bytes. No variant key, comparison results or sibling files were sent to builders. Two initial workspace requests failed before generation. For 01–04, T3 briefly included clean copies of the upstream tree and the initial empty gallery. The protocol was accessible. These extra mounts were removed, and the coordinator repositories were moved outside the project before 05. The study used isolated worktrees from a local materials repository. Evidence was collected with separate temporary Chrome sessions because the host browser used a 2× display.

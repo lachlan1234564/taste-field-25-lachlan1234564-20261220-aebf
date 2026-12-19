@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file:; font-src 'self' file:; style-src 'self' file:; script-src 'self' file:; object-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#f9f6ed">
+  <meta name="description" content="Visit the Bellwether touring bike workshop in Holbeck, Leeds. Check opening hours, see what to bring and plan your visit.">
+  <title>The workshop | Bellwether, Leeds</title>
+  <link rel="icon" type="image/svg+xml" href="assets/art/favicon.svg">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/inside.css">
+  <link rel="stylesheet" href="assets/css/scene.css">
+  <script src="assets/js/menu.js" defer></script>
+  <script src="assets/js/visit.js" defer></script>
+  <script src="assets/js/scene.js" defer></script>
+</head>
+<body id="top" class="page-workshop">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <nav class="menu" data-ts-menu aria-label="Main">
+      <a class="brand" href="index.html" rel="home" aria-label="Bellwether home"><img src="assets/art/wing.svg" alt="" width="78" height="51"><span>Bellwether</span></a>
+      <button type="button" class="ts-fold" aria-expanded="false" aria-controls="primary-routes">Menu<i aria-hidden="true"></i></button>
+      <div class="ts-routes" id="primary-routes">
+        <a href="index.html">Home</a>
+        <a href="repairs.html">Repairs &amp; prices</a>
+        <a href="workshop.html" aria-current="page">The workshop</a>
+        <a href="book.html" class="mobile-book">Book a repair</a>
+      </div>
+      <a class="ts-button dark" href="book.html"><svg aria-hidden="true" class="icon calendar" viewBox="0 0 24 24"><rect x="3.25" y="4.5" width="17.5" height="16.3" rx="2.1"/><path d="M7.5 2.5v4m9-4v4M3.5 9.25h17M7.5 13h.12m4.38 0h.12m4.38 0h.12M7.5 16.6h.12m4.38 0h.12"/></svg> Book a repair</a>
+    </nav>
+  </header>
+  <main class="frame workshop-page" id="main">
+    <section class="shop-intro" aria-labelledby="headline">
+      <div class="shop-copy">
+        <h1 class="ts-title interior-title" id="headline">The <span class="brushed">workshop</span></h1>
+        <p>We’re under the railway arches in Holbeck, Leeds. Look for the orange doors and wheel your bike straight in.</p>
+        <p class="address-line"><svg aria-hidden="true" class="icon pin" viewBox="0 0 24 24"><path d="M19.3 10C19.3 15.2 12 21.25 12 21.25S4.7 15.2 4.7 10a7.3 7.3 0 1 1 14.6 0Z"/><circle cx="12" cy="10" r="2.65"/></svg> Arch 8, Bellwether Yard, Holbeck, Leeds</p>
+        <p class="address-note">Example address for this demo.</p>
+        <a class="ts-button" href="book.html">Book a repair <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <figure data-taste-scene="expand" data-focus="60 60">
+        <div class="ts-window">
+          <img src="assets/art/workshop.webp" srcset="assets/art/workshop-small.webp 800w, assets/art/workshop.webp 1536w" sizes="(max-width: 760px) 90vw, (max-width: 1120px) 55vw, 945px" width="1536" height="1024" fetchpriority="high" alt="A touring bike outside the brick arch of Bellwether. Orange double doors open onto a bench with a row of spanners.">
+        </div>
+      </figure>
+    </section>
+    <section id="hours" class="hours">
+      <div class="section-copy">
+        <h2 class="ts-title section-title">Opening hours</h2>
+        <p>We work by appointment. The diary leaves a break from 12:30 to 13:30 each day.</p>
+      </div>
+      <dl class="hours-grid">
+        <div><dt>Tuesday to Friday</dt><dd>09:00–17:00</dd></div>
+        <div><dt>Saturday</dt><dd>09:00–15:00</dd></div>
+        <div><dt>Sunday and Monday</dt><dd>Closed</dd></div>
+      </dl>
+    </section>
+
+    <section id="bring" class="checklist">
+      <img class="print" src="assets/art/pannier.webp" loading="lazy" width="627" height="627" alt="A rolled sleeping mat strapped to a touring pannier.">
+      <div>
+        <h2 class="ts-title section-title">Before you come in</h2>
+        <p>Tick off the things that apply to your bike.</p>
+        <fieldset id="packing-list">
+          <legend class="visually-hidden">Workshop visit checklist</legend>
+          <label><input type="checkbox"><span>Empty your panniers and take off loose kit.</span></label>
+          <label><input type="checkbox"><span>Bring any bag that rattles or rubs on the rack.</span></label>
+          <label><input type="checkbox"><span>Pack the key for your wheel locks, if fitted.</span></label>
+          <label><input type="checkbox"><span>Note when the fault happens, such as on a climb or with a full load.</span></label>
+        </fieldset>
+        <div class="packing-status" hidden>
+          <span id="count" role="status" aria-live="polite"></span>
+          <button class="text-link" id="reset-list" type="button" disabled>Reset list</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection">
+      <h2 class="ts-title section-title">Dropping off and collecting</h2>
+      <div class="section-copy">
+        <p>Bring the bike at the start of your slot. A safety check takes 30 minutes and a service takes 90. The diary shows your collection time before you confirm.</p>
+        <p>We’ll walk you through the work when you return. If the bike needs parts or extra time, we’ll agree that with you first.</p>
+        <a class="text-link" href="repairs.html">Compare repairs and prices <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="ts-end frame">
+    <div class="ts-identity">
+      <a class="brand" href="index.html" rel="home" aria-label="Bellwether home"><img src="assets/art/wing.svg" alt="" width="78" height="51"><span>Bellwether</span></a>
+      <p>Touring bike repairs in Holbeck, Leeds.</p>
+    </div>
+    <div class="ts-service">
+      <h2>Workshop hours</h2>
+      <p>Tue to Fri &nbsp; 09:00–17:00<br>Sat &nbsp; 09:00–15:00</p>
+      <p>Closed Sun and Mon</p>
+    </div>
+    <nav class="ts-routes" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="repairs.html">Repairs &amp; prices</a>
+      <a href="book.html">Book a repair</a>
+    </nav>
+    <a class="top-link" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a>
+    <div class="ts-terms">
+      <span>© Bellwether 2026</span>
+      <span>Demonstration site. Workshop details and times are examples.</span>
+    </div>
+  </footer>
+</body>
+</html>

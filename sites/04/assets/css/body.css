@@ -1,0 +1,161 @@
+.ts-flow > *, .piece-8 {
+  display: grid;
+  gap: clamp(2rem, 7.2vw, 7.5rem);
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+}
+.ts-flow > * > *, .piece-8 > * { min-inline-size: 0; }
+.ts-flow > .offers {
+  gap: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  border-block: 1.5px solid var(--ink);
+  padding-block: clamp(2.1rem, 3.3vw, 3.8rem);
+}
+.offer {
+  display: grid;
+  grid-template-columns: 28% 1fr;
+  align-items: center;
+  gap: 5.4%;
+  padding-inline: 0 7.75%;
+}
+.offer + .offer {
+  border-inline-start: 1px solid var(--thread);
+  padding-inline: 7.75% 0;
+}
+.offer img { width: 100%; }
+.offer-copy { position: relative; display: flex; align-items: flex-start; flex-direction: column; height: 100%; }
+.offer-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .6rem;
+  width: 100%;
+  margin-top: .28rem;
+}
+.offer h2, .offer .price {
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 3.09vw, 3.3rem);
+  font-stretch: 75%;
+  font-weight: 695;
+  line-height: 1.04;
+  letter-spacing: -.015em;
+}
+.offer .price { font-stretch: 83%; font-weight: 650; font-size: clamp(1.65rem,2.55vw,2.65rem); }
+.offer .clock-line { margin-top: .55rem; }
+.offer .scope { margin-block: .9rem .72rem; font-size: clamp(1rem, 1.2vw, 1.2rem); max-width: 38ch; line-height: 1.48; }
+.offer .text-link { margin-top: auto; margin-bottom: -.47rem; }
+.piece-3 {
+  grid-template-columns: 1.25fr 1fr;
+  margin-block: var(--space);
+}
+.piece-3 .work { mix-blend-mode: multiply; }
+.ts-flow > .piece-4, .piece-8 { grid-template-columns: .92fr 1.2fr; }
+.ts-flow > .piece-4 { align-items: start; padding-top: var(--space); border-top: 1px solid var(--line); }
+.piece-4 .section-copy { padding-block-start: 1.35rem; }
+.piece-4 .section-copy p { max-width: 33ch; }
+.symptoms details { border-bottom: 1px solid var(--line); }
+.symptoms details:last-child { border-bottom: 0; }
+.symptoms summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.3rem;
+  list-style: none;
+  font-size: clamp(1.12rem,1.49vw,1.53rem);
+  font-weight: 615;
+  letter-spacing: -.019em;
+  padding: 1.25rem 0;
+  line-height: 1.35;
+}
+summary::-webkit-details-marker { display: none; }
+.symptoms .icon.plus { stroke-width: 1.7; transition: transform .2s; }
+.symptoms details[open] .plus { transform: rotate(45deg); }
+.symptoms details[open] { padding-bottom: 1.05rem; }
+.symptoms details p { max-width: 45ch; margin-bottom: .72rem; }
+.symptoms details[open] > :not(summary) { animation: unfold .16s ease-out; }
+@media (hover:hover) {
+  .symptoms summary:hover .plus { color: #bb430a; }
+}
+.piece-8 { padding-top: var(--space); border-top: 1.5px solid var(--ink); }
+.next-times { display: grid; gap: 1.05rem; justify-items: start; }
+.repair-switch {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.repair-switch label > span {
+  display: flex; justify-content: center; align-items: center; min-height: 46px;
+  border: 1.35px solid var(--ink); border-radius: 4rem; padding: .55rem 1.3rem;
+  font-size: clamp(1rem,1.15vw,1.2rem); font-weight: 585;
+}
+.repair-switch input:focus-visible + span { outline: 3px solid #126184; outline-offset: 3px; }
+.repair-switch input:checked + span { background: var(--ink); color: var(--paper); }
+.suggestions { width: 100%; font-variant-numeric: tabular-nums; }
+.suggestions > a {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding: .9rem 0;
+  font-weight: 535;
+  text-decoration: none;
+  gap: .5rem;
+  border-bottom: 1px solid var(--line);
+}
+.suggestions .range { display: inline-flex; align-items: center; gap: 1rem; font-weight: 640; }
+.suggestions .icon { width: 1.1em; height: 1.1em; }
+.suggestions.updated > a { animation: times-in .24s backwards; }
+.suggestions.updated > a:nth-child(2) {animation-delay: .035s;}
+.suggestions.updated > a:nth-child(3) {animation-delay: .07s;}
+@keyframes times-in {from { transform: translateY(4px); } }
+@media (hover:hover) {
+  .suggestions > a:hover {border-bottom-color: var(--ink);}
+  .suggestions > a:hover .range {text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px;}
+  .repair-switch label:hover input:not(:checked) + span {background: var(--wash);}
+}
+@media (max-width: 65rem) {
+  .offer, .offer + .offer { grid-template-columns: 22% 1fr; gap: 4.5%; }
+  .offer {padding-right: 6%;}
+  .offer + .offer {padding-left: 6%;}
+  .offer img {align-self: start; margin-top: .5rem;}
+}
+@media (max-width: 47.5rem) {
+  .ts-flow > *, .piece-8 {gap: 1.7rem;}
+  .ts-flow > :is(.offers,.piece-3,.piece-4), .piece-8 { grid-template-columns: minmax(0,1fr); }
+  .ts-flow > .offers { padding-block: 0; gap: 0; }
+  .offer, .offer + .offer { grid-template-columns: 24% 1fr; gap: 5%; padding: 2.1rem 0; }
+  .offer + .offer { border: 0; border-top: 1px solid var(--line); }
+  .offer img { width: 100%; max-width: 8.5rem; align-self: center; justify-self: center; margin-top: 0; }
+  .offer h2 { font-size: clamp(1.78rem, 7.6vw, 2.6rem); }
+  .offer .price {font-size: clamp(1.55rem,6.7vw,2.3rem);}
+  .offer .scope { margin-block: .7rem .36rem; }
+  .section-copy { max-width: 50ch; }
+  .section-copy .section-title + * {margin-top: 1.05rem;}
+  .piece-3 .work {max-width: 32rem; margin-inline: auto;}
+  .piece-3 .section-title br, .piece-4 .section-title br { display: none; }
+  .piece-3 .section-title, .piece-4 .section-title {text-wrap: pretty;}
+  .piece-4 .section-copy { padding: 0; }
+  .piece-4 .section-copy p { max-width: 42ch; }
+  .piece-4 { gap: .65rem; }
+  .symptoms summary { padding-block: 1.05rem; }
+  .repair-switch label > span { font-size: .97rem; padding-inline: 1rem; }
+  .suggestions .range {gap:.55rem;}
+}
+@media (max-width: 380px) {
+  .offer, .offer + .offer { grid-template-columns: 20% 1fr; gap: 4%; }
+  .offer h2 { font-size: 1.68rem; }
+  .offer .price {font-size: 1.4rem;}
+  .offer img { align-self: start; }
+  .offer .scope {font-size: .95rem;}
+  .suggestions { font-size: .95rem; }
+  .repair-switch {gap: .45rem;}
+  .repair-switch label > span { font-size: .9rem; padding-inline: .74rem; }
+}
+@media (max-width: 30rem) {
+  .offer-line, .suggestions a { flex-wrap: wrap; }
+}
+@media (max-width: 17rem) {
+  .offer, .offer + .offer { grid-template-columns: 1fr; gap: 1.2rem; }
+  .offer img { max-width: 4rem; justify-self: start; }
+}

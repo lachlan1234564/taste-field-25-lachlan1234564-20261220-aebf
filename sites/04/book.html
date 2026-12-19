@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file:; font-src 'self' file:; style-src 'self' file:; script-src 'self' file:; object-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="theme-color" content="#f9f6ed">
+  <meta name="description" content="Choose a touring bike repair and a time in the Bellwether demo workshop diary. Nothing is sent or reserved.">
+  <title>Book a repair | Bellwether, Leeds</title>
+  <link rel="icon" type="image/svg+xml" href="assets/art/favicon.svg">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/booking.css">
+  <script src="assets/js/menu.js" defer></script>
+  <script src="assets/js/calendar.js" defer></script>
+  <script src="assets/js/booking.js" defer></script>
+</head>
+<body id="top" class="page-book">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <nav class="menu" data-ts-menu aria-label="Main">
+      <a class="brand" href="index.html" rel="home" aria-label="Bellwether home"><img src="assets/art/wing.svg" alt="" width="78" height="51"><span>Bellwether</span></a>
+      <button type="button" class="ts-fold" aria-expanded="false" aria-controls="primary-routes">Menu<i aria-hidden="true"></i></button>
+      <div class="ts-routes" id="primary-routes">
+        <a href="index.html">Home</a>
+        <a href="repairs.html">Repairs &amp; prices</a>
+        <a href="workshop.html">The workshop</a>
+        <a href="book.html" aria-current="page" class="mobile-book">Book a repair</a>
+      </div>
+      <a class="ts-button dark" href="book.html" aria-current="page"><svg aria-hidden="true" class="icon calendar" viewBox="0 0 24 24"><rect x="3.25" y="4.5" width="17.5" height="16.3" rx="2.1"/><path d="M7.5 2.5v4m9-4v4M3.5 9.25h17M7.5 13h.12m4.38 0h.12m4.38 0h.12M7.5 16.6h.12m4.38 0h.12"/></svg> Book a repair</a>
+    </nav>
+  </header>
+  <main class="booking frame" id="main">
+    <div class="booking-inner">
+      <h1 class="ts-title interior-title" tabindex="-1" id="booking-title">Book a <span class="brushed">repair</span></h1>
+      <p class="demo-message" id="demo">Demo only. No slot will be reserved and no details will be sent.</p>
+      <noscript><p class="script-notice">The demo diary needs JavaScript to check available times. You can still <a href="repairs.html">compare the repairs</a> and <a href="workshop.html">check workshop hours</a>.</p></noscript>
+      <div class="editor" id="editor" hidden>
+        <div class="choose-repair">
+          <fieldset aria-describedby="demo">
+            <legend class="panel-heading">Choose a repair</legend>
+            <div class="repairs">
+              <label class="job">
+                <input type="radio" name="repair" value="check" checked>
+                <img class="print" src="assets/art/wheel.webp" width="627" height="627" alt="">
+                <span class="job-label"><strong>Safety check</strong><span>30 minutes</span></span>
+                <strong class="job-price">£25</strong>
+              </label>
+              <label class="job">
+                <input type="radio" name="repair" value="service">
+                <img class="print" src="assets/art/tools.webp" width="627" height="627" alt="">
+                <span class="job-label"><strong>Service</strong><span>90 minutes</span></span>
+                <strong class="job-price">£72</strong>
+              </label>
+            </div>
+          </fieldset>
+          <details class="included">
+            <summary>What’s included? <svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+            <p><strong>Safety check</strong> covers the frame, forks, brakes, tyres, wheels, gears and rack fittings. We’ll explain any repairs we recommend.</p>
+            <p><strong>Service</strong> adds brake and gear adjustments, chain cleaning and lubrication, and tightening the rack and mudguard fittings.</p>
+            <p>Parts cost extra. We’ll agree a price with you first.</p>
+            <a class="text-link" href="repairs.html">Full repair details <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </details>
+        </div>
+
+        <section class="choose-time" aria-labelledby="day-heading">
+          <h2 class="panel-heading" id="day-heading">Choose a day</h2>
+          <div class="week-mover">
+            <button class="week-change" id="prev-week" type="button" aria-label="Previous week"><svg aria-hidden="true" class="icon before" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+            <strong id="week-title" aria-live="polite" aria-atomic="true"></strong>
+            <button class="week-change" id="next-week" type="button" aria-label="Next week"><svg aria-hidden="true" class="icon after" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+          </div>
+          <fieldset class="date-list" id="day-list">
+            <legend class="visually-hidden">Available workshop dates</legend>
+          </fieldset>
+          <div id="change-note" role="status" aria-atomic="true"></div>
+          <fieldset class="slot-list" aria-describedby="slot-info">
+            <legend class="panel-heading">Choose a start time</legend>
+            <p id="slot-info"></p>
+            <div class="slots" id="slots"></div>
+          </fieldset>
+        </section>
+
+        <div class="notes">
+          <label for="bike-notes">Repair notes <span>(optional)</span></label>
+          <textarea id="bike-notes" autocomplete="off" rows="3" maxlength="400" aria-describedby="note-hint" placeholder="For example, my gears skip on hills."></textarea>
+          <p id="note-hint">Describe the problem without adding personal details.</p>
+        </div>
+
+        <div class="booking-next">
+          <div class="chosen" role="status" aria-atomic="true">
+            <strong id="chosen-item"></strong>
+            <span id="chosen-time"></span>
+          </div>
+          <button class="ts-button" id="review" type="button" disabled>Review booking <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <section class="booking-result" id="result" aria-labelledby="booking-title" hidden>
+        <div class="ticket">
+          <div class="ticket-job">
+            <div class="job-art"></div>
+            <div>
+              <h2 id="review-repair"></h2>
+              <span id="review-duration"></span>
+            </div>
+            <strong id="review-price"></strong>
+          </div>
+          <dl class="ticket-details">
+            <div>
+              <dt>Day</dt>
+              <dd id="review-date"></dd>
+            </div>
+            <div>
+              <dt>Time</dt>
+              <dd id="review-time"></dd>
+            </div>
+            <div>
+              <dt>Workshop</dt>
+              <dd>Bellwether, Holbeck, Leeds</dd>
+            </div>
+            <div id="note-row" hidden>
+              <dt>Repair notes</dt>
+              <dd id="review-notes"></dd>
+            </div>
+          </dl>
+        </div>
+        <div class="result-next" id="confirm-actions">
+          <h2>Ready to confirm?</h2>
+          <p>The price covers labour. We’ll always ask before fitting parts or doing extra work.</p>
+          <p class="result-help">This demo stays in your browser. There’s nothing to pay.</p>
+          <button class="ts-button" id="confirm" type="button">Confirm demo booking <svg aria-hidden="true" class="icon tick" viewBox="0 0 24 24"><path d="m4 12 5.1 5.1L20 6.2"/></svg></button>
+          <button class="text-link" id="edit" type="button"><svg aria-hidden="true" class="icon edit" viewBox="0 0 24 24"><path d="m3 21 4.8-1.3L20.5 7a2.5 2.5 0 0 0 0-3.5 2.5 2.5 0 0 0-3.5 0L4.3 16.2 3 21ZM15 5.5 18.5 9"/></svg> Edit booking</button>
+        </div>
+        <div class="result-next" id="complete-actions" hidden>
+          <h2>On the day</h2>
+          <p>Bring the bike at your start time. If a bag rubs or rattles, bring that too so we can check the fit.</p>
+          <a class="text-link" href="workshop.html">Workshop details <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          <button class="ts-button" id="again" type="button">Start another demo <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+          <a class="text-link" href="index.html">Back to home</a>
+        </div>
+      </section>
+    </div>
+    <figure class="finish" hidden>
+      <img class="print" loading="lazy" src="assets/art/viaduct.webp" srcset="assets/art/viaduct-small.webp 1000w, assets/art/viaduct.webp 2172w" sizes="(max-width: 1620px) 90vw, 1456px" width="2172" height="478" alt="A touring bike rests beside a dry stone wall overlooking a winding lane and a railway viaduct.">
+    </figure>
+  </main>
+  <footer class="ts-end frame">
+    <div class="ts-identity">
+      <a class="brand" href="index.html" rel="home" aria-label="Bellwether home"><img src="assets/art/wing.svg" alt="" width="78" height="51"><span>Bellwether</span></a>
+      <p>Touring bike repairs in Holbeck, Leeds.</p>
+    </div>
+    <div class="ts-service">
+      <h2>Workshop hours</h2>
+      <p>Tue to Fri &nbsp; 09:00–17:00<br>Sat &nbsp; 09:00–15:00</p>
+      <p>Closed Sun and Mon</p>
+    </div>
+    <nav class="ts-routes" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="repairs.html">Repairs &amp; prices</a>
+      <a href="workshop.html">The workshop</a>
+    </nav>
+    <a class="top-link" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a>
+    <div class="ts-terms">
+      <span>© Bellwether 2026</span>
+      <span>Demonstration site. Workshop details and times are examples.</span>
+    </div>
+  </footer>
+</body>
+</html>

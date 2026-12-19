@@ -1,0 +1,75 @@
+/* Habitat. Give the drawing a clear horizon, with the offer to its left. */
+.ts-habitat {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 43fr 57fr;
+  grid-template-areas: "copy work";
+  column-gap: 0;
+  padding-block: clamp(2.8rem, 4.2vw, 5.05rem) clamp(3.4rem, 5vw, 6rem);
+}
+.ts-habitat > * { min-width: 0; }
+.ts-habitat .work {
+  grid-area: work;
+  margin: 0 -1.5% 0 -1%;
+}
+.ts-habitat .work img { width: 100%; }
+.hero-copy { grid-area: copy; position: relative; padding-top: 1.25vw; }
+.ts-habitat .title {
+  font-size: clamp(3rem, 6.36vw, 6.5rem);
+  font-weight: 700;
+  font-stretch: 65%;
+  letter-spacing: -.005em;
+  line-height: 1.04;
+  word-spacing: .04em;
+  padding-top: .035em;
+}
+.ts-habitat .context {
+  max-width: min(92%, 36ch);
+  text-wrap: balance;
+  margin-block: clamp(1.55rem,2.25vw,2.45rem) clamp(1.65rem,2.45vw,2.6rem);
+  font-size: clamp(1.1rem,1.46vw,1.5rem);
+  font-weight: 455;
+  letter-spacing: -.012em;
+  line-height: 1.48;
+}
+.ts-habitat .action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem clamp(1.3rem,2vw,2.35rem);
+}
+.ts-habitat .action .text-link { font-weight: 585; font-size: clamp(1rem,1.25vw,1.25rem); }
+@media (min-width: 47.501rem) and (max-width: 1040px) {
+  .ts-habitat .action {gap: .6rem .98rem;}
+  .ts-habitat .action .ts-button {font-size: 1rem; padding-inline: 1.03rem; gap: .5rem;}
+  .ts-habitat .action .text-link {font-size: .97rem;}
+  .ts-habitat .context {font-size: 1.05rem; }
+}
+@media (max-width: 47.5rem) {
+  .ts-habitat {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "work" "copy";
+    gap: clamp(1.55rem,5vw,2.2rem);
+    padding-block: 1.35rem 2.7rem;
+  }
+  .ts-habitat .work { margin: auto; width: min(100%,29rem); }
+  .ts-habitat .title { font-size: clamp(2.5rem,14.45vw,5.65rem); }
+  .ts-habitat .hero-copy { padding: 0; text-align: center; }
+  .ts-habitat .context {
+    margin: 1.35rem auto 1.55rem;
+    max-width: min(100%,39ch);
+    font-size: clamp(1.05rem,3.3vw,1.2rem);
+    line-height: 1.46;
+    text-wrap: balance;
+  }
+  .ts-habitat .action { justify-content: center; gap: .75rem 1.5rem; }
+  .ts-habitat .action .ts-button {padding-inline: 1.38em; gap: .86em; }
+}
+@media (max-width: 375px) {
+  .ts-habitat .action {gap: .8rem;}
+  .ts-habitat .action .ts-button {font-size: .97rem; padding-inline: 1em; gap: .7em;}
+  .ts-habitat .action .text-link {font-size: .965rem;}
+}
+@media (min-width: 47.501rem) and (max-width: 52rem) {
+  .ts-habitat .work { margin-inline-start: 4%; }
+}

@@ -35,7 +35,7 @@
     "complete": 0
   },
   "completeSubpages": 0,
-  "views": 0,
+  "views": 1,
   "sites": [
     {
       "id": "01",
@@ -74,7 +74,8 @@
         "interaction"
       ],
       "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. No command targeting the extra folder was found in the available early log. No direct read of the generator, plan or ratings was identified in those commands.",
+      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3."
     },
     {
       "id": "02",
@@ -105,7 +106,8 @@
         "interaction"
       ],
       "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
+      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3."
     },
     {
       "id": "03",
@@ -136,7 +138,8 @@
         "interaction"
       ],
       "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a shallow file listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
+      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3."
     },
     {
       "id": "04",
@@ -150,14 +153,27 @@
       "startingCommand": null,
       "seed": null,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/04/CREDITS.md"
       ],
-      "withheld": [],
+      "links": {
+        "sites": "sites/04/",
+        "source": "source/04/",
+        "home": "sites/04/index.html",
+        "brief": "source/04/brief.txt"
+      },
+      "subpages": [
+        "sites/04/book.html",
+        "sites/04/repairs.html",
+        "sites/04/workshop.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
+      "withheld": [
+        "5 extra local working files outside site/ excluded."
+      ],
       "missingEvidence": [
         "home",
         "middle",
@@ -166,8 +182,53 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
+      "hashes": {
+        "sites/04/assets/LICENSE-Taste.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+        "sites/04/assets/art/brush.svg": "db1e63c7153d0530d259ada727c70fd8871084b7b6a1a9e10be29689dc6bd99f",
+        "sites/04/assets/art/derailleur.webp": "aae1cb4b21136d68d1ce469cff29b38591917a9df3ecc4fa0469eac7ac059744",
+        "sites/04/assets/art/favicon.svg": "9294832612a72a7738d691d2453cb7753e94322fe701b1d750c1137233230781",
+        "sites/04/assets/art/pannier.webp": "f2ccffc546c5884853cfe342aac36380915de01395dcf389898bc5470d909016",
+        "sites/04/assets/art/tools.webp": "6facc98c6766cca84fabcdc6cffdb05634f53ebefb277b251f7425c01c7968d3",
+        "sites/04/assets/art/tourer-small.webp": "8fe7ac3ad87e30af728a41ac2ebcd1a9ed4bc6f4f4d82eb66088c2a23111ba49",
+        "sites/04/assets/art/tourer.webp": "39e65e60d50e19ee8a2426d1dedd8e1caa4886e38e90eaf0208a59298da4935b",
+        "sites/04/assets/art/viaduct-small.webp": "63d80da51aef5a76ae9d8c282a94d8714186b6ef5117dca7ef1af45bc10bb53c",
+        "sites/04/assets/art/viaduct.webp": "c0adfec62fb4d23a40ca440f0ec6f5665391fdb60e3b644a3134962796980c44",
+        "sites/04/assets/art/wheel.webp": "cc4714d8d678d51fe48c3432029e118fa2214ea5508338ddc57f5419583078b6",
+        "sites/04/assets/art/wing.svg": "ad46b8baaa79d01a452eb272a76564ac338e256f230dc1c8eaf2cf482dd9a980",
+        "sites/04/assets/art/workshop-small.webp": "0bb591a833241977dfda4dc05df8bb24d0a71411b1bb60a424c0869a6914086a",
+        "sites/04/assets/art/workshop.webp": "056bea8408b5fed8511c3f2126e2e680808cd7038037f52936c62d314344a48b",
+        "sites/04/assets/css/base.css": "58e0d14425b244f73db21af087602d41fa8a4d2d40e9d95124d2d4ab19b0c18e",
+        "sites/04/assets/css/body.css": "0e92a5e681be5680fefcc017e3e935e2d9a3d3827233966e62903905a84e5bc4",
+        "sites/04/assets/css/booking.css": "da06864622130f25a18677316707389a1d4c34e94c02c0d6c7eabf4ea0f101d6",
+        "sites/04/assets/css/chapter.css": "9b25d52c4a97247eb2fdfa60c7da365428847a7f776323f086daec59b71b3c52",
+        "sites/04/assets/css/inside.css": "bab6620c1ef31d8a94b2c6fdaa197b0be2997846101b3ee381c67c2b8f5b5047",
+        "sites/04/assets/css/menu.css": "93bd9cb34026f63e63ea6abe5f9575f8fe951d72d089b0e2246fe79baf9cfcd6",
+        "sites/04/assets/css/opening.css": "b28c68273c78de5f1a11f02eac5029900a5cbd64063111d94ecc49da4ebf7e6d",
+        "sites/04/assets/css/scene.css": "716d9216a4df3e34c48ede2b25d7e76fd4eef7b958f6b3fdf8fe68bfc100f088",
+        "sites/04/assets/fonts/OFL.txt": "d4473d1105778132d896327b55136d79e7e0a4fc57627563ef5e428b6c3f287d",
+        "sites/04/assets/fonts/anybody.woff2": "041c675622919a7a380210851ecb00be81458a886441dab13269e1339b492354",
+        "sites/04/assets/fonts/font.css": "197a20779cb1aeced474cd80d8bcce8e28db26d593c394d6524b1d5623a42663",
+        "sites/04/assets/fonts/instrument-sans.woff2": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+        "sites/04/assets/js/booking.js": "dcc3747d25abc5e03012c7cc1b31fc53b5ede1a1b91f4147b5d084307b8828d7",
+        "sites/04/assets/js/calendar.js": "385ded062742a9348cad025d00f70df15bfedad6ae1231401502432455469354",
+        "sites/04/assets/js/chapter.js": "567597a28e7e6f8e8a5a9273c3d705bf7358e8a85a5a013b9544bdee0cba8e45",
+        "sites/04/assets/js/menu.js": "9316d717a180a9505b46beae32fdfe29044931731d52a1593d4e33a6bc346b6b",
+        "sites/04/assets/js/scene.js": "f8dc19edc46b019182aed4b47bcfe3e6943dee33d09a9ff5113170ac6fba7fb8",
+        "sites/04/assets/js/visit.js": "4f5e13fed5f632290dfde30bfbca036efa841be6a7741d58c0ea214922e42bed",
+        "sites/04/book.html": "e08726931f9a597fb5468ec3ed9586f6a4fab627750c3bdb1c866d70afc487e1",
+        "sites/04/index.html": "db6feeda3ab81c793980b507ca8b37a625a0172b95024d2fed21551e4e106fba",
+        "sites/04/repairs.html": "e16fca76d451b2671e7c0ec4b4e99014802999f3b3504f62c3824a00e371a9ba",
+        "sites/04/workshop.html": "7539af76a851e64406283a6ed40000d357890343f406d35d4c4768be6189973b",
+        "source/04/CREDITS.md": "4be4ed4c54a85ce6b5b0fa4e35fa2bcae489819fde45833e9d7c25078e07cef7",
+        "source/04/NOTES.md": "efc6e71fd8e98bf00f7e9245051632587cc51e65ddd38a431b4d46fbe3b7d872",
+        "source/04/brief.txt": "84f7606190d9dc267d10d6d14c121805899eef30cd534aef4f11a7d37547b06a"
+      },
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
+      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3.",
+      "frozenAt": "2026-12-19T14:18:51+00:00",
+      "handoff": "first",
+      "rawHandoffFiles": 43,
+      "siteBytesPreserved": true
     },
     {
       "id": "05",

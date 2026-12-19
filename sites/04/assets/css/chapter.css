@@ -1,0 +1,20 @@
+/* The three short passages share one view, leaving the diary in normal flow. */
+.visit-chapter {
+  display: grid;
+  grid-template-columns: .92fr 1.2fr;
+  gap: clamp(2rem,7.2vw,7.5rem);
+  align-items: center;
+  margin-block: var(--space);
+  padding-block-start: var(--space);
+  border-block-start: 1px solid var(--line);
+}
+.tc-art { max-width: 22rem; width: 77%; margin-inline: auto; transform: rotate(-6deg); mix-blend-mode: multiply; }
+.tc-art img { width: 100%; }
+.tc-copy { display: grid; gap: 2rem; }
+.tc-copy h2 { font-size: clamp(1.8rem, 2.52vw, 2.65rem); margin-block-end: .6rem; font-weight: 665; }
+.tc-copy p { max-width: 50ch; }
+@media (max-width:47.5rem) {
+  .visit-chapter { grid-template-columns: 1fr; }
+  .tc-art { max-width: 11.5rem; margin-inline: 0; }
+  .tc-copy {gap: 1.65rem;}
+}

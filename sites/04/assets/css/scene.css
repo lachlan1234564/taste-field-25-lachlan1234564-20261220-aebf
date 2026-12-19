@@ -1,0 +1,14 @@
+
+figure[data-taste-scene] { --ts-still: 1; margin: 0; min-width: 0; }
+[data-taste-scene] > .ts-window {
+  position: relative; overflow: clip; isolation: isolate;
+}
+[data-taste-scene] > .ts-window :is(img,picture) {
+  display: block; width: 100%; max-width: none; margin: 0;
+  object-fit: cover; object-position: var(--position,50% 50%);
+  aspect-ratio: var(--crop,auto); height: auto;
+}
+[data-taste-scene] > .ts-window .ts-paint {
+  position: absolute; inset: 0; height: 100%; pointer-events: none;
+}
+[data-taste-scene] > .ts-window [hidden] { display: none; }
