@@ -1,0 +1,20 @@
+[
+  ["tap",".gallery [data-turn='1']"],
+  ["see",".gallery [data-current]","02"],
+  ["tap",".gallery-view"],
+  ["see","dialog[open] h2","Sea stacks"],
+  ["key","ArrowLeft"],
+  ["see","dialog[open] h2","Front cover"],
+  ["key","Escape"],
+  ["see",".gallery-view:focus"],
+  ["scroll",".ink-controls"],
+  ["tap","[data-plate=red]"],
+  ["see","[data-plate=red][aria-pressed=true]"],
+  ["tap","[data-plate=blue]"],
+  ["see","[data-plate=blue][aria-pressed=true]"],
+  ["tap","[data-plate=both]"],
+  ["see","[data-plate=both][aria-pressed=true]"],
+  ["scroll",".credits"],
+  ["tap",".credits summary"],
+  ["see",".credits[open]"]
+]

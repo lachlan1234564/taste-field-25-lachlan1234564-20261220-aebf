@@ -1,0 +1,15 @@
+[
+  ["tap","label:has([value=hardback])"],
+  ["see","#add-total","$64"],
+  ["tap","[data-change='1']"],
+  ["see","#add-total","$128"],
+  ["tap","label:has([value=paperback])"],
+  ["see","#add-total","$76"],
+  ["tap","#copies"],
+  ["type","3"],
+  ["see","#add-total","$114"],
+  ["tap","label:has([value=hardback])"],
+  ["see","#add-total","$192"],
+  ["tap",".book-details summary"],
+  ["see",".book-details[open] p","128 pages"]
+]

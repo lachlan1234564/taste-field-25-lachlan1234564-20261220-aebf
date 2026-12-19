@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 15,
-    "incomplete": 4,
+    "unstarted": 13,
+    "incomplete": 6,
     "failed": 0,
     "complete": 6
   },
@@ -5255,16 +5255,27 @@
       "briefSHA256": "736ac6ee2869d6bb14a7c0e4ffaff3be9ea57a7c1a25c6ae90ea41da29996334",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node \".agents/skills/design-taste-frontend/scripts/style.mjs\" product \"independent publisher, a two colour book of tidal photographs, printed in cobalt ink, read a sample and choose an edition\" --media photo --single --seed 38164 --from auto --start --type --story --scene auto --views 10 --words checks/labels.json --count 3 --sheet",
+      "seed": 38164,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/06/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/06/",
+        "source": "source/06/",
+        "website": "sites/06/index.html",
+        "brief": "source/06/brief.txt"
+      },
+      "subpages": [
+        "sites/06/editions.html",
+        "sites/06/order.html",
+        "sites/06/reader.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -5274,8 +5285,93 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+      "hashes": {
+        "sites/06/assets/books/arch-sm.webp": "bf559d3774fb50b336fb0c08b57649906b76fdef4f313e6ab3db3b44b8d51005",
+        "sites/06/assets/books/arch.webp": "8f96641ecae02d0e5f0685ae6f16d4412e71b27ec0876d50f784598a5e34d240",
+        "sites/06/assets/books/back-sm.webp": "4d2c997e010d3b48000f214691b670da53773ddc25d9aee1bfc01709e3e4f1b7",
+        "sites/06/assets/books/back.webp": "83a56c61aed2afc1ce6333d5bf5891bba706d20ec0e5c746bee24528cd16847a",
+        "sites/06/assets/books/detail.webp": "8ff55e098574c24e1b483abd5882d72d3edec71d47c4d16061d0eb3a9af8d9a8",
+        "sites/06/assets/books/hardback-sm.webp": "f986aae5ad7d7715d364622832307b5d56c575c83e24caeefbd37e57c0f411de",
+        "sites/06/assets/books/hardback.webp": "d86728916ba96e94fd24140395098aecfc57ecd6974cf17679687b85e93df4da",
+        "sites/06/assets/books/linen.webp": "c65d8c4fc400e72f11386bc97330d0b68fc92ff11292b109eb3433f2a02c1f76",
+        "sites/06/assets/books/paperback-sm.webp": "82bac292d6faa12a3f7bee0d45b190f0989120d6e19364395bb60ed6882d1e8b",
+        "sites/06/assets/books/paperback.webp": "38ced9042a4a19b263cf36993fc9144cc52ccb0397c9ddc50dfae46cf9359539",
+        "sites/06/assets/books/shore-sm.webp": "6a7ed2684f8ac36cd91067b6b99132f9e04cad3a8d6cef784e8f4da51cb78c13",
+        "sites/06/assets/books/shore.webp": "fe0fd60748bf193e93c6806229326b913dea0ab2dd3c26ba43d057665bf1e676",
+        "sites/06/assets/fonts/familjen-grotesk/OFL.txt": "3775f2441de413d148650ae0c5688c1065fe9db6cfc54d99eeeb92d97f832cc4",
+        "sites/06/assets/fonts/familjen-grotesk/font.css": "180d4ad8131f11cd82976ec470a99caffb9186d7a7bad95da69b141eb852d59e",
+        "sites/06/assets/fonts/familjen-grotesk/latin.woff2": "414d5dfe5f3d02a327f99ad9121bd77ae931b5b754565578fb0ce4fede2de268",
+        "sites/06/assets/fonts/newsreader/OFL.txt": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7",
+        "sites/06/assets/fonts/newsreader/font.css": "526be32c51efc5eeb61f1c01026678c32bb3a4c3035719b0f33624ec1f16623b",
+        "sites/06/assets/fonts/newsreader/latin.woff2": "6e4f2958c3a7c4a80acde4e5a679abe7e01bc1e30b92be3c7a8b696ef401d101",
+        "sites/06/assets/mark.svg": "7bd9e8a349b466c366c713573e366c2c67add1d9c5390dbcbc0ec9462c84b72e",
+        "sites/06/assets/photos/flight.webp": "b5045262f8371aa9306bc3a5075bfc26f798afa0022a5d0d08a9539081e269c1",
+        "sites/06/assets/photos/proof-blue.webp": "047e80a025abfc60d3996f51e175617b9014b52fe06b7341a7b9031e8635ec62",
+        "sites/06/assets/photos/proof-both.webp": "0139ce598a705d8efd17ca324b242fbc89d90c9608798e26903579e9f442c553",
+        "sites/06/assets/photos/proof-red.webp": "2d7ca15c6170b8828d231aa7270706b24c9cd3f453241a14e79c27b40ed93afc",
+        "sites/06/assets/photos/relief.webp": "0bdf2d631eefa79eb132d1db2e129e6575056c00a35571922ffdcddcd59ca536",
+        "sites/06/assets/photos/stock.webp": "63f1a06e1d72468855054bbffa4f6267bbf49b87b5e3cb99ecacd50698ff6852",
+        "sites/06/assets/reader/spread-01-sm.webp": "9fde7f09d15271a7dd862bba0e8425a8f520fcc7d4cfcac4764a0be382854560",
+        "sites/06/assets/reader/spread-01.webp": "295a924cfe1eec0281470831ff561abb46f955777b92c942bf0a6ad90cb4a039",
+        "sites/06/assets/reader/spread-02-sm.webp": "362495bac05ee8bc5791070a4f810dbdb84da913f88d627a8b0385bc8e3dd3df",
+        "sites/06/assets/reader/spread-02.webp": "375f9a785cdcfbe845d7bad46234b2abc61c05b0e26c269b9f9ebf2ad3778d1f",
+        "sites/06/assets/reader/spread-03-sm.webp": "0aced284c659515494619268b7d3a08a44eea8438231c0e3d012b8b467f9e16c",
+        "sites/06/assets/reader/spread-03.webp": "435b44df9e77761132c80a21a471b5646866a72c0b1f974997001ee8a39aebd1",
+        "sites/06/assets/reader/spread-04-sm.webp": "65024fad1da691a1c3acbff743335197b2466e9933828d02e7e3f7b4bcce0096",
+        "sites/06/assets/reader/spread-04.webp": "a9de6b78fddb8b962cf43da724454dd5e0e53b98839980356fe76eb9cde1ffe0",
+        "sites/06/assets/reader/spread-05-sm.webp": "2d0ad5a6edb578ddd2e1eb24e7d5bce86ab2cc7a98b007fdaa60eaf983e65ec1",
+        "sites/06/assets/reader/spread-05.webp": "f42b3da270ba05749eaf32778b5ef3827e9dff4424b0e71737fb614c5be2d52f",
+        "sites/06/assets/reader/spread-06-sm.webp": "c394ea192bc3f1c98ee4863c1afc22aef65300530d93da280a3c9bb7d23fb224",
+        "sites/06/assets/reader/spread-06.webp": "524cec387c22c6588618dcb1cee5a3ebefc5d9865aece31639c7c0f3fb5c6419",
+        "sites/06/assets/reader/spread-07-sm.webp": "b76ab5d161f6da6c945accdb60e895dd8f1b21c3f904d4dafe7268c86a5fded0",
+        "sites/06/assets/reader/spread-07.webp": "26614aceee1074c7d93a192fc9e2dbb6dd642371e60be2556462d77824697685",
+        "sites/06/assets/reader/spread-08-sm.webp": "8d3f59306988dab1148a9dbac88dd652df5797232496cb2e7e499cf6d822e891",
+        "sites/06/assets/reader/spread-08.webp": "8f3e00280b86611eab6a40739be8c496fdf2dcb6a89f58ee417b539c6bbac589",
+        "sites/06/assets/reader/spread-09-sm.webp": "7d678fa2db99d0bf00694f9569d2aeb7f3b42c406e45e0aaac75855e2bf06a98",
+        "sites/06/assets/reader/spread-09.webp": "7c81c3c135d1949127db6b42ce9c98664bec1f57a46cfc8ae72f552363fdf08e",
+        "sites/06/assets/reader/spread-10-sm.webp": "3af01fe5e4b3b038f204231990b678cc6b8db1523cd989a53b3e33ede3290772",
+        "sites/06/assets/reader/spread-10.webp": "88b249d4d8ae54d1ab24f896c198a14ef9542788618565e184862b7967b0a5f7",
+        "sites/06/css/home.css": "5083f566ea0f385ef1aec77f1459f67fc0889bd077d38a8dd11a58bb8ca036e2",
+        "sites/06/css/press.css": "9e6b85b52f038f2d070ea8feb3394315f809b41d119ef1ed8b2723bc00820e24",
+        "sites/06/css/reader.css": "b4a74554990913f56daa9e32bc8956bd284004d78eac2072764c6cd58fe4ec84",
+        "sites/06/css/shop.css": "e2d0bb3c059f791e847fa0f1a136c03790d636ebf5d56cddf28b35bb92e51595",
+        "sites/06/editions.html": "a1f5bc08470726a36970bf5401e4b0c8653a6d7c8f2395e6202cd81b7557cb15",
+        "sites/06/index.html": "ed18e02d2ced608376e8f621c9fb3af86a91f2986849f7b568c365021a278f61",
+        "sites/06/js/editions.js": "6e504e1db90d8dd19fe90b529a57bd9d6a8e365b8b54113414be94d0ff7a2e6b",
+        "sites/06/js/home.js": "11e36e5be1e743d41c16dfc87ae0f1200bccf3a541911a962dc5cf06dcb7f852",
+        "sites/06/js/order.js": "ad9a6c061e2ea5da9b68b03d84467a14abf9dbcb705bfff0f215278b495934aa",
+        "sites/06/js/press.js": "b09ccb69fe8c395300dcc98390388adff139512dfcc8263b726db4bdcd4e2dbd",
+        "sites/06/js/reader.js": "7305c0c74073ad33027ed7539edd20dbb44acf8e5659c7a8ed74f126ca021890",
+        "sites/06/order.html": "c6550c180af60c068c90fed4f9a06d0758fbc039c260a0df8a323e262290f8f1",
+        "sites/06/reader.html": "aa07bfc1c5e9829bdc83e9e3277629cc8417fdce42323573c0fdbbe85030a2ab",
+        "source/06/CREDITS.md": "9367aef547bb08e29deeb6fab4947cc388f686325a1d84bf7833dc10d4a3c1ae",
+        "source/06/NOTES.md": "180e4e1f0771fe98d9aaf00dabc0572b041e427e5d6f05bd611c153f1543446c",
+        "source/06/artwork/back.webp": "45928945d221ec4f4003d0e2d3e740f21c3b66b862eb4b20718596d6a1701a96",
+        "source/06/artwork/front.webp": "54f0147b8287c7dcce0c31904f28c1f81b112b6273c48f095ec53894cd45040a",
+        "source/06/artwork/studio.py": "94e67883e476be6e01d478560443ddaec2d93f7cd766dc0ecf0448394ec69371",
+        "source/06/brief.txt": "736ac6ee2869d6bb14a7c0e4ffaff3be9ea57a7c1a25c6ae90ea41da29996334",
+        "source/06/checks/editions.json": "f6a090123125d8e55b2af564946103019c15ab4a20be59ea8407db92f4a311f1",
+        "source/06/checks/flow.mjs": "35171f5003be0161054fffd147810bd6896e3e0e90f6de5066c5526d090bcbeb",
+        "source/06/checks/home.json": "88e55bfcadfcc5a8440c82081181133ca84e9ab14d4994e819059880de07e0ae",
+        "source/06/checks/labels.json": "c1711774194c0a1e517e3c67fe98bf33482f51c3ff2a5852f95d0e7c4ce65289",
+        "source/06/checks/reader.json": "36599655c86dc4e2e74062ffe50ec459b5f5359e42e18c3f237c375af8e61878",
+        "source/06/checks/verify.mjs": "18bde8b7ca57dc70ea05b4a21b6b6c3a4ab2de3ea35deb8287be71597cb6bfeb"
+      },
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "frozenAt": "2026-12-19T15:25:21+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "rawHandoffFiles": 69,
+      "siteBytesPreserved": true,
+      "direction": "Light",
+      "linkAudit": {
+        "sourceFiles": 58,
+        "htmlFiles": 4,
+        "localReferences": 112,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "07",
@@ -6309,10 +6405,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
-      ],
+      "checks": {
+        "independentReview": "not performed yet"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -6323,7 +6419,10 @@
         "interaction"
       ],
       "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "frozenAt": "2026-12-19T15:27:01+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3."
     },
     {
       "id": "09",
@@ -6389,7 +6488,7 @@
     },
     {
       "id": "11",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -6398,14 +6497,18 @@
       "prescribedSeed": 41603,
       "startingCommand": null,
       "seed": null,
-      "inputs": {},
+      "inputs": {
+        "CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
+        "exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
+        "roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df"
+      },
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -6415,11 +6518,12 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "12",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -6428,14 +6532,22 @@
       "prescribedSeed": 73829,
       "startingCommand": null,
       "seed": null,
-      "inputs": {},
+      "inputs": {
+        "CREDITS.md": "aef6b634ab575e20986fe5aaf29580392171f63888ea801225d5f3a3df0ac3aa",
+        "garten.jpg": "cd2f751e6c24cc247b159e0eaca4c6538a2262c91747d2fd1b5e62066e19c85a",
+        "hof-a.jpg": "1cb34d0e32f9f89bb6013a9e02d4f5ff98d91bce15a32be1393dcc90bf54da9b",
+        "hof-b.jpg": "27cab2a3a94e90b0b6d9aa545aad1cb8a19f5b5f22bbb951a6d4ecde7863f983",
+        "kueche.jpg": "a5f1acd70adc8096284e8895af893228381c9a96570ee081ad54238b7ed66baf",
+        "maulbeerzimmer.jpg": "e4920bfa67598cb58bbffb1bea88fc94c569ec2932824f0d25c121d915a2a13a",
+        "zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf"
+      },
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -6445,7 +6557,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "13",

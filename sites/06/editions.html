@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Low Sun · Editions | Drift Press</title>
+  <meta name="description" content="Compare the $38 paperback and $64 signed hardback of Low Sun by Drift Press. Prices in US dollars.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/familjen-grotesk/font.css">
+  <link rel="stylesheet" href="assets/fonts/newsreader/font.css">
+  <link rel="stylesheet" href="css/press.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/press.js" defer></script>
+  <script src="js/editions.js" defer></script>
+</head>
+<body class="editions-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Drift Press home"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 36" fill="currentColor"><path d="M1 5C9 5 10 0 17 0S28 6 35 6S42 3 47 2L47 9C42 10 41 13 35 13S23 7 17 7S9 12 1 12Z M1 16C9 16 10 11 17 11S28 17 35 17S42 14 47 13L47 20C42 21 41 24 35 24S23 18 17 18S9 23 1 23Z M1 27C9 27 10 22 17 22S28 28 35 28S42 25 47 24L47 31C42 32 41 35 35 35S23 29 17 29S9 34 1 34Z"/></svg><span>Drift Press</span></a>
+      <nav id="primary" class="primary" aria-label="Main navigation">
+        <a href="index.html">The book</a>
+        <a href="reader.html">Reader</a>
+        <a href="editions.html" aria-current="page">Editions</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="tools">
+        <a class="bag" href="order.html">
+          <svg class="icon i-bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15l1.2 14H3.3L4.5 7Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg> <span>Bag (<span data-count>0</span>)</span>
+        </a>
+        <button class="toggle" type="button" aria-expanded="false" aria-controls="primary" aria-label="Open menu"><svg class="icon i-menu" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5h20M2 15.5h20"/></svg> <svg class="icon i-close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="edition-layout">
+    <div class="edition-view">
+      <div class="edition-image">
+        <img src="assets/books/paperback.webp" srcset="assets/books/paperback-sm.webp 840w, assets/books/paperback.webp 1800w" sizes="(max-width:750px) 80vw, 54vw" width="1800" height="1800" alt="The paperback of Low Sun with a flexible cream cover and scored spine." fetchpriority="high">
+      </div>
+      <p id="image-error" class="announce-error" role="status"></p>
+    </div>
+    <section class="chooser" aria-labelledby="edition-title">
+      <h1 class="book-title" id="edition-title">Low Sun</h1>
+      <p class="edition-intro">Edited by Mara Ellis</p>
+
+      <fieldset class="formats">
+        <legend><span id="format-label">Choose an edition</span><span class="currency">USD</span></legend>
+        <label class="choice">
+          <input name="binding" type="radio" value="paperback" checked>
+          <span class="option"><strong>Paperback</strong><span>Flexible wraparound cover</span></span>
+          <span class="cost">$38</span>
+        </label>
+        <label class="choice">
+          <input name="binding" type="radio" value="hardback">
+          <span class="option"><strong>Signed hardback</strong><span>Blue cloth spine and ribbon</span></span>
+          <span class="cost">$64</span>
+        </label>
+      </fieldset>
+
+      <div class="qty-row">
+        <label for="copies">Quantity</label>
+        <div class="stepper">
+          <button type="button" data-change="-1" aria-label="Decrease quantity" disabled><svg class="icon i-minus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+          <input id="copies" aria-describedby="quantity-error" type="number" value="1" min="1" max="99" step="1" inputmode="numeric" required>
+          <button type="button" data-change="1" aria-label="Increase quantity"><svg class="icon i-plus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+        </div>
+      </div>
+      <p class="announce-error" id="quantity-error" role="status"></p>
+      <button type="button" class="ts-button buy" id="add-book">
+        <svg class="icon i-bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15l1.2 14H3.3L4.5 7Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg> <span id="add-label">Add to bag</span>
+        <span id="add-total">$38</span>
+      </button>
+      <p class="sr-only" id="choice-summary" aria-live="polite" aria-atomic="true"></p>
+      <p class="local-note">Review your sample order without payment.</p>
+      <a href="order.html" class="cancel-edit quiet-link" hidden>Cancel changes</a>
+      <details class="book-details">
+        <summary>Book details <svg class="icon i-plus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
+        <p>Both editions have 128 pages, printed in cobalt blue and vermilion on uncoated paper. Each page measures 200 × 260 mm. Mara Ellis signs the hardback on the title page.</p>
+        <a href="reader.html" class="quiet-link"><svg class="icon i-book" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.4C10.2 4.9 7.5 4 2.2 4.5v14.3c4.5-.5 7.7.2 9.8 1.9 2.1-1.7 5.3-2.4 9.8-1.9V4.5c-5.3-.5-8 .4-9.8 1.9Zm0 0v14.3"/></svg> Open reader</a>
+      </details>
+      <noscript><p class="no-script">Enable JavaScript to add books to the local bag.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Drift Press home"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 36" fill="currentColor"><path d="M1 5C9 5 10 0 17 0S28 6 35 6S42 3 47 2L47 9C42 10 41 13 35 13S23 7 17 7S9 12 1 12Z M1 16C9 16 10 11 17 11S28 17 35 17S42 14 47 13L47 20C42 21 41 24 35 24S23 18 17 18S9 23 1 23Z M1 27C9 27 10 22 17 22S28 28 35 28S42 25 47 24L47 31C42 32 41 35 35 35S23 29 17 29S9 34 1 34Z"/></svg><span>Drift Press</span></a>
+      <nav aria-label="Footer">
+        <a href="index.html">The book</a>
+        <a href="reader.html">Reader</a>
+        <a href="editions.html">Editions</a>
+        <a href="order.html">Order review</a>
+      </nav>
+      <a href="#top" class="return-top">Back to top <svg class="icon i-up" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.45 6.4L12 4l6.45 6.4"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

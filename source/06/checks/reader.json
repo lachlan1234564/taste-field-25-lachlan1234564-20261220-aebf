@@ -1,0 +1,20 @@
+[
+  ["tap",".desk .after"],
+  ["see","[data-title]","The strand"],
+  ["key","ArrowLeft"],
+  ["see","[data-title]","Sea stacks"],
+  ["tap","#show-index"],
+  ["see",".index-dialog[open] .index-grid"],
+  ["tap",".index-grid button:nth-child(4)"],
+  ["see","[data-title]","White water"],
+  ["tap","#zoom"],
+  ["see",".zoom-dialog[open]"],
+  ["tap","[data-scale='1']"],
+  ["tap","[data-scale='0']"],
+  ["key","Escape"],
+  ["see","#zoom:focus"],
+  ["key","End"],
+  ["see","[data-title]","Last flight"],
+  ["key","Home"],
+  ["see","[data-title]","Sea stacks"]
+]

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Low Sun · Reader | Drift Press</title>
+  <meta name="description" content="Open ten sample spreads from Low Sun. Explore the coastline in cobalt blue and vermilion.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/familjen-grotesk/font.css">
+  <link rel="stylesheet" href="assets/fonts/newsreader/font.css">
+  <link rel="stylesheet" href="css/press.css">
+  <link rel="stylesheet" href="css/reader.css">
+  <script src="js/press.js" defer></script>
+  <script src="js/reader.js" defer></script>
+</head>
+<body class="reader-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Drift Press home"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 36" fill="currentColor"><path d="M1 5C9 5 10 0 17 0S28 6 35 6S42 3 47 2L47 9C42 10 41 13 35 13S23 7 17 7S9 12 1 12Z M1 16C9 16 10 11 17 11S28 17 35 17S42 14 47 13L47 20C42 21 41 24 35 24S23 18 17 18S9 23 1 23Z M1 27C9 27 10 22 17 22S28 28 35 28S42 25 47 24L47 31C42 32 41 35 35 35S23 29 17 29S9 34 1 34Z"/></svg><span>Drift Press</span></a>
+      <nav id="primary" class="primary" aria-label="Main navigation">
+        <a href="index.html">The book</a>
+        <a href="reader.html" aria-current="page">Reader</a>
+        <a href="editions.html">Editions</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="tools">
+        <a class="bag" href="order.html">
+          <svg class="icon i-bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15l1.2 14H3.3L4.5 7Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg> <span>Bag (<span data-count>0</span>)</span>
+        </a>
+        <button class="toggle" type="button" aria-expanded="false" aria-controls="primary" aria-label="Open menu"><svg class="icon i-menu" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5h20M2 15.5h20"/></svg> <svg class="icon i-close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="reader" aria-labelledby="reader-name">
+    <div class="reader-title">
+      <h1 id="reader-name" class="book-title">Low Sun<span class="sr-only"> reader</span></h1>
+      <a href="editions.html" class="quiet-link">View editions <svg class="icon i-right" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6.4-6.45L20 12l-6.4 6.45"/></svg></a>
+    </div>
+    <section class="desk" aria-label="Ten sample spreads" aria-roledescription="carousel">
+      <div class="book-block">
+        <button class="folio" type="button" aria-label="Enlarge Sea stacks, pages 8 to 9" aria-haspopup="dialog">
+          <span class="sheet">
+            <img src="assets/reader/spread-01.webp" alt="A vermilion sun descends behind blue sea stacks and tidal pools across both pages." width="2400" height="1560" draggable="false" fetchpriority="high">
+          </span>
+        </button>
+      </div>
+      <button type="button" class="circle before" data-step="-1" aria-label="Previous spread" disabled><svg class="icon i-left" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6.4-6.45L4 12l6.4 6.45"/></svg></button>
+      <p class="position"><span data-current>1</span> <span>of</span> 10</p>
+      <button type="button" class="circle after" data-step="1" aria-label="Next spread"><svg class="icon i-right" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6.4-6.45L20 12l-6.4 6.45"/></svg></button>
+      <p role="status" class="announce-error" id="read-error"></p>
+    </section>
+    <div class="reader-controls">
+      <button type="button" id="show-index" class="reader-tool" aria-haspopup="dialog"><svg class="icon i-grid" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5"/><rect x="14" y="3.5" width="6.5" height="6.5"/><rect x="3.5" y="14" width="6.5" height="6.5"/><rect x="14" y="14" width="6.5" height="6.5"/></svg> <span>All spreads</span></button>
+      <div class="caption" aria-live="polite" aria-atomic="true">
+        <h2><span data-title>Sea stacks</span><span class="page-range">Pages <span data-range>8–9</span></span></h2>
+        <p data-credit>Photograph by Lena Krieg</p>
+        <span class="sr-only" data-state>Spread 1 of 10</span>
+      </div>
+      <button type="button" id="zoom" class="reader-tool" aria-haspopup="dialog"><svg class="icon i-zoom" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5M7.3 10.5h6.4M10.5 7.3v6.4"/></svg> <span>Zoom in</span></button>
+    </div>
+    <noscript><p class="no-script">This is the first spread. Enable JavaScript to turn the pages or <a href="editions.html">see both editions</a>.</p></noscript>
+  </main>
+  <dialog class="index-dialog" aria-labelledby="index-title">
+    <div class="dialog-head">
+      <h2 id="index-title">All spreads</h2>
+      <button type="button" class="circle close" data-close autofocus aria-label="Close spread index"><svg class="icon i-close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="index-grid"></div>
+  </dialog>
+  <dialog class="frame-dialog zoom-dialog" aria-labelledby="zoom-title">
+    <div class="dialog-head">
+      <h2 id="zoom-title">Sea stacks</h2>
+      <div class="zoom-tools">
+        <button type="button" data-scale="-1" aria-label="Zoom out"><svg class="icon i-minus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+        <button type="button" data-scale="0" aria-label="Fit spread" title="Fit spread"><svg class="icon i-shrink" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5h5v-5m12 5h-5v-5m0 17v-5h5m-12 5v-5h-5"/></svg></button>
+        <button type="button" data-scale="1" aria-label="Zoom in"><svg class="icon i-plus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+      </div>
+      <button type="button" class="circle close" data-close autofocus aria-label="Close zoom"><svg class="icon i-close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </div>
+    <section class="zoom-scroll" tabindex="0" aria-label="Enlarged spread. Drag or scroll to pan.">
+      <div class="zoom-area"></div>
+    </section>
+    <div class="zoom-foot">
+      <button type="button" class="circle" data-step="-1" aria-label="Previous spread" disabled><svg class="icon i-left" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6.4-6.45L4 12l6.4 6.45"/></svg></button>
+      <p aria-live="polite">Pages <span data-range>8–9</span></p>
+      <button type="button" class="circle" data-step="1" aria-label="Next spread"><svg class="icon i-right" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6.4-6.45L20 12l-6.4 6.45"/></svg></button>
+    </div>
+    <p role="status" class="announce-error" id="zoom-error"></p>
+  </dialog>
+
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Order review | Drift Press</title>
+  <meta name="description" content="Check the editions, quantities and total in your local demonstration bag.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/familjen-grotesk/font.css">
+  <link rel="stylesheet" href="assets/fonts/newsreader/font.css">
+  <link rel="stylesheet" href="css/press.css">
+  <link rel="stylesheet" href="css/shop.css">
+  <script src="js/press.js" defer></script>
+  <script src="js/order.js" defer></script>
+</head>
+<body class="order-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Drift Press home"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 36" fill="currentColor"><path d="M1 5C9 5 10 0 17 0S28 6 35 6S42 3 47 2L47 9C42 10 41 13 35 13S23 7 17 7S9 12 1 12Z M1 16C9 16 10 11 17 11S28 17 35 17S42 14 47 13L47 20C42 21 41 24 35 24S23 18 17 18S9 23 1 23Z M1 27C9 27 10 22 17 22S28 28 35 28S42 25 47 24L47 31C42 32 41 35 35 35S23 29 17 29S9 34 1 34Z"/></svg><span>Drift Press</span></a>
+      <nav id="primary" class="primary" aria-label="Main navigation">
+        <a href="index.html">The book</a>
+        <a href="reader.html">Reader</a>
+        <a href="editions.html">Editions</a>
+        <a href="index.html#about">About</a>
+      </nav>
+      <div class="tools">
+        <a class="bag" href="order.html" aria-current="page">
+          <svg class="icon i-bag" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7h15l1.2 14H3.3L4.5 7Z"/><path d="M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></svg> <span>Bag (<span data-count>0</span>)</span>
+        </a>
+        <button class="toggle" type="button" aria-expanded="false" aria-controls="primary" aria-label="Open menu"><svg class="icon i-menu" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5h20M2 15.5h20"/></svg> <svg class="icon i-close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="order-wrap">
+    <section class="bag-review" aria-labelledby="review-title" hidden>
+      <h1 class="ts-title" id="review-title" tabindex="-1">Order review</h1>
+      <div class="order-layout">
+        <div>
+          <section id="lines" aria-label="Books in your bag"></section>
+          <div class="below-lines">
+            <a class="quiet-link" href="editions.html" id="add-more"><svg class="icon i-left" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m6.4-6.45L4 12l6.4 6.45"/></svg> <span>View editions</span></a>
+            <div class="undo" hidden>
+              <span id="removed"></span>
+              <button type="button" class="quiet-link" data-undo>Undo</button>
+            </div>
+          </div>
+        </div>
+        <div class="summary">
+          <h2>Order summary</h2>
+          <dl id="breakdown"></dl>
+          <div class="sum">
+            <strong>Total <span>USD</span></strong>
+            <output id="total" aria-live="polite"></output>
+          </div>
+          <button type="button" class="ts-button" id="finish">Finish review <svg class="icon i-tick" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></button>
+          <p class="local-note">This is a sample order. Nothing will be sent, charged or shipped.</p>
+        </div>
+      </div>
+    </section>
+
+    <template id="line-template">
+      <article class="order-line">
+        <a href="editions.html" class="line-image" tabindex="-1" aria-hidden="true"><img src="assets/books/paperback-sm.webp" width="840" height="840" alt=""></a>
+        <div class="line-copy">
+          <h2 class="book-title">Low Sun</h2>
+          <p class="line-edition"></p>
+          <p class="unit-price"></p>
+          <a class="change-link quiet-link" href="editions.html">Change edition</a>
+        </div>
+        <p class="line-price"></p>
+        <div class="stepper">
+          <button type="button" data-change="-1" aria-label="Decrease quantity"><svg class="icon i-minus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+          <input aria-label="Quantity" type="number" value="1" min="1" max="99" step="1" inputmode="numeric" required>
+          <button type="button" data-change="1" aria-label="Increase quantity"><svg class="icon i-plus" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+        </div>
+        <button type="button" class="quiet-link remove">Remove</button>
+        <p class="announce-error" role="status"></p>
+      </article>
+    </template>
+
+    <section class="empty-state" aria-labelledby="empty-title" hidden>
+      <img src="assets/books/arch-sm.webp" width="840" height="740" alt="A sun sinks behind blue sea stacks across the open pages of Low Sun.">
+      <div class="state-copy">
+        <h1 class="ts-title" id="empty-title" tabindex="-1">Your bag is empty</h1>
+        <p class="undo" hidden>Book removed. <button class="quiet-link" type="button" data-undo>Undo</button></p>
+        <p>Low Sun is available as a paperback for $38 or a signed hardback for $64.</p>
+        <a class="ts-button" href="editions.html">Choose an edition</a>
+      </div>
+    </section>
+
+    <section class="done-state" aria-labelledby="done-title" hidden>
+      <img src="assets/photos/flight.webp" width="1890" height="1512" loading="lazy" alt="A gull in front of a vermilion sun, from the last spread of Low Sun.">
+      <div class="state-copy">
+        <h1 class="ts-title" id="done-title" tabindex="-1">Review complete</h1>
+        <p>Your sample order stayed on this device. Nothing was sent or charged.</p>
+        <p class="recap"></p>
+        <a href="index.html" class="ts-button">Back to the book</a>
+      </div>
+    </section>
+    <p class="sr-only" role="status" id="order-status"></p>
+    <noscript><p class="no-script">Enable JavaScript to review your local order or <a href="editions.html">view the editions</a>.</p></noscript>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon-inner">
+      <a class="brand" href="index.html" rel="home" aria-label="Drift Press home"><svg aria-hidden="true" focusable="false" viewBox="0 0 48 36" fill="currentColor"><path d="M1 5C9 5 10 0 17 0S28 6 35 6S42 3 47 2L47 9C42 10 41 13 35 13S23 7 17 7S9 12 1 12Z M1 16C9 16 10 11 17 11S28 17 35 17S42 14 47 13L47 20C42 21 41 24 35 24S23 18 17 18S9 23 1 23Z M1 27C9 27 10 22 17 22S28 28 35 28S42 25 47 24L47 31C42 32 41 35 35 35S23 29 17 29S9 34 1 34Z"/></svg><span>Drift Press</span></a>
+      <nav aria-label="Footer">
+        <a href="index.html">The book</a>
+        <a href="reader.html">Reader</a>
+        <a href="editions.html">Editions</a>
+        <a href="order.html">Order review</a>
+      </nav>
+      <a href="#top" class="return-top">Back to top <svg class="icon i-up" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6.45 6.4L12 4l6.45 6.4"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
