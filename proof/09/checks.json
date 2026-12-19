@@ -1,0 +1,874 @@
+{
+  "id": "09",
+  "browser": "Chrome 159.0.8154.108",
+  "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+  "date": "2026-12-19T16:10:49.154Z",
+  "views": {
+    "home": {
+      "path": "home.jpg",
+      "url": "/sites/09/index.html",
+      "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 4354,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.2,
+      "activeAnimations": 0,
+      "sha256": "cb19c0e4d285f9fd4166868446cd0ea5b6354bea356c05e76d5eb21e5d4afdaf"
+    },
+    "end": {
+      "path": "end.jpg",
+      "url": "/sites/09/index.html",
+      "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 4354,
+      "maxScroll": 4354,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.2,
+      "activeAnimations": 0,
+      "sha256": "effbdd9b68c2bd1d04b73de903766dbbdb0b6727e44570d1eba0a30a4634cbd2"
+    },
+    "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/09/index.html",
+      "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2177,
+      "maxScroll": 4354,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.2,
+      "activeAnimations": 0,
+      "sha256": "2f46d356ea5d3e15b17b31e60c3aa947dca249c4b2eee68d194a19d2d20e74bd"
+    },
+    "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/09/route.html?walk=loop&party=2",
+      "title": "Route guide | Low Tide",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 1771,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.36,
+      "activeAnimations": 0,
+      "sha256": "bb282d5fc68338dcc9358ad2eb128cf2c91ea9fe5840a51fe772a362cc5fb9af"
+    },
+    "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/09/index.html",
+      "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+      "viewport": [
+        390,
+        844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2529,
+      "maxScroll": 5058,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.4,
+      "activeAnimations": 0,
+      "sha256": "238015fe9e9b680b79d6aa5e4bf92d82171e1c8ced7bf0b84178ee0b6e3bdbeb"
+    }
+  },
+  "interaction": {
+    "label": "Switch from Stackpole Head to Barafundle Bay",
+    "from": "/sites/09/route.html?walk=loop&party=2",
+    "to": "/sites/09/route.html?walk=bay&party=2",
+    "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+    ],
+    "sequence": "Immediately before input, after the action, then after the view settles."
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Compare both lengths, prices and departures",
+          "evidence": "Compare walks\n\nBoth walks start and finish at Stackpole Quay.\n\n\tBarafundle Bay\tStackpole Head\nDistance\t6 km\t14 km\nPrice per person\t£32\t£56\nDeparture\tSat 12 Jun 2027\tSun 13 Jun 2027\nWalk time\t10:00–13:00\t09:00–15:30\nDuration\t3 hours\t6½ hours\nRoute\tOut and back\tCircular walk\nPace\tGentle pace\tSteady pace\nTerrain\tSand, steps and grassy clifftops\tCliffs, beach steps and lakeside pat",
+          "url": "/sites/09/index.html#walks"
+        },
+        {
+          "action": "Escape returns to the comparison button",
+          "evidence": true,
+          "url": "/sites/09/index.html#walks"
+        },
+        {
+          "action": "Long route, six stops",
+          "evidence": "/sites/09/route.html?walk=loop&party=2",
+          "url": "/sites/09/route.html?walk=loop&party=2"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/09/route.html?walk=loop&party=2",
+            "after": "/sites/09/index.html#walks",
+            "ok": true
+          },
+          "url": "/sites/09/index.html#walks"
+        },
+        {
+          "action": "Switch from Stackpole Head to Barafundle Bay",
+          "evidence": "/sites/09/route.html?walk=bay&party=2",
+          "url": "/sites/09/route.html?walk=bay&party=2"
+        },
+        {
+          "action": "Short route, four stops",
+          "evidence": "/sites/09/route.html?walk=bay&party=2",
+          "url": "/sites/09/route.html?walk=bay&party=2"
+        },
+        {
+          "action": "Enlarge the route drawing",
+          "evidence": true,
+          "url": "/sites/09/route.html?walk=loop&party=2"
+        },
+        {
+          "action": "Retain the lunch choice when returning to the longer walk",
+          "evidence": {
+            "packed": "2 of 8 packed",
+            "short": "1 of 7 packed",
+            "long": "2 of 8 packed"
+          },
+          "url": "/sites/09/packing.html?walk=loop&party=2&kit=boots%2Clunch"
+        },
+        {
+          "action": "Initial two-person price",
+          "evidence": "£112",
+          "url": "/sites/09/reserve.html?walk=loop&party=2&kit=boots%2Clunch"
+        },
+        {
+          "action": "14 km for three walkers",
+          "evidence": {
+            "first": "£168",
+            "party": "3 walkers"
+          },
+          "url": "/sites/09/review.html?walk=loop&party=3&kit=boots%2Clunch"
+        },
+        {
+          "action": "Out-of-range party blocks review",
+          "evidence": true,
+          "url": "/sites/09/reserve.html?walk=loop&party=3&kit=boots%2Clunch"
+        },
+        {
+          "action": "Switch to 6 km and keep three walkers",
+          "evidence": {
+            "second": "£96",
+            "party": "3 walkers"
+          },
+          "url": "/sites/09/review.html?walk=bay&party=3&kit=boots%2Clunch"
+        },
+        {
+          "action": "Local review makes no booking",
+          "evidence": "This is a sample reservation. No places have been booked and no payment has been taken.",
+          "url": "/sites/09/review.html?walk=bay&party=3&kit=boots%2Clunch"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/09/index.html",
+          "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 4354,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.2,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/09/index.html",
+          "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 2177,
+          "maxScroll": 4354,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.2,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/09/route.html?walk=loop&party=2",
+          "title": "Route guide | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1771,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.36,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Packing list",
+          "url": "/sites/09/packing.html?walk=loop&party=2",
+          "title": "What to bring | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 738,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Choose departure",
+          "url": "/sites/09/reserve.html?walk=loop&party=2&kit=boots%2Clunch",
+          "title": "Reserve a walk | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 374,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.28,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Review three walkers",
+          "url": "/sites/09/review.html?walk=loop&party=3&kit=boots%2Clunch",
+          "title": "Reservation review | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 424,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.28,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/09/review.html?walk=bay&party=3&kit=boots%2Clunch",
+          "title": "Reservation review | Low Tide",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 424,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.28,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/09/index.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/route.html?walk=loop&party=2",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/packing.html?walk=loop&party=2",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/reserve.html?walk=loop&party=2&kit=boots%2Clunch",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/review.html?walk=loop&party=3&kit=boots%2Clunch",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "keyboardAction": {
+        "key": "Enter",
+        "after": "/sites/09/index.html#walks"
+      },
+      "back": {
+        "before": "/sites/09/route.html?walk=loop&party=2",
+        "after": "/sites/09/index.html#walks",
+        "ok": true
+      },
+      "changedChoice": {
+        "first": "£168",
+        "second": "£96",
+        "party": 3,
+        "short": "1 of 7 packed",
+        "long": "2 of 8 packed"
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Skip to content",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Low Tide home",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Our walks",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Route guide",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Our walks"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Compare both lengths, prices and departures",
+          "evidence": "Compare walks\n\nBoth walks start and finish at Stackpole Quay.\n\n\t\nBarafundle\nBay\n\t\nStackpole\nHead\n\nDistance\t6 km\t14 km\nPrice per person\t£32\t£56\nDeparture\tSat 12 Jun 2027\tSun 13 Jun 2027\nWalk time\t10:00–13:00\t09:00–15:30\nDuration\t3 hours\t6½ hours\nRoute\tOut and back\tCircular walk\nPace\tGentle pace\tSteady pace\nTerrain\tSand, steps and grassy clifftops\tCliffs, beach steps and lakeside",
+          "url": "/sites/09/index.html#walks"
+        },
+        {
+          "action": "Escape returns to the comparison button",
+          "evidence": true,
+          "url": "/sites/09/index.html#walks"
+        },
+        {
+          "action": "Long route, six stops",
+          "evidence": "/sites/09/route.html?walk=loop&party=2",
+          "url": "/sites/09/route.html?walk=loop&party=2"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/09/route.html?walk=loop&party=2",
+            "after": "/sites/09/index.html#walks",
+            "ok": true
+          },
+          "url": "/sites/09/index.html#walks"
+        },
+        {
+          "action": "Switch from Stackpole Head to Barafundle Bay",
+          "evidence": "/sites/09/route.html?walk=bay&party=2",
+          "url": "/sites/09/route.html?walk=bay&party=2"
+        },
+        {
+          "action": "Short route, four stops",
+          "evidence": "/sites/09/route.html?walk=bay&party=2",
+          "url": "/sites/09/route.html?walk=bay&party=2"
+        },
+        {
+          "action": "Enlarge the route drawing",
+          "evidence": true,
+          "url": "/sites/09/route.html?walk=loop&party=2"
+        },
+        {
+          "action": "Retain the lunch choice when returning to the longer walk",
+          "evidence": {
+            "packed": "2 of 8 packed",
+            "short": "1 of 7 packed",
+            "long": "2 of 8 packed"
+          },
+          "url": "/sites/09/packing.html?walk=loop&party=2&kit=boots%2Clunch"
+        },
+        {
+          "action": "Initial two-person price",
+          "evidence": "£112",
+          "url": "/sites/09/reserve.html?walk=loop&party=2&kit=boots%2Clunch"
+        },
+        {
+          "action": "14 km for three walkers",
+          "evidence": {
+            "first": "£168",
+            "party": "3 walkers"
+          },
+          "url": "/sites/09/review.html?walk=loop&party=3&kit=boots%2Clunch"
+        },
+        {
+          "action": "Out-of-range party blocks review",
+          "evidence": true,
+          "url": "/sites/09/reserve.html?walk=loop&party=3&kit=boots%2Clunch"
+        },
+        {
+          "action": "Switch to 6 km and keep three walkers",
+          "evidence": {
+            "second": "£96",
+            "party": "3 walkers"
+          },
+          "url": "/sites/09/review.html?walk=bay&party=3&kit=boots%2Clunch"
+        },
+        {
+          "action": "Local review makes no booking",
+          "evidence": "This is a sample reservation. No places have been booked and no payment has been taken.",
+          "url": "/sites/09/review.html?walk=bay&party=3&kit=boots%2Clunch"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/09/index.html",
+          "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 5058,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.4,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/09/index.html",
+          "title": "Guided coastal walks in Pembrokeshire | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 2529,
+          "maxScroll": 5058,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.4,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/09/route.html?walk=loop&party=2",
+          "title": "Route guide | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 2672,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.04,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Packing list",
+          "url": "/sites/09/packing.html?walk=loop&party=2",
+          "title": "What to bring | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1409,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Choose departure",
+          "url": "/sites/09/reserve.html?walk=loop&party=2&kit=boots%2Clunch",
+          "title": "Reserve a walk | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 711,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.72,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Review three walkers",
+          "url": "/sites/09/review.html?walk=loop&party=3&kit=boots%2Clunch",
+          "title": "Reservation review | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 915,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.72,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/09/review.html?walk=bay&party=3&kit=boots%2Clunch",
+          "title": "Reservation review | Low Tide",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 915,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.72,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/09/index.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/route.html?walk=loop&party=2",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/packing.html?walk=loop&party=2",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/reserve.html?walk=loop&party=2&kit=boots%2Clunch",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/09/review.html?walk=loop&party=3&kit=boots%2Clunch",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "keyboardAction": {
+        "key": "Enter",
+        "after": "/sites/09/index.html#walks"
+      },
+      "back": {
+        "before": "/sites/09/route.html?walk=loop&party=2",
+        "after": "/sites/09/index.html#walks",
+        "ok": true
+      },
+      "changedChoice": {
+        "first": "£168",
+        "second": "£96",
+        "party": 3,
+        "short": "1 of 7 packed",
+        "long": "2 of 8 packed"
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Skip to content",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Low Tide home",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Reserve",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "button",
+            "name": "Open menu",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Reserve"
+      }
+    }
+  ],
+  "exceptions": []
+}
