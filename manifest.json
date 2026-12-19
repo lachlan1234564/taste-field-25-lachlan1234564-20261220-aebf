@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 18,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 2
+    "complete": 3
   },
-  "completeSubpages": 8,
-  "views": 10,
+  "completeSubpages": 14,
+  "views": 15,
   "sites": [
     {
       "id": "01",
@@ -1138,14 +1138,14 @@
     },
     {
       "id": "03",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
       "briefSHA256": "0e47bb237b4e9fbe3afbfc7a27db03488041b3fe359d435b22f2ca4c65302e17",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": "node ../../.agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media photo --from edition --seed 3466623014 --start --story --type --scene auto --views 5 --pool 3 --words ../labels.json",
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media film --from auto --start --story --type --scene auto --views 5 --pool 3 --count 3 --sheet --words .taste-skill/labels.json",
       "seed": 3466623014,
       "inputs": {},
       "sources": [
@@ -1154,30 +1154,1015 @@
       "links": {
         "sites": "sites/03/",
         "source": "source/03/",
+        "proof": "proof/03/",
         "website": "sites/03/index.html",
-        "brief": "source/03/brief.txt"
+        "brief": "source/03/brief.txt",
+        "home": "proof/03/home.jpg",
+        "middle": "proof/03/middle.jpg",
+        "end": "proof/03/end.jpg",
+        "phone": "proof/03/phone.jpg",
+        "inside": "proof/03/inside.jpg",
+        "interaction": [
+          "proof/03/interaction-1.jpg",
+          "proof/03/interaction-2.jpg",
+          "proof/03/interaction-3.jpg"
+        ]
       },
       "subpages": [
-        "sites/03/auswahl.html",
         "sites/03/gegenstrom.html",
         "sites/03/hitzefrei.html",
-        "sites/03/kino.html",
         "sites/03/null-uhr.html",
-        "sites/03/tickets.html"
+        "sites/03/kino.html",
+        "sites/03/tickets.html",
+        "sites/03/auswahl.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "03",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T14:31:23.850Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/03/index.html",
+            "title": "Programm · Kino Nord Bremen",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 2104,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.76,
+            "activeAnimations": 0,
+            "sha256": "847a236ca06e346a8a3f1dae4d7eb0f02cb55e1f99f2026c4cc00036aa9d26a3"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/03/index.html",
+            "title": "Programm · Kino Nord Bremen",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2104,
+            "maxScroll": 2104,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.76,
+            "activeAnimations": 0,
+            "sha256": "ab727411a65f4d278d477ad86ae89f663c5d58f132d17174b3d59b0eaa253bc0"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/03/index.html",
+            "title": "Programm · Kino Nord Bremen",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1052,
+            "maxScroll": 2104,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.76,
+            "activeAnimations": 0,
+            "sha256": "6ab1d57b41a09fbc97e1b50dae42d8653126a06769ce2de43803cf22f465d739"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/03/gegenstrom.html",
+            "title": "Gegenstrom · Kino Nord Bremen",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1146,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.76,
+            "activeAnimations": 0,
+            "sha256": "f9dea073ad799d31e3d9bca215b36df24af6d21125b4f5544732067db7c24803"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/03/index.html",
+            "title": "Programm · Kino Nord Bremen",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1382,
+            "maxScroll": 2764,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.28,
+            "activeAnimations": 0,
+            "sha256": "588b964b042b0ae2979427ece8f4e0670d2e8193bd6f5030430598d6eef90b64"
+          }
+        },
+        "interaction": {
+          "label": "Add second seat C4 beside C3",
+          "from": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3",
+          "to": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Read Gegenstrom",
+                "evidence": "/sites/03/gegenstrom.html",
+                "url": "/sites/03/gegenstrom.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/03/gegenstrom.html",
+                  "after": "/sites/03/index.html",
+                  "ok": true
+                },
+                "url": "/sites/03/index.html"
+              },
+              {
+                "action": "Follow film link",
+                "evidence": "Hitzefrei",
+                "url": "/sites/03/hitzefrei.html"
+              },
+              {
+                "action": "Follow film link",
+                "evidence": "Null Uhr",
+                "url": "/sites/03/null-uhr.html"
+              },
+              {
+                "action": "No Saturday film with captions",
+                "evidence": "Am Samstag gibt es keine Vorstellung mit Untertiteln.\n\nGegenstrom am Freitag anzeigen Alle Filme am Samstag anzeigen",
+                "url": "/sites/03/index.html"
+              },
+              {
+                "action": "Filter captioned shows",
+                "evidence": [
+                  "Gegenstrom"
+                ],
+                "url": "/sites/03/index.html"
+              },
+              {
+                "action": "One seat cannot satisfy two tickets",
+                "evidence": "Wähle noch einen Platz.",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3"
+              },
+              {
+                "action": "Add second seat C4 beside C3",
+                "evidence": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4"
+              },
+              {
+                "action": "Two seats enable review",
+                "evidence": "C3, C4",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4"
+              },
+              {
+                "action": "Review film, time, captions, seats and mixed price",
+                "evidence": "Deine Auswahl\nKino Nord · Bremen\nGegenstrom\n\nFreitag, 15. Januar 2027\n\n17:00 bis 18:42 Uhr\n\nMit deutschen Untertiteln\n\nReihe C, Plätze 3 und 4\n\n1 × Regulär\n10 €\n1 × Ermäßigt\n7 €\nGesamt\n17 €\nAuswahl ändern\nAndere Vorstellung\n\nDies ist eine Demo. Es wird nichts gebucht oder bezahlt.\n\nZurück zum Programm\nAuswahl löschen",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4"
+              },
+              {
+                "action": "Removing the second seat disables review",
+                "evidence": true,
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3"
+              },
+              {
+                "action": "Change C4 to D4 and review at the same total",
+                "evidence": "Deine Auswahl\nKino Nord · Bremen\nGegenstrom\n\nFreitag, 15. Januar 2027\n\n17:00 bis 18:42 Uhr\n\nMit deutschen Untertiteln\n\nReihe C, Platz 3\nReihe D, Platz 4\n\n1 × Regulär\n10 €\n1 × Ermäßigt\n7 €\nGesamt\n17 €\nAuswahl ändern\nAndere Vorstellung\n\nDies ist eine Demo. Es wird nichts gebucht oder bezahlt.\n\nZurück zum Programm\nAuswahl löschen",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.D4"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/03/index.html",
+                "title": "Programm · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2104,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/03/index.html",
+                "title": "Programm · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1052,
+                "maxScroll": 2104,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/03/gegenstrom.html",
+                "title": "Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1146,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "hitzefrei",
+                "url": "/sites/03/hitzefrei.html",
+                "title": "Hitzefrei · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1146,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "null-uhr",
+                "url": "/sites/03/null-uhr.html",
+                "title": "Null Uhr · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1111,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Cinema",
+                "url": "/sites/03/kino.html",
+                "title": "Unser Kino und Preise · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1254,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Ticket editor",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom",
+                "title": "Tickets für Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 291,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Ticket review",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+                "title": "Deine Auswahl für Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 381,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.D4",
+                "title": "Deine Auswahl für Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 417,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/03/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/gegenstrom.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/hitzefrei.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/null-uhr.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/kino.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/03/gegenstrom.html",
+              "after": "/sites/03/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Space",
+              "after": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3"
+            },
+            "changedChoice": {
+              "from": "C3, C4",
+              "to": "C3, D4"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Kino Nord Bremen, Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Programm",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Unser Kino",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Programm"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Read Gegenstrom",
+                "evidence": "/sites/03/gegenstrom.html",
+                "url": "/sites/03/gegenstrom.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/03/gegenstrom.html",
+                  "after": "/sites/03/index.html",
+                  "ok": true
+                },
+                "url": "/sites/03/index.html"
+              },
+              {
+                "action": "Follow film link",
+                "evidence": "Hitzefrei",
+                "url": "/sites/03/hitzefrei.html"
+              },
+              {
+                "action": "Follow film link",
+                "evidence": "Null Uhr",
+                "url": "/sites/03/null-uhr.html"
+              },
+              {
+                "action": "No Saturday film with captions",
+                "evidence": "Am Samstag gibt es keine Vorstellung mit Untertiteln.\n\nGegenstrom am Freitag anzeigen Alle Filme am Samstag anzeigen",
+                "url": "/sites/03/index.html"
+              },
+              {
+                "action": "Filter captioned shows",
+                "evidence": [
+                  "Gegenstrom"
+                ],
+                "url": "/sites/03/index.html"
+              },
+              {
+                "action": "One seat cannot satisfy two tickets",
+                "evidence": "Wähle noch einen Platz.",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3"
+              },
+              {
+                "action": "Add second seat C4 beside C3",
+                "evidence": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4"
+              },
+              {
+                "action": "Two seats enable review",
+                "evidence": "C3, C4",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4"
+              },
+              {
+                "action": "Review film, time, captions, seats and mixed price",
+                "evidence": "Deine Auswahl\nKino Nord · Bremen\nGegenstrom\n\nFreitag, 15. Januar 2027\n\n17:00 bis 18:42 Uhr\n\nMit deutschen Untertiteln\n\nReihe C, Plätze 3 und 4\n\n1 × Regulär\n10 €\n1 × Ermäßigt\n7 €\nGesamt\n17 €\nAuswahl ändern\nAndere Vorstellung\n\nDies ist eine Demo. Es wird nichts gebucht oder bezahlt.\n\nZurück zum Programm\nAuswahl löschen",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4"
+              },
+              {
+                "action": "Removing the second seat disables review",
+                "evidence": true,
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3"
+              },
+              {
+                "action": "Change C4 to D4 and review at the same total",
+                "evidence": "Deine Auswahl\nKino Nord · Bremen\nGegenstrom\n\nFreitag, 15. Januar 2027\n\n17:00 bis 18:42 Uhr\n\nMit deutschen Untertiteln\n\nReihe C, Platz 3\nReihe D, Platz 4\n\n1 × Regulär\n10 €\n1 × Ermäßigt\n7 €\nGesamt\n17 €\nAuswahl ändern\nAndere Vorstellung\n\nDies ist eine Demo. Es wird nichts gebucht oder bezahlt.\n\nZurück zum Programm\nAuswahl löschen",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.D4"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/03/index.html",
+                "title": "Programm · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2764,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/03/index.html",
+                "title": "Programm · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1382,
+                "maxScroll": 2764,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/03/gegenstrom.html",
+                "title": "Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1400,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "hitzefrei",
+                "url": "/sites/03/hitzefrei.html",
+                "title": "Hitzefrei · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1400,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "null-uhr",
+                "url": "/sites/03/null-uhr.html",
+                "title": "Null Uhr · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1405,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Cinema",
+                "url": "/sites/03/kino.html",
+                "title": "Unser Kino und Preise · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1586,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Ticket editor",
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom",
+                "title": "Tickets für Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1112,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Ticket review",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+                "title": "Deine Auswahl für Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 447,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.D4",
+                "title": "Deine Auswahl für Gegenstrom · Kino Nord Bremen",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 480,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.28,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/03/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/gegenstrom.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/hitzefrei.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/null-uhr.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/kino.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/tickets.html?vorstellung=fr-gegenstrom",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/03/auswahl.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3.C4",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/03/gegenstrom.html",
+              "after": "/sites/03/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Space",
+              "after": "/sites/03/tickets.html?vorstellung=fr-gegenstrom#regulaer=1&ermaessigt=1&plaetze=C3"
+            },
+            "changedChoice": {
+              "from": "C3, C4",
+              "to": "C3, D4"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Kino Nord Bremen, Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Meine Auswahl",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Menü öffnen",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Meine Auswahl"
+            }
+          }
+        ],
+        "exceptions": []
       },
-      "errors": [],
-      "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
+      "errors": [
+        "First style command combined --media film with --views 5 and was rejected. The builder changed the medium to photo in the same run. The first successful draw was Edition."
       ],
+      "withheld": [],
+      "missingEvidence": [],
       "hashes": {
         "sites/03/CREDITS.md": "2aeb8ac3e7d86fa68ab19e67b2caf7da1e54c914adbb8ffa5fa18b22e0b77c81",
         "sites/03/assets/app.js": "9bdc481b5b18c40a3122e760d05270ca4db5c53817ac6b69653efcf20ef0278a",
@@ -1237,14 +2222,54 @@
         "source/03/source/check.mjs": "f636c4704a682d42f780b0471b23250cc028b3b1f71affbaa6a87d1f4b27fb15",
         "source/03/source/feature-test.json": "19b231e54bf50b6143fb210e1e9034e3c96db6022cd7de7e05026cf48858bd36",
         "source/03/source/images.mjs": "867fe53c6b622d0617b902b967c883c88ad838ce2b88ad1b548a886ba8c13eee",
-        "source/03/source/seat-test.json": "fcfd4791f98c31c166e2bf595aca03f4f039358d12a0b842f420a0b08f8bd520"
+        "source/03/source/seat-test.json": "fcfd4791f98c31c166e2bf595aca03f4f039358d12a0b842f420a0b08f8bd520",
+        "proof/03/checks.json": "d39166b98eeea5d41d08650db6b5df9323635202fde25e435607e16bbf0dfbab",
+        "proof/03/end.jpg": "ab727411a65f4d278d477ad86ae89f663c5d58f132d17174b3d59b0eaa253bc0",
+        "proof/03/home.jpg": "847a236ca06e346a8a3f1dae4d7eb0f02cb55e1f99f2026c4cc00036aa9d26a3",
+        "proof/03/inside.jpg": "f9dea073ad799d31e3d9bca215b36df24af6d21125b4f5544732067db7c24803",
+        "proof/03/interaction-1.jpg": "dd11de856d3c3b86d8d4ec5b7a940fd6136228a4412aac08f6b3ed2b793741dc",
+        "proof/03/interaction-2.jpg": "6504361dab28f88416dc23b031f77e2446b68639b65bffffa512a580e4d6c805",
+        "proof/03/interaction-3.jpg": "9e35a948b6bfc9ec2cb2729ad9bda0937baa4de5693de93fc370bf710a1f94e0",
+        "proof/03/middle.jpg": "6ab1d57b41a09fbc97e1b50dae42d8653126a06769ce2de43803cf22f465d739",
+        "proof/03/phone.jpg": "588b964b042b0ae2979427ece8f4e0670d2e8193bd6f5030430598d6eef90b64"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a shallow file listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
       "frozenAt": "2026-12-19T14:29:25+00:00",
       "handoff": "first",
       "rawHandoffFiles": 58,
-      "siteBytesPreserved": true
+      "siteBytesPreserved": true,
+      "successfulCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media photo --from auto --start --story --type --scene auto --views 5 --pool 3 --count 3 --sheet --words .taste-skill/labels.json",
+      "reproductionCommand": "node ../../.agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media photo --from edition --seed 3466623014 --start --story --type --scene auto --views 5 --pool 3 --words ../labels.json",
+      "direction": "Edition",
+      "drawHistory": [
+        {
+          "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media film --from auto --start --story --type --scene auto --views 5 --pool 3 --count 3 --sheet --words .taste-skill/labels.json",
+          "result": "failed"
+        },
+        {
+          "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media photo --from auto --start --story --type --scene auto --views 5 --pool 3 --count 3 --sheet --words .taste-skill/labels.json",
+          "result": "completed"
+        },
+        {
+          "command": "node ../../.agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media photo --from edition --seed 3466623014 --start --story --type --scene auto --views 5 --pool 3 --words ../labels.json",
+          "result": "completed"
+        }
+      ],
+      "reviewNotes": [
+        "The app and all six linked pages were exercised at both widths. No unreadable text or horizontal page overflow was observed in the captures.",
+        "A local coordinator process lingered after the complete evidence file was written and was closed manually."
+      ],
+      "measured": "The caption filter found only Friday at 17:00. With one regular and one discounted ticket, review stayed disabled until both seats were selected. Changing C4 to D4 preserved the €17 total at both widths.",
+      "reviewerImpression": "The middle section explains what the captions cover. The matching image on the film page makes the transition easy to follow.",
+      "verifiedPages": [
+        "sites/03/gegenstrom.html",
+        "sites/03/hitzefrei.html",
+        "sites/03/null-uhr.html",
+        "sites/03/kino.html",
+        "sites/03/tickets.html",
+        "sites/03/auswahl.html"
+      ]
     },
     {
       "id": "04",
