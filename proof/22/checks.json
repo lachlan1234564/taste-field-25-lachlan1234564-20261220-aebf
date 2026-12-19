@@ -1,0 +1,1050 @@
+{
+  "id": "22",
+  "browser": "Chrome 159.0.8154.108",
+  "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+  "date": "2026-12-19T18:57:04.602Z",
+  "views": {
+    "home": {
+      "path": "home.jpg",
+      "url": "/sites/22/index.html",
+      "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 3700,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.6,
+      "activeAnimations": 2,
+      "sha256": "3690e097500ac8335cfb6a617ba16c5d31cbb749510cd89140200cace8ddc2b2"
+    },
+    "end": {
+      "path": "end.jpg",
+      "url": "/sites/22/index.html",
+      "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 3700,
+      "maxScroll": 3700,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.6,
+      "activeAnimations": 2,
+      "sha256": "5ca70cc36e5be1eeb787c3d4672a8fd581d66fa1d08571b2c8ac896d498143ae"
+    },
+    "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/22/index.html",
+      "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1850,
+      "maxScroll": 3700,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15.6,
+      "activeAnimations": 2,
+      "sha256": "666530f75dbbe16507a0b41825cea824a3913fa264be67e9d8724c095bfa7137"
+    },
+    "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/22/zimmer-garten.html",
+      "title": "Zimmer Garten in Gmunden · Haus Ufer",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 789,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 16,
+      "activeAnimations": 0,
+      "sha256": "a8139fb9c6dde15a762c0ca423338a40757b92b131fbf1e6b626d9b939e14c4f"
+    },
+    "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/22/index.html",
+      "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+      "viewport": [
+        390,
+        844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1975,
+      "maxScroll": 3950,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 15,
+      "activeAnimations": 2,
+      "sha256": "f342006e38913c9727d6c6d7389f549571bc04bc81a1d3f82fa9bd8d250fb238"
+    }
+  },
+  "interaction": {
+    "label": "Switch from Garten to See without changing dates",
+    "from": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+    "to": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+    "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+    ],
+    "sequence": "Immediately before input, after the action, then after the view settles."
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Open Garten with the keyboard",
+          "evidence": "Zimmer Garten",
+          "url": "/sites/22/zimmer-garten.html"
+        },
+        {
+          "action": "Calendar preview totals three nights",
+          "evidence": "3 Nächte · 354 € gesamt",
+          "url": "/sites/22/zimmer-garten.html"
+        },
+        {
+          "action": "Room page agrees with calendar",
+          "evidence": "3 Nächte × 118 € · Frühstück inklusive",
+          "url": "/sites/22/zimmer-garten.html"
+        },
+        {
+          "action": "Three-night quote for garten",
+          "evidence": {
+            "room": "garten",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "354 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for garten",
+          "evidence": {
+            "room": "garten",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "354 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Switch from Garten to See without changing dates",
+          "evidence": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for see",
+          "evidence": {
+            "room": "see",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "438 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "The draft contains the See quote, dates and question",
+          "evidence": "Liebes Team vom Haus Ufer,\n\nist das Zimmer See vom 13.05.2027 bis zum 16.05.2027 für zwei Personen frei?\n\nFür 3 Nächte zu je 146 € komme ich auf 438 € inklusive Frühstück. Können Sie mir den Gesamtpreis bitte bestätigen?\n\nIst eine frühe Anreise möglich?\n\nFreundliche Grüße",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for dach",
+          "evidence": {
+            "room": "dach",
+            "guests": "1",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "276 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for see",
+          "evidence": {
+            "room": "see",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "438 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for dach",
+          "evidence": {
+            "room": "dach",
+            "guests": "1",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "276 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Current draft is for one person in Dach",
+          "evidence": "Liebes Team vom Haus Ufer,\n\nist das Zimmer Dach vom 13.05.2027 bis zum 16.05.2027 für eine Person frei?\n\nFür 3 Nächte zu je 92 € komme ich auf 276 € inklusive Frühstück. Können Sie mir den Gesamtpreis bitte bestätigen?\n\nIst eine frühe Anreise möglich?\n\nFreundliche Grüße",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Earlier manual wording is available verbatim in a separate disclosure",
+          "evidence": true,
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "The clipboard matches the revised draft",
+          "evidence": true,
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Reach Zimmer See using a footer link",
+          "evidence": "Zimmer See",
+          "url": "/sites/22/zimmer-see.html?anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Reach Zimmer Dach using a footer link",
+          "evidence": "Zimmer Dach",
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Reach Bildnachweise using a footer link",
+          "evidence": "Bildnachweise",
+          "url": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+            "after": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+            "ok": true
+          },
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/22/index.html",
+          "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 3700,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.6,
+          "activeAnimations": 2
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/22/index.html",
+          "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1850,
+          "maxScroll": 3700,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.6,
+          "activeAnimations": 2
+        },
+        {
+          "label": "inside",
+          "url": "/sites/22/zimmer-garten.html",
+          "title": "Zimmer Garten in Gmunden · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 789,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Enquiry",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Anfrage vorbereiten · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 527,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.6,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Zimmer See",
+          "url": "/sites/22/zimmer-see.html?anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Zimmer See in Gmunden · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 789,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Zimmer Dach",
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Zimmer Dach in Gmunden · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 789,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Bildnachweise",
+          "url": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Bildnachweise · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 982,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.2,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Zimmer Dach in Gmunden · Haus Ufer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 789,
+          "maxScroll": 789,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 16,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/22/index.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/zimmer-garten.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/zimmer-see.html?anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "keyboardAction": {
+        "key": "Enter",
+        "after": "/sites/22/zimmer-garten.html"
+      },
+      "back": {
+        "before": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+        "after": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+        "ok": true
+      },
+      "changedChoice": {
+        "garten": 354,
+        "see": 438,
+        "dach": 276,
+        "nights": 3,
+        "guestCountChanged": true,
+        "cancelledDateReverted": true,
+        "previousDraftPreserved": true
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Zum Inhalt",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          },
+          {
+            "tag": "a",
+            "name": "Haus Ufer, Startseite",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          },
+          {
+            "tag": "a",
+            "name": "Das Haus",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          },
+          {
+            "tag": "a",
+            "name": "Zimmer",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          }
+        ],
+        "reverse": "Das Haus"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+        {
+          "action": "Open Garten with the keyboard",
+          "evidence": "Zimmer Garten",
+          "url": "/sites/22/zimmer-garten.html"
+        },
+        {
+          "action": "Calendar preview totals three nights",
+          "evidence": "3 Nächte · 354 € gesamt",
+          "url": "/sites/22/zimmer-garten.html"
+        },
+        {
+          "action": "Room page agrees with calendar",
+          "evidence": "3 Nächte × 118 € · Frühstück inklusive",
+          "url": "/sites/22/zimmer-garten.html"
+        },
+        {
+          "action": "Three-night quote for garten",
+          "evidence": {
+            "room": "garten",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "354 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for garten",
+          "evidence": {
+            "room": "garten",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "354 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Switch from Garten to See without changing dates",
+          "evidence": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for see",
+          "evidence": {
+            "room": "see",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "438 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "The draft contains the See quote, dates and question",
+          "evidence": "Liebes Team vom Haus Ufer,\n\nist das Zimmer See vom 13.05.2027 bis zum 16.05.2027 für zwei Personen frei?\n\nFür 3 Nächte zu je 146 € komme ich auf 438 € inklusive Frühstück. Können Sie mir den Gesamtpreis bitte bestätigen?\n\nIst eine frühe Anreise möglich?\n\nFreundliche Grüße",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for dach",
+          "evidence": {
+            "room": "dach",
+            "guests": "1",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "276 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for see",
+          "evidence": {
+            "room": "see",
+            "guests": "2",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "438 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Three-night quote for dach",
+          "evidence": {
+            "room": "dach",
+            "guests": "1",
+            "arrival": "2027-05-13",
+            "departure": "2027-05-16",
+            "price": "276 €"
+          },
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Current draft is for one person in Dach",
+          "evidence": "Liebes Team vom Haus Ufer,\n\nist das Zimmer Dach vom 13.05.2027 bis zum 16.05.2027 für eine Person frei?\n\nFür 3 Nächte zu je 92 € komme ich auf 276 € inklusive Frühstück. Können Sie mir den Gesamtpreis bitte bestätigen?\n\nIst eine frühe Anreise möglich?\n\nFreundliche Grüße",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Earlier manual wording is available verbatim in a separate disclosure",
+          "evidence": true,
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "The clipboard matches the revised draft",
+          "evidence": true,
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Reach Zimmer See using a footer link",
+          "evidence": "Zimmer See",
+          "url": "/sites/22/zimmer-see.html?anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Reach Zimmer Dach using a footer link",
+          "evidence": "Zimmer Dach",
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Reach Bildnachweise using a footer link",
+          "evidence": "Bildnachweise",
+          "url": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+            "after": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+            "ok": true
+          },
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/22/index.html",
+          "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 3950,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 2
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/22/index.html",
+          "title": "Drei Zimmer in Gmunden am Traunsee · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1975,
+          "maxScroll": 3950,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 2
+        },
+        {
+          "label": "inside",
+          "url": "/sites/22/zimmer-garten.html",
+          "title": "Zimmer Garten in Gmunden · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1166,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Enquiry",
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Anfrage vorbereiten · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 910,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.04,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Zimmer See",
+          "url": "/sites/22/zimmer-see.html?anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Zimmer See in Gmunden · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1137,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Zimmer Dach",
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Zimmer Dach in Gmunden · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1216,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Bildnachweise",
+          "url": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Bildnachweise · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 2492,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15.2,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+          "title": "Zimmer Dach in Gmunden · Haus Ufer",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 1216,
+          "maxScroll": 1216,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 15,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/22/index.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/zimmer-garten.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/anfrage.html?zimmer=garten&anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/zimmer-see.html?anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "keyboardAction": {
+        "key": "Enter",
+        "after": "/sites/22/zimmer-garten.html"
+      },
+      "back": {
+        "before": "/sites/22/bildnachweise.html?zimmer=dach&anreise=2027-05-13&abreise=2027-05-16",
+        "after": "/sites/22/zimmer-dach.html?anreise=2027-05-13&abreise=2027-05-16",
+        "ok": true
+      },
+      "changedChoice": {
+        "garten": 354,
+        "see": 438,
+        "dach": 276,
+        "nights": 3,
+        "guestCountChanged": true,
+        "cancelledDateReverted": true,
+        "previousDraftPreserved": true
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Zum Inhalt",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          },
+          {
+            "tag": "a",
+            "name": "Haus Ufer, Startseite",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          },
+          {
+            "tag": "button",
+            "name": "Menü öffnen",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          },
+          {
+            "tag": "a",
+            "name": "Anfrage",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 2px"
+          }
+        ],
+        "reverse": "Menü öffnen"
+      }
+    }
+  ],
+  "exceptions": []
+}
