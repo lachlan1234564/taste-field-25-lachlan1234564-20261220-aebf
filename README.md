@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**17 of 25 complete** · 59 linked subpages in complete sites · 85 of 125 requested views.
+**18 of 25 complete** · 61 linked subpages in complete sites · 90 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -41,7 +41,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 15 | complete | [Open](sites/15/index.html) | [Source](source/15/) | [Evidence](proof/15/) |
 | 16 | complete | [Open](sites/16/index.html) | [Source](source/16/) | [Evidence](proof/16/) |
 | 17 | complete | [Open](sites/17/index.html) | [Source](source/17/) | [Evidence](proof/17/) |
-| 18 | incomplete | [Open](sites/18/index.html) | [Source](source/18/) | — |
+| 18 | complete | [Open](sites/18/index.html) | [Source](source/18/) | [Evidence](proof/18/) |
 | 19 | incomplete | — | — | — |
 | 20 | incomplete | — | — | — |
 | 21 | incomplete | — | — | — |
@@ -73,7 +73,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 15 | The milk filter hid café con leche and kept café solo visible. Two croissants and two coffees cost €9.20. All 21 quarter-hour choices from 08:00 to 13:00 were present. The local order survived reload and a move to the final slot at both widths. | The cut loaf and menu link in the middle pair a process detail with a product. The closing hours distinguish the longer opening time from the pickup window. |
 | 16 | Switching flavours kept two bottles and changed delivery-inclusive estimates from €53 to €63. The bag charged €5 on €58 of merchandise. A mixed €77 subtotal removed the fee. Undo and reload preserved the recalculated totals on both screens. | The estimate below Add to bag makes the fee visible before purchase. The focaccia pairing leads to the mild oil. The delivery example near the footer helps price a mixed order. |
 | 17 | Painting, Prints and Sculpture each changed the highlighted room, route line and instructions together. All six station states opened. At both widths the downloaded brief showed the revised Room 7 destination, visitor maps and both projects. | The red 2 connects the folded guide in the middle to the gallery wall on the museum page. Watching the line change from Painting to Prints explains the turn. The footer brings both case studies back within reach of the brief. |
-| 18 | No task result recorded. | — |
+| 18 | A renewal moved one loan from 15 to 29 June. Overdue loans fell from two to one, then returned to two on undo. The hold and the renewal limit both prevented renewal. Counts derived from all twelve due dates matched the report, with seven loans in Mitte and five in Nordstadt. | Keeping each title, date, block reason and action together helps on a phone. The brief highlight after renewal points to the new due date. The final row still links to the branch report. |
 
 ## Method and rights
 

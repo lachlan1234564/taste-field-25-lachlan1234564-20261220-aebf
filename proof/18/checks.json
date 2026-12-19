@@ -1,0 +1,1162 @@
+{
+  "id": "18",
+  "browser": "Chrome 159.0.8154.108",
+  "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+  "date": "2026-12-19T17:44:48.003Z",
+  "views": {
+    "home": {
+      "path": "home.jpg",
+      "url": "/sites/18/index.html",
+      "title": "Meine Ausleihen · Bogen",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 729,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.144,
+      "activeAnimations": 0,
+      "sha256": "04db21b89a7d499101f1f7544ac850da55cbda4814c8d39aee9bb6aa90c61169"
+    },
+    "end": {
+      "path": "end.jpg",
+      "url": "/sites/18/index.html",
+      "title": "Meine Ausleihen · Bogen",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 729,
+      "maxScroll": 729,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.144,
+      "activeAnimations": 0,
+      "sha256": "acd2814892033ca4aa241ea1fb139a8fc47748f951072049bef3c891b69140e7"
+    },
+    "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/18/index.html",
+      "title": "Meine Ausleihen · Bogen",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 365,
+      "maxScroll": 729,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.144,
+      "activeAnimations": 0,
+      "sha256": "f43c390feb6423e12b522a8a7c648f515d53173849c6b2289c36b060a2a44202"
+    },
+    "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/18/ausleihe.html?id=sommer",
+      "title": "Der große Sommer · Ausleihe · Bogen",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 0,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.144,
+      "activeAnimations": 0,
+      "sha256": "55953be272cb371da1a6c7a971f75dd0e8141972fa1b4473a68d9b371a8eddcb"
+    },
+    "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/18/index.html",
+      "title": "Meine Ausleihen · Bogen",
+      "viewport": [
+        390,
+        844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 783,
+      "maxScroll": 1565,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.12,
+      "activeAnimations": 0,
+      "sha256": "50cb2c9861e79e74929fff40c207a2bb59c2c74301fca3ed8be61359fab1eaf1"
+    }
+  },
+  "interaction": {
+    "label": "Renew Der große Sommer for fourteen days",
+    "from": "/sites/18/ausleihe.html?id=sommer",
+    "to": "/sites/18/ausleihe.html?id=sommer",
+    "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+    ],
+    "sequence": "Immediately before input, after the action, then after the view settles."
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "sommer",
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Initial overdue, due soon, later and total by branch",
+          "evidence": [
+            [
+              1,
+              2,
+              4,
+              7
+            ],
+            [
+              1,
+              2,
+              2,
+              5
+            ],
+            [
+              2,
+              4,
+              6,
+              12
+            ]
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Keyboard opens the overdue loan",
+          "evidence": "15. Juni 2026",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Preview displays old and new due dates",
+          "evidence": "Leihfrist verlängern\nDer große Sommer\nEwald Arenz\nZweigstelle Mitte\nBisher fällig\n15.06.2026\nNeu fällig\n29.06.2026\n\nDie Leihfrist verlängert sich um 14 Tage. Danach können Sie noch einmal verlängern.\n\nAbbrechen\nJetzt verlängern",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Escape cancels and returns focus",
+          "evidence": true,
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Renew Der große Sommer for fourteen days",
+          "evidence": "/sites/18/ausleihe.html?id=sommer",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Loan detail updates date and renewal count",
+          "evidence": "Zweigstelle\nMitte\nVerlängerungen\n1 von 2",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/18/ausleihe.html?id=sommer",
+            "after": "/sites/18/index.html",
+            "ok": true
+          },
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "sommer",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "One book moves from overdue to later in Mitte",
+          "evidence": [
+            [
+              0,
+              2,
+              5,
+              7
+            ],
+            [
+              1,
+              2,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              7,
+              12
+            ]
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "A hold blocks renewal and leaves the due date in place",
+          "evidence": "Verlängerung nicht möglich\nDie Mitternachts­bibliothek\nMatt Haig\nZweigstelle Nordstadt\nVorgemerkt\n\nEin anderes Bibliotheksmitglied hat dieses Buch vorgemerkt. Bitte geben Sie das Buch so bald wie möglich in der Zweigstelle Nordstadt zurück.\n\n16.06.2026\n1 Tag überfällig\n\nSie können das Buch in Ihrer Liste für die Rückgabe markieren. Die Frist bleibt gleich.\n\nZur Ausleihe\nRückgabe merken",
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Return reminder replaces the action and retains the date",
+          "evidence": "Die Mitternachts­bibliothek\nMatt Haig\n\tNordstadt\t16.06.2026\t\n1 Tag überfällig\t0 von 2\t\nGemerkt",
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "A separate block applies at the renewal limit",
+          "evidence": "Verlängerung nicht möglich\nDer Gesang der Flusskrebse\nDelia Owens\nZweigstelle Nordstadt\nLimit erreicht\n\nSie haben die Leihfrist für dieses Buch schon zweimal verlängert. Bitte geben Sie das Buch bis zum 18. Juni 2026 in der Zweigstelle Nordstadt zurück.\n\n18.06.2026\nMorgen fällig\n\nSie können das Buch in Ihrer Liste für die Rückgabe markieren. Die Frist bleibt gleich.\n\nZur Ausleihe\nRückgabe merken",
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "sommer",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Both blocked requests leave the queue counts unchanged",
+          "evidence": true,
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Report after renewal and both blocks",
+          "evidence": {
+            "computedFromDueDates": [
+              [
+                0,
+                2,
+                5,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                1,
+                4,
+                7,
+                12
+              ]
+            ],
+            "displayed": [
+              [
+                0,
+                2,
+                5,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                1,
+                4,
+                7,
+                12
+              ]
+            ]
+          },
+          "url": "/sites/18/bericht.html"
+        },
+        {
+          "action": "Report lists renewal and saved return reminder",
+          "evidence": true,
+          "url": "/sites/18/bericht.html"
+        },
+        {
+          "action": "Mitte report count opens five matching loans including the renewed title",
+          "evidence": true,
+          "url": "/sites/18/index.html?zweigstelle=mitte&frist=spaeter"
+        },
+        {
+          "action": "Undo restores original due date",
+          "evidence": true,
+          "url": "/sites/18/ausleihe.html?zweigstelle=mitte&frist=spaeter&id=sommer"
+        },
+        {
+          "action": "Undo restores original report counts",
+          "evidence": {
+            "computedFromDueDates": [
+              [
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                2,
+                4,
+                6,
+                12
+              ]
+            ],
+            "displayed": [
+              [
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                2,
+                4,
+                6,
+                12
+              ]
+            ]
+          },
+          "url": "/sites/18/bericht.html"
+        },
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "sommer",
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "All twelve records agree with the report after undo",
+          "evidence": true,
+          "url": "/sites/18/index.html"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/18/index.html",
+          "title": "Meine Ausleihen · Bogen",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 729,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.144,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/18/index.html",
+          "title": "Meine Ausleihen · Bogen",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 365,
+          "maxScroll": 729,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.144,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/18/ausleihe.html?id=sommer",
+          "title": "Der große Sommer · Ausleihe · Bogen",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 0,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.144,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Branch report",
+          "url": "/sites/18/bericht.html",
+          "title": "Zweigstellenbericht · Bogen",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 408,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.144,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/18/index.html",
+          "title": "Meine Ausleihen · Bogen",
+          "viewport": [
+            1440,
+            900
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 729,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 14.144,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/18/index.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/18/ausleihe.html?id=sommer",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/18/bericht.html",
+          "viewport": [
+            1440,
+            900
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "selectableText": {
+        "characters": 29,
+        "userSelect": "auto"
+      },
+      "keyboardAction": {
+        "key": "Enter",
+        "after": "/sites/18/ausleihe.html?id=sommer"
+      },
+      "back": {
+        "before": "/sites/18/ausleihe.html?id=sommer",
+        "after": "/sites/18/index.html",
+        "ok": true
+      },
+      "changedChoice": {
+        "cancelled": true,
+        "renewed": "2026-06-29",
+        "undo": "2026-06-15",
+        "held": "2026-06-16",
+        "totals": [
+          7,
+          5
+        ]
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Zum Inhalt",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Bogen, Startseite",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Ausleihen",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Zweigstellenbericht",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Ausleihen"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "sommer",
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Initial overdue, due soon, later and total by branch",
+          "evidence": [
+            [
+              1,
+              2,
+              4,
+              7
+            ],
+            [
+              1,
+              2,
+              2,
+              5
+            ],
+            [
+              2,
+              4,
+              6,
+              12
+            ]
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Keyboard opens the overdue loan",
+          "evidence": "15. Juni 2026",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Preview displays old and new due dates",
+          "evidence": "Leihfrist verlängern\nDer große Sommer\nEwald Arenz\nZweigstelle Mitte\nBisher fällig\n15.06.2026\nNeu fällig\n29.06.2026\n\nDie Leihfrist verlängert sich um 14 Tage. Danach können Sie noch einmal verlängern.\n\nAbbrechen\nJetzt verlängern",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Escape cancels and returns focus",
+          "evidence": true,
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Renew Der große Sommer for fourteen days",
+          "evidence": "/sites/18/ausleihe.html?id=sommer",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Loan detail updates date and renewal count",
+          "evidence": "Zweigstelle\nMitte\nVerlängerungen\n1 von 2",
+          "url": "/sites/18/ausleihe.html?id=sommer"
+        },
+        {
+          "action": "Browser Back",
+          "evidence": {
+            "before": "/sites/18/ausleihe.html?id=sommer",
+            "after": "/sites/18/index.html",
+            "ok": true
+          },
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "sommer",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "One book moves from overdue to later in Mitte",
+          "evidence": [
+            [
+              0,
+              2,
+              5,
+              7
+            ],
+            [
+              1,
+              2,
+              2,
+              5
+            ],
+            [
+              1,
+              4,
+              7,
+              12
+            ]
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "A hold blocks renewal and leaves the due date in place",
+          "evidence": "Verlängerung nicht möglich\nDie Mitternachts­bibliothek\nMatt Haig\nZweigstelle Nordstadt\nVorgemerkt\n\nEin anderes Bibliotheksmitglied hat dieses Buch vorgemerkt. Bitte geben Sie das Buch so bald wie möglich in der Zweigstelle Nordstadt zurück.\n\n16.06.2026\n1 Tag überfällig\n\nSie können das Buch in Ihrer Liste für die Rückgabe markieren. Die Frist bleibt gleich.\n\nZur Ausleihe\nRückgabe merken",
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Return reminder replaces the action and retains the date",
+          "evidence": "Die Mitternachts­bibliothek\nMatt Haig\nZweigstelle\nNordstadt\nFällig am\n16.06.2026\n1 Tag überfällig\n0 von 2 Verlängerungen\nGemerkt",
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "A separate block applies at the renewal limit",
+          "evidence": "Verlängerung nicht möglich\nDer Gesang der Flusskrebse\nDelia Owens\nZweigstelle Nordstadt\nLimit erreicht\n\nSie haben die Leihfrist für dieses Buch schon zweimal verlängert. Bitte geben Sie das Buch bis zum 18. Juni 2026 in der Zweigstelle Nordstadt zurück.\n\n18.06.2026\nMorgen fällig\n\nSie können das Buch in Ihrer Liste für die Rückgabe markieren. Die Frist bleibt gleich.\n\nZur Ausleihe\nRückgabe merken",
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "sommer",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Both blocked requests leave the queue counts unchanged",
+          "evidence": true,
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "Report after renewal and both blocks",
+          "evidence": {
+            "computedFromDueDates": [
+              [
+                0,
+                2,
+                5,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                1,
+                4,
+                7,
+                12
+              ]
+            ],
+            "displayed": [
+              [
+                0,
+                2,
+                5,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                1,
+                4,
+                7,
+                12
+              ]
+            ]
+          },
+          "url": "/sites/18/bericht.html"
+        },
+        {
+          "action": "Report lists renewal and saved return reminder",
+          "evidence": true,
+          "url": "/sites/18/bericht.html"
+        },
+        {
+          "action": "Mitte report count opens five matching loans including the renewed title",
+          "evidence": true,
+          "url": "/sites/18/index.html?zweigstelle=mitte&frist=spaeter"
+        },
+        {
+          "action": "Undo restores original due date",
+          "evidence": true,
+          "url": "/sites/18/ausleihe.html?zweigstelle=mitte&frist=spaeter&id=sommer"
+        },
+        {
+          "action": "Undo restores original report counts",
+          "evidence": {
+            "computedFromDueDates": [
+              [
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                2,
+                4,
+                6,
+                12
+              ]
+            ],
+            "displayed": [
+              [
+                1,
+                2,
+                4,
+                7
+              ],
+              [
+                1,
+                2,
+                2,
+                5
+              ],
+              [
+                2,
+                4,
+                6,
+                12
+              ]
+            ]
+          },
+          "url": "/sites/18/bericht.html"
+        },
+        {
+          "action": "The queue has twelve unique loans",
+          "evidence": [
+            "sommer",
+            "mitternacht",
+            "bahnen",
+            "flusskrebse",
+            "klara",
+            "verwandlung",
+            "wand",
+            "herkunft",
+            "tschick",
+            "vermessung",
+            "stolz",
+            "prozess"
+          ],
+          "url": "/sites/18/index.html"
+        },
+        {
+          "action": "All twelve records agree with the report after undo",
+          "evidence": true,
+          "url": "/sites/18/index.html"
+        }
+      ],
+      "pages": [
+        {
+          "label": "home",
+          "url": "/sites/18/index.html",
+          "title": "Meine Ausleihen · Bogen",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1565,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 13.12,
+          "activeAnimations": 0
+        },
+        {
+          "label": "halfway",
+          "url": "/sites/18/index.html",
+          "title": "Meine Ausleihen · Bogen",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 783,
+          "maxScroll": 1565,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 13.12,
+          "activeAnimations": 0
+        },
+        {
+          "label": "inside",
+          "url": "/sites/18/ausleihe.html?id=sommer",
+          "title": "Der große Sommer · Ausleihe · Bogen",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 67,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 13.12,
+          "activeAnimations": 0
+        },
+        {
+          "label": "Branch report",
+          "url": "/sites/18/bericht.html",
+          "title": "Zweigstellenbericht · Bogen",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 848,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 13.12,
+          "activeAnimations": 0
+        },
+        {
+          "label": "task result",
+          "url": "/sites/18/index.html",
+          "title": "Meine Ausleihen · Bogen",
+          "viewport": [
+            390,
+            844
+          ],
+          "scale": 1,
+          "reducedMotion": false,
+          "scrollY": 0,
+          "maxScroll": 1565,
+          "overflowX": 0,
+          "bodyOverflow": 0,
+          "loadedFonts": "loaded",
+          "brokenImages": [],
+          "smallText": [],
+          "clippingCandidates": [],
+          "smallestSampledTextPx": 13.12,
+          "activeAnimations": 0
+        }
+      ],
+      "reduced": [
+        {
+          "url": "/sites/18/index.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/18/ausleihe.html?id=sommer",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        },
+        {
+          "url": "/sites/18/bericht.html",
+          "viewport": [
+            390,
+            844
+          ],
+          "deviceScaleFactor": 1,
+          "enabled": true,
+          "overflowX": 0,
+          "midpointOverflowX": 0,
+          "activeAnimationsAtRest": 0,
+          "scrollReturned": true,
+          "brokenImages": []
+        }
+      ],
+      "problems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+        "from": "end via middle",
+        "backAtTop": true
+      },
+      "selectableText": {
+        "characters": 29,
+        "userSelect": "auto"
+      },
+      "keyboardAction": {
+        "key": "Enter",
+        "after": "/sites/18/ausleihe.html?id=sommer"
+      },
+      "back": {
+        "before": "/sites/18/ausleihe.html?id=sommer",
+        "after": "/sites/18/index.html",
+        "ok": true
+      },
+      "changedChoice": {
+        "cancelled": true,
+        "renewed": "2026-06-29",
+        "undo": "2026-06-15",
+        "held": "2026-06-16",
+        "totals": [
+          7,
+          5
+        ]
+      },
+      "reducedProblems": {
+        "failedRequests": [],
+        "pageErrors": [],
+        "blocked": []
+      },
+      "keyboard": {
+        "tab": [
+          {
+            "tag": "a",
+            "name": "Zum Inhalt",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Bogen, Startseite",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Ausleihen",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          },
+          {
+            "tag": "a",
+            "name": "Zweigstellenbericht",
+            "focusVisible": true,
+            "inView": true,
+            "outline": "solid 3px"
+          }
+        ],
+        "reverse": "Ausleihen"
+      }
+    }
+  ],
+  "exceptions": []
+}
