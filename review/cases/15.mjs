@@ -1,0 +1,36 @@
+export async function test({p,phone,expect,log,mark,press,record,burst,back,settle,text,check,path}){
+ const el=s=>p.locator(s).first(),click=async s=>{await el(s).click();await settle(370)}
+ const amount=async()=>text(el('.basket-total [data-total]:visible'))
+ await click('.actions a[href*="carta"]');await record('inside',870)
+ const croissant=await text('[data-product="croissant"]'),milk=await text('[data-product="leche"]')
+ expect(/2,40/.test(croissant)&&/trigo/i.test(croissant)&&/leche/i.test(croissant)&&/huevo/i.test(croissant)&&/2,20/.test(milk),'Read product prices and recipe labels',{croissant,milk})
+ await back(/index\.html/)
+ await click('.actions a[href*="carta"]');await click('[data-filter=bebidas]');await click('.allergen-toggle');await click('.allergens label:has(input[value=leche])')
+ expect(!await el('[data-product=leche]').isVisible()&&await el('[data-product=solo]').isVisible(),'The milk filter hides café con leche and leaves café solo visible')
+ await click('.allergen-filters [data-clear-allergens]');await click('.allergen-toggle')
+ await press(el('[data-product=leche] .plus'));await click('[data-product=leche] .plus')
+ await click('[data-filter=bolleria]');await click('[data-product=croissant] .plus');await click('[data-product=croissant] .plus')
+ expect((await text('.bag-link [data-count]')).includes('4'),'Two coffees and two croissants selected',await text('.bag-link [data-count]'))
+ await click(phone?'.mobile-checkout a':'[data-checkout]');await mark('Pickup')
+ expect((await amount()).includes('9,20'),'Pickup matches the individual line prices',await amount())
+ const times=await p.locator('#hora option').allTextContents()
+ const expected=Array.from({length:21},(_,n)=>String(8+Math.floor(n/4)).padStart(2,'0')+':'+String((n%4)*15).padStart(2,'0'))
+ expect(times.join('/')===expected.join('/'),'Exactly 21 quarter-hour pickup choices',times)
+ for(const time of ['08:00','13:00','10:00']){
+   await el('#hora').selectOption(time);await settle(300)
+   expect(await el('#hora').inputValue()===time,'Select '+time,await el('#hora').inputValue())
+ }
+ await click('.edit-lines [data-item=croissant] .plus')
+ const more=await amount()
+ expect(more.includes('11,60'),'Adding a third croissant updates the total',more)
+ await click('.edit-lines [data-item=croissant] .minus')
+ await el('[data-save]').scrollIntoViewIfNeeded()
+ await burst('Save the local breakfast order for two at 10:00',()=>el('[data-save]').click(),950)
+ const lines=await text('.receipt-lines')
+ expect((await text('h1')).includes('Pedido guardado')&&(await amount()).includes('9,20')&&(await text('[data-final-time]')).includes('10:00')&&lines.includes('4,80')&&lines.includes('4,40'),'Receipt matches both items, total and pickup time',{lines:lines.slice(0,330),time:await text('[data-final-time]'),total:await amount()})
+ await p.reload({waitUntil:'domcontentloaded'});await settle(650)
+ expect((await text('h1')).includes('Pedido guardado')&&(await amount()).includes('9,20'),'Reload retains the saved order',await amount())
+ await click('[data-edit]');await el('#hora').selectOption('13:00');await click('[data-save]')
+ check.changedChoice={more,time:await text('[data-final-time]'),total:await amount()}
+ expect(check.changedChoice.time.includes('13:00')&&check.changedChoice.total.includes('9,20'),'Re-save at the closing boundary with unchanged total',check.changedChoice)
+}

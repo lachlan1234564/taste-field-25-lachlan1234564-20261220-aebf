@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 5,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 15
+    "complete": 16
   },
-  "completeSubpages": 54,
-  "views": 75,
+  "completeSubpages": 56,
+  "views": 80,
   "sites": [
     {
       "id": "01",
@@ -14993,7 +14993,7 @@
     },
     {
       "id": "15",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -15009,26 +15009,814 @@
       "links": {
         "sites": "sites/15/",
         "source": "source/15/",
+        "proof": "proof/15/",
+        "scenario": "review/cases/15.mjs",
         "website": "sites/15/index.html",
-        "brief": "source/15/brief.txt"
+        "brief": "source/15/brief.txt",
+        "home": "proof/15/home.jpg",
+        "middle": "proof/15/middle.jpg",
+        "end": "proof/15/end.jpg",
+        "phone": "proof/15/phone.jpg",
+        "inside": "proof/15/inside.jpg",
+        "interaction": [
+          "proof/15/interaction-1.jpg",
+          "proof/15/interaction-2.jpg",
+          "proof/15/interaction-3.jpg"
+        ]
       },
       "subpages": [
         "sites/15/carta.html",
         "sites/15/recogida.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "15",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T17:09:46.843Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/15/index.html",
+            "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 4508,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.36,
+            "activeAnimations": 0,
+            "sha256": "148ed53385b6fbe64899dfc315005b00bf2ce70296966e4fabb1c21ebce390ed"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/15/index.html",
+            "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 4508,
+            "maxScroll": 4508,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.36,
+            "activeAnimations": 0,
+            "sha256": "d20f0fec0a11169aa5144dba3f3097c70b12a8532ebbb651a168e7cea16bed87"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/15/index.html",
+            "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2254,
+            "maxScroll": 4508,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.36,
+            "activeAnimations": 0,
+            "sha256": "24f29cb35fc9e25d9a3e1647b9fc900e51d125239bdee6288a0085a78be15f6d"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/15/carta.html",
+            "title": "La carta · Suelo, panadería y café",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 2151,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.36,
+            "activeAnimations": 0,
+            "sha256": "6c89fa7365c60ed95130c9a52d973e80a823b95e1647b185a9156682d50df9d8"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/15/index.html",
+            "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2312,
+            "maxScroll": 4623,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.4,
+            "activeAnimations": 0,
+            "sha256": "f2f476dc1221bf42b517caf7697e4c0b92192d363a226f01ed32088e4eb430e1"
+          }
+        },
+        "interaction": {
+          "label": "Save the local breakfast order for two at 10:00",
+          "from": "/sites/15/recogida.html",
+          "to": "/sites/15/recogida.html",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Read product prices and recipe labels",
+                "evidence": {
+                  "croissant": "Croissant de mantequilla\n\nHojaldre de mantequilla, dorado y crujiente.\n\nContiene gluten (trigo), leche y huevo.\n\n2,40 €",
+                  "milk": "Café con leche\n\nUn espresso con leche fresca y una capa fina de espuma.\n\nContiene leche.\n\n2,20 €"
+                },
+                "url": "/sites/15/carta.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/15/carta.html",
+                  "after": "/sites/15/index.html",
+                  "ok": true
+                },
+                "url": "/sites/15/index.html"
+              },
+              {
+                "action": "The milk filter hides café con leche and leaves café solo visible",
+                "evidence": true,
+                "url": "/sites/15/carta.html#bebidas"
+              },
+              {
+                "action": "Two coffees and two croissants selected",
+                "evidence": "4",
+                "url": "/sites/15/carta.html#bolleria"
+              },
+              {
+                "action": "Pickup matches the individual line prices",
+                "evidence": "9,20 €",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Exactly 21 quarter-hour pickup choices",
+                "evidence": [
+                  "08:00",
+                  "08:15",
+                  "08:30",
+                  "08:45",
+                  "09:00",
+                  "09:15",
+                  "09:30",
+                  "09:45",
+                  "10:00",
+                  "10:15",
+                  "10:30",
+                  "10:45",
+                  "11:00",
+                  "11:15",
+                  "11:30",
+                  "11:45",
+                  "12:00",
+                  "12:15",
+                  "12:30",
+                  "12:45",
+                  "13:00"
+                ],
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Select 08:00",
+                "evidence": "08:00",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Select 13:00",
+                "evidence": "13:00",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Select 10:00",
+                "evidence": "10:00",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Adding a third croissant updates the total",
+                "evidence": "11,60 €",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Save the local breakfast order for two at 10:00",
+                "evidence": "/sites/15/recogida.html",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Receipt matches both items, total and pickup time",
+                "evidence": {
+                  "lines": "Café con leche\n2 × 2,20 €\n\nContiene leche.\n\n4,40 €\nCroissant de mantequilla\n2 × 2,40 €\n\nContiene gluten (trigo), leche y huevo.\n\n4,80 €",
+                  "time": "10:00",
+                  "total": "9,20 €"
+                },
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Reload retains the saved order",
+                "evidence": "9,20 €",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Re-save at the closing boundary with unchanged total",
+                "evidence": {
+                  "more": "11,60 €",
+                  "time": "13:00",
+                  "total": "9,20 €"
+                },
+                "url": "/sites/15/recogida.html"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/15/index.html",
+                "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4508,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.36,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/15/index.html",
+                "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2254,
+                "maxScroll": 4508,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.36,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/15/carta.html",
+                "title": "La carta · Suelo, panadería y café",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2151,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.36,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Pickup",
+                "url": "/sites/15/recogida.html",
+                "title": "Para recoger · Suelo",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 389,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/15/recogida.html",
+                "title": "Pedido guardado · Suelo",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 299,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 2
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/15/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/15/carta.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/15/recogida.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/15/carta.html",
+              "after": "/sites/15/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/15/carta.html#bebidas"
+            },
+            "changedChoice": {
+              "more": "11,60 €",
+              "time": "13:00",
+              "total": "9,20 €"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Saltar al contenido",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Suelo, inicio",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Inicio",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Carta",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Inicio"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Read product prices and recipe labels",
+                "evidence": {
+                  "croissant": "Croissant de mantequilla\n\nHojaldre de mantequilla, dorado y crujiente.\n\nContiene gluten (trigo), leche y huevo.\n\n2,40 €\nAñadir",
+                  "milk": "Café con leche\n\nUn espresso con leche fresca y una capa fina de espuma.\n\nContiene leche.\n\n2,20 €\nAñadir"
+                },
+                "url": "/sites/15/carta.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/15/carta.html",
+                  "after": "/sites/15/index.html",
+                  "ok": true
+                },
+                "url": "/sites/15/index.html"
+              },
+              {
+                "action": "The milk filter hides café con leche and leaves café solo visible",
+                "evidence": true,
+                "url": "/sites/15/carta.html#bebidas"
+              },
+              {
+                "action": "Two coffees and two croissants selected",
+                "evidence": "4",
+                "url": "/sites/15/carta.html#bolleria"
+              },
+              {
+                "action": "Pickup matches the individual line prices",
+                "evidence": "9,20 €",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Exactly 21 quarter-hour pickup choices",
+                "evidence": [
+                  "08:00",
+                  "08:15",
+                  "08:30",
+                  "08:45",
+                  "09:00",
+                  "09:15",
+                  "09:30",
+                  "09:45",
+                  "10:00",
+                  "10:15",
+                  "10:30",
+                  "10:45",
+                  "11:00",
+                  "11:15",
+                  "11:30",
+                  "11:45",
+                  "12:00",
+                  "12:15",
+                  "12:30",
+                  "12:45",
+                  "13:00"
+                ],
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Select 08:00",
+                "evidence": "08:00",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Select 13:00",
+                "evidence": "13:00",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Select 10:00",
+                "evidence": "10:00",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Adding a third croissant updates the total",
+                "evidence": "11,60 €",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Save the local breakfast order for two at 10:00",
+                "evidence": "/sites/15/recogida.html",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Receipt matches both items, total and pickup time",
+                "evidence": {
+                  "lines": "Café con leche\n2 × 2,20 €\n\nContiene leche.\n\n4,40 €\nCroissant de mantequilla\n2 × 2,40 €\n\nContiene gluten (trigo), leche y huevo.\n\n4,80 €",
+                  "time": "10:00",
+                  "total": "9,20 €"
+                },
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Reload retains the saved order",
+                "evidence": "9,20 €",
+                "url": "/sites/15/recogida.html"
+              },
+              {
+                "action": "Re-save at the closing boundary with unchanged total",
+                "evidence": {
+                  "more": "11,60 €",
+                  "time": "13:00",
+                  "total": "9,20 €"
+                },
+                "url": "/sites/15/recogida.html"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/15/index.html",
+                "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4623,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/15/index.html",
+                "title": "Suelo · Panadería y café en Ruzafa, Valencia",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2312,
+                "maxScroll": 4623,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/15/carta.html",
+                "title": "La carta · Suelo, panadería y café",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 2667,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.24,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Pickup",
+                "url": "/sites/15/recogida.html",
+                "title": "Para recoger · Suelo",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 911,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/15/recogida.html",
+                "title": "Pedido guardado · Suelo",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 745,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 1
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/15/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/15/carta.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/15/recogida.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/15/carta.html",
+              "after": "/sites/15/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/15/carta.html#bebidas"
+            },
+            "changedChoice": {
+              "more": "11,60 €",
+              "time": "13:00",
+              "total": "9,20 €"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Saltar al contenido",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Suelo, inicio",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Abrir menú",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Mi pedido, 0 productos",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Abrir menú"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/15/assets/art/espiga.svg": "f93acac2acad9f2589056e238220433732fafb1d43bc4524f9d800b2652a6d2a",
         "sites/15/assets/art/pareja.svg": "28a755117b73d262f204bb3ed242b67738e4c325614ab18b65f81e3917ca365c",
@@ -15095,7 +15883,17 @@
         "source/15/checks/inicio.json": "c7976ca50bfe588dd66e4b8b283802eabc1d8344996e2d872ab47745d576216a",
         "source/15/checks/package.json": "28389a426013aa2c0a037a05a21fcaf2b008bf7cfa11c6bb05f9154cb532dc5f",
         "source/15/checks/recogida.json": "569c61b998da47ab67c878de12497a8cc3a0baff0969d699490d103a461e6898",
-        "source/15/checks/verify.mjs": "7f59a3c8c68c486e82b70eda4960b3d7d04a31adfba8080105ad84369cf73bfe"
+        "source/15/checks/verify.mjs": "7f59a3c8c68c486e82b70eda4960b3d7d04a31adfba8080105ad84369cf73bfe",
+        "proof/15/checks.json": "5e838ef4bafeb89aa22054219437245d99a9a7cd6564774e44ead41a6b184efa",
+        "proof/15/end.jpg": "d20f0fec0a11169aa5144dba3f3097c70b12a8532ebbb651a168e7cea16bed87",
+        "proof/15/home.jpg": "148ed53385b6fbe64899dfc315005b00bf2ce70296966e4fabb1c21ebce390ed",
+        "proof/15/inside.jpg": "6c89fa7365c60ed95130c9a52d973e80a823b95e1647b185a9156682d50df9d8",
+        "proof/15/interaction-1.jpg": "7e74e48a61cb2c43d41f5669b508a1b88d482b45f87c4d8e7389ef123b2be2a6",
+        "proof/15/interaction-2.jpg": "5529c0698c809a1e6a910c6c4a6af871df24645ae0e9b141fa8919d7884b3b9b",
+        "proof/15/interaction-3.jpg": "2d54db5ebcc07db42d0f881c4446894b74c7b6f702b5838536fd3c78ebb09185",
+        "proof/15/middle.jpg": "24f29cb35fc9e25d9a3e1647b9fc900e51d125239bdee6288a0085a78be15f6d",
+        "proof/15/phone.jpg": "f2f476dc1221bf42b517caf7697e4c0b92192d363a226f01ed32088e4eb430e1",
+        "review/cases/15.mjs": "8d7d384c33d735dac0db2aa09eeabf1c6955219dc65ba1486db30718dd681b6a"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T17:07:55+00:00",
@@ -15105,6 +15903,15 @@
       "reproductionCommand": "node ../../../.agents/skills/design-taste-frontend/scripts/style.mjs place \"neighbourhood bakery and coffee bar in Valencia with sunlit breakfast photography sourdough bread butter croissants freshly brewed coffee and pickup orders for two from eight to one\" --media photo --from edition --seed 2018711745 --start --type --story --views 8 --pool 4 --scene auto --words ../../labels.json",
       "rawHandoffFiles": 65,
       "siteBytesPreserved": true,
+      "reviewNotes": [
+        "The original demonstration PDF in source/15 lists the same two line amounts and a 10:00 pickup. This checks sample label behavior only. The browser close call timed out after all review contexts closed and evidence was saved."
+      ],
+      "measured": "The milk filter hid café con leche and kept café solo visible. Two croissants and two coffees cost €9.20. All 21 quarter-hour choices from 08:00 to 13:00 were present. The local order survived reload and a move to the final slot at both widths.",
+      "reviewerImpression": "The cut loaf and menu link in the middle pair a process detail with a product. The closing hours distinguish the longer opening time from the pickup window.",
+      "verifiedPages": [
+        "sites/15/carta.html",
+        "sites/15/recogida.html"
+      ],
       "linkAudit": {
         "sourceFiles": 56,
         "htmlFiles": 3,
