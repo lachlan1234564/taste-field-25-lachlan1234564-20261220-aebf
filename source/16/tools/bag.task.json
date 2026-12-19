@@ -1,0 +1,16 @@
+[
+  ["see",".empty-bag","empty"],
+  ["tap","[data-add='biancolilla']"],
+  ["see",".receipt [data-total]","€29"],
+  ["tap","[data-add='tonda-iblea']"],
+  ["see",".receipt [data-total]","€58"],
+  ["tap","[data-item='biancolilla'] [data-step='1']"],
+  ["see",".receipt [data-delivery]","Free"],
+  ["see",".receipt [data-total]","€77"],
+  ["tap","[data-open-review]"],
+  ["see","dialog[open] [data-total]","€77"],
+  ["key","Escape"],
+  ["see","[data-open-review]:focus"],
+  ["reopen"],
+  ["see",".receipt [data-total]","€77"]
+]

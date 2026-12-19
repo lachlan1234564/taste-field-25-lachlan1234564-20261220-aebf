@@ -1,0 +1,15 @@
+[
+  ["tap","[data-photo='1']"],
+  ["see","[data-photo='1'][aria-pressed=true]","Serving"],
+  ["tap","[data-photo='0']"],
+  ["see","[data-photo='0'][aria-pressed=true]","Bottle"],
+  ["tap","[data-product] [data-step='1']"],
+  ["see","[data-line-total]","€58"],
+  ["see","[data-estimate]","€63"],
+  ["tap","[data-add='tonda-iblea']"],
+  ["see","dialog[open] [data-total]","€63"],
+  ["tap","dialog [data-item='tonda-iblea'] [data-step='1']"],
+  ["see","dialog [data-total]","€87"],
+  ["key","Escape"],
+  ["see","[data-add='tonda-iblea']:focus"]
+]

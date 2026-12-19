@@ -1,0 +1,43 @@
+[data-taste-surface="canopy"] {
+  position: relative; isolation: isolate;
+  --ts-power: 0.18;
+}
+[data-taste-surface="canopy"] > .ts-light {
+  position: absolute; inset: 0;
+  pointer-events: none; user-select: none;
+  overflow: hidden; overflow: clip; z-index: -1;
+  opacity: var(--ts-power);
+  transform: scaleX(var(--ts-side,1));
+}
+[data-taste-surface="canopy"] > .ts-light::before, [data-taste-surface="canopy"] > .ts-light::after {
+  content: "";
+  position: absolute; inset: -10%;
+  background: url(surface-far.svg) 64% 38% / cover no-repeat;
+  transform-origin: 88% 16%;
+}
+
+[data-taste-surface="canopy"] > .ts-light::after {
+  background-image: url(surface-near.svg);
+  background-position: 82% 45%;
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-taste-surface="canopy"] > .ts-light { view-timeline-name: --ts-surface; }
+    [data-taste-surface="canopy"] > .ts-light::before, [data-taste-surface="canopy"] > .ts-light::after {
+      animation: ts-canopy-light auto linear both;
+      animation-timeline: --ts-surface;
+    }
+    [data-taste-surface="canopy"] > .ts-light::after { animation-name: ts-canopy-near; }
+  }
+}
+@keyframes ts-canopy-light {
+  from { transform: scale(1.05) translate(-3%, 1%) rotate(-2deg); }
+  to   { transform: scale(1.09) translate(4%, -4%) rotate(2deg); }
+}
+@keyframes ts-canopy-near {
+  from { transform: translate(4%, -2%) rotate(2deg); }
+  to   { transform: translate(-4%, 3%) rotate(-2deg); }
+}
+@media print, (forced-colors: active) {
+  [data-taste-surface="canopy"] > .ts-light { display: none; }
+}

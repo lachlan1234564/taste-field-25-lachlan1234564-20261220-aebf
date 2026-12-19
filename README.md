@@ -39,9 +39,9 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 13 | complete | [Open](sites/13/index.html) | [Source](source/13/) | [Evidence](proof/13/) |
 | 14 | incomplete | — | — | — |
 | 15 | incomplete | — | — | — |
-| 16 | incomplete | — | — | — |
+| 16 | incomplete | [Open](sites/16/index.html) | [Source](source/16/) | — |
 | 17 | incomplete | — | — | — |
-| 18 | unstarted | — | — | — |
+| 18 | incomplete | — | — | — |
 | 19 | unstarted | — | — | — |
 | 20 | unstarted | — | — | — |
 | 21 | unstarted | — | — | — |
@@ -69,6 +69,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 11 | Roles returned two null fields. The copied local cURL target returned HTTP 200 and the displayed Markdown exactly. Quickstart ran the JavaScript example. At both widths 500, 501 and 10,000 pages cost $0, $0.002 and $19. | The open question invites a support task. The answer takes another step. The inspector ties missing values directly to the original HTML, and the last row lets a visitor copy the current request. |
 | 12 | The same dates carried from Garten (€354) through See (€438) to Dach (€276). Editing the draft to one night in Dach changed the price to €92, used singular wording and dropped the step-free claim. The copy matched the draft at both widths. | The €28 saving and step-free access appear beside the date section. The last section lets guests prepare specific questions before opening the draft. |
 | 13 | Changing the day cleared the time and disabled review while retaining Malik, 45 minutes and €48. Choosing Toni and switching by keyboard gave 30 minutes and €34. Escape returned focus to the slot, and Back reopened the choices at both widths. | The captions connect each cut to the person who did it. The desktop midpoint crops most of the examples. The phone keeps the beard and its caption together. Hours and booking links are easy to find at the end. |
+| 16 | No task result recorded. | — |
 
 ## Method and rights
 

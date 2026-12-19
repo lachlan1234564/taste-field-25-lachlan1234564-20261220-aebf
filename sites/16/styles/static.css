@@ -1,0 +1,20 @@
+/* The catalogue, both dishes and navigation remain available without scripting. */
+.script-note {
+  margin:0;
+  padding:.85rem var(--gutter);
+  background:#f0eadc;
+  color:var(--ink);
+  text-align:center;
+}
+.menu noscript, .menu .menu-toggle, .image-switch, .purchase,
+[data-add], #bag-summary, .bag-main [data-when=filled],
+.empty-bag p { display:none; }
+@media (max-width:43.75em) {
+  .menu noscript {
+    grid-area:1/1;
+    display:flex;
+    align-items:center;
+    font-size:.95rem;
+  }
+  .menu noscript a { padding:.8rem 0; }
+}

@@ -1,0 +1,18 @@
+[
+  ["tap",".opening .ts-button"],
+  ["see","#oils","Compare the oils"],
+  ["tap","[data-buy='biancolilla'] [data-step='1']"],
+  ["tap","[data-add='biancolilla']"],
+  ["see","dialog[open] [data-total]","€53"],
+  ["tap","dialog [data-item='biancolilla'] [data-step='1']"],
+  ["see","dialog [data-delivery]","Free"],
+  ["see","dialog [data-total]","€72"],
+  ["key","Escape"],
+  ["see","[data-add='biancolilla']:focus"],
+  ["tap","[data-add='tonda-iblea']"],
+  ["see","dialog[open] [data-total]","€101"],
+  ["tap","dialog [data-remove='biancolilla']"],
+  ["see","dialog [data-total]","€34"],
+  ["tap","dialog [data-undo]"],
+  ["see","dialog [data-total]","€101"]
+]

@@ -1,0 +1,86 @@
+.piece-3 { background:var(--paper); color:var(--ink); padding-block: clamp(3rem,4.6vw,6.5rem) clamp(4rem,8vw,9rem); }
+.piece-3 .display { text-align:center; margin-bottom:clamp(1.9rem,3.2vw,4rem); }
+.choices { width:min(83vw,77rem); margin-inline:auto; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:clamp(2.4rem,4.1vw,5.5rem); }
+.choice { display:flex; flex-direction:column; min-width:0; }
+.choice-art { position:relative; overflow:hidden; display:block; aspect-ratio:1.24; background-color:#efe2cf; }
+.choice-art img { transition:transform .7s var(--ease); }
+.choice:first-child .choice-art { --photo:url('../images/biancolilla-640.webp'); }
+.choice:last-child .choice-art { --photo:url('../images/tonda-iblea-640.webp'); }
+.choice-heading { margin-top:1.5rem; display:flex; align-items:baseline; justify-content:space-between; gap: .85rem; }
+.choice-heading h3 { font-size:clamp(2.1rem,2.92vw,3.75rem); }
+.choice-price { font-size:clamp(1.44rem,1.67vw,2rem); font-weight:550; }
+.choice-taste { display:flex; align-items:center; gap:.45em; font-size:clamp(1rem,1.28vw,1.45rem); margin-top:.75rem; }
+.choice-food { margin:.25rem 0 .85rem; color:var(--soft); font-size:clamp(1rem,1.18vw,1.32rem); }
+.choice .text-link { margin-bottom:1.55rem; }
+.choice .purchase { margin-top:auto; }
+@media (min-width:45.0625em) {
+  .choice-art { background-image:var(--photo); background-size:100% 100%; }
+  .choice-art img { position:absolute; left:50%; translate:-50% 0; width:auto; max-width:none; height:100%; mask-image:linear-gradient(90deg,transparent,#000 23%,#000 77%,transparent); }
+  .choice-art:hover img { transform:scale(1.035); }
+}
+@media (min-width:62.5em) and (max-aspect-ratio:17/10) {
+  .choices { width:min(78vw, 75rem); }
+}
+@media (min-width:62.5em) and (min-aspect-ratio:17/10) {
+  .piece-3 { padding-top:clamp(2.75rem,6svh,5rem); }
+  .piece-3 .display { margin-bottom:clamp(1.6rem,4svh,3rem); font-size:clamp(3rem,7svh,5.5rem); }
+  .choice-art { aspect-ratio:1.5; }
+  .choices { width:min(78vw, 138svh); }
+  .choice-heading { margin-top:1.1rem; }
+  .choice .text-link { margin-bottom:1.3rem; }
+}
+[data-taste-surface] { background:#f3eee0; }
+.piece-6 { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; min-height:34rem; width:var(--inner); margin-inline:auto; padding:clamp(3.5rem,6vw,7rem) 0; }
+.piece-6 .work { display:flex; gap: min(3.4vw,3.5rem); justify-content:center; padding-right:2vw; }
+.piece-6 .bottle-cutout { height:clamp(19rem,30vw,31rem); transform:rotate(-9deg) translateY(-3%); filter:drop-shadow(1.3rem 1.1rem .7rem #4931104f) drop-shadow(.35rem .3rem .15rem #44250061); }
+.piece-6 .bottle-cutout + .bottle-cutout { transform:rotate(8deg) translateY(3%); }
+.piece-6 .action { justify-self:start; }
+.piece-6 p { max-width:30ch; font-size:clamp(1.125rem,1.5vw,1.6rem); margin-top:1.1em; }
+.piece-6 .pair-price { font-weight:570; margin-top:.55em; }
+.piece-6 .ts-button { margin-top:1.85rem; }
+.piece-7,.piece-8 { width:min(78vw,70rem); margin:auto; display:flex; justify-content:space-between; gap:2rem; padding:clamp(3rem,5vw,6rem) 0; }
+.piece-7 { border-top:1px solid var(--line); align-items:flex-start; }
+.piece-7 h2 { display:flex; gap:.5em; align-items:center; }
+.piece-7 .icon { width:.95em; height:.95em; stroke-width:1.3; }
+.piece-7 .records { max-width:50%; }
+.piece-7 p,.piece-8 p { font-size:clamp(1.07rem,1.35vw,1.4rem); }
+.piece-7 p+p { margin-top:.83em; }
+.piece-8 { align-items:center; }
+.piece-8 p { margin-top:.5em; }
+@media (max-width:56.25em) {
+  .choices { width:90vw; gap:4vw; }
+  .choice .stepper { min-height:2.9rem; }
+  .piece-6 { width:94vw; gap:2vw; }
+  .piece-7, .piece-8 { width:88vw; }
+}
+@media (max-width:45em) {
+  .choices { width:auto; margin-inline:var(--gutter); gap:4vw; }
+  .choice-art { aspect-ratio:.73; }
+  .choice-art img { width:100%; height:100%; object-fit:cover; }
+  .choice-heading { flex-wrap:wrap; gap:.45rem; margin-top:1rem; }
+  .choice-heading h3 { font-size:clamp(1.18rem,5.25vw,2rem); width:100%; }
+  .choice-price { font-size:1.1875rem; }
+  .choice-taste { gap:.34em; font-size:clamp(.875rem,3.8vw,1rem); margin-top:.34rem; }
+  .choice-taste .dot-sep { margin:0; }
+  .choice .swatch { width:.67em; height:.67em; }
+  .choice-food { font-size:1rem; margin-top:.6rem; max-width:15ch; }
+  .choice .details-link { min-height:2.75rem; display:flex; align-items:center; margin-bottom:.75rem; margin-top:auto; }
+  .choice .purchase { flex-direction:column; gap:.62rem; margin-top:0; }
+  .choice .add { padding-inline:.42rem; min-height:3rem; }
+  .choice .stepper { width:100%; }
+  .piece-6 { grid-template-columns:1fr; text-align:center; width:auto; padding:3.75rem var(--gutter); gap:3.5rem; }
+  .piece-6 .action { justify-self:center; }
+  .piece-6 .work { gap:7.5vw; }
+  .piece-6 .bottle-cutout { height:min(64vw,22rem); }
+  .piece-7, .piece-8 { width:auto; margin-inline:var(--gutter); flex-direction:column; align-items:flex-start; gap:1.3rem; }
+  .piece-7 .records { max-width: 44ch; }
+}
+@media (max-width:22.5em) {
+  .choices { margin-inline: .875rem; gap:.75rem; }
+  .choice-taste { font-size:.82rem; }
+}
+.choice .ts-button { gap:.6em; }
+.choice [data-line-total] { white-space:nowrap; }
+@media (max-width:45em) {
+  .choice .ts-button { flex-wrap:wrap; gap:.1em .55em; }
+}
