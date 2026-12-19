@@ -104,6 +104,25 @@ try{
   console.log(viewport.width+'px OK. All gallery modes, group filters, '+allLinks.length+' local links, image decodes and dimensions.')
   await page.close()
  }
+ const extra=all.sites.flatMap(site=>[
+  ...(site.links.interaction||[]),
+  ...Object.entries(site.links).filter(([key])=>key.startsWith('scroll-')).map(([,url])=>url)
+ ])
+ if(extra.length){
+  const page=await browser.newPage()
+  await page.goto(srv.origin+'/',{waitUntil:'domcontentloaded'})
+  for(const file of extra){
+   const size=await page.evaluate(async file=>{
+    const img=new Image()
+    img.src=file
+    await img.decode()
+    return [img.naturalWidth,img.naturalHeight]
+   },file)
+   assert.deepEqual(size,file.endsWith('scroll-phone.jpg')?[390,844]:[1440,900],file)
+  }
+  await page.close()
+  console.log('Additional interaction and literal scroll JPEGs decoded',extra.length)
+ }
  console.log('Files checked',n,'Counts',all.counts,'views',all.views,'complete subpages',all.completeSubpages)
 }finally{
  srv.close()
