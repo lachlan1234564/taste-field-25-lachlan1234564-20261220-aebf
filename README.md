@@ -1,0 +1,59 @@
+# Taste Skill field study
+
+**0 of 25 complete** · 0 linked subpages in complete sites · 0 of 125 requested views.
+
+Fieldwork is in progress.
+
+## Open the gallery locally
+
+Use a fresh browser profile with no accounts and keep the server on loopback. These are raw demonstration sites. Do not enter personal information.
+
+```sh
+git clone --branch dev --single-branch https://github.com/lachlan1234564/taste-field-25-lachlan1234564-20261220-aebf.git
+cd taste-field-25-lachlan1234564-20261220-aebf
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [the gallery](http://127.0.0.1:8000/) in that browser. The initial view compares middles. Select Einstieg for openings, Abschluss for endings, Mobil for phone views or Unterseite for the first detail page. Unavailable views have a text label. For a particular snapshot, check out the commit linked in the field report before starting the server.
+
+## Reading the evidence
+
+The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded draws, file SHA-256 digests, page paths, checks, errors and omissions. A complete site needs a home page, at least two distinct reachable subpages and a working main task at both widths. Incomplete covers partial handoffs and gaps in the required workflow or verification. Failed means an attempt yielded no usable site. Unstarted means no builder ran. An imperfection in a secondary check is reported separately.
+
+| ID | Status | Website | Materials | Captures and checks |
+| --- | --- | --- | --- | --- |
+| 01 | unstarted | — | — | — |
+| 02 | unstarted | — | — | — |
+| 03 | unstarted | — | — | — |
+| 04 | unstarted | — | — | — |
+| 05 | unstarted | — | — | — |
+| 06 | unstarted | — | — | — |
+| 07 | unstarted | — | — | — |
+| 08 | unstarted | — | — | — |
+| 09 | unstarted | — | — | — |
+| 10 | unstarted | — | — | — |
+| 11 | unstarted | — | — | — |
+| 12 | unstarted | — | — | — |
+| 13 | unstarted | — | — | — |
+| 14 | unstarted | — | — | — |
+| 15 | unstarted | — | — | — |
+| 16 | unstarted | — | — | — |
+| 17 | unstarted | — | — | — |
+| 18 | unstarted | — | — | — |
+| 19 | unstarted | — | — | — |
+| 20 | unstarted | — | — | — |
+| 21 | unstarted | — | — | — |
+| 22 | unstarted | — | — | — |
+| 23 | unstarted | — | — | — |
+| 24 | unstarted | — | — | — |
+| 25 | unstarted | — | — | — |
+
+## Method and rights
+
+[Protocol and generator](https://github.com/Leonxlnx/taste-skill/tree/c3f24d92206b4e84deb523789c72688c9a051e5c/tests/field) at `c3f24d92206b4e84deb523789c72688c9a051e5c`. The portable package was built from this commit on Node 24.16.0. The archive filename still says 2.6.0. All 210 entries passed the package checks. Each builder receives only the generated brief for its ID and the extracted skill, plus the matched source folder where applicable. One fresh Codex context per attempt, GPT-6.3 Astra with persistent reasoning. First handoffs are preserved without design fixes. Only infrastructure interruptions qualify for another attempt.
+
+Review uses loopback HTTP beneath `sites/ID/`, fresh isolated Chrome contexts and local demo data. JPEGs are captured at 1× after assets settle. Desktop is 1440 × 900 and phone is 390 × 844. Three consecutive interaction frames are separate from the five comparison views. Check the per-ID evidence for actual coverage.
+
+The briefs, generated gallery and relevant skill material are covered by the [Taste Skill MIT notice](LICENSE-Taste-Skill.txt). See each site's credits and input notices for asset attribution, modifications and separate licences. No blanket licence is implied for third-party works. The three matched sets are illustrative samples. One build per wording cannot establish a general ranking.
+
+Private working state, agent folders, credentials, dependencies, browser data and workflows are excluded. Any other omissions are recorded by ID. The gallery comes from the generator's UTF-8 stdout, with missing views and unavailable sites labelled.
