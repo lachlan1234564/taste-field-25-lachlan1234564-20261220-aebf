@@ -1,0 +1,88 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
+import { chromium } from 'playwright-core'
+import { serve } from './http.mjs'
+import { sizes,results,admin,settle } from './browser.mjs'
+const file=rel=>path.join(results,rel)
+const all=JSON.parse(fs.readFileSync(file('manifest.json'),'utf8'))
+const skill='c3f24d92206b4e84deb523789c72688c9a051e5c'
+assert.equal(all.skill.sha,skill)
+assert.equal(all.sites.length,25)
+assert.equal(new Set(all.sites.map(x=>x.id)).size,25)
+const matches={}
+let n=0
+for(const [name,expected] of Object.entries(all.reviewToolsSHA256||{})){
+ assert.equal(createHash('sha256').update(fs.readFileSync(file(name))).digest('hex'),expected,name)
+ n++
+}
+assert.equal(all.sites.filter(x=>x.status==='complete').reduce((sum,x)=>sum+x.subpages.length,0),all.completeSubpages)
+assert.equal(all.sites.reduce((sum,x)=>sum+['home','middle','end','inside','phone'].filter(k=>x.links[k]).length,0),all.views)
+for(const entry of all.sites){
+ assert(['complete','incomplete','failed','unstarted'].includes(entry.status))
+ assert.equal(entry.skillSHA,skill)
+ for(const [key,digest] of Object.entries(entry.hashes)){
+  assert(fs.existsSync(file(key)),key)
+  assert.equal(createHash('sha256').update(fs.readFileSync(file(key))).digest('hex'),digest,key)
+  n++
+ }
+ if(entry.status==='complete'){
+  assert(entry.subpages.length>=2,entry.id+' subpage count')
+  for(const rel of [entry.links.website,...entry.subpages])assert(fs.existsSync(file(rel.split(/[?#]/)[0])),rel)
+  assert(entry.checks.checks?.length===2,entry.id+' missing viewport')
+  for(const test of entry.checks.checks)assert.equal(test.task,'passed')
+  assert.deepEqual(entry.checks,JSON.parse(fs.readFileSync(file(entry.links.proof+'checks.json'),'utf8')))
+  assert.equal(entry.briefSHA256,entry.hashes[entry.links.brief],entry.id+' brief')
+  for(const [input,sha] of Object.entries(entry.inputs))assert.equal(sha,entry.hashes[entry.links.source+'inputs/'+input],entry.id+' input '+input)
+  for(const [name,view] of Object.entries(entry.checks.views)){
+   assert.equal(view.sha256,entry.hashes[entry.links[name]],entry.id+' '+name)
+   assert.equal(view.scale,1)
+  }
+ }
+ if(entry.prescribedSeed&&Object.keys(entry.inputs).length){
+  if(matches[entry.prescribedSeed])assert.deepEqual(entry.inputs,matches[entry.prescribedSeed])
+  else matches[entry.prescribedSeed]=entry.inputs
+ }
+}
+const srv=await serve(results)
+const browser=await chromium.launch({channel:'chrome',headless:true})
+try{
+ for(const viewport of sizes){
+  const page=await browser.newPage({viewport,deviceScaleFactor:1})
+  const errors=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())})
+  await page.goto(srv.origin+'/',{waitUntil:'domcontentloaded'})
+  await settle(page,180)
+  assert.equal(await page.locator('article').count(),25)
+  assert.equal(await page.locator('input[name=view]:checked').getAttribute('value'),'middle')
+  assert.equal(await page.locator('article .middle:visible').count(),25)
+  const allLinks=await page.locator('a').evaluateAll(as=>as.map(a=>a.getAttribute('href')))
+  assert.equal(allLinks.length,all.views+all.sites.filter(x=>x.links.website).length)
+  for(const href of new Set(allLinks)){
+   assert(href&&!href.includes('..')&&!href.includes(':'),href)
+   const r=await fetch(srv.origin+'/'+href,{method:'HEAD'})
+   assert.equal(r.status,200,href)
+  }
+  for(const view of ['middle','home','end','inside','phone']){
+   await page.locator('label:has(input[value="'+view+'"])').click()
+   assert.equal(await page.locator('article .'+view+':visible').count(),25)
+   const sizes=await page.locator('img:visible').evaluateAll(async imgs=>{for(const img of imgs)img.loading='eager';await Promise.all(imgs.map(img=>img.decode()));return imgs.map(i=>[i.naturalWidth,i.naturalHeight])})
+   for(const s of sizes)assert.deepEqual(s,view==='phone'?[390,844]:[1440,900])
+   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),view+' overflow')
+  }
+  for(const group of ['extract','shop','lake','all']){
+   await page.locator('label:has(input[value="'+group+'"])').click()
+   assert.equal(await page.locator('article:visible').count(),group==='all'?25:3)
+  }
+  assert.deepEqual(errors,[])
+  console.log(viewport.width+'px OK. All gallery modes, group filters, '+allLinks.length+' local links, image decodes and dimensions.')
+  await page.close()
+ }
+ console.log('Files checked',n,'Counts',all.counts,'views',all.views,'complete subpages',all.completeSubpages)
+}finally{
+ srv.close()
+ await Promise.race([browser.close(),new Promise(resolve=>setTimeout(resolve,12500).unref())])
+}
+process.exit(0)

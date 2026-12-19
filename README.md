@@ -20,7 +20,7 @@ Open [the gallery](http://127.0.0.1:8000/) in that browser. The initial view com
 
 ## Reading the evidence
 
-The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded draws, file SHA-256 digests, page paths, checks, errors and omissions. A complete site needs a home page, at least two distinct reachable subpages and a working main task at both widths. Incomplete covers partial handoffs and gaps in the required workflow or verification. Failed means an attempt yielded no usable site. Unstarted means no builder ran. An imperfection in a secondary check is reported separately.
+The [independent review scripts](review/README.md) document the exact browser actions and support local replay. The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded draws, file SHA-256 digests, page paths, checks, errors and omissions. A complete site needs a home page, at least two distinct reachable subpages and a working main task at both widths. Incomplete covers partial handoffs and gaps in the required workflow or verification. Failed means an attempt yielded no usable site. Unstarted means no builder ran. An imperfection in a secondary check is reported separately.
 
 | ID | Status | Website | Materials | Captures and checks |
 | --- | --- | --- | --- | --- |

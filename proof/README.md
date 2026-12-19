@@ -6,49 +6,49 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 [![Site 01, middle section](01/middle.jpg)](01/middle.jpg)
 
-[Middle](01/middle.jpg) · [Home](01/home.jpg) · [End](01/end.jpg) · [Inside](01/inside.jpg) · [Phone](01/phone.jpg) · Frames [1](01/interaction-1.jpg) / [2](01/interaction-2.jpg) / [3](01/interaction-3.jpg) · [Checks](01/checks.json) · [Files](../sites/01/) · [Brief](../source/01/brief.txt)
+[Middle](01/middle.jpg) · [Home](01/home.jpg) · [End](01/end.jpg) · [Inside](01/inside.jpg) · [Phone](01/phone.jpg) · Frames [1](01/interaction-1.jpg) / [2](01/interaction-2.jpg) / [3](01/interaction-3.jpg) · [Checks](01/checks.json) · [Scenario](../review/cases/01.mjs) · [Files](../sites/01/) · [Brief](../source/01/brief.txt)
 
 ## 02 · complete
 
 [![Site 02, middle section](02/middle.jpg)](02/middle.jpg)
 
-[Middle](02/middle.jpg) · [Home](02/home.jpg) · [End](02/end.jpg) · [Inside](02/inside.jpg) · [Phone](02/phone.jpg) · Frames [1](02/interaction-1.jpg) / [2](02/interaction-2.jpg) / [3](02/interaction-3.jpg) · [Checks](02/checks.json) · [Files](../sites/02/) · [Brief](../source/02/brief.txt)
+[Middle](02/middle.jpg) · [Home](02/home.jpg) · [End](02/end.jpg) · [Inside](02/inside.jpg) · [Phone](02/phone.jpg) · Frames [1](02/interaction-1.jpg) / [2](02/interaction-2.jpg) / [3](02/interaction-3.jpg) · [Checks](02/checks.json) · [Scenario](../review/cases/02.mjs) · [Files](../sites/02/) · [Brief](../source/02/brief.txt)
 
 ## 03 · complete
 
 [![Site 03, middle section](03/middle.jpg)](03/middle.jpg)
 
-[Middle](03/middle.jpg) · [Home](03/home.jpg) · [End](03/end.jpg) · [Inside](03/inside.jpg) · [Phone](03/phone.jpg) · Frames [1](03/interaction-1.jpg) / [2](03/interaction-2.jpg) / [3](03/interaction-3.jpg) · [Checks](03/checks.json) · [Files](../sites/03/) · [Brief](../source/03/brief.txt)
+[Middle](03/middle.jpg) · [Home](03/home.jpg) · [End](03/end.jpg) · [Inside](03/inside.jpg) · [Phone](03/phone.jpg) · Frames [1](03/interaction-1.jpg) / [2](03/interaction-2.jpg) / [3](03/interaction-3.jpg) · [Checks](03/checks.json) · [Scenario](../review/cases/03.mjs) · [Files](../sites/03/) · [Brief](../source/03/brief.txt)
 
 ## 04 · complete
 
 [![Site 04, middle section](04/middle.jpg)](04/middle.jpg)
 
-[Middle](04/middle.jpg) · [Home](04/home.jpg) · [End](04/end.jpg) · [Inside](04/inside.jpg) · [Phone](04/phone.jpg) · Frames [1](04/interaction-1.jpg) / [2](04/interaction-2.jpg) / [3](04/interaction-3.jpg) · [Checks](04/checks.json) · [Files](../sites/04/) · [Brief](../source/04/brief.txt)
+[Middle](04/middle.jpg) · [Home](04/home.jpg) · [End](04/end.jpg) · [Inside](04/inside.jpg) · [Phone](04/phone.jpg) · Frames [1](04/interaction-1.jpg) / [2](04/interaction-2.jpg) / [3](04/interaction-3.jpg) · [Checks](04/checks.json) · [Scenario](../review/cases/04.mjs) · [Files](../sites/04/) · [Brief](../source/04/brief.txt)
 
 ## 05 · complete
 
 [![Site 05, middle section](05/middle.jpg)](05/middle.jpg)
 
-[Middle](05/middle.jpg) · [Home](05/home.jpg) · [End](05/end.jpg) · [Inside](05/inside.jpg) · [Phone](05/phone.jpg) · Frames [1](05/interaction-1.jpg) / [2](05/interaction-2.jpg) / [3](05/interaction-3.jpg) · [Checks](05/checks.json) · [Files](../sites/05/) · [Brief](../source/05/brief.txt)
+[Middle](05/middle.jpg) · [Home](05/home.jpg) · [End](05/end.jpg) · [Inside](05/inside.jpg) · [Phone](05/phone.jpg) · Frames [1](05/interaction-1.jpg) / [2](05/interaction-2.jpg) / [3](05/interaction-3.jpg) · [Checks](05/checks.json) · [Scenario](../review/cases/05.mjs) · [Files](../sites/05/) · [Brief](../source/05/brief.txt)
 
 ## 06 · complete
 
 [![Site 06, middle section](06/middle.jpg)](06/middle.jpg)
 
-[Middle](06/middle.jpg) · [Home](06/home.jpg) · [End](06/end.jpg) · [Inside](06/inside.jpg) · [Phone](06/phone.jpg) · Frames [1](06/interaction-1.jpg) / [2](06/interaction-2.jpg) / [3](06/interaction-3.jpg) · [Checks](06/checks.json) · [Files](../sites/06/) · [Brief](../source/06/brief.txt)
+[Middle](06/middle.jpg) · [Home](06/home.jpg) · [End](06/end.jpg) · [Inside](06/inside.jpg) · [Phone](06/phone.jpg) · Frames [1](06/interaction-1.jpg) / [2](06/interaction-2.jpg) / [3](06/interaction-3.jpg) · [Checks](06/checks.json) · [Scenario](../review/cases/06.mjs) · [Files](../sites/06/) · [Brief](../source/06/brief.txt)
 
 ## 07 · complete
 
 [![Site 07, middle section](07/middle.jpg)](07/middle.jpg)
 
-[Middle](07/middle.jpg) · [Home](07/home.jpg) · [End](07/end.jpg) · [Inside](07/inside.jpg) · [Phone](07/phone.jpg) · Frames [1](07/interaction-1.jpg) / [2](07/interaction-2.jpg) / [3](07/interaction-3.jpg) · [Checks](07/checks.json) · [Files](../sites/07/) · [Brief](../source/07/brief.txt)
+[Middle](07/middle.jpg) · [Home](07/home.jpg) · [End](07/end.jpg) · [Inside](07/inside.jpg) · [Phone](07/phone.jpg) · Frames [1](07/interaction-1.jpg) / [2](07/interaction-2.jpg) / [3](07/interaction-3.jpg) · [Checks](07/checks.json) · [Scenario](../review/cases/07.mjs) · [Files](../sites/07/) · [Brief](../source/07/brief.txt)
 
 ## 08 · complete
 
 [![Site 08, middle section](08/middle.jpg)](08/middle.jpg)
 
-[Middle](08/middle.jpg) · [Home](08/home.jpg) · [End](08/end.jpg) · [Inside](08/inside.jpg) · [Phone](08/phone.jpg) · Frames [1](08/interaction-1.jpg) / [2](08/interaction-2.jpg) / [3](08/interaction-3.jpg) · [Checks](08/checks.json) · [Files](../sites/08/) · [Brief](../source/08/brief.txt)
+[Middle](08/middle.jpg) · [Home](08/home.jpg) · [End](08/end.jpg) · [Inside](08/inside.jpg) · [Phone](08/phone.jpg) · Frames [1](08/interaction-1.jpg) / [2](08/interaction-2.jpg) / [3](08/interaction-3.jpg) · [Checks](08/checks.json) · [Scenario](../review/cases/08.mjs) · [Files](../sites/08/) · [Brief](../source/08/brief.txt)
 
 ## 09 · incomplete
 

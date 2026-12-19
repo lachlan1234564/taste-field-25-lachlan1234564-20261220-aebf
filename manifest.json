@@ -65,6 +65,7 @@
         "sites": "sites/01/",
         "source": "source/01/",
         "proof": "proof/01/",
+        "scenario": "review/cases/01.mjs",
         "website": "sites/01/index.html",
         "brief": "source/01/brief.txt",
         "home": "proof/01/home.jpg",
@@ -1080,7 +1081,8 @@
         "proof/01/interaction-2.jpg": "63c02810db423e0a4c52cb31c5b91ccb323d1d5b9f0e7285380bdb3608dca981",
         "proof/01/interaction-3.jpg": "9cf8bf8eedfccc018226341e966cc0f5d5d0e38dbfb9ac3bc286198c39fe8e7d",
         "proof/01/middle.jpg": "b71505ac88825d2f062b9c15bf52bcf862149fd0a87e88d3579fc2f72f4e5be3",
-        "proof/01/phone.jpg": "48a98994d1cbdbf9eaf7de882ee17b334da73939e976b17b2d863efd6718037c"
+        "proof/01/phone.jpg": "48a98994d1cbdbf9eaf7de882ee17b334da73939e976b17b2d863efd6718037c",
+        "review/cases/01.mjs": "0f01b3dd7d9025f7e58141fa621a740fb411159b3a3eb1e621606df7b7aae85b"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. No command targeting the extra folder was found in the available early log. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
@@ -1131,6 +1133,7 @@
         "sites": "sites/02/",
         "source": "source/02/",
         "proof": "proof/02/",
+        "scenario": "review/cases/02.mjs",
         "website": "sites/02/index.html",
         "brief": "source/02/brief.txt",
         "home": "proof/02/home.jpg",
@@ -2131,7 +2134,8 @@
         "proof/02/interaction-2.jpg": "43d8e3bee1b376aea6f99aa09596cea07725abe68f668268fd77da459d0ec4b7",
         "proof/02/interaction-3.jpg": "f87a42fb7b3976b3fde733cd9d303e357ac33bc46839c1157484a8fefd26cc16",
         "proof/02/middle.jpg": "488a56e377a6e111d9906cd916f94a25f0bb4bfb02c25512375ee8aaf8af1fda",
-        "proof/02/phone.jpg": "aeff2db3b883b1d51732bb6669303e666bd62d8513a5c7de0cd118b67fe91ac9"
+        "proof/02/phone.jpg": "aeff2db3b883b1d51732bb6669303e666bd62d8513a5c7de0cd118b67fe91ac9",
+        "review/cases/02.mjs": "dcba472153c41e2e5487c58c9ff56252f769b513aab9093028c6523d657b8f68"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
@@ -2221,6 +2225,7 @@
         "sites": "sites/03/",
         "source": "source/03/",
         "proof": "proof/03/",
+        "scenario": "review/cases/03.mjs",
         "website": "sites/03/index.html",
         "brief": "source/03/brief.txt",
         "home": "proof/03/home.jpg",
@@ -3297,7 +3302,8 @@
         "proof/03/interaction-2.jpg": "6504361dab28f88416dc23b031f77e2446b68639b65bffffa512a580e4d6c805",
         "proof/03/interaction-3.jpg": "9e35a948b6bfc9ec2cb2729ad9bda0937baa4de5693de93fc370bf710a1f94e0",
         "proof/03/middle.jpg": "6ab1d57b41a09fbc97e1b50dae42d8653126a06769ce2de43803cf22f465d739",
-        "proof/03/phone.jpg": "588b964b042b0ae2979427ece8f4e0670d2e8193bd6f5030430598d6eef90b64"
+        "proof/03/phone.jpg": "588b964b042b0ae2979427ece8f4e0670d2e8193bd6f5030430598d6eef90b64",
+        "review/cases/03.mjs": "55f505c3c9159210c8d5394792dd7e782571632593c8b0a5db6fbab8dfa1c2e9"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a shallow file listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
@@ -3364,6 +3370,7 @@
         "sites": "sites/04/",
         "source": "source/04/",
         "proof": "proof/04/",
+        "scenario": "review/cases/04.mjs",
         "website": "sites/04/index.html",
         "brief": "source/04/brief.txt",
         "home": "proof/04/home.jpg",
@@ -4326,7 +4333,8 @@
         "proof/04/interaction-2.jpg": "26311d9e94815521030d41b2a73ee415c54a450a13d626af24223158ef058036",
         "proof/04/interaction-3.jpg": "8535142256a03241adf2c8d513962a5b37b3ca3c0a1409d08e63b050a105596a",
         "proof/04/middle.jpg": "961f2ee64622cda50c8823fb727e0083b5e46a0bc759d0839f13f9595ff4fc87",
-        "proof/04/phone.jpg": "8ed4d6b5d4d884d0d451e5c4ba309a0b2fded80da91699e7cf7c9b8aed046e6b"
+        "proof/04/phone.jpg": "8ed4d6b5d4d884d0d451e5c4ba309a0b2fded80da91699e7cf7c9b8aed046e6b",
+        "review/cases/04.mjs": "c597fdd0242d8688ddce94bbc13afd767f9e93c64b0264b2a6c7d90b39400864"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
       "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
@@ -4379,6 +4387,7 @@
         "sites": "sites/05/",
         "source": "source/05/",
         "proof": "proof/05/",
+        "scenario": "review/cases/05.mjs",
         "website": "sites/05/index.html",
         "brief": "source/05/brief.txt",
         "home": "proof/05/home.jpg",
@@ -5217,7 +5226,8 @@
         "proof/05/interaction-2.jpg": "d91cf688807e2bd458d1599b888c558c8515f7eada72e95ffcfef0a88dc83cea",
         "proof/05/interaction-3.jpg": "d91cf688807e2bd458d1599b888c558c8515f7eada72e95ffcfef0a88dc83cea",
         "proof/05/middle.jpg": "91237bd33786088b9576c345e2afd457ae9d388d4521d916c7fa98f4fd22f412",
-        "proof/05/phone.jpg": "dcba01f6f1965a1db13754f1605862bfcf2b4002cbfdd4aab5f5c8eaeb354ee4"
+        "proof/05/phone.jpg": "dcba01f6f1965a1db13754f1605862bfcf2b4002cbfdd4aab5f5c8eaeb354ee4",
+        "review/cases/05.mjs": "20ce0801d6243bc484ef2943c051372a603e550037d6cb8011767da1650e8d34"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T15:09:37+00:00",
@@ -5265,6 +5275,7 @@
         "sites": "sites/06/",
         "source": "source/06/",
         "proof": "proof/06/",
+        "scenario": "review/cases/06.mjs",
         "website": "sites/06/index.html",
         "brief": "source/06/brief.txt",
         "home": "proof/06/home.jpg",
@@ -6207,7 +6218,8 @@
         "proof/06/interaction-2.jpg": "308302a6b5a252902aad19ef63d8d16d85f48f150b081259b6424db58d1a9b8a",
         "proof/06/interaction-3.jpg": "552df0913070e19185df94c16472d548e1c639578f2956864b488736e62a4f73",
         "proof/06/middle.jpg": "359d0348acf4f652f73db10fc74ac8ccbc572b34176bffb182618f5abfc384c7",
-        "proof/06/phone.jpg": "c7ee16f3cbc07267b59eb72d3382fe4df61ff01f211caaa57e87bf04eb2e1788"
+        "proof/06/phone.jpg": "c7ee16f3cbc07267b59eb72d3382fe4df61ff01f211caaa57e87bf04eb2e1788",
+        "review/cases/06.mjs": "e4db4848200b8d1da733139dee5149128cf7fdd9f09e76c5ee3983fb00d1a12c"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T15:25:21+00:00",
@@ -6264,6 +6276,7 @@
         "sites": "sites/07/",
         "source": "source/07/",
         "proof": "proof/07/",
+        "scenario": "review/cases/07.mjs",
         "website": "sites/07/index.html",
         "brief": "source/07/brief.txt",
         "home": "proof/07/home.jpg",
@@ -7224,7 +7237,8 @@
         "proof/07/interaction-2.jpg": "a4e2136dc788e87855bdcfe9386c932cefb4b3ea94a52378095ba1bb95847f4e",
         "proof/07/interaction-3.jpg": "a4e2136dc788e87855bdcfe9386c932cefb4b3ea94a52378095ba1bb95847f4e",
         "proof/07/middle.jpg": "803d508da6f83ada11976cebaf88f42ce7ccdea266f0f1645faac49dae1865f9",
-        "proof/07/phone.jpg": "6e472e94e449d44ec69143412448489bbdb8d6adea7701198f258ae4ef5067e7"
+        "proof/07/phone.jpg": "6e472e94e449d44ec69143412448489bbdb8d6adea7701198f258ae4ef5067e7",
+        "review/cases/07.mjs": "d2d96b49f851f9bf412eea7bae4436cd7c95836aef68b27d9279c5549bc9106f"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T15:14:51+00:00",
@@ -7273,6 +7287,7 @@
         "sites": "sites/08/",
         "source": "source/08/",
         "proof": "proof/08/",
+        "scenario": "review/cases/08.mjs",
         "website": "sites/08/index.html",
         "brief": "source/08/brief.txt",
         "home": "proof/08/home.jpg",
@@ -8275,7 +8290,8 @@
         "proof/08/interaction-2.jpg": "35c06af570921a08603a04656c6e21fbe3adb6140715d4301486d64131b39d3e",
         "proof/08/interaction-3.jpg": "97f65622b48041c5c60a7bd027ae8c56df08be48b0e5d3b6d91b09674b85bb1e",
         "proof/08/middle.jpg": "72daad4fea479d7af1ccc8f0ae12bd7c8019e0c95ca48f784aaf6ac59af2c74f",
-        "proof/08/phone.jpg": "37079250a81229688af2f1b592c15c23d68749521a22f85f425637faa74ccbee"
+        "proof/08/phone.jpg": "37079250a81229688af2f1b592c15c23d68749521a22f85f425637faa74ccbee",
+        "review/cases/08.mjs": "ce0c0187036c1b58fa285dd1a2575d44a25531fa7e76c78f85d4ddee0c30c817"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T15:27:01+00:00",
@@ -8828,5 +8844,12 @@
       ],
       "hashes": {}
     }
-  ]
+  ],
+  "reviewToolsSHA256": {
+    "review/README.md": "dd4e5a9452bd2c2480e2ecf443c8ba81f8b9ed3846fc331314a9969f6fd985d6",
+    "review/audit.mjs": "85cdd727a9535966ac7882bc8fec41727487e4543172afad9efbc5e9c547dfb1",
+    "review/browser.mjs": "7c6ecd42b0b36cfe5eb8cfac50e734f755b716f87df8969f4254d036e9ca1f7e",
+    "review/http.mjs": "7a53ab557001583dee44a4f2fa0d9eb570ef5f7623bace01c30ff0ca913b8e22",
+    "review/replay.mjs": "db7ed6a6ff5b271f1def0b9081c7db87edaeb0502ac57c73dc253c153041c963"
+  }
 }
