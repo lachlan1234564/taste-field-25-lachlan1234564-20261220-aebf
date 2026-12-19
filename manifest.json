@@ -30,12 +30,12 @@
  "status": "Fieldwork is in progress.",
  "counts": {
   "unstarted": 0,
-  "incomplete": 1,
+  "incomplete": 0,
   "failed": 0,
-  "complete": 24
+  "complete": 25
  },
- "completeSubpages": 85,
- "views": 120,
+ "completeSubpages": 87,
+ "views": 125,
  "sites": [
   {
    "id": "01",
@@ -25689,7 +25689,7 @@
   },
   {
    "id": "24",
-   "status": "incomplete",
+   "status": "complete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -25705,26 +25705,916 @@
    "links": {
     "sites": "sites/24/",
     "source": "source/24/",
+    "proof": "proof/24/",
+    "scenario": "review/cases/24.mjs",
     "website": "sites/24/index.html",
-    "brief": "source/24/brief.txt"
+    "brief": "source/24/brief.txt",
+    "home": "proof/24/home.jpg",
+    "middle": "proof/24/middle.jpg",
+    "end": "proof/24/end.jpg",
+    "phone": "proof/24/phone.jpg",
+    "inside": "proof/24/inside.jpg",
+    "interaction": [
+     "proof/24/interaction-1.jpg",
+     "proof/24/interaction-2.jpg",
+     "proof/24/interaction-3.jpg"
+    ]
    },
    "subpages": [
     "sites/24/editor.html",
     "sites/24/export.html"
    ],
    "checks": {
-    "independentReview": "pending"
+    "id": "24",
+    "browser": "Chrome 159.0.8154.108",
+    "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+    "date": "2026-12-19T19:07:16.611Z",
+    "views": {
+     "home": {
+      "path": "home.jpg",
+      "url": "/sites/24/index.html",
+      "title": "The Lighthouse · Passage",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 106,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.92,
+      "activeAnimations": 0,
+      "sha256": "afc245d1ebebc547b378ff2995cf15e663687ad0e40a1704e0db5f4effdb9317"
+     },
+     "end": {
+      "path": "end.jpg",
+      "url": "/sites/24/index.html",
+      "title": "The Lighthouse · Passage",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 106,
+      "maxScroll": 106,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.92,
+      "activeAnimations": 0,
+      "sha256": "a8bc72894637cc54f24463b70290480c8b1d8115cccf05da9b163b2256a3aec8"
+     },
+     "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/24/index.html",
+      "title": "The Lighthouse · Passage",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 53,
+      "maxScroll": 106,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.92,
+      "activeAnimations": 0,
+      "sha256": "eb2e8d729d15066169b7bbbc25edaee644485b993f565290f7d6ade5798a02e0"
+     },
+     "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/24/editor.html?project=coast",
+      "title": "The Lighthouse · Caption editor · Passage",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 1,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14.4,
+      "activeAnimations": 0,
+      "sha256": "31f8bb93f8e3b39834f35e99309e1850c1b465bc3faa2cda227802f22cda0649"
+     },
+     "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/24/index.html",
+      "title": "The Lighthouse · Passage",
+      "viewport": [
+       390,
+       844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 50,
+      "maxScroll": 100,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.568,
+      "activeAnimations": 0,
+      "sha256": "5abcf44b925e6f4d9b0d437ebaaec793d5a33b57bab32f12bf55fe4b5c1c79f6"
+     }
+    },
+    "interaction": {
+     "label": "Replace the second caption and update the clip preview",
+     "from": "/sites/24/editor.html?project=coast",
+     "to": "/sites/24/editor.html?project=coast",
+     "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+     ],
+     "sequence": "Immediately before input, after the action, then after the view settles."
+    },
+    "checks": [
+     {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Eight original Lighthouse captions",
+        "evidence": [
+         "At first light, the coast is quiet.",
+         "I take the narrow path up to the lighthouse.",
+         "A small sailboat slips out of the harbor.",
+         "Two gulls follow it out to sea.",
+         "By the time I reach the lantern room,",
+         "the sun is clear of the hills.",
+         "I switch off the light and open a window.",
+         "From here, I can hear the whole town wake up."
+        ],
+        "url": "/sites/24/index.html"
+       },
+       {
+        "action": "Keyboard starts playback and pause retains position",
+        "evidence": {
+         "ms": 452,
+         "playing": false
+        },
+        "url": "/sites/24/index.html"
+       },
+       {
+        "action": "The same caption opens in the editor",
+        "evidence": "I take the narrow path up to the lighthouse.",
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Replace the second caption and update the clip preview",
+        "evidence": "/sites/24/editor.html?project=coast",
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Preview follows the text edit",
+        "evidence": "I follow the path to the lighthouse.",
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Undo restores the unedited sentence",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Redo restores the corrected sentence",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "The new interval fits between its neighbours",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Reload keeps the edit and both timestamps",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Playing the edited interval shows the new line",
+        "evidence": {
+         "ms": 4142,
+         "caption": "I follow the path to the lighthouse."
+        },
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Preview includes both revised times and the caption",
+        "evidence": true,
+        "url": "/sites/24/export.html?project=coast"
+       },
+       {
+        "action": "Download name, UTF-8 header and byte count match the export",
+        "evidence": {
+         "file": "coast-revised.vtt",
+         "size": 576,
+         "sha256": "26893c559ebaf699f793b4ee3d8bde9bbb85bebb57d4fe15919bd517ba66ab50"
+        },
+        "url": "/sites/24/export.html?project=coast"
+       },
+       {
+        "action": "Chrome parsed all eight cues with matching text, order and corrected timing",
+        "evidence": [
+         {
+          "id": "1",
+          "start": 0,
+          "end": 3400,
+          "text": "At first light, the coast is quiet."
+         },
+         {
+          "id": "2",
+          "start": 3850,
+          "end": 6450,
+          "text": "I follow the path to the lighthouse."
+         },
+         {
+          "id": "3",
+          "start": 6900,
+          "end": 10400,
+          "text": "A small sailboat slips out of the harbor."
+         },
+         {
+          "id": "4",
+          "start": 10400,
+          "end": 13600,
+          "text": "Two gulls follow it out to sea."
+         },
+         {
+          "id": "5",
+          "start": 13600,
+          "end": 17300,
+          "text": "By the time I reach the lantern room,"
+         },
+         {
+          "id": "6",
+          "start": 17300,
+          "end": 20700,
+          "text": "the sun is clear of the hills."
+         },
+         {
+          "id": "7",
+          "start": 20700,
+          "end": 24200,
+          "text": "I switch off the light and open a window."
+         },
+         {
+          "id": "8",
+          "start": 24200,
+          "end": 28000,
+          "text": "From here, I can hear the whole town wake up."
+         }
+        ],
+        "url": "/sites/24/export.html?project=coast"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/24/export.html?project=coast",
+         "after": "/sites/24/editor.html?project=coast",
+         "ok": true
+        },
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Back from export preserves the corrected caption",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/24/index.html",
+        "title": "The Lighthouse · Passage",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 106,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.92,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/24/index.html",
+        "title": "The Lighthouse · Passage",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 53,
+        "maxScroll": 106,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.92,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/24/editor.html?project=coast",
+        "title": "The Lighthouse · Caption editor · Passage",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.4,
+        "activeAnimations": 0
+       },
+       {
+        "label": "VTT export",
+        "url": "/sites/24/export.html?project=coast",
+        "title": "Export The Lighthouse · Passage",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 0,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.208,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/24/editor.html?project=coast",
+        "title": "The Lighthouse · Caption editor · Passage",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14.4,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/24/index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/24/editor.html?project=coast",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/24/export.html?project=coast",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "selectableText": {
+       "characters": 35,
+       "userSelect": "auto"
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/24/index.html"
+      },
+      "download": {
+       "file": "coast-revised.vtt",
+       "size": 576,
+       "sha256": "26893c559ebaf699f793b4ee3d8bde9bbb85bebb57d4fe15919bd517ba66ab50",
+       "webvtt": "WEBVTT\n\n1\n00:00:00.000 --> 00:00:03.400\nAt first light, the coast is quiet.\n\n2\n00:00:03.850 --> 00:00:06.450\nI follow the path to the lighthouse.\n\n3\n00:00:06.900 --> 00:00:10.400\nA small sailboat slips out of the harbor.\n\n4\n00:00:10.400 --> 00:00:13.600\nTwo gulls follow it out to sea.\n\n5\n00:00:13.600 --> 00:00:17.300\nBy the time I reach the lantern room,\n\n6\n00:00:17.300 --> 00:00:20.700\nthe sun is clear of the hills.\n\n7\n00:00:20.700 --> 00:00:24.200\nI switch off the light and open a window.\n\n8\n00:00:24.200 --> 00:00:28.000\nFrom here, I can hear the whole town wake up.\n\n"
+      },
+      "back": {
+       "before": "/sites/24/export.html?project=coast",
+       "after": "/sites/24/editor.html?project=coast",
+       "ok": true
+      },
+      "changedChoice": {
+       "from": "I take the narrow path up to the lighthouse.",
+       "to": "I follow the path to the lighthouse.",
+       "startMs": 3850,
+       "endMs": 6450
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to project",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Passage projects",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Projects",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Editor",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Projects"
+      }
+     },
+     {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Eight original Lighthouse captions",
+        "evidence": [
+         "At first light, the coast is quiet.",
+         "I take the narrow path up to the lighthouse.",
+         "A small sailboat slips out of the harbor.",
+         "Two gulls follow it out to sea.",
+         "By the time I reach the lantern room,",
+         "the sun is clear of the hills.",
+         "I switch off the light and open a window.",
+         "From here, I can hear the whole town wake up."
+        ],
+        "url": "/sites/24/index.html"
+       },
+       {
+        "action": "Keyboard starts playback and pause retains position",
+        "evidence": {
+         "ms": 446,
+         "playing": false
+        },
+        "url": "/sites/24/index.html"
+       },
+       {
+        "action": "The same caption opens in the editor",
+        "evidence": "I take the narrow path up to the lighthouse.",
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Replace the second caption and update the clip preview",
+        "evidence": "/sites/24/editor.html?project=coast",
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Preview follows the text edit",
+        "evidence": "I follow the path to the lighthouse.",
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Undo restores the unedited sentence",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Redo restores the corrected sentence",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "The new interval fits between its neighbours",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Reload keeps the edit and both timestamps",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Playing the edited interval shows the new line",
+        "evidence": {
+         "ms": 4140,
+         "caption": "I follow the path to the lighthouse."
+        },
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Preview includes both revised times and the caption",
+        "evidence": true,
+        "url": "/sites/24/export.html?project=coast"
+       },
+       {
+        "action": "Download name, UTF-8 header and byte count match the export",
+        "evidence": {
+         "file": "coast-revised.vtt",
+         "size": 576,
+         "sha256": "26893c559ebaf699f793b4ee3d8bde9bbb85bebb57d4fe15919bd517ba66ab50"
+        },
+        "url": "/sites/24/export.html?project=coast"
+       },
+       {
+        "action": "Chrome parsed all eight cues with matching text, order and corrected timing",
+        "evidence": [
+         {
+          "id": "1",
+          "start": 0,
+          "end": 3400,
+          "text": "At first light, the coast is quiet."
+         },
+         {
+          "id": "2",
+          "start": 3850,
+          "end": 6450,
+          "text": "I follow the path to the lighthouse."
+         },
+         {
+          "id": "3",
+          "start": 6900,
+          "end": 10400,
+          "text": "A small sailboat slips out of the harbor."
+         },
+         {
+          "id": "4",
+          "start": 10400,
+          "end": 13600,
+          "text": "Two gulls follow it out to sea."
+         },
+         {
+          "id": "5",
+          "start": 13600,
+          "end": 17300,
+          "text": "By the time I reach the lantern room,"
+         },
+         {
+          "id": "6",
+          "start": 17300,
+          "end": 20700,
+          "text": "the sun is clear of the hills."
+         },
+         {
+          "id": "7",
+          "start": 20700,
+          "end": 24200,
+          "text": "I switch off the light and open a window."
+         },
+         {
+          "id": "8",
+          "start": 24200,
+          "end": 28000,
+          "text": "From here, I can hear the whole town wake up."
+         }
+        ],
+        "url": "/sites/24/export.html?project=coast"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/24/export.html?project=coast",
+         "after": "/sites/24/editor.html?project=coast",
+         "ok": true
+        },
+        "url": "/sites/24/editor.html?project=coast"
+       },
+       {
+        "action": "Back from export preserves the corrected caption",
+        "evidence": true,
+        "url": "/sites/24/editor.html?project=coast"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/24/index.html",
+        "title": "The Lighthouse · Passage",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 100,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.568,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/24/index.html",
+        "title": "The Lighthouse · Passage",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 50,
+        "maxScroll": 100,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.568,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/24/editor.html?project=coast",
+        "title": "The Lighthouse · Caption editor · Passage",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 629,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "VTT export",
+        "url": "/sites/24/export.html?project=coast",
+        "title": "Export The Lighthouse · Passage",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 412,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.68,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/24/editor.html?project=coast",
+        "title": "The Lighthouse · Caption editor · Passage",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 604,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.04,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/24/index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/24/editor.html?project=coast",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/24/export.html?project=coast",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "selectableText": {
+       "characters": 35,
+       "userSelect": "auto"
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/24/index.html"
+      },
+      "download": {
+       "file": "coast-revised.vtt",
+       "size": 576,
+       "sha256": "26893c559ebaf699f793b4ee3d8bde9bbb85bebb57d4fe15919bd517ba66ab50",
+       "webvtt": "WEBVTT\n\n1\n00:00:00.000 --> 00:00:03.400\nAt first light, the coast is quiet.\n\n2\n00:00:03.850 --> 00:00:06.450\nI follow the path to the lighthouse.\n\n3\n00:00:06.900 --> 00:00:10.400\nA small sailboat slips out of the harbor.\n\n4\n00:00:10.400 --> 00:00:13.600\nTwo gulls follow it out to sea.\n\n5\n00:00:13.600 --> 00:00:17.300\nBy the time I reach the lantern room,\n\n6\n00:00:17.300 --> 00:00:20.700\nthe sun is clear of the hills.\n\n7\n00:00:20.700 --> 00:00:24.200\nI switch off the light and open a window.\n\n8\n00:00:24.200 --> 00:00:28.000\nFrom here, I can hear the whole town wake up.\n\n"
+      },
+      "back": {
+       "before": "/sites/24/export.html?project=coast",
+       "after": "/sites/24/editor.html?project=coast",
+       "ok": true
+      },
+      "changedChoice": {
+       "from": "I take the narrow path up to the lighthouse.",
+       "to": "I follow the path to the lighthouse.",
+       "startMs": 3850,
+       "endMs": 6450
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to project",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Passage projects",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Projects, choose a project",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Editor",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Projects, choose a project"
+      }
+     }
+    ],
+    "exceptions": []
    },
    "errors": [],
    "withheld": [],
-   "missingEvidence": [
-    "home",
-    "middle",
-    "end",
-    "phone",
-    "inside",
-    "interaction"
-   ],
+   "missingEvidence": [],
    "hashes": {
     "sites/24/CREDITS.md": "21a2f042924f0ae9dba23cfb61aaf63608ff3b19f2f1fd6badb6c93b2447b4c9",
     "sites/24/assets/art/coast-small.webp": "701bdddd775cadfb81d2e1f3123b9e162eb81f52a30ae9e113c2ba175b9b8fdb",
@@ -25781,7 +26671,18 @@
     "source/24/studio/paint.cjs": "9535a15040e0edebad9cd2f7bd8452168600a7e44a29e3b3c94f9e0ed0aaa781",
     "source/24/studio/palette.js": "e581955432e1820c8116a81f4d26a7cde5232ee63e4fc7f9202d9d47587b1aa5",
     "source/24/studio/score.cjs": "635753d133205e2c59223705356da0c6f1fc4c016a0c86b5beaeb0f1f0d921d9",
-    "source/24/studio/train.js": "83c5eac4bfb706bc6b103e47ecde550579afb27f869ff0a365c7741505a57bf6"
+    "source/24/studio/train.js": "83c5eac4bfb706bc6b103e47ecde550579afb27f869ff0a365c7741505a57bf6",
+    "proof/24/checks.json": "43ce10a44dbf655e205841fead8faa616c5423b79e0363554f5b026f7fa37b0a",
+    "proof/24/coast-revised.vtt": "26893c559ebaf699f793b4ee3d8bde9bbb85bebb57d4fe15919bd517ba66ab50",
+    "proof/24/end.jpg": "a8bc72894637cc54f24463b70290480c8b1d8115cccf05da9b163b2256a3aec8",
+    "proof/24/home.jpg": "afc245d1ebebc547b378ff2995cf15e663687ad0e40a1704e0db5f4effdb9317",
+    "proof/24/inside.jpg": "31f8bb93f8e3b39834f35e99309e1850c1b465bc3faa2cda227802f22cda0649",
+    "proof/24/interaction-1.jpg": "c68a5b3badb893bc5e23144f1256a727485aa1d553865e856f98d4ba234a0c4b",
+    "proof/24/interaction-2.jpg": "ffda1bf2db20d5cb862a9d512826b00d69b8c8bcf6bcb839db389f7c9d2a70a0",
+    "proof/24/interaction-3.jpg": "ffda1bf2db20d5cb862a9d512826b00d69b8c8bcf6bcb839db389f7c9d2a70a0",
+    "proof/24/middle.jpg": "eb2e8d729d15066169b7bbbc25edaee644485b993f565290f7d6ade5798a02e0",
+    "proof/24/phone.jpg": "5abcf44b925e6f4d9b0d437ebaaec793d5a33b57bab32f12bf55fe4b5c1c79f6",
+    "review/cases/24.mjs": "097d1cce2697722f1deb18804d6f9de775a0a7b21fe3a60018a32c66d3816631"
    },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T19:06:09+00:00",
@@ -25791,6 +26692,16 @@
    "drawNote": "The builder retained Directory from the comparison and used Inline and Spotlight as references for individual views.",
    "rawHandoffFiles": 55,
    "siteBytesPreserved": true,
+   "reviewNotes": [
+    "The Lighthouse sample was edited locally. Full UTF-8 download content, hash and parsed cues are in the browser checks. No narrated source was needed to check file validity. No horizontal overflow or unreadable text observed.",
+    "The browser close call timed out after the review contexts closed and the checks were saved."
+   ],
+   "measured": "Chrome parsed all eight cues from the downloaded WebVTT at both widths. The revised second cue ran from 3.850 to 6.450 seconds. The files had identical SHA-256 digests. Undo, redo, reload and Back retained the expected text.",
+   "reviewerImpression": "The transcript highlight ties the first action to the clip. The home page scrolls only 106 pixels on desktop, so the editor and interaction sequence explain the task better than the three home positions do.",
+   "verifiedPages": [
+    "sites/24/editor.html",
+    "sites/24/export.html"
+   ],
    "linkAudit": {
     "sourceFiles": 39,
     "htmlFiles": 3,
