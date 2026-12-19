@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -52 586 370" fill="none" stroke="#1b1b18" stroke-width="5.4" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="shade" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(31)">
+   <circle cx="3" cy="3" r="1.61" fill="#1b1b18" stroke="none"/>
+  </pattern>
+ </defs>
+ <!-- A hand-addressed airmail envelope with two wings. -->
+ <path d="M-9 265c54 35 172-16 159-76-10-44-73-24-54 22 16 42 95 51 167-1" stroke-dasharray="10 14"/>
+ <g transform="translate(160 78) rotate(-13 166 96)">
+  <path d="M251 36q30-22 47-62c28-69 68-61 55-2-5 23-12 32-12 32 26-25 45-1 20 31 27-13 39 14 13 36q-50 38-113 19Z" fill="#fffaf0"/>
+  <path d="M340 8q-12 16-21 20m42 6q-12 10-23 11" stroke-width="4"/>
+  <path d="M36 32q1-10 10-10h243q12 0 13 13l4 152q-1 12-12 12l-247-1q-13 0-14-14Z" fill="#1b1b18"/>
+  <path d="M29 26q0-12 13-12l236 1q13 0 14 13l4 150q0 10-13 10H37q-11 0-11-12Z" fill="#ff522d"/>
+  <path d="m28 178 101-89 64 3 98 88" stroke-width="4.5"/>
+  <path d="M33 23q153 82 254 3L173 139q-15 9-26-1Z" fill="url(#shade)" stroke="none"/>
+  <path d="m33 20 116 101q10 10 20 0L286 20q-1-7-10-6L44 13q-9 0-11 7Z" fill="#ff633b"/>
+  <path d="M65 25h40m12 0h14" stroke-width="3.8" stroke="#fffaf0"/>
+  <circle cx="160" cy="112" r="28" fill="#fffaf0"/>
+  <path d="M145 100q-13 12 0 24m30-24q13 12 0 24m-21-19q-6 7 0 14m12-14q6 7 0 14" stroke-width="3.8"/>
+  <ellipse cx="160" cy="112" rx="2.5" ry="4" fill="#1b1b18" stroke-width="2"/>
+  <path d="M92 100Q61 81 44 42C28 6-42-56-67-38-83-26-47 9-37 16c-44-9-41 17-15 36-35-6-24 26 5 43 36 21 85 34 131 28Z" fill="#fffaf0"/>
+  <path d="M-37 16q25 20 51 26m-68 9Q-20 74 5 77" stroke-width="4"/>
+  <path d="M242 176h30" stroke="#fffaf0" stroke-width="3"/>
+ </g>
+ <path d="m98 96 24 13m-7-42 22 21M337 18l-5 21m33-10-14 16" stroke-width="4.4"/>
+ <path fill="#1b1b18" stroke="none" d="M470 231q2 26 24 26-22 4-25 28-4-24-25-28 20-1 26-26m-59 42q2 13 13 15-10 0-12 15-5-13-14-15 11-2 13-15"/>
+</svg>

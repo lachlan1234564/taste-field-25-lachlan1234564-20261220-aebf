@@ -1102,7 +1102,15 @@
         "sites/01/dach.html",
         "sites/01/anfrage.html",
         "sites/01/bildnachweise.html"
-      ]
+      ],
+      "linkAudit": {
+        "sourceFiles": 52,
+        "htmlFiles": 6,
+        "localReferences": 284,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "02",
@@ -1113,16 +1121,28 @@
       "briefSHA256": "45b3fa6dd1e02d556944068cc0184ea8cf31c01d9d4f7835dd25a313a58ac161",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
+      "startingCommand": "node \".agents/skills/design-taste-frontend/scripts/style.mjs\" portfolio    \"Sound designer for film, animation and radio, original short sound mixes with illustrated cassette artwork, play the projects and compare before and after mixes, enquire about a project\"    --from auto --media work --start --type --story --scene auto --views 3    --pool 3 --words .taste-skill/words.json --count 3 --sheet",
       "seed": null,
       "inputs": {},
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/02/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/02/",
+        "source": "source/02/",
+        "website": "sites/02/index.html",
+        "brief": "source/02/brief.txt"
+      },
+      "subpages": [
+        "sites/02/enquire.html",
+        "sites/02/good-reception.html",
+        "sites/02/night-ferry.html",
+        "sites/02/pocket-orbit.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -1132,9 +1152,69 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
+      "hashes": {
+        "sites/02/assets/art/good-reception-small.webp": "9c75af81946e093caebfd6f37b25bf5f0190a654b7e14a71bd671daa8cd2f5b0",
+        "sites/02/assets/art/good-reception.webp": "ae1e6e7c0d5ed9edc2de5ef759f4f1bf9ab707cc19d3e3257a38f48be776cb96",
+        "sites/02/assets/art/mark.svg": "3a0ec2701b0df894fa5960fe269ebb350f2f37ae7aec418ebc0ed1930643b9ed",
+        "sites/02/assets/art/night-ferry-small.webp": "3610573306da8b852eaca67de99cf0d728b379fbe7a8abcb59a34105584d3a67",
+        "sites/02/assets/art/night-ferry.webp": "44b6a0483d9d309072d2daa62c4c87041ed277a02cf8436fb4fd1ca6a424004b",
+        "sites/02/assets/art/paper.png": "c209145f8b3574bb21cb2ff27d3c739a396e03de78260a8f5406274a3df67d5f",
+        "sites/02/assets/art/pocket-orbit-small.webp": "b42df203d32b05cbbc569b4ca4e426c3220625834ceeadd25bf1d7c91bcd48ea",
+        "sites/02/assets/art/pocket-orbit.webp": "24873e3f2a3241fbe638e8f29aff2c5033305bfce958eb8e8fc466e088682b86",
+        "sites/02/assets/art/post.svg": "66e0bcae38ba253d3923085e043060308ea8e51800041f9963a7cdad59b08f96",
+        "sites/02/assets/art/recorder.svg": "f33073300ca09a68769665c28e623250a5b238bcdada8f16e66f165d643c3ede",
+        "sites/02/assets/audio/bird.mp3": "62ae5673e3d110e0b086e7b014f2cbd81ba30eab1453c63c35db87ea8a55cb2f",
+        "sites/02/assets/audio/dial.mp3": "c5a601d7e4689b5b8aaef1644c50dfcfcb5ec6836b85cb84d2324fb5fd2e982a",
+        "sites/02/assets/audio/good-reception-before.mp3": "6fa4b6fc2817ee2d6aae26b036c3283e78890c44ac5310e557c78fc08be0e256",
+        "sites/02/assets/audio/good-reception.mp3": "111afc107cea42e9c60edddfe32330f32f4d0f120fc208f69b4dc292b12344d3",
+        "sites/02/assets/audio/night-ferry-before.mp3": "d12309e4f6c365667544e4c49aa57711944f7633dbe13d4001eb0758940bd209",
+        "sites/02/assets/audio/night-ferry.mp3": "47a6da5fb920df5dc83efee1014a16996c0895f05bcdb017b980b6c8c5a3775d",
+        "sites/02/assets/audio/pocket-orbit-before.mp3": "671aa5a0f14bba91360d73ec56c90547aa8c9f781a7cf6b47376e0919671fcba",
+        "sites/02/assets/audio/pocket-orbit.mp3": "2942297f7a9b6ec682a760dcbac800239b155cf19f7a24fd08ba05e1bfe1194b",
+        "sites/02/assets/audio/showreel.mp3": "3ce1d80ea1e5e37f84ded3fe4e8019718293e0a86222248c027638fdf3db10d0",
+        "sites/02/assets/audio/tune.mp3": "67365d5810329a6e85cc9ee43ce7f45d15bb24fbc7ea2bde070cfd9b49d7cbb8",
+        "sites/02/assets/body.css": "b8c1f7cc34dd228d7f34a93ad3b18a57ed67bed9c5b9c220fd7feb57fcd294f7",
+        "sites/02/assets/chapter.css": "acaf96af4a6a0f6defb6777b289a1601756f2e98c650eb8f05ff10eb870cfcb6",
+        "sites/02/assets/chapter.js": "6b3f46707287f0ab8075b7bf1c02598fde02c68805035ec4100a0005eecebe88",
+        "sites/02/assets/enquiry.js": "21975fbadcf79ef12160c56ddc707bb7473d866bc504d8e7f6ee4d18d3bedbfb",
+        "sites/02/assets/player.js": "8f52eb3cb3e25a25612ae9da22644ed23ef0e2cb429e1f5e1e13e6ba31af3c21",
+        "sites/02/assets/scene.css": "b4aea0ee1637823313efbdd49bb3414d19d708c92cb6e5e71195c43a7bdcddac",
+        "sites/02/assets/scene.js": "c543a36e1886e623a0e8c363e0197984afb9e48fb93fbd1f41e32e6846281c07",
+        "sites/02/assets/taste-LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+        "sites/02/assets/type/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
+        "sites/02/assets/type/font.css": "02d57a55c09ce3cec16200f39ec91d8c233f2100e0f2f7b1a616265a6fe5f485",
+        "sites/02/enquire.html": "0517e5c69db64758ddb6755cffa879c89a049ba7bfabb30197090d940cc3ffb1",
+        "sites/02/good-reception.html": "2da7d768d7d8df69599f04e98c26589f2f0c25579e58ea597c1bd93fd5236ee7",
+        "sites/02/index.html": "675ebb6a80359690d93d4d767a0247363915aca62a6dbbc506b043a05f2130b0",
+        "sites/02/night-ferry.html": "6c75d1d243fc822706b80fc4e9f2fb08d0e6414b078bed42c0587de0d770f337",
+        "sites/02/pocket-orbit.html": "80e9b1541113261a2d5260a8167af39459cccabecc6be946777bcb6bd41dddfd",
+        "source/02/CREDITS.md": "2fb7e6ea6cf8f6fd93ab0b0b4694c04f7eec446bb6a89b20a40ce28ced13798a",
+        "source/02/NOTES.md": "0336d9a71413340c2d0a2e1dc3b56068c685e9a52c1bc91865ec13dfcc93b096",
+        "source/02/brief.txt": "45b3fa6dd1e02d556944068cc0184ea8cf31c01d9d4f7835dd25a313a58ac161",
+        "source/02/source/art.mjs": "8447040480233360ae9d60136b546af30b60951acd7b2f6bd0e9a4a405a8e8a4",
+        "source/02/source/build.mjs": "35d3f4c5e7f3ca2c92991ab7b3f61337a1fe248d64de368a44852eade6a177c8",
+        "source/02/source/check.mjs": "180a156f32cf73a82fa436c5b875b953b96bcd91035ea0ffd3625ef1f0818909",
+        "source/02/source/dog.svg": "70fd18e70008f7dbaabae4d701500c62b07c3333c16184e741223f1df9ed9fd9",
+        "source/02/source/peaks.json": "f435dfdcd494160b442ae3f45b5972456b70c5803bfa60c73ed4c5d1a2ece1c7",
+        "source/02/source/projects.mjs": "1ac10d40a79b1554f2591c3b6ad355c87e564b6b06b6e63f01f6d773c8df3625",
+        "source/02/source/radio.svg": "d9c81af605cca2b0253d9066714b2d1c6db9c52794c783811a18c4e17ea80ef9",
+        "source/02/source/render-art.mjs": "471ed729fc3823735ef60cba2eebddce003f25ce3f06a6d929c3b82661e11b1c",
+        "source/02/source/sound.py": "f6c1e408b434a086a93c79d4cc3a193fc059596dbaa87d97cccfa00b48e2a693"
+      },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
-      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3."
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "frozenAt": "2026-12-19T14:35:41+00:00",
+      "handoff": "first",
+      "rawHandoffFiles": 46,
+      "siteBytesPreserved": true,
+      "linkAudit": {
+        "sourceFiles": 35,
+        "htmlFiles": 5,
+        "localReferences": 131,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "03",
@@ -2269,7 +2349,15 @@
         "sites/03/kino.html",
         "sites/03/tickets.html",
         "sites/03/auswahl.html"
-      ]
+      ],
+      "linkAudit": {
+        "sourceFiles": 42,
+        "htmlFiles": 7,
+        "localReferences": 285,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "04",
@@ -3271,7 +3359,15 @@
         "sites/04/repairs.html",
         "sites/04/workshop.html",
         "sites/04/book.html"
-      ]
+      ],
+      "linkAudit": {
+        "sourceFiles": 36,
+        "htmlFiles": 4,
+        "localReferences": 132,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 0
+      }
     },
     {
       "id": "05",

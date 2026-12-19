@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 410" fill="none" stroke="#1b1b18" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.6" class="radio" aria-hidden="true">
+ <defs>
+   <pattern id="grille" width="10.5" height="10.5" patternUnits="userSpaceOnUse">
+    <circle cx="3.3" cy="3.3" r="2.55" fill="#1b1b18" stroke="none"/>
+    <circle cx="8.55" cy="8.55" r="2.55" fill="#1b1b18" stroke="none"/>
+   </pattern>
+   <pattern id="side-dot" width="5.4" height="5.4" patternUnits="userSpaceOnUse" patternTransform="rotate(26)">
+    <circle cx="2" cy="2" r="1.35" fill="#1b1b18" stroke="none"/>
+   </pattern>
+   <pattern id="scale" width="8" height="22" patternUnits="userSpaceOnUse"><path d="M3 8v6" stroke-width="2.7" stroke="#fffaf0"/></pattern>
+ </defs>
+ <g transform="rotate(10 235 224)">
+  <!-- Extendible antenna -->
+  <g class="aerial">
+    <path d="m320 169 32-100" stroke-width="8"/>
+    <path d="m320 169 32-100" stroke="#fffaf0" stroke-width="2"/>
+    <path d="m351 69 20-61" stroke-width="5"/>
+    <path fill="#1b1b18" d="m303 161 8-22c4-11 25-4 22 6l-6 21Z"/>
+    <circle cx="373" cy="3" r="8" fill="#1b1b18"/>
+  </g>
+  <!-- Carry handle -->
+  <path fill="#1b1b18" d="M118 168v-37q0-25 27-25h136q25 0 25 27v32h-23v-25q0-13-11-13H150q-12 0-12 14v27Z"/>
+  <path d="M124 141v-9q0-18 21-18h133" stroke="#fffaf0" stroke-width="3"/>
+  <path d="M117 163v-16h23v19m140-2v-17h25v21" fill="#fffaf0" stroke-width="4.5"/>
+  <path fill="#1b1b18" d="M109 330h37v24q-1 6-7 6h-21q-6 0-7-7Zm189 0h37l-3 21q-1 8-6 8h-21q-5 0-6-5Z"/>
+  <!-- Side and front -->
+  <path fill="#ff522d" d="m300 160 51 4q24 2 24 29l2 124q-1 30-26 30h-61Z"/>
+  <path fill="url(#side-dot)" stroke="none" d="m325 169 22-2q26 0 26 26l2 126q0 25-27 25h-50Z"/>
+  <path fill="#1b1b18" stroke="none" d="m334 170 10 13 3 129c0 25 11 31 27 10q-1 26-28 23h-32Z"/>
+  <path fill="#ff522d" d="M90 157q-24 0-25 26l1 140q1 25 26 25l223-1q27 0 27-26l-1-137q0-25-25-25Z"/>
+  <path d="M76 193v-11q0-15 16-15h69m10 0h10" stroke="#fffaf0" stroke-width="4.2"/>
+  <path stroke-width="3" d="M77 321q1 16 17 16h151"/>
+  <!-- Cream speaker surround -->
+  <rect x="87" y="182" width="231" height="145" rx="14" fill="#1b1b18" stroke-width="4.3"/>
+  <rect x="87" y="180" width="228" height="142" rx="14" fill="#fffaf0" stroke-width="4.3"/>
+  <path d="M100 222h202" stroke-width="3.7"/>
+  <path d="M248 222v89" stroke-width="3.4"/>
+  <rect x="101" y="233" width="135" height="76" rx="5" fill="url(#grille)" stroke="none"/>
+  <!-- Dial -->
+  <rect x="100" y="190" width="202" height="23" rx="4" fill="#1b1b18" stroke="none"/>
+  <rect x="105" y="196" width="191" height="12" fill="url(#scale)" stroke="none"/>
+  <path d="M115 195v6m32-6v6m32-6v6m32-6v6m32-6v6m32-6v6" stroke="#fffaf0" stroke-width="2.8"/>
+  <path class="needle" d="M207 192v18" stroke="#ff522d" stroke-width="5"/>
+  <g fill="#1b1b18" stroke-width="3.6">
+   <ellipse cx="282" cy="250" rx="17" ry="16"/><ellipse cx="282" cy="292" rx="17" ry="16"/>
+  </g>
+  <g stroke-width="4.1" fill="#ff522d">
+   <circle cx="276" cy="247" r="16"/><circle cx="276" cy="289" r="16"/>
+   <path d="m277 245 6-10m-8 53-7-9"/>
+  </g>
+  <path d="M353 213h11m-11 12h11m-11 12h11" stroke-width="4.3"/>
+  <path fill="#1b1b18" d="M355 300h17l1 12h-19Z"/>
+  <path fill="#fffaf0" d="m359 306 28-1v11l-28 1Z" stroke-width="3.5"/>
+  <path fill="#1b1b18" d="M376 304h17v14h-17Z"/>
+  <path d="M394 312q9 0 10 8" stroke-width="5"/>
+ </g>
+ <!-- Printed sound marks -->
+ <g stroke-width="5.8" class="sound-lines">
+  <path d="M57 190q-16 17-11 43m-7-58q-20 25-15 56m46-55q-4 4-7 7"/>
+ </g>
+ <g class="notes" fill="#1b1b18" stroke="none">
+  <path d="M67 95q-1-3 2-4l33-11 8 34c4 13-16 18-20 11-4-6 3-14 13-13l-5-21-23 8 6 24c2 10-17 17-21 10-4-7 5-15 14-14Z"/>
+  <path d="M140 38q1-4 6 0c4 6 14 13 9 23-2 3-5 0-4-2q0-5-6-8l-5 24c-3 12-23 9-21-1 1-7 11-10 16-7Z"/>
+ </g>
+</svg>

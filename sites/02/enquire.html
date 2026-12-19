@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f5e9">
+  <meta name="description" content="Prepare an enquiry draft for Radio Post. Choose a project as a sound reference and describe what you’re making.">
+  <title>Enquire · Radio Post</title>
+  <link rel="icon" type="image/svg+xml" href="assets/art/mark.svg">
+  <link rel="stylesheet" href="assets/type/font.css">
+  <link rel="stylesheet" href="assets/body.css">
+  <link rel="stylesheet" href="assets/scene.css">
+  <link rel="stylesheet" href="assets/chapter.css">
+  <script defer src="assets/scene.js"></script>
+  <script defer src="assets/player.js"></script>
+  <script defer src="assets/chapter.js"></script>
+  <script defer src="assets/enquiry.js"></script>
+</head>
+<body class="enquiry">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap" id="top">
+    <nav class="main-nav" aria-label="Main">
+      <a class="brand" rel="home" href="index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -3 62 54" fill="none" stroke="#1b1b18" stroke-width="4.8" stroke-linecap="round">
+ <g transform="rotate(12 30 24)">
+  <path d="M18 4C9 4 3 13 3 24s6 20 15 20M42 4c9 0 15 9 15 20s-6 20-15 20"/>
+  <path d="M23 9c-6 0-11 7-11 15s5 15 11 15M37 9c6 0 11 7 11 15s-5 15-11 15"/>
+  <ellipse cx="30" cy="24" rx="7.5" ry="11.5" fill="#ff522d" stroke-width="4.5"/>
+ </g>
+</svg>Radio Post</a>
+      <a href="index.html#work">Work</a>
+      <a href="index.html#about">About</a>
+      <a class="enquire-link" data-enquire href="enquire.html" aria-current="page">Enquire <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 19 14-14M5 5h14v14"/></svg></a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="enquiry-layout wrap">
+      <div class="intro">
+        <h1 class="page-heading">Start an enquiry<span class="period">.</span></h1>
+        <p>Tell me what you’re making and what you’d like it to sound like. You’ll get a draft to copy. Nothing is sent.</p>
+        <img src="assets/art/post.svg" width="586" height="370" alt="">
+      </div>
+      <div class="draft-area">
+        <noscript>Turn on JavaScript to prepare a local draft. Nothing is sent.</noscript>
+        <div id="composer" hidden>
+          <section class="reference" aria-labelledby="reference-label">
+            <label for="reference" id="reference-label">Project reference</label>
+            <div class="ref-row">
+              <div class="thumbnail" hidden><img id="thumbnail" width="900" height="640" alt=""></div>
+              <div class="ref-info">
+                <div class="selector">
+                  <select id="reference">
+                    <option value="">No reference</option>
+                    <option value="good-reception">Good Reception</option><option value="night-ferry">Night Ferry</option><option value="pocket-orbit">Pocket Orbit</option>
+                  </select>
+                  <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 8 8 8 8-8"/></svg>
+                </div>
+                <p class="ref-detail" aria-live="polite" hidden><span></span><a href="index.html#work" id="review">Review mix <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 19 14-14M5 5h14v14"/></svg></a></p>
+              </div>
+            </div>
+          </section>
+          <div class="fields" role="group" aria-label="Enquiry details">
+            <label for="person">Your name
+              <input id="person" placeholder="Sam" maxlength="90" autocomplete="off">
+            </label>
+            <label for="email">Email
+              <input id="email" type="email" placeholder="sam@example.com" maxlength="180" autocomplete="off">
+            </label>
+            <label class="full-field" for="message">Project details <span>(required)</span>
+              <textarea id="message" rows="4" required placeholder="I’m working on a two-minute film. The first scene is set on a busy train platform…" maxlength="3000" aria-describedby="detail-error"></textarea>
+              <span class="detail-error" role="alert" id="detail-error"></span>
+            </label>
+            <label class="full-field" for="timing">Timing
+              <input id="timing" placeholder="Rough cut in May, final mix in June" maxlength="180" autocomplete="off">
+            </label>
+          </div>
+          <div class="draft-action">
+           <button type="button" class="cta" id="prepare">Prepare draft <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 19 14-14M5 5h14v14"/></svg></button>
+           <p>This tab remembers your draft while you work.</p>
+          </div>
+        </div>
+        <section id="result" hidden aria-labelledby="draft-title">
+          <h2 id="draft-title" tabindex="-1">Your enquiry draft</h2>
+          <p id="draft-status">Ready to copy. Nothing has been sent.</p>
+          <textarea readonly id="preview" rows="10" aria-label="Enquiry draft" spellcheck="false"></textarea>
+          <div class="result-actions">
+            <button type="button" class="cta" id="copy"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v9q0 2 2 2"/></svg> Copy draft</button>
+            <button type="button" class="text-link" id="edit">Edit draft</button>
+          </div>
+          <p class="copy-status" role="status"></p>
+        </section>
+      </div>
+    </div></main>
+  <footer class="ts-end wrap">
+  <a class="brand" rel="home" href="index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-1 -3 62 54" fill="none" stroke="#1b1b18" stroke-width="4.8" stroke-linecap="round">
+ <g transform="rotate(12 30 24)">
+  <path d="M18 4C9 4 3 13 3 24s6 20 15 20M42 4c9 0 15 9 15 20s-6 20-15 20"/>
+  <path d="M23 9c-6 0-11 7-11 15s5 15 11 15M37 9c6 0 11 7 11 15s-5 15-11 15"/>
+  <ellipse cx="30" cy="24" rx="7.5" ry="11.5" fill="#ff522d" stroke-width="4.5"/>
+ </g>
+</svg>Radio Post</a>
+  <nav aria-label="Footer">
+    <a href="index.html#work">Work</a>
+    <a href="index.html#about">About</a>
+    <a data-enquire href="enquire.html">Enquire</a>
+  </nav>
+  <a class="back-top" href="#top">Back to top <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+</footer>
+  <script type="application/json" id="projects">[{"slug":"good-reception","name":"Good Reception","format":"Animation","duration":16,"alt":"A red-breasted bird sings on a wire above a meadow full of daisies."},{"slug":"night-ferry","name":"Night Ferry","format":"Short film","duration":20,"alt":"A lit passenger ferry crosses a blue harbour beneath an enormous yellow moon."},{"slug":"pocket-orbit","name":"Pocket Orbit","format":"Radio ident","duration":12,"alt":"A silver satellite sends a signal across a lavender sky above a ringed orange planet."}]</script>
+</body>
+</html>
