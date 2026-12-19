@@ -29,8 +29,8 @@
  },
  "status": "Fieldwork is in progress.",
  "counts": {
-  "unstarted": 3,
-  "incomplete": 4,
+  "unstarted": 2,
+  "incomplete": 5,
   "failed": 0,
   "complete": 18
  },
@@ -19348,16 +19348,33 @@
    "briefSHA256": "83cca4106c5eebb76cc60020d7d23f059d9d670193417787be879062aae0e3bf",
    "prescribedCommand": null,
    "prescribedSeed": null,
-   "startingCommand": null,
-   "seed": null,
+   "startingCommand": "node \"$S/scripts/style.mjs\" site \"Independent music festival, illustrated gig poster with a swooping bird and a trail of thread, six live acts on two stages, browse the lineup and save a personal timetable\" --media work --from auto --start --type --story --scene auto --views 7 --words .taste-skill/words.json --count 3 --sheet",
+   "seed": 3336202997,
    "inputs": {},
-   "sources": [],
-   "links": {},
-   "subpages": [],
-   "checks": {},
-   "errors": [
-    "First handoff and independent verification pending."
+   "sources": [
+    "source/19/CREDITS.md"
    ],
+   "links": {
+    "sites": "sites/19/",
+    "source": "source/19/",
+    "website": "sites/19/index.html",
+    "brief": "source/19/brief.txt"
+   },
+   "subpages": [
+    "sites/19/eri-fold.html",
+    "sites/19/evening.html",
+    "sites/19/glass-index.html",
+    "sites/19/kito-vale.html",
+    "sites/19/lineup.html",
+    "sites/19/mara-hush.html",
+    "sites/19/soft-relay.html",
+    "sites/19/sola-venn.html",
+    "sites/19/timetable.html"
+   ],
+   "checks": {
+    "independentReview": "pending"
+   },
+   "errors": [],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -19367,8 +19384,79 @@
     "inside",
     "interaction"
    ],
-   "hashes": {},
-   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+   "hashes": {
+    "sites/19/assets/NOTICE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+    "sites/19/assets/access.css": "1d87e6a68bdde922f9fdc1a78330cf5dd6ec05b7d6f8603b827685c66d6bfb3f",
+    "sites/19/assets/audio/eri-fold.mp3": "1aad79e061aff736c68df2ada3fb31482f29ca44495cd5f4dd04fc18aaf04901",
+    "sites/19/assets/audio/glass-index.mp3": "9ac2c4693276bb1f3e69f05a2f0e1da0fa64373e50bc95a4a7b882fbd4f8edef",
+    "sites/19/assets/audio/kito-vale.mp3": "8adae85eb5cd8c4fa702feee24da2f4756952a2c2a46c9f2ea64adb69bb7c4d7",
+    "sites/19/assets/audio/mara-hush.mp3": "d3a7b0c01ec28cd172dc4ee0363ced742e1f2f20d33d4526372e0e35306284f6",
+    "sites/19/assets/audio/soft-relay.mp3": "1832f6c27cfec384e98fedc75242398811e23704902bebb010210e712a576568",
+    "sites/19/assets/audio/sola-venn.mp3": "81e4de2945c8d07faa66272f17cf24ac03f601d5f0dc5abbe1455469b38cac2f",
+    "sites/19/assets/base.css": "539ba369a0ec6cb68a31fdf21b71f2a7eca6079f66278f288801627a29406fb9",
+    "sites/19/assets/fonts/OFL.txt": "73fab6cc032c9589027246bd360fcef4ebc2e81770f61a787cf2087ecb65b790",
+    "sites/19/assets/fonts/font.css": "58f9590ef327514c13affd812b58dd0fc17f25b6d829fc3cb2464d034511f237",
+    "sites/19/assets/home.css": "1abb223d0a715fb949cbeca6ed955caef368f73fe4ffcb146e887ec06615964c",
+    "sites/19/assets/images/eri-fold.jpg": "066b0157feabda3edb67f4f6153aa6509e632f743ca5ee22afa8eeb5c5307753",
+    "sites/19/assets/images/glass-index.jpg": "6bc1a7143c735cc4bfcf8e08c5bbb38223d2760bf06124ba8324d32b9931599c",
+    "sites/19/assets/images/hall.jpg": "1af5e540265105f893aab80aee82cc76d559882c387fa787798ac2ce4ca40d38",
+    "sites/19/assets/images/kito-vale.jpg": "63e40f517e179095f0a3d9d7fab8cbc8b2c99f1639a423e20c070f4b25763fd8",
+    "sites/19/assets/images/mara-hush.jpg": "fc06f5ebbe12f0419f994aef00c46316d54152f476c55300c70120c4bdb65f33",
+    "sites/19/assets/images/phone.png": "9791a820e9feb9a423317fd0c78dc00b45e153cbe21b41479f002b6f48f9873a",
+    "sites/19/assets/images/plan.svg": "3ed4db3d020862abd919985a041c33b43d1de0b240ae1b9a5edc46861b1ad7e2",
+    "sites/19/assets/images/soft-relay.jpg": "4ee1f6d15be6e18e6f3470fa36e6e149394d9a9f70c1ea18e155614b3edb9c10",
+    "sites/19/assets/images/sola-venn.jpg": "0ec3d184a94b2059c2fdb8f89ea1a0b5232456eb5c47dd18f26d08892c73fcbf",
+    "sites/19/assets/images/swallow.jpg": "2e80504aec19f5b5d3f96eaefbf34f058f9e43fe39f1f1a8fe69d0d605bb300d",
+    "sites/19/assets/images/wide.png": "383b767c8b9c13b8071beb509b749a4e49a9244635d16984e823255b7c5e7ded",
+    "sites/19/assets/images/yard.jpg": "c4192553e0577fee35da8fd095c18f7047ef1617657efc484046bf82049edb0e",
+    "sites/19/assets/knot.svg": "01c90db3f11f80e08a4879ac1e1a671be545e7dd3e13cc9c9b47d3a94e2e0696",
+    "sites/19/assets/planner.js": "3329c42e029f7ba7dd3009ff2ee3cf8d48f3df2249ed6fd9397d36aef3ce1b62",
+    "sites/19/assets/player.js": "d284a5ede86f35dcfc670f5460c3a2a7da0ed6d076e5deeaab8771be154f859b",
+    "sites/19/assets/programme.css": "de06b52a709259589470c60ffd6975b88a501ad676ebd324a4e4d6c4a2a53561",
+    "sites/19/assets/site.js": "b6f32ec6342677973a2f54e8161b5d6a7173429c8e26224e8295554a52983e56",
+    "sites/19/eri-fold.html": "a7aef3527acd289fb39a1c8315ffbe64cb56626692dff51296ea3b6713255de0",
+    "sites/19/evening.html": "13be13562cc01268e9fe105e7aa3b0cfbac6069a9e2ea1264f79b240e9ed69ad",
+    "sites/19/glass-index.html": "cf9a91f37334539bc4a2a3f1eb138947dd3e3005082fafca4fd401bbc318e61a",
+    "sites/19/index.html": "5c7f08bcf80382d8106ccc3138846d04330bdb374432ad9318ae9735ea913a53",
+    "sites/19/kito-vale.html": "95f7275bb2dcca4257576978ff19e689d9e736e4dc4c789979d4a2c5b8056abb",
+    "sites/19/lineup.html": "9f935744a5cba4e50760d95045847a5bd68f6c0fd461d546c96260f6080ea9c8",
+    "sites/19/mara-hush.html": "5643ac8cc0b43efffec4835bd69e147eb2b875ca77cd1b3fa068a3bcf223ebea",
+    "sites/19/soft-relay.html": "86c3bb4a7ce608ed7dd3faec500042392d85b1317522f1c2f843caeb3af16b23",
+    "sites/19/sola-venn.html": "ef47fe61b6a23fddc568d6059ef2671a1ad61a735b5c688ed81dd3a9abe5324d",
+    "sites/19/timetable.html": "4a33d1c051bd5ad0ddecbf729f4c172c1cf13ca49faee5829d2840bf2f479d27",
+    "source/19/CREDITS.md": "8f4025b0f14c2ce9bd11fbd005b33c93920c01d56d5c5450b788e6365e810e64",
+    "source/19/NOTES.md": "3f34a0ab74f4b1c6d69078203d92d55f52d315ba44ca0ba32e4140034f9825ad",
+    "source/19/brief.txt": "83cca4106c5eebb76cc60020d7d23f059d9d670193417787be879062aae0e3bf",
+    "source/19/checks/browser.mjs": "c2c72db94199aeab3067763eb3a2d0125603b96333ecba3cefb161b1572adb1c",
+    "source/19/checks/evening.json": "ebe41fbb479785daebef72567df2fda4f66703c032541a667ba6c1ed338c8478",
+    "source/19/checks/reflow.mjs": "0570edf110e7484565fde4c4d19ef9a34f018a073c668705d8dc0f0c85e99f3b",
+    "source/19/checks/static.mjs": "19523e347166d1b6620d7e6d60f7a301b14af84d5582a5ec0da65eda2f20c872",
+    "source/19/checks/timetable.json": "9f01d12328f391dc47e82621eda08e6332f3cbbfcf6c56ec0364c907d600edb6",
+    "source/19/source/build.mjs": "17d1e1c744357e6960a22ded0a043ab71c6ef5f4159fd776bb0e8abace8065e7",
+    "source/19/source/festival.mjs": "cca82e6bc6366a6b5c75d90810beaeac7d3496a73d10a6de7f167501d0696da6",
+    "source/19/source/graphics.mjs": "182785942a53d5d2430c3666cba5f060aa37a84290a855c1c1f37c7e84591f90",
+    "source/19/source/home.mjs": "95c4670c6617b1fc33002c0fae926ddbfd4eead3d09b2936b2e0c92ba5f39091",
+    "source/19/source/programme.mjs": "94714814627b00098cae6155a1cbcb0ffb571df824e894f989ddaacb05786764",
+    "source/19/source/score.mjs": "9da5ee901072747529f97d9066da53228fe562d4fff7ec725caf83bae578be88",
+    "source/19/source/shared.mjs": "a9f9f2d60ff112e5a327a4b4aaead1971c0f96dd9d72cca9c8e37ff50f713cb4"
+   },
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+   "frozenAt": "2026-12-19T17:53:19+00:00",
+   "handoff": "first",
+   "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+   "direction": "Spectrum, high right",
+   "commandEnvironment": "S=.agents/skills/design-taste-frontend",
+   "drawNote": "First viable result of three. The builder retained the high-right position and tide pattern.",
+   "rawHandoffFiles": 53,
+   "siteBytesPreserved": true,
+   "linkAudit": {
+    "sourceFiles": 39,
+    "htmlFiles": 10,
+    "localReferences": 396,
+    "unresolvedLocalPaths": [],
+    "possibleMissingFragments": [],
+    "externalReferencesNotFollowed": 0
+   }
   },
   {
    "id": "20",
@@ -19479,7 +19567,7 @@
   },
   {
    "id": "23",
-   "status": "unstarted",
+   "status": "incomplete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -19492,10 +19580,10 @@
    "sources": [],
    "links": {},
    "subpages": [],
-   "checks": {
-    "independentReview": "Skipped — builder not started."
-   },
-   "errors": [],
+   "checks": {},
+   "errors": [
+    "First handoff and independent verification pending."
+   ],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -19505,7 +19593,8 @@
     "inside",
     "interaction"
    ],
-   "hashes": {}
+   "hashes": {},
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
   },
   {
    "id": "24",

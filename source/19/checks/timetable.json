@@ -1,0 +1,19 @@
+[
+  ["tap","#list-view [data-save='soft-relay']"],
+  ["see","#list-view [data-save='soft-relay']","Saved"],
+  ["tap","#list-view [data-save='kito-vale']"],
+  ["see","dialog[open]","20 minutes"],
+  ["key","Escape"],
+  ["see","#list-view [data-save='kito-vale']:focus"],
+  ["tap","#list-view [data-save='kito-vale']"],
+  ["tap","dialog [data-keep]"],
+  ["see","#list-view [data-save='kito-vale'][aria-pressed=true]"],
+  ["reopen"],
+  ["tap","#list-view [data-save='glass-index']"],
+  ["tap","#list-view [data-save='eri-fold']"],
+  ["see","dialog[open]","30 minutes"],
+  ["tap","dialog [data-swap]"],
+  ["see","#list-view [data-save='glass-index'][aria-pressed=false]"],
+  ["tap","[data-undo]"],
+  ["see","#list-view [data-save='glass-index'][aria-pressed=true]"]
+]

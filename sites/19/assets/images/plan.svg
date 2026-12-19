@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="450" viewBox="0 0 740 450" fill="none" stroke="#191815" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
+  <title>The Ropeworks, from the south gate</title>
+  <desc>Step-free paths from the gate head north to the outdoor Yard or right through an arch to the Hall. The info desk, quiet room and toilets are on the west side.</desc>
+  <defs>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(41)"><path d="M1 0v7" stroke-width="1.7"/></pattern>
+    <pattern id="roof" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(59)"><path d="M1 0v7" stroke-width="1.1"/></pattern>
+    <pattern id="brick" width="30" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h30M0 8h30M0 0v8M15 8v8" stroke-width="1.1"/></pattern>
+    <g id="tree">
+      <path fill="#f7f4e8" d="M0 4c-17-1-25-14-20-31-9-13-2-29 5-36C-15-82 3-99 14-74c12 6 13 24 9 33C35-18 22 2 0 4Z"/>
+      <path fill="url(#hatch)" stroke="none" d="M2 2c26-3 32-26 21-43 4-9 3-29-9-33-4-7-8-10-12-10 16 22 5 35 11 49C20-16 11-5 2 2Z"/>
+      <path d="M0 24v-85M-1-26l-12-12M0-13l13-17M0-42l9-12"/>
+    </g>
+    <g id="window">
+      <rect width="23" height="36" rx="1" fill="#191815"/>
+      <path d="M11.5 3v30M3 12h17M3 23h17" stroke="#f7f4e8" stroke-width="1.5"/>
+    </g>
+    <g id="speaker">
+      <path fill="#191815" d="M0 0h22v44H0Z"/>
+      <path d="M22 0 29-4V40L22 44Z" fill="url(#hatch)"/>
+      <circle cx="11" cy="12" r="6.5" stroke="#f7f4e8" stroke-width="1.25"/>
+      <circle cx="11" cy="31" r="7.5" stroke="#f7f4e8" stroke-width="1.25"/>
+    </g>
+    <g id="arch">
+      <path d="M0 35V0H12V35M0 0 8-5H20L12 0M20-5V30L12 35" fill="#f7f4e8"/>
+      <path d="M12 0 20-5V30L12 35Z" fill="url(#hatch)"/>
+    </g>
+    <g id="festoon" stroke-width="1.8">
+      <path d="M0 0q84 76 191 26"/>
+      <g fill="#191815">
+        <circle cx="14" cy="14.5" r="3.4"/><circle cx="39" cy="29.8" r="3.4"/><circle cx="66" cy="40.5" r="3.4"/>
+        <circle cx="94" cy="45.5" r="3.4"/><circle cx="122" cy="45.6" r="3.4"/><circle cx="150" cy="41" r="3.4"/>
+        <circle cx="176" cy="34.5" r="3.4"/>
+      </g>
+    </g>
+    <path id="block" d="M0 0H83L112-19H29Z"/>
+  </defs>
+  <!-- The southern fence opens between the two gateposts. -->
+  <path d="M53 352H275M394 352H581L696 278" stroke-width="2.8"/>
+  <path d="M53 353 41 361H275L284 353M394 353 382 361H581L591 353" stroke="none" fill="url(#hatch)"/>
+  <path d="M44 241 44 203 111 158M291 87H387L458 43" stroke-width="1.8"/>
+  <use href="#tree" transform="translate(59 168) scale(.78)"/>
+  <use href="#tree" transform="translate(91 135) scale(.55)"/>
+  <use href="#tree" transform="translate(665 249) scale(.84)"/>
+  <use href="#tree" transform="translate(695 277) scale(.61)"/>
+  <use href="#tree" transform="translate(623 292) scale(.55)"/>
+  <!-- Outdoor stage, truss, towers and floor. -->
+  <path d="M103 178V166L136 144H307L278 167V178Z" fill="#f7f4e8"/>
+  <path d="M103 166H278L307 144V159L278 178" fill="url(#hatch)"/>
+  <path d="M114 165V71H266V165M121 163V77H259V164M276 75V153M296 54V148"/>
+  <path d="M122 77H259V123H122Z" fill="url(#roof)" stroke="none"/>
+  <path fill="#191815" d="M101 61H282V75H101Z"/>
+  <path d="M101 61 130 42H312L282 61Z" fill="#f7f4e8"/>
+  <path d="M282 61 312 42V56L282 75Z" fill="url(#hatch)"/>
+  <path d="m104 73 9-10 11 10 10-10 11 10 10-10 11 10 10-10 11 10 10-10 11 10 10-10 11 10 10-10 11 10 10-10 11 10 9-10" stroke="#f7f4e8" stroke-width="1.8"/>
+  <use href="#speaker" x="109" y="120"/><use href="#speaker" x="241" y="120"/>
+  <path d="M163 159V122L171 117M154 160 163 152 172 160M224 160V128L215 123M216 160 224 152 230 160"/>
+  <circle cx="193" cy="145" r="15" fill="#f7f4e8"/>
+  <path d="M178 126h29M191 126v5M212 156v-41m-8 0h16" stroke-width="2.5"/>
+  <use href="#festoon" transform="translate(299 49) scale(.84 1)"/>
+  <use href="#festoon" transform="translate(275 80) scale(.82 1.1)"/>
+  <!-- The brick hall and chimney. -->
+  <path fill="#f7f4e8" d="M562 143 568 18H593L600 143Z"/>
+  <path d="M582 18H593L600 143H588Z" fill="url(#brick)"/>
+  <path d="M564 19H597V10H564Z" fill="#191815"/>
+  <path fill="#f7f4e8" d="M416 136 483 92V136L551 92V136L619 92V232H416Z"/>
+  <path d="M416 136 483 92 538 30 471 74ZM483 136 551 92 606 30 538 74ZM551 136 619 92 674 30 606 74Z" fill="url(#roof)"/>
+  <path d="M619 232V92L674 30V170Z" fill="url(#hatch)"/>
+  <path d="M444 129 473 110V129ZM512 129 541 110V129ZM579 129 609 110V129Z" fill="#191815"/>
+  <path d="M416 142H619M426 151H610M426 222H486M551 222H609" stroke-width="1.5"/>
+  <use href="#window" x="427" y="164"/><use href="#window" x="459" y="164"/>
+  <use href="#window" x="553" y="164"/><use href="#window" x="585" y="164"/>
+  <path d="M493 231V187a24 24 0 0 1 49 0v44" fill="#191815"/>
+  <path d="M500 231V190a17 17 0 0 1 35 0v41" fill="#f7f4e8"/>
+  <path d="M487 231 492 231M543 231H547"/>
+  <!-- Information desk. -->
+  <use href="#block" transform="translate(51 268)" fill="#f7f4e8"/>
+  <path fill="url(#hatch)" d="M134 268 163 249V296L134 316Z"/>
+  <path d="M51 268H134V316H51Z" fill="#f7f4e8"/>
+  <path d="M57 276h71v24H57Z" fill="#191815"/>
+  <path d="M51 271H134M51 306H134"/>
+  <use href="#arch" x="269" y="318"/><use href="#arch" x="387" y="318"/>
+  <g fill="#191815" stroke="none" font-family="Arial, sans-serif" text-anchor="middle" font-weight="700">
+    <text x="188" y="213" font-size="32" letter-spacing="-1.5">The Yard</text>
+    <text x="527" y="306" font-size="32" letter-spacing="-1.5">The Hall</text>
+    <text x="94" y="295" fill="#f7f4e8" font-size="20">Info</text>
+    <text x="126" y="340" font-size="19">Quiet room + WC</text>
+    <text x="333" y="433" font-size="26" letter-spacing="-.7">South gate</text>
+  </g>
+  <!-- The thread is also the step-free path. -->
+  <path d="M334 373V251Q334 231 313 231H184M334 300Q334 270 370 270H487Q517 270 517 241V226M334 309Q334 286 304 286H187" stroke="#f23c20" stroke-width="5.5" stroke-dasharray="9 12"/>
+  <g fill="#f23c20" stroke="none"><circle r="7" cx="184" cy="231"/><circle r="7" cx="517" cy="225"/><circle r="7" cx="184" cy="286"/></g>
+  <path d="M334 398V365M321 378 334 365 347 378" stroke-width="5" stroke="#f23c20"/>
+</svg>

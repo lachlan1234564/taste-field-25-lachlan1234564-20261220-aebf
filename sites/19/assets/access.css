@@ -1,0 +1,121 @@
+/* Fit whole labels when a small screen is paired with enlarged default type. */
+@container (max-width:19rem) {
+  .site-header,.end,.piece,.page-intro,.programme-wrap,.artist-page,.gallery {--side:5cqw}
+  .header-row {padding:14px var(--side);gap:6px}
+  .brand .knot,[data-page=home] .brand .knot {width:44px}
+  .utilities {gap:4px}
+  .menu-toggle {width:44px;height:44px;margin-right:-6px}
+  .menu-toggle .icon {width:27px;height:27px}
+  .my-link {padding:.55em .75em;font-size:min(.95rem,6.7cqw);gap:.45em}
+  .my-link .icon {display:none}
+  .my-count {padding-left:.4em}
+  #mobile-navigation a {font-size:1.16rem}
+  .poster {grid-template-columns:minmax(0,1fr)}
+  .poster-date,.poster-plan {padding-inline:var(--side);margin-inline:0}
+  .poster-date {font-size:min(1.35rem,9cqw)}
+  .poster-plan {font-size:min(1rem,8cqw)}
+  .button,.save-full,.preview {max-width:100%;font-size:min(1rem,7.4cqw);gap:.6em;padding:.75em .95em}
+  .gallery-head,.gallery-tools {flex-wrap:wrap;gap:.5em;margin-bottom:.72rem}
+  .gallery-tools {margin-bottom:0}
+  .round,.gallery-tools .round {width:46px;height:46px;min-height:46px;font-size:19px}
+  .artist-way {gap:.4em}
+  .artist-paging {gap:.3em}
+  .display,.listen-list .display,.practical .display,.page-intro h1,.profile h1 {font-size:min(2.35rem,14cqw)}
+  .film {grid-auto-columns:87cqw}
+  .film .artist-tile h3,.lineup-grid .artist-tile h2 {font-size:1.32rem}
+  .artist-meta {display:block}
+  .artist-meta .dot {display:none}
+  .artist-meta .stage-name {display:block}
+  .record-sleeve {position:static;width:55%;margin-inline:auto}
+  .listen-list p {max-width:none}
+  .mix-play {grid-template-columns:2em 1fr;gap:0 .66em;font-size:.94rem}
+  .mix-play .playback {grid-row:span 2}
+  .mix-play .track-name {font-size:.85em}
+  .stage-sets a {flex-direction:column-reverse;align-items:start;justify-content:center;gap:.25rem}
+  .stage-sets strong {font-size:1rem}
+  .stage-sets .time {font-size:.82rem}
+  .stage-sets .save-compact {width:46px;height:46px;margin-right:0}
+  .stage-sets li {padding-block:.6em;gap:.5em}
+  .stage-copy>p,.faq p,.visit>p:not(.address),.listen-list>p,.closing-copy p {font-size:1rem;overflow-wrap:anywhere}
+  .visit .address {font-size:1.2rem}
+  .faq summary {font-size:1.03rem;gap:.4em}
+  .closing-actions {gap:.4em}
+  .footer-row {gap:.36rem}
+  .footer-row nav {display:flex;gap:.38rem;flex-direction:column;align-items:start;font-size:.86rem}
+  .footer-row .text-link {font-size:.78rem}
+  .footer-row .text-link .icon {width:1em}
+  .colophon {font-size:.7rem}
+  .date-place {display:grid;gap:.4rem;font-size:min(.95rem,7.5cqw)}
+  .date-place .dot,.page-intro .ribbon {display:none}
+  .stage-filter,.view-bar,.filter-row,.evening-head,.empty-actions,.profile-actions {display:flex;flex-wrap:wrap;gap:.48rem}
+  .stage-filter button {font-size:.82rem;padding:.6em .84em}
+  .lineup-grid {grid-template-columns:minmax(0,1fr)}
+  .lineup-grid .portrait {aspect-ratio:1}
+  .set-row {gap:.36em}
+  .set-identity img,.remove span,.set-info .dot,.set-row .save-text span,.checkbox .icon {display:none}
+  .set-identity strong {font-size:1.08rem}
+  .set-info {display:grid;gap:.3em;font-size:.78rem}
+  .time-group.is-pair::before {left:-.32em;width:.2em}
+  .overlap {align-items:start;font-size:.8rem;line-height:1.3;flex-wrap:wrap}
+  .overlap .overlap-times {display:block;margin-top:.3em}
+  .overlap .icon {display:none}
+  .remove .icon,.set-row .save-text .icon,.edit-row .checkbox .icon {display:block}
+  .remove,.set-row .save-text,.edit-row .checkbox {width:44px;height:44px;flex:none;padding:0;margin:0}
+  .edit-dock {position:static}
+  .edit-dock strong {font-size:.86rem}
+  .edit-actions {flex-wrap:wrap-reverse;font-size:.85rem}
+  .timeline-head,.timeline {grid-template-columns:minmax(54px,17%) repeat(2,minmax(0,1fr));gap:0 4px}
+  .timeline-head {font-size:min(1.05rem,6.7cqw)}
+  .tick {font-size:16px}
+  .block a {padding:8px 4px;display:flex;justify-content:flex-start;gap:.25em}
+  .block strong {font-size:min(.95rem,6.5cqw)}
+  .block .time {font-size:16px;white-space:normal;overflow-wrap:anywhere}
+  .block .save-compact {padding:5px;font-size:19px}
+  .mini-plan {padding:.8rem}
+  .mini-plan li a {flex-direction:column;align-items:start;gap:.25em;font-size:.84rem}
+  .mini-plan li {margin-bottom:1em}
+  .mini-plan .remove-mini {margin-right:0}
+  .mini-plan h2,.empty-evening h2,.evening-head h2 {font-size:1.32rem;max-width:100%}
+  .profile-actions .save-full,.profile-actions .preview {width:100%;font-size:.93rem}
+  .next-act>a {flex-direction:column;align-items:start;gap:.4rem}
+  .next-name .display {font-size:1.06rem}
+}
+@media(max-width:19em){
+  .player-inner {padding-inline:12px;grid-template-columns:1fr auto;gap:.15em .35em}
+  .playing img {display:none}
+  .playing {grid-area:1/1}
+  .playing a {font-size:1rem}
+  .player-tools {grid-row:2;justify-content:center;grid-column:1/-1;gap:.45em}
+  .player [data-player-close] {grid-area:1/2;margin-right:0}
+  .player-time {grid-row:3;font-size:.74rem}
+  .toast {font-size:.78rem;max-width:calc(100% - 20px);padding:.5em .7em;gap:0 .5em;flex-wrap:wrap;justify-content:space-between}
+  .toast [data-notice] {width:100%}
+  .conflict-dialog {width:calc(100% - 20px);padding:18px}
+  .conflict-dialog h2 {font-size:1.4rem}
+  .conflict-heading .icon,.choice img,.choice>span {display:none}
+  .choice strong {font-size:1.12rem}
+  .dialog-options .button {font-size:.85rem;padding-inline:.6em}
+  .close-dialog {width:44px;height:44px;top:1rem;right:.6rem}
+}
+@media(prefers-contrast:more){
+  :root {--ink:#000;--line:#222;--red-deep:#8e1503}
+  .paper {display:none}
+}
+@media(forced-colors:active) {
+  .button,.save,.my-link,.stage-filter button {border:2px solid ButtonText}
+  .save[aria-pressed=true],.stage-filter [aria-pressed=true],.edit-row:has(:checked) .checkbox {border:3px double Highlight}
+  .paper,.record-sleeve {display:none}
+}
+@media print {
+  .site-header,.edit-dock,.edit-row:not(:has(:checked)),.player,.toast,.end,.filter-row,.view-bar,.mini-plan,.save,.remove,.button,.text-link,.artist-paging,.ribbon,.paper,.preview,.more-times,.empty-actions {display:none!important}
+  body,.shell {background:white;padding:0}
+  .times-layout,.editing {display:block}
+  .set-row,.time-group,.artist-tile,.profile {break-inside:avoid}
+  .set-row {padding-block:.7em}
+  .set-identity img {width:3.2rem}
+  .page-intro h1 {font-size:3.3rem}
+  .page-intro {margin:0 0 1rem}
+  .date-place {margin-top:.5rem}
+  .programme-wrap {margin-inline:0;padding:0}
+  .evening-head {margin-bottom:1rem}
+}

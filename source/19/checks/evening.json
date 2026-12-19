@@ -1,0 +1,23 @@
+[
+  ["tap","[data-empty] [data-edit]"],
+  ["tap","label[data-row='mara-hush']"],
+  ["tap","label[data-row='glass-index']"],
+  ["tap","label[data-row='eri-fold']"],
+  ["see","[data-draft-summary]","3 sets · 1 clash"],
+  ["tap","[data-apply]"],
+  ["see","[data-summary]","3 sets · 1 clash"],
+  ["reopen"],
+  ["tap","[data-has-plan] [data-edit]"],
+  ["tap","label[data-row='glass-index']"],
+  ["tap","[data-cancel]"],
+  ["see","[data-summary]","3 sets · 1 clash"],
+  ["tap","[data-has-plan] [data-edit]"],
+  ["tap","label[data-row='glass-index']"],
+  ["tap","label[data-row='sola-venn']"],
+  ["tap","[data-apply]"],
+  ["see","[data-summary]","3 sets · No clashes"],
+  ["tap","[data-remove='mara-hush']"],
+  ["see","[data-summary]","2 sets · No clashes"],
+  ["tap","[data-undo]"],
+  ["see","[data-summary]","3 sets · No clashes"]
+]
