@@ -30,12 +30,12 @@
  "status": "Fieldwork is in progress.",
  "counts": {
   "unstarted": 0,
-  "incomplete": 2,
+  "incomplete": 1,
   "failed": 0,
-  "complete": 23
+  "complete": 24
  },
- "completeSubpages": 83,
- "views": 115,
+ "completeSubpages": 85,
+ "views": 120,
  "sites": [
   {
    "id": "01",
@@ -25720,7 +25720,7 @@
   },
   {
    "id": "25",
-   "status": "incomplete",
+   "status": "complete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -25741,26 +25741,852 @@
    "links": {
     "sites": "sites/25/",
     "source": "source/25/",
+    "proof": "proof/25/",
+    "scenario": "review/cases/25.mjs",
     "website": "sites/25/index.html",
-    "brief": "source/25/brief.txt"
+    "brief": "source/25/brief.txt",
+    "home": "proof/25/home.jpg",
+    "middle": "proof/25/middle.jpg",
+    "end": "proof/25/end.jpg",
+    "phone": "proof/25/phone.jpg",
+    "inside": "proof/25/inside.jpg",
+    "interaction": [
+     "proof/25/interaction-1.jpg",
+     "proof/25/interaction-2.jpg",
+     "proof/25/interaction-3.jpg"
+    ]
    },
    "subpages": [
     "sites/25/quickstart.html",
     "sites/25/usage.html"
    ],
    "checks": {
-    "independentReview": "pending"
+    "id": "25",
+    "browser": "Chrome 159.0.8154.108",
+    "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+    "date": "2026-12-19T19:03:15.381Z",
+    "views": {
+     "home": {
+      "path": "home.jpg",
+      "url": "/sites/25/index.html",
+      "title": "Rill | Help pages to Markdown or JSON",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 2691,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.6704,
+      "activeAnimations": 1,
+      "sha256": "15bad4f354ac107cc02185e4de038fd3fa8c54a20cdf4c1df55fd6723f44df60"
+     },
+     "end": {
+      "path": "end.jpg",
+      "url": "/sites/25/index.html",
+      "title": "Rill | Help pages to Markdown or JSON",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2691,
+      "maxScroll": 2691,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.6704,
+      "activeAnimations": 1,
+      "sha256": "556c2a3377655b681a29c4a701ddeecb425be21ab1998ef94c590ad27ab9e3c6"
+     },
+     "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/25/index.html",
+      "title": "Rill | Help pages to Markdown or JSON",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1346,
+      "maxScroll": 2691,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.6704,
+      "activeAnimations": 1,
+      "sha256": "129a85ae4dacedc927d04ac21f7f335d1d9547e7463bffa0550f8b0f8dd03194"
+     },
+     "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/25/quickstart.html?page=roles&format=markdown",
+      "title": "Developer quickstart | Rill",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 1386,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.6,
+      "activeAnimations": 0,
+      "sha256": "0a6cb207d121c88cc036d574f3f775294f50b4f2604d9230a4e1e95b7ea39cd0"
+     },
+     "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/25/index.html",
+      "title": "Rill | Help pages to Markdown or JSON",
+      "viewport": [
+       390,
+       844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 1624,
+      "maxScroll": 3247,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 12.6441,
+      "activeAnimations": 1,
+      "sha256": "73c311b53d0de821a54f26b6f93120c89c03287723b41d3832765e2826462926"
+     }
+    },
+    "interaction": {
+     "label": "Follow the missing update date to its explanation",
+     "from": "/sites/25/index.html?page=roles",
+     "to": "/sites/25/index.html?page=roles",
+     "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+     ],
+     "sequence": "Immediately before input, after the action, then after the view settles."
+    },
+    "checks": [
+     {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Export date and description agree with the supplied source",
+        "evidence": {
+         "title": "Export your workspace",
+         "date": "2026-05-12",
+         "description": "Download a copy of your workspace as CSV or JSON."
+        },
+        "url": "/sites/25/index.html"
+       },
+       {
+        "action": "Both absent JSON fields remain present with null values for one credit",
+        "evidence": {
+         "title": "Account roles",
+         "description": null,
+         "date": null
+        },
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Follow the missing update date to its explanation",
+        "evidence": "/sites/25/index.html?page=roles",
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Field inspector explains the null timestamp",
+        "evidence": "updated_at\nnull · missing\n\nAccount roles has no time element with a date. Rill returns null. Hide the update date in your reply until the article provides one.\n\n\"updated_at\": null\nView source HTML",
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Source display matches the original undated HTML byte for byte",
+        "evidence": {
+         "matched": true,
+         "characters": 814
+        },
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Source return restores the selected field",
+        "evidence": true,
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Unsupported input retains previous output and uses no credits",
+        "evidence": "0 credits",
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Switch to Markdown",
+        "evidence": "# Account roles\n\nEvery workspace member has one role. Open Settings and select People to see yours.\n\n## Who can do what?\n\n- Owners manage billing, transfer",
+        "url": "/sites/25/index.html?page=roles&format=markdown"
+       },
+       {
+        "action": "The copied browser request is the displayed local call and reproduces the Markdown",
+        "evidence": {
+         "match": true,
+         "outputMatches": true
+        },
+        "url": "/sites/25/index.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Quickstart carries the Roles choice",
+        "evidence": "/sites/25/quickstart.html?page=roles&format=markdown",
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Running the browser example returns identical Markdown",
+        "evidence": true,
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "The copied cURL example targets the exact loopback response",
+        "evidence": {
+         "copied": true,
+         "path": "/sites/25/api/roles.md"
+        },
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Local cURL returns the same full Markdown",
+        "evidence": {
+         "characters": 557,
+         "exactAfterTrim": true
+        },
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/25/quickstart.html?page=roles&format=markdown",
+         "after": "/sites/25/index.html?page=roles&format=markdown",
+         "ok": true
+        },
+        "url": "/sites/25/index.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Monthly usage at 500 successful pages",
+        "evidence": {
+         "cost": "$0.00",
+         "paid": "0"
+        },
+        "url": "/sites/25/usage.html?page=roles&format=markdown&pages=500"
+       },
+       {
+        "action": "Monthly usage at 501 successful pages",
+        "evidence": {
+         "cost": "$0.002",
+         "paid": "1"
+        },
+        "url": "/sites/25/usage.html?page=roles&format=markdown&pages=501"
+       },
+       {
+        "action": "Monthly usage at 10000 successful pages",
+        "evidence": {
+         "cost": "$19.00",
+         "paid": "9,500"
+        },
+        "url": "/sites/25/usage.html?page=roles&format=markdown"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/25/index.html",
+        "title": "Rill | Help pages to Markdown or JSON",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 2691,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.6704,
+        "activeAnimations": 1
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/25/index.html",
+        "title": "Rill | Help pages to Markdown or JSON",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 1346,
+        "maxScroll": 2691,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.6704,
+        "activeAnimations": 1
+       },
+       {
+        "label": "inside",
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown",
+        "title": "Developer quickstart | Rill",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1386,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.6,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Usage and pricing",
+        "url": "/sites/25/usage.html?page=roles&format=markdown",
+        "title": "Usage and pricing | Rill",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1069,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/25/usage.html?page=roles&format=markdown",
+        "title": "Usage and pricing | Rill",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1069,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 15.04,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/25/index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/25/usage.html?page=roles&format=markdown",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "selectableText": {
+       "characters": 766,
+       "userSelect": "auto"
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/25/index.html?page=roles"
+      },
+      "back": {
+       "before": "/sites/25/quickstart.html?page=roles&format=markdown",
+       "after": "/sites/25/index.html?page=roles&format=markdown",
+       "ok": true
+      },
+      "changedChoice": {
+       "from": "Exports JSON",
+       "to": "Roles Markdown",
+       "volumes": [
+        500,
+        501,
+        10000
+       ]
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to playground",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Rill home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Playground",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "Quickstart",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        }
+       ],
+       "reverse": "Playground"
+      }
+     },
+     {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Export date and description agree with the supplied source",
+        "evidence": {
+         "title": "Export your workspace",
+         "date": "2026-05-12",
+         "description": "Download a copy of your workspace as CSV or JSON."
+        },
+        "url": "/sites/25/index.html"
+       },
+       {
+        "action": "Both absent JSON fields remain present with null values for one credit",
+        "evidence": {
+         "title": "Account roles",
+         "description": null,
+         "date": null
+        },
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Follow the missing update date to its explanation",
+        "evidence": "/sites/25/index.html?page=roles",
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Field inspector explains the null timestamp",
+        "evidence": "updated_at\nnull · missing\n\nAccount roles has no time element with a date. Rill returns null. Hide the update date in your reply until the article provides one.\n\n\"updated_at\": null\nView source HTML",
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Source display matches the original undated HTML byte for byte",
+        "evidence": {
+         "matched": true,
+         "characters": 814
+        },
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Source return restores the selected field",
+        "evidence": true,
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Unsupported input retains previous output and uses no credits",
+        "evidence": "0 credits",
+        "url": "/sites/25/index.html?page=roles"
+       },
+       {
+        "action": "Switch to Markdown",
+        "evidence": "# Account roles\n\nEvery workspace member has one role. Open Settings and select People to see yours.\n\n## Who can do what?\n\n- Owners manage billing, transfer",
+        "url": "/sites/25/index.html?page=roles&format=markdown"
+       },
+       {
+        "action": "The copied browser request is the displayed local call and reproduces the Markdown",
+        "evidence": {
+         "match": true,
+         "outputMatches": true
+        },
+        "url": "/sites/25/index.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Quickstart carries the Roles choice",
+        "evidence": "/sites/25/quickstart.html?page=roles&format=markdown",
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Running the browser example returns identical Markdown",
+        "evidence": true,
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "The copied cURL example targets the exact loopback response",
+        "evidence": {
+         "copied": true,
+         "path": "/sites/25/api/roles.md"
+        },
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Local cURL returns the same full Markdown",
+        "evidence": {
+         "characters": 557,
+         "exactAfterTrim": true
+        },
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/25/quickstart.html?page=roles&format=markdown",
+         "after": "/sites/25/index.html?page=roles&format=markdown",
+         "ok": true
+        },
+        "url": "/sites/25/index.html?page=roles&format=markdown"
+       },
+       {
+        "action": "Monthly usage at 500 successful pages",
+        "evidence": {
+         "cost": "$0.00",
+         "paid": "0"
+        },
+        "url": "/sites/25/usage.html?page=roles&format=markdown&pages=500"
+       },
+       {
+        "action": "Monthly usage at 501 successful pages",
+        "evidence": {
+         "cost": "$0.002",
+         "paid": "1"
+        },
+        "url": "/sites/25/usage.html?page=roles&format=markdown&pages=501"
+       },
+       {
+        "action": "Monthly usage at 10000 successful pages",
+        "evidence": {
+         "cost": "$19.00",
+         "paid": "9,500"
+        },
+        "url": "/sites/25/usage.html?page=roles&format=markdown"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/25/index.html",
+        "title": "Rill | Help pages to Markdown or JSON",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 3247,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 12.6441,
+        "activeAnimations": 1
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/25/index.html",
+        "title": "Rill | Help pages to Markdown or JSON",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 1624,
+        "maxScroll": 3247,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 12.6441,
+        "activeAnimations": 1
+       },
+       {
+        "label": "inside",
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown",
+        "title": "Developer quickstart | Rill",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 2083,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.28,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Usage and pricing",
+        "url": "/sites/25/usage.html?page=roles&format=markdown",
+        "title": "Usage and pricing | Rill",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1406,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 12.87,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/25/usage.html?page=roles&format=markdown",
+        "title": "Usage and pricing | Rill",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1406,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 12.87,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/25/index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/25/quickstart.html?page=roles&format=markdown",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/25/usage.html?page=roles&format=markdown",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "selectableText": {
+       "characters": 766,
+       "userSelect": "auto"
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/25/index.html?page=roles"
+      },
+      "back": {
+       "before": "/sites/25/quickstart.html?page=roles&format=markdown",
+       "after": "/sites/25/index.html?page=roles&format=markdown",
+       "ok": true
+      },
+      "changedChoice": {
+       "from": "Exports JSON",
+       "to": "Roles Markdown",
+       "volumes": [
+        500,
+        501,
+        10000
+       ]
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to playground",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Rill home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "button",
+         "name": "Menu",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 2px"
+        },
+        {
+         "tag": "a",
+         "name": "500 pages free each month, then $0.002 per page.",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Menu"
+      }
+     }
+    ],
+    "exceptions": []
    },
    "errors": [],
    "withheld": [],
-   "missingEvidence": [
-    "home",
-    "middle",
-    "end",
-    "phone",
-    "inside",
-    "interaction"
-   ],
+   "missingEvidence": [],
    "hashes": {
     "sites/25/api/exports.json": "ae8387a36d2925e2f7a54e061bca67ace3eb9cb44ac665bce04c959351dd04ef",
     "sites/25/api/exports.md": "0aff21a9ea440e724729d765274221d898590f7a4f775e32e7456b9220cc589e",
@@ -25811,7 +26637,17 @@
     "source/25/src/landscape.mjs": "33c3936803b12933566fe6a3b0297de97ae9bf9fcd84af565a760a9bd93ec17c",
     "source/25/src/rill-core.js": "58ba533a40657399006bd401dea788cebcd3a746781ec9358c11f4d509d6e938",
     "source/25/src/story.mjs": "733525c6ef407e23a388ec1f93fbd6c12751e9debad305d4c482bd86ef1ce60b",
-    "source/25/src/templates.mjs": "b6c5af31ad995988e197baa27b99af96861c82ec8206f086a4f22d40a201b11a"
+    "source/25/src/templates.mjs": "b6c5af31ad995988e197baa27b99af96861c82ec8206f086a4f22d40a201b11a",
+    "proof/25/checks.json": "ea015380e99f71388ec2c5ef544696534275d9808d32c622d66bc28f5e6aa065",
+    "proof/25/end.jpg": "556c2a3377655b681a29c4a701ddeecb425be21ab1998ef94c590ad27ab9e3c6",
+    "proof/25/home.jpg": "15bad4f354ac107cc02185e4de038fd3fa8c54a20cdf4c1df55fd6723f44df60",
+    "proof/25/inside.jpg": "0a6cb207d121c88cc036d574f3f775294f50b4f2604d9230a4e1e95b7ea39cd0",
+    "proof/25/interaction-1.jpg": "5175b7c0ccc3b2f844289c85a529d195ec8fa0b31ca7359361e9b896ca83b2ad",
+    "proof/25/interaction-2.jpg": "31f87df197f0de26233158eea6635077db0a145212cec6e5457c2c6984b84059",
+    "proof/25/interaction-3.jpg": "811dbfeda4bdc0961e9c47fdf7c176256bac540501b9e21ca02bb87db38d59fe",
+    "proof/25/middle.jpg": "129a85ae4dacedc927d04ac21f7f335d1d9547e7463bffa0550f8b0f8dd03194",
+    "proof/25/phone.jpg": "73c311b53d0de821a54f26b6f93120c89c03287723b41d3832765e2826462926",
+    "review/cases/25.mjs": "cfa124086b5cb6d59a83aebf67a00c9e06adceb8018c0e7af0076de9e4cd3773"
    },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T19:01:04+00:00",
@@ -25822,6 +26658,16 @@
    "prescribedDrawRecorded": true,
    "rawHandoffFiles": 49,
    "siteBytesPreserved": true,
+   "reviewNotes": [
+    "Confirmed all three input digests and the exact first command. Text selection and focus return worked. The coordinator corrected whitespace handling around a shell line continuation and reran the check on the unchanged handoff. The copied cURL URL served a static local file.",
+    "No horizontal overflow or unreadable text observed. The browser close call timed out after the review contexts closed and the checks were saved."
+   ],
+   "measured": "Both absent Roles fields were null at one credit. The inspector matched the supplied HTML. Invalid input used zero credits and kept the last response. The browser request and loopback cURL returned the same Markdown. Prices at 500, 501 and 10,000 pages were $0, $0.002 and $19.",
+   "reviewerImpression": "Putting an expiry reply beside its source in the middle gives the missing-field example a purpose. The landscape frames the opening, while the working example does most of the explaining. The footer keeps access to the current output and usage.",
+   "verifiedPages": [
+    "sites/25/quickstart.html",
+    "sites/25/usage.html"
+   ],
    "linkAudit": {
     "sourceFiles": 32,
     "htmlFiles": 3,
