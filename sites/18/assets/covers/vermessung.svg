@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <defs>
+    <path id="ray" d="M144 187v28m0 119v28M52 275h30m125 0h28m-155-60 19 19m87 83 21 21m1-125-20 20m-87 84-21 22"/>
+    <pattern id="lines" width="45" height="45" patternUnits="userSpaceOnUse"><path d="M45 0H0v45" stroke="#4d9297" fill="none" stroke-width="1"/></pattern>
+  </defs>
+  <path fill="#143e49" d="M0 0h280v410H0z"/>
+  <path fill="url(#lines)" d="M0 0h280v410H0z"/>
+  <g stroke="#f3ca77" fill="none">
+    <path d="M20 17h242v377H20Z" stroke-width="2"/>
+    <circle cx="144" cy="274" r="79" stroke-width="2"/><circle cx="144" cy="274" r="73" stroke-dasharray="1.4 4" stroke-width="5"/>
+    <circle cx="144" cy="274" r="56.5"/><ellipse cx="144" cy="274" rx="25" ry="56"/><ellipse cx="144" cy="274" rx="56" ry="26"/>
+    <use href="#ray"/><use href="#ray" transform="rotate(22.5 144 274)"/>
+    <path fill="#f3ca77" d="m99 319 34-60 57-33-33 61Z"/>
+    <path fill="#143e49" d="m101 317 44-43-11-14Zm88-90-44 47 11 12Z"/>
+    <circle cx="144" cy="274" r="8" fill="#143e49" stroke-width="2"/>
+  </g>
+  <g fill="#fff0c9" text-anchor="middle" font-family="Georgia,serif">
+    <text x="143" y="58" font-size="18" letter-spacing="2" fill="#f3ca77">Daniel Kehlmann</text>
+    <text x="143" y="95" font-size="25">Die</text>
+    <text x="143" y="131" font-size="33" font-weight="bold" textLength="210" lengthAdjust="spacingAndGlyphs">Vermessung</text>
+    <text x="143" y="165" font-size="32">der Welt</text>
+    <text x="143" y="380" font-size="13" letter-spacing="4">ROMAN</text>
+  </g>
+</svg>

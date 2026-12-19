@@ -29,8 +29,8 @@
  },
  "status": "Fieldwork is in progress.",
  "counts": {
-  "unstarted": 4,
-  "incomplete": 4,
+  "unstarted": 3,
+  "incomplete": 5,
   "failed": 0,
   "complete": 17
  },
@@ -18074,16 +18074,26 @@
    "briefSHA256": "4b75e31d6e04588396b223b56e6a3475e27db2309a141a25c079eeb6e1cb8566",
    "prescribedCommand": null,
    "prescribedSeed": null,
-   "startingCommand": null,
-   "seed": null,
+   "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs dashboard \"Bibliothek mit zwölf Ausleihen in zwei Zweigstellen, Fälligkeiten prüfen, Buchcover, Leihfrist verlängern, Vormerkung beachten, Bericht nach Zweigstelle\" --media data --from auto --start --type --words .taste-skill/labels.json --count 3 --sheet",
+   "seed": 1557054483,
    "inputs": {},
-   "sources": [],
-   "links": {},
-   "subpages": [],
-   "checks": {},
-   "errors": [
-    "First handoff and independent verification pending."
+   "sources": [
+    "source/18/CREDITS.md"
    ],
+   "links": {
+    "sites": "sites/18/",
+    "source": "source/18/",
+    "website": "sites/18/index.html",
+    "brief": "source/18/brief.txt"
+   },
+   "subpages": [
+    "sites/18/ausleihe.html",
+    "sites/18/bericht.html"
+   ],
+   "checks": {
+    "independentReview": "pending"
+   },
+   "errors": [],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -18093,8 +18103,57 @@
     "inside",
     "interaction"
    ],
-   "hashes": {},
-   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+   "hashes": {
+    "sites/18/assets/app.js": "29a3ff1ebdae3e3ed2b802fa37fc2cb953417dbfae322808ef5f655fda94bd29",
+    "sites/18/assets/bogen.svg": "f001bc7176a9890a4d039918cd372580d2fadf99a016541dd3e44e3a4f357878",
+    "sites/18/assets/covers/bahnen.svg": "5afd6e218114e640a0f98e5275665837f65a5a4a0cac7aa40b43e420395570e1",
+    "sites/18/assets/covers/flusskrebse.svg": "bfbc02db001732f3c60b81a136e78e7a1d675333263d2dfc61643e4b32c00819",
+    "sites/18/assets/covers/herkunft.svg": "808c7dfd88af7f22b7889154792354ab0afb7f8145716ac0fbce7ea7b88546ba",
+    "sites/18/assets/covers/klara.svg": "367dbc404af6778bfafd261efc050811fc79492e2278c5efd02386ab4cf080ef",
+    "sites/18/assets/covers/mitternacht.svg": "346b6926e255d4c9c1cd0542e162bb42c6d1ed6c0c1245be05182d417585bbab",
+    "sites/18/assets/covers/prozess.svg": "0f85f53d300928a164fd609619bd9e4db37fa0ec036d48ed1f8a95ec29de2bcf",
+    "sites/18/assets/covers/sommer.svg": "cd1bc5dd961b82739b5aa04dcb5cd62627367f15a1a7aa71519debf8cc45659a",
+    "sites/18/assets/covers/stolz.svg": "a935340f17091050f8c02009ed8e5122a5b43c5367113e86ec34009ead9f85fb",
+    "sites/18/assets/covers/tschick.svg": "be15d27233ed12aa94f7f6a2309408822dd8f371030df8bd2bcab2cf09f404b3",
+    "sites/18/assets/covers/vermessung.svg": "5ac6af996d8c04a6c1a8a329ef7c96ef05a5e1097f4d05317a5613b94edba90b",
+    "sites/18/assets/covers/verwandlung.svg": "aff93e258a4e01a9045094ec7f4fcbb16d928744fe95e7e73e8cf26d8bc71a9a",
+    "sites/18/assets/covers/wand.svg": "e72eb98083086683591f9a3f1817170598873c0ce583f45118fbc919d1d1d287",
+    "sites/18/assets/fonts/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
+    "sites/18/assets/fonts/font.css": "096e4a673c359506ee98f958472254ca7885c380034bb72302ec300345573fd9",
+    "sites/18/assets/fonts/latin.woff2": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+    "sites/18/assets/lesepause-klein.svg": "ade706cea14e820d8a8347539a6d57ee7d9bd19fc2ca1ac9b4ff787447807d02",
+    "sites/18/assets/lesepause.svg": "401fc766adc7c7f8a9cd0a74f065436a88cbcd6318ebba1c5f16a1e38473a357",
+    "sites/18/assets/library.js": "b454b7ccf342aa992f6acceab625905ec4fa79cf3fc4ee8fed406f97ac9fbed1",
+    "sites/18/assets/style.css": "9196dafa56c441df15829ca4f746ea721ea40f77073e81ebe66319eb7d550394",
+    "sites/18/assets/zweigstellen.svg": "7ee78129ef923a3010540e83530987bedccdc8fe1580d7124dceb73afb860625",
+    "sites/18/ausleihe.html": "620334843e76b6ba56ba3a8788e323db0a60a651e9124e57d5ae548aa4ca22c9",
+    "sites/18/bericht.html": "12908b01e4edb346ac54e6d926fa005e69cc9c7f9786f00120234e80cf8dcc28",
+    "sites/18/index.html": "49baaf9981196399647c94f81b33348a405eca67d52b62b91ce9f44e2dfdac52",
+    "source/18/CREDITS.md": "32ea8c35148603410ad75eec2263cf3ca58424e148795d9b541339a91715daf3",
+    "source/18/NOTES.md": "28de2cbe157efb50b570b3efe9544befd92232fb204b7dd038e4b6a3ccdc8e9e",
+    "source/18/brief.txt": "4b75e31d6e04588396b223b56e6a3475e27db2309a141a25c079eeb6e1cb8566",
+    "source/18/checks/blocked.json": "45d6d5177b3e254e398fc640c229f6063bddb0f65043eeccc326d2335c0842c3",
+    "source/18/checks/browser.mjs": "520a27703947dc596938c9d7743889bddc0232433d634beda097963717a16384",
+    "source/18/checks/library.mjs": "e003e2af68b81fe1fd8ca83347bdf03589c4167b823ee936110cc967a6eb1cbc",
+    "source/18/checks/renew.json": "4691863769853ac8f3b93e204e1cd348ce34c766b2d56be3c3ee6a1fa42e2c76",
+    "source/18/checks/search.json": "0280df30e44481a62eaf539241de519cec6dfd34b5e39195c6f4c80e94c6e30c"
+   },
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+   "frozenAt": "2026-12-19T17:43:19+00:00",
+   "handoff": "first",
+   "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+   "direction": "Folio",
+   "reproductionCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs dashboard \"Bibliothek mit zwölf Ausleihen in zwei Zweigstellen, Fälligkeiten prüfen, Buchcover, Leihfrist verlängern, Vormerkung beachten, Bericht nach Zweigstelle\" --media data --from folio --seed 1557054483 --start --type --words .taste-skill/labels.json",
+   "rawHandoffFiles": 32,
+   "siteBytesPreserved": true,
+   "linkAudit": {
+    "sourceFiles": 25,
+    "htmlFiles": 3,
+    "localReferences": 20,
+    "unresolvedLocalPaths": [],
+    "possibleMissingFragments": [],
+    "externalReferencesNotFollowed": 0
+   }
   },
   {
    "id": "19",
@@ -18197,7 +18256,7 @@
   },
   {
    "id": "22",
-   "status": "unstarted",
+   "status": "incomplete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -18206,14 +18265,22 @@
    "prescribedSeed": 73829,
    "startingCommand": null,
    "seed": null,
-   "inputs": {},
+   "inputs": {
+    "CREDITS.md": "aef6b634ab575e20986fe5aaf29580392171f63888ea801225d5f3a3df0ac3aa",
+    "garten.jpg": "cd2f751e6c24cc247b159e0eaca4c6538a2262c91747d2fd1b5e62066e19c85a",
+    "hof-a.jpg": "1cb34d0e32f9f89bb6013a9e02d4f5ff98d91bce15a32be1393dcc90bf54da9b",
+    "hof-b.jpg": "27cab2a3a94e90b0b6d9aa545aad1cb8a19f5b5f22bbb951a6d4ecde7863f983",
+    "kueche.jpg": "a5f1acd70adc8096284e8895af893228381c9a96570ee081ad54238b7ed66baf",
+    "maulbeerzimmer.jpg": "e4920bfa67598cb58bbffb1bea88fc94c569ec2932824f0d25c121d915a2a13a",
+    "zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf"
+   },
    "sources": [],
    "links": {},
    "subpages": [],
-   "checks": {
-    "independentReview": "Skipped — builder not started."
-   },
-   "errors": [],
+   "checks": {},
+   "errors": [
+    "First handoff and independent verification pending."
+   ],
    "withheld": [],
    "missingEvidence": [
     "home",
@@ -18223,7 +18290,8 @@
     "inside",
     "interaction"
    ],
-   "hashes": {}
+   "hashes": {},
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
   },
   {
    "id": "23",

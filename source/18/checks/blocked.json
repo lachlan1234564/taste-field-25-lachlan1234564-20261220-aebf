@@ -1,0 +1,12 @@
+[
+  ["tap","[data-act=blocked][data-book=mitternacht]"],
+  ["see","dialog[open]","vorgemerkt"],
+  ["tap","dialog [data-act=mark]"],
+  ["see","#feedback","Rückgabe"],
+  ["see","[data-id=mitternacht] .col-due","16.06.2026"],
+  ["tap","[data-act=revert]"],
+  ["tap","[data-act=blocked][data-book=flusskrebse]"],
+  ["see","dialog[open]","Limit erreicht"],
+  ["key","Escape"],
+  ["see","[data-book=flusskrebse]:focus"]
+]

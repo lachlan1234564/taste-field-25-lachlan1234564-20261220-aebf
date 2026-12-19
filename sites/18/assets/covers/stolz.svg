@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <defs>
+    <g id="flower" fill="#bf4451">
+      <ellipse cy="-11" rx="8" ry="12"/><ellipse cx="-11" rx="12" ry="8"/><ellipse cy="11" rx="8" ry="12"/><ellipse cx="11" rx="12" ry="8"/>
+      <circle r="6" fill="#efae3b"/>
+    </g>
+    <pattern id="print" width="104" height="100" patternUnits="userSpaceOnUse">
+      <path d="M41 0q43 30 0 54t0 46M15 0q-33 47 22 54" stroke="#62866b" fill="none" stroke-width="3"/>
+      <path d="M53 29Q23 15 29 40q19 8 24-11ZM30 74Q14 48 1 69q14 19 29 5ZM35 89q8-35 28-20-4 21-28 20Z" fill="#3c6b57"/>
+      <use href="#flower" x="17" y="22" transform="scale(.84)"/><use href="#flower" x="79" y="59" transform="rotate(40 79 59)"/>
+    </pattern>
+  </defs>
+  <path fill="#f1d3c8" d="M0 0h280v410H0z"/>
+  <path fill="url(#print)" d="M0 0h280v410H0z"/>
+  <path d="M40 92h206v227H40z" fill="#fff2dd" stroke="#173e32" stroke-width="5"/>
+  <path d="M47 100h192v211H47z" stroke="#ae5d5c" fill="none" stroke-width="2"/>
+  <g text-anchor="middle" fill="#233e36" font-family="Georgia,serif">
+    <text x="143" y="149" font-size="25" font-weight="bold" fill="#af494d">Jane Austen</text>
+    <text x="143" y="209" font-size="46">Stolz</text>
+    <text x="143" y="240" font-style="italic" font-size="29">und</text>
+    <text x="143" y="280" font-size="38">Vorurteil</text>
+  </g>
+</svg>

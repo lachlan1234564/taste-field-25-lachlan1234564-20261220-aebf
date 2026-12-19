@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <path fill="#ffdfb0" d="M0 0h280v410H0z"/>
+  <circle cx="146" cy="242" r="115" fill="#f98834"/>
+  <path fill="#f55123" d="M0 243h280v167H0Z"/>
+  <path d="M0 235h280M146 0v410" stroke="#ffdfb0" stroke-width="7"/>
+  <path fill="#ed5525" d="M0 24h280v3H0z"/>
+  <path d="m0 349 28-39 64-1 49-36 67-1 44-44 28 31v151H0Z" fill="#162c45"/>
+  <path fill="#ffdfb0" d="M129 328h28v36h-28z"/>
+  <g font-family="Arial,sans-serif" font-weight="700" fill="#1b2e42">
+    <text x="25" y="70" font-size="38" letter-spacing="-1.4">Kazuo</text>
+    <text x="25" y="107" font-size="38" letter-spacing="-1.4">Ishiguro</text>
+    <g fill="#162c45">
+      <text x="26" y="198" font-size="46" letter-spacing="-2">Klara und</text>
+      <text x="26" y="232" font-size="43" letter-spacing="-2">die Sonne</text>
+    </g>
+    <text x="146" y="392" fill="#ffdfb0" font-size="13" text-anchor="middle" letter-spacing="5">ROMAN</text>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <path fill="#efe5c6" d="M0 0h280v410H0z"/>
+  <path stroke="#bc3526" stroke-width="3" fill="none" d="M24 23h236v361H24Z"/>
+  <circle cx="142" cy="237" r="88" fill="#ba3423"/>
+  <g fill="#22211d" transform="rotate(-22 142 237)">
+    <ellipse cx="142" cy="262" rx="46" ry="64"/><ellipse cx="142" cy="199" rx="33" ry="24"/><ellipse cx="142" cy="175" rx="19" ry="16"/>
+    <path stroke="#22211d" fill="none" stroke-width="6" d="M132 170q-15-23-9-40m27 40q20-20 16-40m-48 73-24-14-8-39m29 94-42-38-25 22m60 32-36 20-2 47m100-124 24-14 8-39m-29 94 42-38 25 22m-60 32 36 20 2 47"/>
+    <path d="M142 200v124m-33-113h63m-62-8h63" stroke="#efe5c6" fill="none" stroke-width="3.5"/>
+  </g>
+  <g font-family="Georgia,serif" text-anchor="middle" fill="#22211d">
+    <text x="142" y="68" font-size="32" font-weight="bold" letter-spacing="-1">Franz Kafka</text>
+    <text x="142" y="103" font-size="26" textLength="206" lengthAdjust="spacingAndGlyphs">Die Verwandlung</text>
+    <text x="142" y="369" font-size="12.5" letter-spacing="4">ERZÄHLUNG</text>
+  </g>
+</svg>

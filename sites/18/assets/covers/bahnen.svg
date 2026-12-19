@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <path fill="#f36049" d="M0 0h280v410H0z"/>
+  <path fill="#f9b7ae" d="M0 72h280v174H0z"/>
+  <path fill="#55c5d3" d="M0 213h280v200H0z"/>
+  <path d="M0 284h280M0 366h280" stroke="#1198b0" stroke-width="50"/>
+  <path d="M0 241h280M0 326h280" stroke="#fff7eb" stroke-width="7"/>
+  <path d="M0 241h280M0 326h280" stroke="#f34c32" stroke-width="7" stroke-dasharray="21 18"/>
+  <path d="m54 287 29 1m-54 7h90m-43 7h27m10-25H74m-8 4H48m56-12h33" fill="none" stroke="#e8f0e2" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#252a33"><path d="m88 287 46-4 28-5 10 2-19 13-32-1Z"/><circle cx="172" cy="285" r="9"/></g>
+  <path d="M161 278q37-10 49-3m-41 19-25 9-20-4m-7-14-36-7m37 11-45 5" stroke="#f8a789" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <g font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle" fill="#fff3dd">
+    <text x="142" y="47" font-size="24" letter-spacing="2">CAROLINE WAHL</text>
+    <text x="138" y="166" font-size="127" letter-spacing="-8" fill="#e13c23">22</text>
+    <text x="140" y="205" font-size="43" letter-spacing="1.5" fill="#e13c23">BAHNEN</text>
+    <text x="143" y="378" font-size="15" letter-spacing="5">ROMAN</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+[
+  ["tap","#search"],
+  ["type","Kafka"],
+  ["see","#result-count","2 von 12"],
+  ["tap","[data-period=late]"],
+  ["see",".empty","Keine passenden Ausleihen"],
+  ["tap",".empty button"],
+  ["scroll","#result-count"],
+  ["see","#result-count","12 Ausleihen"]
+]

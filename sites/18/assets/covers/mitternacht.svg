@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <defs>
+    <linearGradient id="night" x2=".1" y2=".85"><stop stop-color="#0f2142"/><stop offset="1" stop-color="#154b78"/></linearGradient>
+    <pattern id="stars" width="90" height="86" patternUnits="userSpaceOnUse">
+      <path stroke="#ffdd92" d="M11 23v11m-5-6h10M62 59v5m-2-2h4"/><path stroke="#fff8d3" stroke-width="2" d="M10 10h2M26 67h1M47 29h1M35 44h2M67 2h1M75 39h2M3 73h1"/>
+    </pattern>
+    <pattern id="shelf" width="38" height="33" patternUnits="userSpaceOnUse">
+      <path fill="#75b2c6" d="M1 3h4v27H1zm6 5h6v22H7zM32 1h4v29h-4Z"/>
+      <path fill="#e6b264" d="M15 1h5v29h-5zm7 8h8v21h-8z"/>
+      <path stroke="#6c3c34" stroke-width="3" d="M0 31h38"/>
+    </pattern>
+  </defs>
+  <path fill="url(#night)" d="M0 0h280v410H0z"/>
+  <path fill="url(#stars)" d="M0 0h280v410H0z"/>
+  <path d="M91 226a74 74 0 1 0 112-3c30 65-69 128-112 3Z" fill="#f2c170"/>
+  <path d="M39 227q101-79 202 0" stroke="#ebcd98" fill="none"/>
+  <path d="M58 349V219l34-15v141h96V204l34 15v130Z" fill="#071936" stroke="#deb277" stroke-width="2"/>
+  <path d="M63 343V221l24-10v132Zm130 0V211l24 10v122Z" fill="url(#shelf)"/>
+  <path d="M105 339v-71a35 35 0 0 1 70 0v71Z" fill="#ffde8b"/>
+  <path d="M110 338v-71q0-27 26-30v101Z" fill="#352e47"/>
+  <path fill="#f3c67d" d="M94 341h93v5H94zm-13 9h119v6H81zm-17 10h153v7H64z"/>
+  <g fill="#fff3d9" font-family="Georgia,serif" text-anchor="middle" font-weight="bold">
+    <text x="143" y="53" font-size="25" letter-spacing="3" fill="#f5c577">MATT HAIG</text>
+    <text x="143" y="94" font-size="27">DIE</text>
+    <text x="143" y="129" font-size="31" textLength="232" lengthAdjust="spacingAndGlyphs">MITTERNACHTS-</text>
+    <text x="143" y="164" font-size="32" textLength="222" lengthAdjust="spacingAndGlyphs">BIBLIOTHEK</text>
+    <text x="143" y="394" font-size="12" letter-spacing="4">ROMAN</text>
+  </g>
+</svg>

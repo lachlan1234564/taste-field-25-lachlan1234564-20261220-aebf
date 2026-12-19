@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#97bed1"/><stop offset=".63" stop-color="#e4dfc9"/></linearGradient>
+    <path id="pine" d="m0 0-1-16h-21l15-20h-12l14-18h-10l12-19h-7L1-98l10 25H5l11 19H7l13 18H9l15 20H3L2 0Z"/>
+    <g id="wood"><use href="#pine" transform="translate(0 0) scale(.5 .92)"/><use href="#pine" transform="translate(16 0) scale(.69 1.2)"/><use href="#pine" transform="translate(28 0) scale(.75 1.4)"/><use href="#pine" transform="translate(45 0) scale(.7 1.2)"/><use href="#pine" transform="translate(62 0) scale(.7 .85)"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h280v410H0z"/>
+  <circle cx="199" cy="194" r="47" fill="#faf2d7"/>
+  <path fill="#829fa2" d="m0 159 40 33 15-13 33 42 51-26 37 22 29-15 27 8 48-22v130H0Z"/>
+  <path fill="#466d7b" d="m0 210 41 17 12-15 103 55 55-33 17 12 52-36v180H0Z"/>
+  <path fill="#214b56" d="m0 214 175 97 105-42v141H0Z"/>
+  <g fill="#132e34">
+    <use href="#wood" transform="translate(2 363) scale(.9 1.2)"/><use href="#wood" transform="translate(50 375) scale(1 1)"/><use href="#wood" transform="translate(114 373) scale(.9 .6)"/><use href="#wood" transform="translate(164 368) scale(1 .82)"/><use href="#wood" transform="translate(224 363) scale(1 1.5)"/>
+    <path d="M0 311q157 54 280 7v98H0Z"/>
+  </g>
+  <path d="M149 0h3v410h-3z" fill="#fbf7e4" opacity=".45"/>
+  <g fill="#15353d" text-anchor="middle" font-family="Georgia,serif">
+    <text x="143" y="52" font-size="20" letter-spacing="1.6">Marlen Haushofer</text>
+    <text x="143" y="116" font-size="48" letter-spacing="-.5" font-weight="bold">Die Wand</text>
+    <text x="143" y="385" fill="#fbf4d7" font-size="14" letter-spacing="5">ROMAN</text>
+  </g>
+</svg>

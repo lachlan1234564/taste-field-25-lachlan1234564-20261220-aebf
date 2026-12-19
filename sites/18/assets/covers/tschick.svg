@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <path fill="#3eabce" d="M0 0h280v410H0z"/>
+  <path d="M0 183q29-18 46 4t67 14H0Zm158 14q17-13 52-18t70-35v55Z" fill="#f8efc6"/>
+  <path d="M0 238q88-18 154 3t126-22v95H0Z" fill="#276355"/>
+  <path fill="#f8bf39" d="M0 244h280v166H0z"/>
+  <path d="M130 243 0 318v94h280v-70L151 243Z" fill="#23425a"/>
+  <path d="M141 241v27l-6 28v25l-8 23-7 66h20l3-66 3-27-2-26-2-23v-27Z" fill="#f4db9c"/>
+  <g transform="translate(88 256)" stroke="#192839" stroke-linejoin="round" stroke-width="3">
+    <path fill="#162a38" d="M0 35h14v21H0zm92 0h14v21H92Z"/>
+    <path fill="#e8693d" d="M-2 24 12 1h79l17 23v20H-2Z"/>
+    <path fill="#a8d9d7" d="m17 6-9 15h89L87 6Z"/>
+    <path d="M39 36h30m-64-5h15m65 0h14" stroke="#fae3b3" stroke-width="7"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" font-weight="800">
+    <text x="144" y="55" font-size="20" textLength="227" lengthAdjust="spacingAndGlyphs" fill="#183952">WOLFGANG HERRNDORF</text>
+    <text x="144" y="126" font-size="66" letter-spacing="-4" fill="#ffefcb">Tschick</text>
+    <text x="144" y="155" font-size="13" letter-spacing="4" fill="#183952">ROMAN</text>
+  </g>
+</svg>

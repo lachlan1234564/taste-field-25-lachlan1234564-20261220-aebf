@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <path fill="#cd3d31" d="M0 0h280v410H0z"/>
+  <path d="M0 410V151h280v259Z" fill="#f4e2c1"/>
+  <path fill="#241f23" d="M0 154h280v25h-91v16h-25v17h-25v17h-25v17H88v17H64v17h216v130H0Z"/>
+  <path d="M63 280h30v16h30v16h30v16h30v16h30v16h30v16h37v34H63Z" fill="#cd3d31"/>
+  <path fill="#241f23" d="M0 410h59v-17h28v-17h29v-17h29v-17h29v-17h29v85Z"/>
+  <path d="M143 335v-25q2-23 15-23t15 21v27Z" fill="#231d22"/>
+  <circle cx="158" cy="281" r="10" fill="#231d22"/>
+  <g font-family="Georgia,serif" font-weight="700" text-anchor="middle" fill="#f5e4bc">
+    <text x="142" y="58" font-size="27">Franz Kafka</text>
+    <text x="142" y="121" font-size="45" textLength="231" lengthAdjust="spacingAndGlyphs">Der Prozess</text>
+  </g>
+</svg>

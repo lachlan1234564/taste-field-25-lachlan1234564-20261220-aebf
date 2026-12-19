@@ -1,0 +1,14 @@
+[
+  ["tap","[data-act=renew][data-book=sommer]"],
+  ["see","dialog[open]","29.06.2026"],
+  ["key","Escape"],
+  ["see","[data-act=renew][data-book=sommer]:focus"],
+  ["tap","[data-act=renew][data-book=sommer]"],
+  ["tap","[data-act=confirm-renew]"],
+  ["see","#feedback","29.06.2026"],
+  ["see","[data-period=late]","1"],
+  ["see","[data-period=later]","7"],
+  ["tap","[data-act=revert]"],
+  ["see","#feedback","15.06.2026"],
+  ["see","[data-period=late]","2"]
+]

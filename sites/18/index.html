@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>Meine Ausleihen · Bogen</title>
+  <link rel="icon" href="assets/bogen.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/library.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body data-page="queue">
+  <a href="#inhalt" class="skip">Zum Inhalt</a>
+  <header id="header" class="masthead"></header>
+  <main id="inhalt" class="ts-folio wrap" tabindex="-1">
+    <div class="page-intro">
+      <div>
+        <h1 class="ts-title">Meine Ausleihen</h1>
+        <p class="today" data-today></p>
+      </div>
+      <picture class="scene"><source media="(max-width: 46rem)" srcset="assets/lesepause-klein.svg" width="384" height="206"><img src="assets/lesepause.svg" width="572" height="206" fetchpriority="high" alt=""></picture>
+    </div>
+    <noscript>Bitte aktivieren Sie JavaScript, um Ihre Ausleihen zu sehen und zu verlängern.</noscript>
+    <section class="paper queue" aria-label="Ausgeliehene Bücher">
+      <div class="toolbar">
+        <div id="periods" class="periods" role="group" aria-label="Nach Fälligkeit filtern"></div>
+        <div class="tools">
+          <div class="search control">
+            <span data-icon="search"></span>
+            <input type="search" maxlength="96" id="search" aria-label="Titel oder Autor suchen" placeholder="Titel oder Autor suchen" autocomplete="off" spellcheck="false">
+            <button type="button" id="clear-search" aria-label="Suche löschen" hidden><span data-icon="x"></span></button>
+          </div>
+          <label class="control branch">
+            <span data-icon="building"></span>
+            <select id="branch" aria-label="Zweigstelle auswählen">
+              <option value="alle">Alle Zweigstellen</option>
+              <option value="mitte">Mitte</option>
+              <option value="nordstadt">Nordstadt</option>
+            </select>
+            <span data-icon="down"></span>
+          </label>
+          <button type="button" class="control sort-small" aria-label="Sortierung ändern" data-act="sort-menu"><span data-icon="sort"></span></button>
+        </div>
+      </div>
+      <div id="scope" hidden></div>
+      <div id="list"></div>
+      <div class="queue-bottom">
+        <p id="result-count" role="status" aria-atomic="true"></p>
+        <a href="bericht.html" class="text-link"><span data-icon="chart"></span>Zweigstellenbericht</a>
+      </div>
+    </section>
+  </main>
+  <footer id="footer" class="wrap"></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <section id="feedback" aria-label="Rückmeldung" hidden></section>
+  <div class="visually-hidden" role="status" aria-atomic="true" id="announce"></div>
+</body>
+</html>

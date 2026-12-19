@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 410" width="280" height="410">
+  <defs>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffc42d"/><stop offset="1" stop-color="#ffe49a"/></linearGradient>
+    <pattern id="water" width="60" height="14" patternUnits="userSpaceOnUse"><path fill="none" stroke="#72c8bc" stroke-width="2.8" d="M0 0h31M53 5h8M9 10h32"/></pattern>
+    <path id="tree" d="M-2 0C-12-15-17-43-3-99c7-28 9 19 12 31 5 26 4 58-5 68v19h-6Z"/>
+  </defs>
+  <path fill="url(#light)" d="M0 0h280v410H0z"/>
+  <circle fill="#ee582b" cx="176" cy="231" r="68"/>
+  <path d="M0 197q57 32 109 38T280 211v139H0Z" fill="#ee9b38"/>
+  <path d="m0 218 94 19q82 40 186 9v80H0Z" fill="#b95429"/>
+  <path d="M0 268q40-24 103-9t90-1l87-32v81L0 319Z" fill="#30796b"/>
+  <g fill="#163c38">
+    <use href="#tree" transform="translate(38 249) scale(.95 .91)"/><use href="#tree" transform="translate(68 268) scale(.83 .92)"/>
+    <use href="#tree" transform="translate(233 248) scale(.6 .72)"/><use href="#tree" transform="translate(251 264) scale(.82 1.08)"/>
+    <path d="M0 248q33-9 70 10l109 11q49-28 101-15v23H0Z"/>
+  </g>
+  <path d="M0 273h280v137H0Z" fill="#087a82"/>
+  <path d="M0 275h280v140H0Z" fill="url(#water)" opacity=".5"/>
+  <path d="M133 276h78m-101 7h85m-75 6h43m4 4h34m-75 7h60m-31 5h28m-41 7h53m-27 9h18m-26 5h30m-48 9h17" stroke="#ffcf75" stroke-width="4"/>
+  <path d="M0 355Q64 309 110 371L163 410H0Z" fill="#173535"/>
+  <g font-family="Georgia,serif" font-weight="700" fill="#192e29" text-anchor="middle">
+    <text x="145" y="48" font-family="Arial,sans-serif" font-size="21" letter-spacing="3.8">EWALD ARENZ</text>
+    <text x="145" y="97" font-size="42" letter-spacing="-1.5">Der große</text>
+    <text x="145" y="145" font-size="55" letter-spacing="-2">Sommer</text>
+    <text x="140" y="384" fill="#fff4cc" font-size="14" letter-spacing="4">ROMAN</text>
+  </g>
+</svg>

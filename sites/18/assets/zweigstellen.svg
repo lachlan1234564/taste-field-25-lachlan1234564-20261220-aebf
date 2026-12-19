@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="572" height="206" viewBox="0 0 572 206" fill="none">
+  <title>Zwei Bibliotheksgebäude zwischen Bäumen.</title>
+  <defs>
+    <filter id="pen" x="-3%" y="-5%" width="106%" height="110%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".09 .1" numOctaves="3" seed="13" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.35" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="grain" width="32" height="37" patternUnits="userSpaceOnUse">
+      <path opacity=".55" d="M3 11h.2m20 3 .1.4M8 17h.3M18 5h.52M9 32h.12M22 18h.4M31 33h.15" stroke="#fff7d9" stroke-width="1" stroke-linecap="round"/>
+      <path opacity=".3" d="M3 21h.2m4-7h.45M26 1h.2M28 31h.37M15 20h.1" stroke="#13231b" stroke-width="1" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="tiles" width="18" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0q5 7 9 0t9 0M-9 6q5 7 9 0t9 0q5 7 9 0t9 0" stroke="#123e35" stroke-width="1.2"/>
+    </pattern>
+    <g id="roundTree" stroke-width="2.5" stroke-linecap="round">
+      <path d="M-6 3q-48 4-38-39 5-17 16-25 2-37 28-39 25-2 26 37 26 20 17 43C37-4 23 3-6 3Z" fill="#529261"/>
+      <path d="M-6 3q-48 4-38-39 5-17 16-25 2-37 28-39 25-2 26 37 26 20 17 43C37-4 23 3-6 3Z" fill="url(#grain)"/>
+      <path d="M0 48v-107m-1 18-13-13m15 16 11-12M1-13l23-20M0-6l-24-22" stroke-width="3.2"/>
+      <path d="m-25-35-2-3m1 0 3-2m45 19 4-5m-42-41-2-3m2 3 3-4m19 5 3-5m2-5 5 1" stroke="#cde09d" stroke-width="1.8"/>
+    </g>
+    <g id="column" fill="#fff5d9">
+      <path d="m4 1-1 76h15l-1-76Z"/><path d="M1-4h19v7H1Zm1 8h17v4H2ZM0 76h21v6H0Z"/>
+      <path d="M8 12v59m5-59v59" stroke-width="1.3"/>
+    </g>
+    <g id="window" fill="#183b31">
+      <path d="M0 42V10a10 10 0 0 1 20 0v32Z"/>
+      <path d="M10 2v38M2 14h16M2 28h16" stroke="#e4d498" stroke-width="1.9"/>
+      <path d="M-2 42h24v4H-2Z" fill="#fff0cf"/>
+    </g>
+    <g id="shelf" stroke-width="2.4">
+      <path d="M1 0h38v33H1Z" fill="#192d26"/>
+      <path d="M6 5v9m11-7v7m17-8v8m-24 6v10m8-9v9m9-8v8" stroke="#f6c35d" stroke-width="3.6"/>
+      <path d="M11 4v10m11-6v6m6-6 2 6M5 22v8m17-7v7m12-8v8" stroke="#f3e9cd" stroke-width="3"/>
+      <path d="M2 16h36" stroke="#e88356"/>
+    </g>
+  </defs>
+  <g stroke="#192723" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#pen)">
+    <path d="M6 188.7h443l108-1m-491 7h86m9 0h5m147 .3h120.7m19-1h40" stroke-width="1.8"/>
+    <circle fill="#f7ba45" cx="360" cy="39" r="25" stroke-width="2.2"/>
+    <path d="M331 66q-1-13 12-15 2-14 18-11c4-23 38-17 39 4q15-2 19 9h14c11 0 17 4 17 13Z" fill="#f7f8f5" stroke-width="2"/>
+    <path d="M357 72h92m-42 5h23M153 17q11 1 15 9 2-10 15-13M77 37q9-1 14 7 1-9 13-10m-5-11q6-2 10 5 2-8 13-8m338 23q7-2 11 5 6-12 16-8m-51-13q11-1 16 8 1-9 13-13" stroke-width="2"/>
+    <use xlink:href="#roundTree" transform="translate(69 143) scale(.96)"/>
+    <use xlink:href="#roundTree" transform="translate(506 146) scale(.82 .89)"/>
+    <!-- A reading room behind an arched portico -->
+    <path d="M112 70h203v108H112Z" fill="#f1b85b"/>
+    <path d="M125 86h176v86H125Z" fill="#e4a349"/>
+    <path d="M123 92h174v82H123Z" fill="url(#grain)" stroke="none"/>
+    <path d="M139 95h22m109 0h15m-148 65h21m107-1h21" stroke-width="1.5"/>
+    <use xlink:href="#window" transform="translate(142 104) scale(1.12)"/>
+    <use xlink:href="#window" transform="translate(264 104) scale(1.12)"/>
+    <path d="M192 176v-44a21 21 0 1 1 42 0v44Z" fill="#1e6551"/>
+    <path d="M197 175v-44a16 16 0 1 1 32 0v44Z" fill="#184432"/>
+    <path d="M213 116v58m-16-42h32m-29-9 13 9 12-10" stroke="#fcecc9" stroke-width="1.6"/>
+    <path d="M200 136h10v18h-10Zm16 0h10v18h-10Z" fill="#ffc85c"/>
+    <path d="M199 161h3m20 0h4" stroke="#ffdc85"/>
+    <use xlink:href="#column" transform="translate(113 91)"/>
+    <use xlink:href="#column" transform="translate(168 91)"/>
+    <use xlink:href="#column" transform="translate(237 91)"/>
+    <use xlink:href="#column" transform="translate(293 91)"/>
+    <path d="M106 72h216v12H106Zm-4 12h223v6H102Z" fill="#fff0c5"/>
+    <path d="M100 76q-4 1-4-3l2-6L210 12q3-1 7 .1L329 67l1 9Z" fill="#246e58"/>
+    <path d="m111 68 102-50 102 50Z" fill="#fff0cc"/>
+    <path d="M140 62h49m45 0h49m-138-5 44-21m45 0 46 21" stroke-width="1.5"/>
+    <path d="M195 41q9-1 19 6 8-7 18-6v19q-11 0-18 5-9-5-19-6Z" fill="#22644d"/>
+    <path d="M214 48v15" stroke="#fff0cf"/>
+    <path d="M108 173h211v7H108Zm-4 8h219v7H104Z" fill="#ffe4a2"/>
+    <path d="M111 178h206m-207 7h83m8 0h111" stroke-width="1.25"/>
+    <!-- Neighbourhood library -->
+    <path d="M329 108h137v80H329Z" fill="#e98051"/>
+    <path d="M329 108h137v80H329Z" fill="url(#grain)" stroke="none"/>
+    <path d="M427 80V46h16v38Z" fill="#db7650"/>
+    <path d="M424 41h22v7h-22Z" fill="#f8deaa"/>
+    <path d="M319 106 343 65h105l28 41Z" fill="#32785d"/>
+    <path d="M319 106 343 65h105l28 41Z" fill="url(#tiles)"/>
+    <path d="M374 110V80l23-23 25 23v30Z" fill="#ec935a"/>
+    <path d="m369 82 28-31 31 31-4 4-27-26-24 26Z" fill="#fff1cd"/>
+    <circle fill="#fbf3d9" cx="398" cy="87" r="13.4"/>
+    <path d="M398 78v9l6 3"/>
+    <path d="M319 106h156v5H319Z" fill="#ffedbd"/>
+    <path d="M338 127h118v57H338Z" fill="#fce6ad"/>
+    <use xlink:href="#shelf" transform="translate(340 138)"/>
+    <use xlink:href="#shelf" transform="translate(415 138)"/>
+    <path d="M384 188v-50h27v50Z" fill="#165343"/>
+    <path d="M389 142h17v23h-17Z" fill="#fbd479"/>
+    <path d="M397 143v21m-8-11h17" stroke-width="1.6"/>
+    <path d="M333 113h127l10 14q0 12-12 6-10 7-20 0-8 7-19 0-10 7-21 0-11 7-21 0-9 7-20 0-9 7-20 0-11 6-12-6Z" fill="#fff6d6"/>
+    <path d="m343 114-6 13v5q11 6 20 0v-5l4-13Zm35 0-1 13v5q10 6 21 0v-18Zm37 0 4 13v5q11 6 19 0v-5l-6-13Zm35 0 8 13v5q12 5 12-5l-10-13Z" fill="#e7ab31" stroke-width="1.55"/>
+    <path d="M535 187h-74q-10-12-2-21 10-11 21-3c8-13 23-7 26 5 9-8 20-7 25 3 13-3 17 6 4 16Z" fill="#70a461"/>
+    <path d="M484 171q0 4 5 5m2-5-3 5m35-3 3 3m-3 3 4-3" stroke-width="1.6"/>
+    <path d="M17 188q-7-19 10-19c2-13 18-18 25-2q10-6 19 2c4-18 19-24 30-12q10 1 11 17l-6 14Z" fill="#72a565"/>
+    <path d="M30 173q2 4 7 6l3-6m53-14q2-3 6 3m-2 9 3 4m-20-8 3 4" stroke-width="1.6"/>
+    <path d="M17 188h527" stroke-width="2.8"/>
+  </g>
+</svg>
