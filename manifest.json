@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 25,
-    "incomplete": 0,
+    "unstarted": 21,
+    "incomplete": 4,
     "failed": 0,
     "complete": 0
   },
@@ -39,7 +39,7 @@
   "sites": [
     {
       "id": "01",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -48,12 +48,22 @@
       "prescribedSeed": 73829,
       "startingCommand": null,
       "seed": null,
-      "inputs": {},
+      "inputs": {
+        "CREDITS.md": "aef6b634ab575e20986fe5aaf29580392171f63888ea801225d5f3a3df0ac3aa",
+        "garten.jpg": "cd2f751e6c24cc247b159e0eaca4c6538a2262c91747d2fd1b5e62066e19c85a",
+        "hof-a.jpg": "1cb34d0e32f9f89bb6013a9e02d4f5ff98d91bce15a32be1393dcc90bf54da9b",
+        "hof-b.jpg": "27cab2a3a94e90b0b6d9aa545aad1cb8a19f5b5f22bbb951a6d4ecde7863f983",
+        "kueche.jpg": "a5f1acd70adc8096284e8895af893228381c9a96570ee081ad54238b7ed66baf",
+        "maulbeerzimmer.jpg": "e4920bfa67598cb58bbffb1bea88fc94c569ec2932824f0d25c121d915a2a13a",
+        "zimmer.jpg": "ce19b3342927c84067eb0c6d8d267c776cc6f73b15bfd4da9ef8d436b3694cdf"
+      },
       "sources": [],
       "links": {},
       "subpages": [],
       "checks": {},
-      "errors": [],
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -63,11 +73,12 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
     },
     {
       "id": "02",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -81,7 +92,9 @@
       "links": {},
       "subpages": [],
       "checks": {},
-      "errors": [],
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -91,11 +104,12 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
     },
     {
       "id": "03",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -109,7 +123,9 @@
       "links": {},
       "subpages": [],
       "checks": {},
-      "errors": [],
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -119,11 +135,12 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
     },
     {
       "id": "04",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -137,7 +154,9 @@
       "links": {},
       "subpages": [],
       "checks": {},
-      "errors": [],
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -147,7 +166,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible."
     },
     {
       "id": "05",

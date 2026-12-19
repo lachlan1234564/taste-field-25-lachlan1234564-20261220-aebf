@@ -4,6 +4,8 @@
 
 Fieldwork is in progress.
 
+[Browse the middle sections on GitHub](proof/README.md) or run the full gallery below.
+
 ## Open the gallery locally
 
 Use a fresh browser profile with no accounts and keep the server on loopback. These are raw demonstration sites. Do not enter personal information.
@@ -22,10 +24,10 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 
 | ID | Status | Website | Materials | Captures and checks |
 | --- | --- | --- | --- | --- |
-| 01 | unstarted | — | — | — |
-| 02 | unstarted | — | — | — |
-| 03 | unstarted | — | — | — |
-| 04 | unstarted | — | — | — |
+| 01 | incomplete | — | — | — |
+| 02 | incomplete | — | — | — |
+| 03 | incomplete | — | — | — |
+| 04 | incomplete | — | — | — |
 | 05 | unstarted | — | — | — |
 | 06 | unstarted | — | — | — |
 | 07 | unstarted | — | — | — |
@@ -57,3 +59,5 @@ Review uses loopback HTTP beneath `sites/ID/`, fresh isolated Chrome contexts an
 The briefs, generated gallery and relevant skill material are covered by the [Taste Skill MIT notice](LICENSE-Taste-Skill.txt). See each site's credits and input notices for asset attribution, modifications and separate licences. No blanket licence is implied for third-party works. The three matched sets are illustrative samples. One build per wording cannot establish a general ranking.
 
 Private working state, agent folders, credentials, dependencies, browser data and workflows are excluded. Any other omissions are recorded by ID. The gallery comes from the generator's UTF-8 stdout, with missing views and unavailable sites labelled.
+
+The coordinator saw the generator while preparing the inputs. Builders received no variant key, comparison results or sibling files. Two initial workspace requests failed before generation. For 01–04, T3 briefly included clean copies of the upstream tree and the initial empty gallery. The protocol was accessible. These extra mounts were removed, and the coordinator repositories were moved outside the project before 05. The study used isolated worktrees from a local materials repository. Evidence was collected with separate temporary Chrome sessions because the host browser used a 2× display.
