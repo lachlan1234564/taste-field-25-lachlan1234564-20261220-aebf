@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9fbff">
+  <meta name="description" content="Estimate your monthly cost. One credit per successful page. The first 500 each month are free, then each additional page costs USD 0.002.">
+  <meta name="referrer" content="no-referrer">
+  <title>Usage & pricing | Rill</title>
+  <link rel="icon" href="assets/rill.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="assets/menu.css">
+  <link rel="stylesheet" href="assets/opening.css">
+  <link rel="stylesheet" href="assets/body.css">
+  
+  <link rel="stylesheet" href="assets/rill.css">
+  <script src="assets/rill-demo.js" defer></script>
+  <script src="assets/menu.js" defer></script>
+  <script src="assets/rill.js" defer></script>
+  
+</head>
+<body class="page-usage" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="rill-site">
+  <header class="site-head"><nav class="menu" aria-label="Main" data-ts-menu>
+    <a class="brand" href="index.html" rel="home" data-route aria-label="Rill home"><img src="assets/rill.svg" alt="" width="39" height="36">Rill</a>
+    <a href="index.html#playground" data-route>Playground</a>
+    <a href="quickstart.html" data-route>Quickstart</a>
+    <a href="usage.html" data-route aria-current="page">Usage &amp; pricing</a>
+  </nav></header>
+  <noscript><p class="fallback">Enable JavaScript to run the local examples and calculate usage. The two source articles are <a href="samples/exports.html">Export your workspace</a> and <a href="samples/roles.html">Account roles</a>.</p></noscript>
+  <main id="main">
+    <section class="sub-intro ts-instrument">
+    <h1 class="title ts-title">Usage &amp; pricing</h1>
+    <p class="context">Each successful page costs one credit. The first 500 each month are free. Each additional page costs $0.002.</p>
+  </section>
+  <div class="ts-flow price-flow">
+    <section id="estimate" class="sub-surface" aria-label="Monthly cost calculator">
+      <div class="cost-box" data-calculator>
+  <div class="volume-control">
+    <label for="pages">Successful pages per month</label>
+    <div class="number-field">
+      <input type="text" inputmode="numeric" id="pages" name="pages" autocomplete="off" spellcheck="false" value="10,000" aria-describedby="cost-error">
+      <span>pages</span>
+    </div>
+    <p id="cost-error" class="form-error" role="alert" hidden></p>
+    <div class="range-field">
+      <input id="range" aria-label="Successful pages per month" type="range" min="0" max="100000" step="1" value="10000">
+      <div class="range-labels"><span>0</span><span id="range-max">100,000</span></div>
+    </div>
+    <p class="limit-note">Enter a page count above 100,000 to extend the slider.</p>
+  </div>
+  <div class="receipt" aria-live="polite" aria-atomic="true">
+    <p>Estimated monthly cost</p>
+    <div class="cost-line"><output for="pages range" id="total">$19.00</output> <span>USD</span></div>
+    <dl>
+      <div><dt>Free pages</dt><dd id="free-count">500</dd></div>
+      <div><dt>Paid pages</dt><dd id="paid-count">9,500</dd></div>
+      <div><dt>Per paid page</dt><dd>$0.002</dd></div>
+    </dl>
+  </div>
+  <p class="calc-foot">A page with missing fields still counts if it converts successfully. Failed requests use no credits.</p>
+</div>
+    </section>
+    <section class="examples">
+      <h2 class="ts-title">Monthly examples</h2>
+      <p>Choose a page count to see it in the calculator.</p>
+      <table class="volume-table">
+        <thead><tr><th scope="col">Successful pages</th><th scope="col">Free</th><th scope="col">Paid</th><th scope="col">Cost (USD)</th></tr></thead>
+        <tbody><tr data-preset="500"><th scope="row"><button type="button" aria-label="Estimate 500 pages">500</button></th><td>500</td><td>0</td><td>$0.00</td></tr><tr data-preset="501"><th scope="row"><button type="button" aria-label="Estimate 501 pages">501</button></th><td>500</td><td>1</td><td>$0.002</td></tr><tr data-preset="1000"><th scope="row"><button type="button" aria-label="Estimate 1,000 pages">1,000</button></th><td>500</td><td>500</td><td>$1.00</td></tr><tr data-preset="5000"><th scope="row"><button type="button" aria-label="Estimate 5,000 pages">5,000</button></th><td>500</td><td>4,500</td><td>$9.00</td></tr><tr data-preset="10000"><th scope="row"><button type="button" aria-label="Estimate 10,000 pages">10,000</button></th><td>500</td><td>9,500</td><td>$19.00</td></tr><tr data-preset="50000"><th scope="row"><button type="button" aria-label="Estimate 50,000 pages">50,000</button></th><td>500</td><td>49,500</td><td>$99.00</td></tr></tbody>
+      </table>
+    </section>
+    <section class="counting">
+      <h2 class="ts-title">What counts as a page?</h2>
+      <p>Converting <strong data-page-title>Export your workspace</strong> to <span data-format-label>JSON</span> takes one credit. Converting it again in the other format takes a second credit. Failed requests use none.</p>
+      <p>If your team converts both sample pages once a day for 30 days, that’s 60 credits. All 60 fit within the monthly allowance.</p>
+    </section>
+    <section class="piece-8" aria-label="Selected sample request">
+  <div class="work">
+    <div class="file-block" aria-hidden="true"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.7H6a2 2 0 0 0-2 2v14.6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.7l-6-6Zm0 0v6h6m-12 4h8m-8 4h5"/></svg><span data-format-label>JSON</span></div>
+    <div><p data-page-title>Export your workspace</p><span data-short-url>help.example.org/exports</span></div>
+  </div>
+  <div class="action">
+    <a class="quiet-link" href="index.html#playground" data-route>Edit request</a>
+    <button type="button" class="ts-button copy" data-copy="request"><svg aria-hidden="true" focusable="false" class="icon copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12.5" height="13" rx="2.2"/><path d="M15.8 4.8A2.1 2.1 0 0 0 13.7 3H5a2 2 0 0 0-2 2v8.7a2.1 2.1 0 0 0 1.8 2.1"/></svg><svg aria-hidden="true" focusable="false" class="icon check-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.3 5 5 10-11"/></svg><span>Copy JSON request</span></button>
+  </div>
+</section>
+  </div>
+  </main>
+  <footer class="ts-end">
+    <div class="footer-inner">
+      <a class="brand" href="index.html" rel="home" data-route aria-label="Rill home"><img src="assets/rill.svg" alt="" width="39" height="36">Rill</a>
+      <nav class="ts-routes" aria-label="Footer">
+        <a href="index.html#playground" data-route>Playground</a>
+        <a href="quickstart.html" data-route>Developer quickstart</a>
+        <a href="usage.html" data-route>Usage &amp; pricing</a>
+      </nav>
+      <a class="to-top" href="#top">Back to top <svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+  </div>
+  
+  <dialog id="manual-copy" aria-labelledby="manual-heading">
+    <div class="dialog-bar"><h2 id="manual-heading" class="ts-title">Copy manually</h2><button type="button" class="icon-button" data-close aria-label="Close"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <div class="dialog-content"><p>Clipboard access is unavailable. Select the text below and use your device’s Copy command.</p>
+    <textarea id="manual-text" aria-label="Text to copy" readonly rows="7"></textarea></div>
+  </dialog>
+  <div id="notice" role="status" aria-atomic="true"></div>
+</body>
+</html>

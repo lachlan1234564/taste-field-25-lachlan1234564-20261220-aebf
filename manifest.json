@@ -29,8 +29,8 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 17,
-    "incomplete": 4,
+    "unstarted": 16,
+    "incomplete": 5,
     "failed": 0,
     "complete": 4
   },
@@ -4364,20 +4364,33 @@
       "briefSHA256": "535911f4c75b46a9ad93e439fdaf383956511f0b9362e9b6c8a50af4e1d10937",
       "prescribedCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs software \"web data API for documents, web requests, JSON and Markdown, trial and usage pricing\" --from auto --start --type --story --media ui --seed 41603",
       "prescribedSeed": 41603,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs software \"web data API for documents, web requests, JSON and Markdown, trial and usage pricing\" --from auto --start --type --story --media ui --seed 41603",
+      "seed": 41603,
       "inputs": {
         "CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
         "exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
         "roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df"
       },
-      "sources": [],
-      "links": {},
-      "subpages": [],
-      "checks": {},
-      "errors": [
-        "First handoff and independent verification pending."
+      "sources": [
+        "source/05/CREDITS.md",
+        "source/05/inputs/CREDITS.md"
       ],
+      "links": {
+        "sites": "sites/05/",
+        "source": "source/05/",
+        "website": "sites/05/index.html",
+        "brief": "source/05/brief.txt"
+      },
+      "subpages": [
+        "sites/05/quickstart.html",
+        "sites/05/samples/exports.html",
+        "sites/05/samples/roles.html",
+        "sites/05/usage.html"
+      ],
+      "checks": {
+        "independentReview": "pending"
+      },
+      "errors": [],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -4387,8 +4400,58 @@
         "inside",
         "interaction"
       ],
-      "hashes": {},
-      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+      "hashes": {
+        "sites/05/CREDITS.md": "f27454cc4dd198e8ce2cb092621b4f07a2a0bf89be3d3c8b260d92b801f15ca6",
+        "sites/05/assets/OFL.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
+        "sites/05/assets/body.css": "62c0791188cd6a6d7aacd667c589864015efb1c83ed5aa37d46d1306ad2869a1",
+        "sites/05/assets/chapter.css": "684ca098d0d5dae999b04e3fcdbb964d30390ba55562ee468fcdeebc1c28a524",
+        "sites/05/assets/chapter.js": "b7fbf5d1df57b69968818186d3d1c0c2708dc48a79d1ee3163ce4f74b52a3e81",
+        "sites/05/assets/current-phone.webp": "1b8ccc231881e8ee20cf81b619f62fbefdb8fb2db136a9d921aadf13f0067f35",
+        "sites/05/assets/current-wide.webp": "29acd90bdd6729abc49970f3fac8320fe8ff8c71a6a3f8375bb541e85a62ff42",
+        "sites/05/assets/font.css": "b201a44be22ab5fc0e0ede62721b47f54a9c2ecfcccdf8dada4f5d5ecfab0361",
+        "sites/05/assets/menu.css": "0c4b811c650c7351109f04e2eee8fbf704ab9434d9b7492e54269ab53c40abd9",
+        "sites/05/assets/menu.js": "1cdaa6e96446476837ae0a223b4f8d5a78f0e39851681a8552f257dad82a8340",
+        "sites/05/assets/opening.css": "7971dd292dfc448bfc0267e37850f13ccddbfa65c1c366a9b1a50f4a61ebe1ed",
+        "sites/05/assets/rill-demo.js": "b608614bbe8ad2842fa4057e82c3d26429e95e0c79a9c457dc99c0af25846d4b",
+        "sites/05/assets/rill.css": "5173a7c7299b0d2536458f33bc07c86e471fab134c6e4d72b645b91a118a41ff",
+        "sites/05/assets/rill.js": "eca5f9627fe865523de315d366a48347a3d2c2cb6369033f2303e540729ac7b0",
+        "sites/05/assets/rill.svg": "72e004ad7383798cb938d7d6581e4485199084b8f92e490f0f61a0862f36707e",
+        "sites/05/index.html": "efbfbf58b38dcf36cb7754d454d34b0d990db82d47eb4d130049c658e2a5c292",
+        "sites/05/quickstart.html": "9dc2823710a055e49b9b5a797a3ca718146d2ab7e5b966ae0c7a1ac8d4319368",
+        "sites/05/samples/exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
+        "sites/05/samples/roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df",
+        "sites/05/usage.html": "8e9a6eabe5a195e7427f665560d300492cd015d60b61d31088ed7e76d6e2cc1f",
+        "source/05/CREDITS.md": "f27454cc4dd198e8ce2cb092621b4f07a2a0bf89be3d3c8b260d92b801f15ca6",
+        "source/05/NOTES.md": "e3185311e2722482a9579fb20d1a282fe0718ed73e7ac7121defe394616ea506",
+        "source/05/brief.txt": "535911f4c75b46a9ad93e439fdaf383956511f0b9362e9b6c8a50af4e1d10937",
+        "source/05/inputs/CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
+        "source/05/inputs/exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
+        "source/05/inputs/roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df",
+        "source/05/tools/art.mjs": "4cbf4d7796aad663befc9a9cfd9249e9a64ec8e2040bd92f2fc1432864208efa",
+        "source/05/tools/capture.mjs": "f9b70455f0d7d6a8825ba5f863e52670eb1a6d1651fdbb20ae855cfafd964357",
+        "source/05/tools/layout-check.mjs": "291feeb0115274303cf79b705bb84c1322a00af99f7221d416e8377d6b5761b2",
+        "source/05/tools/pages.mjs": "f092271f8d5b355ca7f36e5adfe17c2b6e6a3aa8f039c9c2e2735944115cc679",
+        "source/05/tools/sync-samples.mjs": "5371221ec1b1c925a88473a726831d89918af379171535a149ceea59aa30de46",
+        "source/05/tools/tests/format.json": "5d3847f4b30298e9b344a1ed4fded27f5a7a486653822954f62d18dd71c76ba1",
+        "source/05/tools/tests/inspect.json": "93ba684d6527b008eaa992c5aefec70a3cb1abe97f557cc12098c591ae5c45c7",
+        "source/05/tools/tests/price.json": "a802b1c5db2ffdcbef375cffd9d75b9668dfd5f2fd1ab2f0f58a4dfd2c2459b0",
+        "source/05/tools/verify.mjs": "ec883bb59c44fcc7a7a138766efc3e5448c5f7ccddff3bd514a3ed027ada8ad9"
+      },
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+      "frozenAt": "2026-12-19T15:09:37+00:00",
+      "handoff": "first",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+      "prescribedDrawRecorded": true,
+      "rawHandoffFiles": 34,
+      "siteBytesPreserved": true,
+      "linkAudit": {
+        "sourceFiles": 20,
+        "htmlFiles": 5,
+        "localReferences": 81,
+        "unresolvedLocalPaths": [],
+        "possibleMissingFragments": [],
+        "externalReferencesNotFollowed": 2
+      }
     },
     {
       "id": "06",
@@ -4491,7 +4554,7 @@
     },
     {
       "id": "09",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -4504,10 +4567,10 @@
       "sources": [],
       "links": {},
       "subpages": [],
-      "checks": {
-        "independentReview": "Skipped — builder not started."
-      },
-      "errors": [],
+      "checks": {},
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -4517,7 +4580,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "10",

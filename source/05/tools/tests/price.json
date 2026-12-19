@@ -1,0 +1,12 @@
+[
+  ["tap","#pages"],
+  ["type","500"],
+  ["see","#total","$0.00"],
+  ["key","Tab"],
+  ["tap","#pages"],
+  ["type","501"],
+  ["see","#total","$0.002"],
+  ["tap","[data-preset='10000'] button"],
+  ["see","#total","$19.00"],
+  ["see","#paid-count","9,500"]
+]

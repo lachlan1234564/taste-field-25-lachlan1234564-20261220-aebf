@@ -28,11 +28,11 @@ The [manifest](manifest.json) records all 25 IDs, the prescribed and recorded dr
 | 02 | complete | [Open](sites/02/index.html) | [Source](source/02/) | [Evidence](proof/02/) |
 | 03 | complete | [Open](sites/03/index.html) | [Source](source/03/) | [Evidence](proof/03/) |
 | 04 | complete | [Open](sites/04/index.html) | [Source](source/04/) | [Evidence](proof/04/) |
-| 05 | incomplete | — | — | — |
+| 05 | incomplete | [Open](sites/05/index.html) | [Source](source/05/) | — |
 | 06 | incomplete | — | — | — |
 | 07 | incomplete | — | — | — |
 | 08 | incomplete | — | — | — |
-| 09 | unstarted | — | — | — |
+| 09 | incomplete | — | — | — |
 | 10 | unstarted | — | — | — |
 | 11 | unstarted | — | — | — |
 | 12 | unstarted | — | — | — |
@@ -60,6 +60,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 02 | All three projects played at both widths. Switching the Night Ferry mix retained the playhead. The enquiry draft kept the project, before mix and 0:03 cue. | The bird, radio and isolated sounds let visitors hear how the piece was assembled. The ferry image turns monochrome for the earlier mix. |
 | 03 | The caption filter found only Friday at 17:00. With one regular and one discounted ticket, review stayed disabled until both seats were selected. Changing C4 to D4 preserved the €17 total at both widths. | The middle section explains what the captions cover. The matching image on the film page makes the transition easy to follow. |
 | 04 | Switching a 16:30 check to a 90-minute service cleared the incompatible start and disabled review at both widths. A new 09:00 selection produced a 10:30 finish and £72 total. | The mid-page symptom questions connect a repair choice to its price. The last workshop times and return link remain useful beside the closing landscape. |
+| 05 | No task result recorded. | — |
 
 ## Method and rights
 

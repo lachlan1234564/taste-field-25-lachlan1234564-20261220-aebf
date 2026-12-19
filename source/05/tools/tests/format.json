@@ -1,0 +1,14 @@
+[
+  ["tap",".controls .format-toggle label:nth-of-type(2)"],
+  ["tap","#run"],
+  ["see","#code","# Export your workspace"],
+  ["tap","#expand"],
+  ["scroll","#code"],
+  ["see","#code","The download expires after 24 hours."],
+  ["tap","#request-tab"],
+  ["see","#code","markdown"],
+  ["key","ArrowRight"],
+  ["see","#code","Export your workspace"],
+  ["key","Home"],
+  ["see","#response-tab[aria-selected=true]","Response"]
+]

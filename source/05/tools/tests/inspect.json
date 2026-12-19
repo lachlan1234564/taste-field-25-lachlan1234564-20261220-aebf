@@ -1,0 +1,18 @@
+[
+  ["tap","#choose-url"],
+  ["see","#option-roles","Account roles"],
+  ["tap","#option-roles"],
+  ["tap","#run"],
+  ["see","#code","Account roles"],
+  ["see",".inspect-value","null"],
+  ["tap",".inspect-value:first-of-type"],
+  ["see","#inspector[open]","The page has no meta description."],
+  ["tap",".source-disclosure summary"],
+  ["scroll",".source-disclosure summary"],
+  ["see","#source-evidence","Account roles"],
+  ["tap",".source-disclosure summary"],
+  ["tap",".compare-switch label:nth-of-type(2)"],
+  ["see","[data-field=updated]","2026-05-12"],
+  ["key","Escape"],
+  ["see",".inspect-value:focus","null"]
+]

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9fbff">
+  <meta name="description" content="Run a local example of the Rill API, send a request with cURL or JavaScript and check your Markdown or JSON response.">
+  <meta name="referrer" content="no-referrer">
+  <title>Developer quickstart | Rill</title>
+  <link rel="icon" href="assets/rill.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/font.css">
+  <link rel="stylesheet" href="assets/menu.css">
+  <link rel="stylesheet" href="assets/opening.css">
+  <link rel="stylesheet" href="assets/body.css">
+  
+  <link rel="stylesheet" href="assets/rill.css">
+  <script src="assets/rill-demo.js" defer></script>
+  <script src="assets/menu.js" defer></script>
+  <script src="assets/rill.js" defer></script>
+  
+</head>
+<body class="page-quickstart" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="rill-site">
+  <header class="site-head"><nav class="menu" aria-label="Main" data-ts-menu>
+    <a class="brand" href="index.html" rel="home" data-route aria-label="Rill home"><img src="assets/rill.svg" alt="" width="39" height="36">Rill</a>
+    <a href="index.html#playground" data-route>Playground</a>
+    <a href="quickstart.html" data-route aria-current="page">Quickstart</a>
+    <a href="usage.html" data-route>Usage &amp; pricing</a>
+  </nav></header>
+  <noscript><p class="fallback">Enable JavaScript to run the local examples and calculate usage. The two source articles are <a href="samples/exports.html">Export your workspace</a> and <a href="samples/roles.html">Account roles</a>.</p></noscript>
+  <main id="main">
+    <section class="sub-intro ts-instrument">
+    <h1 class="title ts-title">Developer quickstart</h1>
+    <p class="context">Convert a public help page on your computer. This demo uses the same two articles as the playground and needs no API key.</p>
+  </section>
+  <div class="docs sub-surface">
+    <div class="docs-main">
+      <section id="setup">
+        <h2>Start the local API</h2>
+        <p>Download the demo file. In a terminal, open the folder where you saved it and run the command below with Node.js 18 or later.</p>
+        <a href="assets/rill-demo.js" class="soft-button" download="rill-demo.js"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V16"/></svg>Download rill-demo.js</a>
+        <div class="cmd-line"><code>node rill-demo.js</code><button type="button" class="text-button copy" data-copy="setup"><svg aria-hidden="true" focusable="false" class="icon copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12.5" height="13" rx="2.2"/><path d="M15.8 4.8A2.1 2.1 0 0 0 13.7 3H5a2 2 0 0 0-2 2v8.7a2.1 2.1 0 0 0 1.8 2.1"/></svg><svg aria-hidden="true" focusable="false" class="icon check-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.3 5 5 10-11"/></svg><span>Copy</span></button></div>
+        <p>Wait for <code>Rill demo ready</code>. Keep that terminal open. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> when you’re done.</p>
+      </section>
+      <section id="send">
+        <h2>Send a request</h2>
+        <p id="curl-instructions">Choose a page and format. Paste the cURL command into a second terminal using a POSIX shell such as Bash or Zsh.</p>
+        <p id="js-instructions" hidden>Save this example as <code>request.mjs</code>. In a second terminal, run <code>node request.mjs</code> from the same folder.</p>
+        <div class="request-settings"><div class="page-picker">
+    <svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.7H6a2 2 0 0 0-2 2v14.6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.7l-6-6Zm0 0v6h6m-12 4h8m-8 4h5"/></svg>
+    <select data-page-select id="docs-page" aria-label="Sample page">
+      <option value="exports">Export your workspace</option>
+      <option value="roles">Account roles</option>
+    </select>
+    <svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+  </div><fieldset class="format-toggle">
+    <legend class="sr-only">Output format</legend>
+    <label><input class="sr-only" type="radio" name="format" value="json" checked><span><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.4 3H7C5.5 3 5 4.4 5 6v3c0 2-.9 3-2.7 3C4.1 12 5 13 5 15v3c0 1.6.5 3 2 3h1.4M15.6 3H17c1.5 0 2 1.4 2 3v3c0 2 .9 3 2.7 3-1.8 0-2.7 1-2.7 3v3c0 1.6-.5 3-2 3h-1.4"/></svg>JSON</span></label>
+    <label><input class="sr-only" type="radio" name="format" value="markdown"><span><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1.5" y="4.75" width="21" height="14.5" rx="2.3"/><path d="M5 15.3V9l3 3.6L11 9v6.3M17 8.7v6.6m-2.3-2.4 2.3 2.4 2.3-2.4"/></svg>Markdown</span></label>
+  </fieldset></div>
+        <div class="request-example">
+          <div class="view-bar">
+            <div class="view-tabs" role="tablist" aria-label="Request language">
+              <button role="tab" type="button" id="curl-tab" data-language="curl" aria-controls="request-panel" aria-selected="true">cURL</button>
+              <button role="tab" type="button" id="js-tab" data-language="js" aria-controls="request-panel" aria-selected="false" tabindex="-1">JavaScript</button>
+            </div>
+            <button type="button" class="text-button copy" data-copy="example"><svg aria-hidden="true" focusable="false" class="icon copy-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12.5" height="13" rx="2.2"/><path d="M15.8 4.8A2.1 2.1 0 0 0 13.7 3H5a2 2 0 0 0-2 2v8.7a2.1 2.1 0 0 0 1.8 2.1"/></svg><svg aria-hidden="true" focusable="false" class="icon check-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.3 5 5 10-11"/></svg><span>Copy request</span></button>
+          </div>
+          <pre role="tabpanel" id="request-panel" aria-labelledby="curl-tab" tabindex="0"><code id="request-example"></code></pre>
+        </div>
+        <p class="endpoint-note">The demo listens on <code>127.0.0.1</code> at port <code>8787</code>. It reads both articles from the demo file and never contacts their sample URLs.</p>
+      </section>
+      <section id="verify">
+        <h2>Check the response</h2>
+        <p id="expected"></p>
+        <p>HTTP <code>200</code> means the page converted. The <code>X-Rill-Credits</code> header shows <code>1</code> for a successful page or <code>0</code> for an error. The local demo doesn’t use real credits.</p>
+        <p id="curl-headers">To see the headers, add <code>-i</code> after <code>curl</code>.</p>
+        <a href="index.html#playground" data-route class="quiet-link"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.4 3H7C5.5 3 5 4.4 5 6v3c0 2-.9 3-2.7 3C4.1 12 5 13 5 15v3c0 1.6.5 3 2 3h1.4M15.6 3H17c1.5 0 2 1.4 2 3v3c0 2 .9 3 2.7 3-1.8 0-2.7 1-2.7 3v3c0 1.6-.5 3-2 3h-1.4"/></svg><span id="check-play">View the JSON response</span></a>
+      </section>
+      <section id="fields">
+        <h2>What’s in the result?</h2>
+        <p>Markdown keeps the headings, paragraphs, lists and links. JSON separates the article into fields.</p>
+        <dl class="schema">
+          <div><dt><code>title</code></dt><dd>The article title.</dd></div>
+          <div><dt><code>url</code></dt><dd>The canonical page URL.</dd></div>
+          <div><dt><code>description</code></dt><dd>Text from the page’s description tag, or <code>null</code> if it’s missing.</dd></div>
+          <div><dt><code>updated</code></dt><dd>The date in the article’s <code>time</code> element, or <code>null</code> if there’s no date.</dd></div>
+          <div><dt><code>sections</code></dt><dd>Headings with their paragraphs, steps or list items.</dd></div>
+          <div><dt><code>links</code></dt><dd>Link text and the corresponding full URL.</dd></div>
+        </dl>
+        <button class="soft-button" type="button" data-inspect><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.4" cy="10.4" r="7.1"/><path d="m16 16 5 5"/></svg>Inspect missing fields</button>
+      </section>
+      <section id="errors">
+        <h2>If a request fails</h2>
+        <dl class="schema troubleshooting">
+          <div><dt>Connection refused</dt><dd>Check that the demo is running in the first terminal on port 8787.</dd></div>
+          <div><dt>400</dt><dd>Check the JSON. Supply a <code>url</code> and set <code>format</code> to <code>json</code> or <code>markdown</code>.</dd></div>
+          <div><dt>404</dt><dd>Use <code>/v1/convert</code> and choose one of the two sample URLs above.</dd></div>
+          <div><dt>405</dt><dd>Use the <code>POST</code> method.</dd></div>
+          <div><dt>413</dt><dd>Keep the request body under 8 KB. Send the URL and format only.</dd></div>
+          <div><dt>415</dt><dd>Set the <code>Content-Type</code> header to <code>application/json</code>.</dd></div>
+        </dl>
+        <a href="usage.html" data-route class="quiet-link">Estimate monthly usage<svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </section>
+    </div>
+    <nav class="contents" aria-label="On this page">
+      <a href="#setup">Start the local API</a>
+      <a href="#send">Send a request</a>
+      <a href="#verify">Check the response</a>
+      <a href="#fields">Response fields</a>
+      <a href="#errors">Troubleshooting</a>
+    </nav>
+  </div>
+  </main>
+  <footer class="ts-end">
+    <div class="footer-inner">
+      <a class="brand" href="index.html" rel="home" data-route aria-label="Rill home"><img src="assets/rill.svg" alt="" width="39" height="36">Rill</a>
+      <nav class="ts-routes" aria-label="Footer">
+        <a href="index.html#playground" data-route>Playground</a>
+        <a href="quickstart.html" data-route>Developer quickstart</a>
+        <a href="usage.html" data-route>Usage &amp; pricing</a>
+      </nav>
+      <a class="to-top" href="#top">Back to top <svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+  </div>
+  <dialog id="inspector" aria-labelledby="inspect-heading">
+    <div class="dialog-bar">
+      <h2 id="inspect-heading" class="ts-title">Inspect fields</h2>
+      <button type="button" class="icon-button" data-close aria-label="Close field inspector" autofocus><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+    </div>
+    <div class="dialog-content">
+      <p class="field-explain">The <strong>Account roles</strong> page has no description or update date. Rill returns <code>null</code> for both fields. The page still converts successfully and costs one credit.</p>
+      <fieldset class="compare-switch">
+        <legend class="sr-only">Compare article metadata</legend>
+        <label><input class="sr-only" name="compare" type="radio" value="roles" checked><span>Account roles</span></label>
+        <label><input class="sr-only" name="compare" type="radio" value="exports"><span>Export your workspace</span></label>
+      </fieldset>
+      <div class="field-details">
+        <div><h3><code>description</code></h3><p data-field="description"></p><p data-origin="description"></p></div>
+        <div><h3><code>updated</code></h3><p data-field="updated"></p><p data-origin="updated"></p></div>
+      </div>
+      <details class="source-disclosure">
+        <summary><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 6-6 6 6 6M17 6l6 6-6 6M14 4l-4 16"/></svg><span data-source-heading>View source HTML</span><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <pre tabindex="0" aria-label="Article HTML"><code id="source-evidence"></code></pre>
+      </details>
+      <p class="field-hint">In a support reply, omit the date when it’s missing. Keep the source link with the reply.</p>
+      <button type="button" id="inspect-open" class="ts-button">Show Account roles as JSON</button>
+    </div>
+  </dialog>
+  <dialog id="manual-copy" aria-labelledby="manual-heading">
+    <div class="dialog-bar"><h2 id="manual-heading" class="ts-title">Copy manually</h2><button type="button" class="icon-button" data-close aria-label="Close"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div>
+    <div class="dialog-content"><p>Clipboard access is unavailable. Select the text below and use your device’s Copy command.</p>
+    <textarea id="manual-text" aria-label="Text to copy" readonly rows="7"></textarea></div>
+  </dialog>
+  <div id="notice" role="status" aria-atomic="true"></div>
+</body>
+</html>

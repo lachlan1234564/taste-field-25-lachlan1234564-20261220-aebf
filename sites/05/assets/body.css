@@ -1,0 +1,79 @@
+/* The trial, integration, price ledger and selected request share these edges. */
+.ts-flow {
+  --gap: clamp(1rem,2vw,2rem);
+  max-width: calc(var(--measure) + 2*var(--side));
+  margin-inline: auto;
+}
+.ts-flow > * {
+  box-sizing: border-box;
+  display: grid;
+  padding-inline: var(--side);
+  gap: var(--gap);
+  align-items: center;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  overflow-wrap: anywhere;
+}
+.ts-flow > * > * { min-inline-size: 0; margin: 0; }
+.ts-flow > * > .heading { grid-area: heading; }
+.ts-flow > * > .context { grid-area: context; }
+.ts-flow > * > .work { grid-area: work; }
+.ts-flow > * > .records { grid-area: records; }
+.ts-flow > * > .action { grid-area: action; }
+.ts-flow > .piece-2 {
+  grid-template-areas: "work work work work work work";
+  align-items: start;
+}
+.ts-flow > .piece-6 {
+  margin-block: clamp(4rem,9vw,10rem);
+  grid-template-areas: "heading heading heading heading heading heading" ". context context context context ." ". action action action action .";
+  gap: 1.2rem;
+  justify-items: center;
+  text-align: center;
+}
+.ts-flow > .piece-7 {
+  margin-block-start: clamp(2rem,4vw,5rem);
+  grid-template-areas: "heading heading heading heading heading heading" "records records records records records records";
+  align-items: start;
+  gap: 1.1rem;
+}
+.ts-flow > .piece-8 {
+  margin: clamp(3.5rem,6.2vw,6rem) var(--side) clamp(1rem,3vw,3rem);
+  padding: 1.7rem 0;
+  border-block: 1px solid var(--line);
+  grid-template-areas: "work work work action action action";
+}
+.ts-end {
+  margin-top: clamp(4rem,8vw,9rem);
+  padding: clamp(2rem,5vw,5rem) var(--side) clamp(3rem,9vw,9rem);
+  position: relative;
+  isolation: isolate;
+}
+.ts-end::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("current-wide.webp") center 30% / 100% auto no-repeat;
+  opacity: .64;
+  mask-image: linear-gradient(transparent 0%, #0002 22%, black 100%);
+  z-index: -1;
+}
+.footer-inner { display: flex; align-items: center; gap: 2rem 4.5rem; max-width: var(--nav-measure); margin: auto; }
+.ts-end .ts-routes { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 2rem; }
+.ts-end a { color: inherit; font-weight: 500; text-decoration: none; text-underline-offset: .23em; }
+.ts-end a:hover:not(.brand) { color: var(--blue); text-decoration: underline; }
+.to-top { display: inline-flex; align-items: center; gap: .5rem; margin-inline-start: auto; }
+@media(max-width: 860px){
+  .footer-inner { gap: 1.6rem; flex-wrap: wrap; }
+  .ts-end .ts-routes { gap: .5rem 1.4rem; }
+}
+@media(max-width:760px){
+  .ts-flow > .piece-2 { grid-template-columns: minmax(0, 1fr); grid-template-areas: "work"; }
+  .ts-flow > .piece-6 { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "context" "action"; }
+  .ts-flow > .piece-7 { grid-template-columns: minmax(0, 1fr); grid-template-areas: "heading" "records"; }
+  .ts-flow > .piece-8 { grid-template-columns:minmax(0,1fr);grid-template-areas:"work" "action"; }
+  .ts-end { padding-bottom: 7rem; }
+  .ts-end::before { background-image: url(current-phone.webp); background-size: 120% auto; background-position: center 14%; mask-image: linear-gradient(transparent 52%,black); }
+  .ts-end .ts-routes { order: 3; width: 100%; align-items: start; flex-direction: column; }
+  .ts-end .ts-routes a { display: flex; align-items: center; min-height: 2.45rem; }
+}
