@@ -88,11 +88,11 @@ Middle view unavailable.
 
 Middle view unavailable.
 
-## 16 · incomplete
+## 16 · complete
 
-Middle view unavailable.
+[![Site 16, middle section](16/middle.jpg)](16/middle.jpg)
 
-[Files](../sites/16/) · [Brief](../source/16/brief.txt)
+[Middle](16/middle.jpg) · [Home](16/home.jpg) · [End](16/end.jpg) · [Inside](16/inside.jpg) · [Phone](16/phone.jpg) · Frames [1](16/interaction-1.jpg) / [2](16/interaction-2.jpg) / [3](16/interaction-3.jpg) · [Checks](16/checks.json) · [Scenario](../review/cases/16.mjs) · [Files](../sites/16/) · [Brief](../source/16/brief.txt)
 
 ## 17 · incomplete
 
