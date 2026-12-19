@@ -1,0 +1,22 @@
+[
+  {
+    "id": "03",
+    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
+    "packagedScriptSHA256": "2cf743f740a6638831bfe63e6c01f4129cdfcfaeeaaeb48da2d1d8561aadf907",
+    "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media film --from auto --start --story --type --scene auto --views 5 --pool 3 --count 3 --sheet --words .taste-skill/labels.json",
+    "validationExitCode": 1,
+    "message": "Count all photos or works with --views N. Include opening options. Use --story and --media photo or work on a page.",
+    "filesCreated": 0,
+    "successfulCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Stadtteilkino mit drei Filmen und Filmfotos im Breitbild. Kinoprogramm für zwei Tage. Vorstellung und Plätze auswählen, Eintritt und Ermäßigung prüfen.\" --media photo --from auto --start --story --type --scene auto --views 5 --pool 3 --count 3 --sheet --words .taste-skill/labels.json"
+  },
+  {
+    "id": "20",
+    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
+    "packagedScriptSHA256": "2cf743f740a6638831bfe63e6c01f4129cdfcfaeeaaeb48da2d1d8561aadf907",
+    "command": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --views 12 --count 3 --sheet --title \"Contour\" --seed 41508326",
+    "validationExitCode": 1,
+    "message": "Count all photos or works with --views N. Include opening options. Use --story and --media photo or work on a page.",
+    "filesCreated": 0,
+    "successfulCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --count 3 --sheet --words .work/labels.json --seed 41508326"
+  }
+]

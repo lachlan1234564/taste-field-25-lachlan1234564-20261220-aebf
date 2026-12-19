@@ -30,12 +30,12 @@
  "status": "Fieldwork is in progress.",
  "counts": {
   "unstarted": 0,
-  "incomplete": 5,
+  "incomplete": 4,
   "failed": 0,
-  "complete": 20
+  "complete": 21
  },
- "completeSubpages": 73,
- "views": 100,
+ "completeSubpages": 75,
+ "views": 105,
  "sites": [
   {
    "id": "01",
@@ -3344,6 +3344,7 @@
     "sites/03/auswahl.html"
    ],
    "initialDrawError": "Count all photos or works with --views N. Include opening options. Use --story and --media photo or work on a page.",
+   "validatorReplay": "review/style-options.json",
    "linkAudit": {
     "sourceFiles": 42,
     "htmlFiles": 7,
@@ -21121,7 +21122,7 @@
   },
   {
    "id": "20",
-   "status": "incomplete",
+   "status": "complete",
    "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
    "model": "gpt-6.3-astra",
    "reasoningEffort": "persistent",
@@ -21137,15 +21138,1060 @@
    "links": {
     "sites": "sites/20/",
     "source": "source/20/",
+    "proof": "proof/20/",
+    "scenario": "review/cases/20.mjs",
     "website": "sites/20/index.html",
-    "brief": "source/20/brief.txt"
+    "brief": "source/20/brief.txt",
+    "home": "proof/20/home.jpg",
+    "middle": "proof/20/middle.jpg",
+    "end": "proof/20/end.jpg",
+    "phone": "proof/20/phone.jpg",
+    "inside": "proof/20/inside.jpg",
+    "interaction": [
+     "proof/20/interaction-1.jpg",
+     "proof/20/interaction-2.jpg",
+     "proof/20/interaction-3.jpg"
+    ]
    },
    "subpages": [
     "sites/20/configure.html",
     "sites/20/fitting-guide.html"
    ],
    "checks": {
-    "independentReview": "pending"
+    "id": "20",
+    "browser": "Chrome 159.0.8154.108",
+    "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+    "date": "2026-12-19T18:18:01.142Z",
+    "views": {
+     "home": {
+      "path": "home.jpg",
+      "url": "/sites/20/index.html",
+      "title": "Contour Desk Lamp",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 5199,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "152d6b5c6b774ee20410b5a6f7de2e43c8cb9dc578ec45f517c833e6b81268a8"
+     },
+     "end": {
+      "path": "end.jpg",
+      "url": "/sites/20/index.html",
+      "title": "Contour Desk Lamp",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 5199,
+      "maxScroll": 5199,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "5917dadddbe2b1433f537ae769cdb07fc823818062552d1934fec91c2aacebae"
+     },
+     "middle": {
+      "path": "middle.jpg",
+      "url": "/sites/20/index.html",
+      "title": "Contour Desk Lamp",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2600,
+      "maxScroll": 5199,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "1795b6d6cb39f5cabe6d8a60d6a8d6bf2861f64f7cfa75974cd9aaf74f431a10"
+     },
+     "inside": {
+      "path": "inside.jpg",
+      "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base",
+      "title": "Configure your lamp · Contour",
+      "viewport": [
+       1440,
+       900
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 0,
+      "maxScroll": 302,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 14,
+      "activeAnimations": 0,
+      "sha256": "f8d02d424b01b8b8f2ed16199ff7463e7b60d4c2927fa3f1d6c5323ab5ea67dc"
+     },
+     "phone": {
+      "path": "phone.jpg",
+      "url": "/sites/20/index.html",
+      "title": "Contour Desk Lamp",
+      "viewport": [
+       390,
+       844
+      ],
+      "scale": 1,
+      "reducedMotion": false,
+      "scrollY": 2193,
+      "maxScroll": 4385,
+      "overflowX": 0,
+      "bodyOverflow": 0,
+      "loadedFonts": "loaded",
+      "brokenImages": [],
+      "smallText": [],
+      "clippingCandidates": [],
+      "smallestSampledTextPx": 13.2,
+      "activeAnimations": 0,
+      "sha256": "14ad2285b4b75ed048cac2806e2f9c935fed212767ee7f271d0d2f4fd80a0215"
+     }
+    },
+    "interaction": {
+     "label": "Choose the longer arm and add $30 to a blue lamp with clamp",
+     "from": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp",
+     "to": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+     "frames": [
+      "interaction-1.jpg",
+      "interaction-2.jpg",
+      "interaction-3.jpg"
+     ],
+     "sequence": "Immediately before input, after the action, then after the view settles."
+    },
+    "checks": [
+     {
+      "width": 1440,
+      "height": 900,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Keyboard turns on the lamp",
+        "evidence": true,
+        "url": "/sites/20/index.html"
+       },
+       {
+        "action": "Finish change shows on the overview",
+        "evidence": true,
+        "url": "/sites/20/index.html?finish=cobalt&arm=short&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 35 cm arm · Desk base",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-cobalt-short-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 35 cm arm · Desk base",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-poppy-short-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 35 cm arm · Desk clamp",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-poppy-short-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=poppy&arm=short&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 35 cm arm · Desk clamp",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-cobalt-short-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       },
+       {
+        "action": "Choose the longer arm and add $30 to a blue lamp with clamp",
+        "evidence": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 50 cm arm · Desk clamp",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-cobalt-long-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 50 cm arm · Desk clamp",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-poppy-long-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=poppy&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 50 cm arm · Desk base",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-poppy-long-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=poppy&arm=long&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 50 cm arm · Desk base",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-cobalt-long-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 55 mm thickness and 40 mm clearance",
+        "evidence": {
+         "recommended": "base",
+         "reason": "The desk edge is thicker than 50 mm. The clamp needs 60 mm of clear depth underneath. Try the base if you have an 18 cm circle free."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Both failed measurements are explained",
+        "evidence": "The desk edge is thicker than 50 mm. The clamp needs 60 mm of clear depth underneath. Try the base if you have an 18 cm circle free.",
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 15 mm thickness and 60 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 50 mm thickness and 60 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 50 mm thickness and 59 mm clearance",
+        "evidence": {
+         "recommended": "base",
+         "reason": "The clamp needs 60 mm of clear depth underneath. Try the base if you have an 18 cm circle free."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 25 mm thickness and 70 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 50 cm arm · Desk clamp",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-cobalt-long-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+         "after": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+         "ok": true
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 25 mm thickness and 70 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Bag line and total agree",
+        "evidence": {
+         "label": "Cobalt blue · 50 cm arm · Desk clamp",
+         "total": "$180 USD"
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Bag line and total agree",
+        "evidence": {
+         "label": "Cobalt blue · 50 cm arm · Desk clamp",
+         "total": "$360 USD"
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 35 cm arm · Desk clamp",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-cobalt-short-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp&edit=cobalt.long.clamp"
+       },
+       {
+        "action": "Bag line and total agree",
+        "evidence": {
+         "label": "Cobalt blue · 35 cm arm · Desk clamp",
+         "total": "$150 USD"
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       },
+       {
+        "action": "Updating the bag replaces the existing line",
+        "evidence": true,
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       },
+       {
+        "action": "Escape returns focus to the configurator",
+        "evidence": true,
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/20/index.html",
+        "title": "Contour Desk Lamp",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 5199,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/20/index.html",
+        "title": "Contour Desk Lamp",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2600,
+        "maxScroll": 5199,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base",
+        "title": "Configure your lamp · Contour",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 302,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Fitting guide",
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+        "title": "Fitting guide · Contour",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1453,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp",
+        "title": "Configure your lamp · Contour",
+        "viewport": [
+         1440,
+         900
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 302,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 14,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/20/index.html",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+        "viewport": [
+         1440,
+         900
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/20/index.html"
+      },
+      "back": {
+       "before": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+       "after": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+       "ok": true
+      },
+      "changedChoice": {
+       "testedCombinations": 8,
+       "quantityTwo": 360,
+       "afterEdit": 150,
+       "onlyLongArmAddsUSD": 30
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to content",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Contour home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Overview",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Configure",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Overview"
+      }
+     },
+     {
+      "width": 390,
+      "height": 844,
+      "task": "passed",
+      "events": [
+       {
+        "action": "Keyboard turns on the lamp",
+        "evidence": true,
+        "url": "/sites/20/index.html"
+       },
+       {
+        "action": "Finish change shows on the overview",
+        "evidence": true,
+        "url": "/sites/20/index.html?finish=cobalt&arm=short&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 35 cm arm · Desk base",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-cobalt-short-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 35 cm arm · Desk base",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-poppy-short-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 35 cm arm · Desk clamp",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-poppy-short-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=poppy&arm=short&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 35 cm arm · Desk clamp",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-cobalt-short-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       },
+       {
+        "action": "Choose the longer arm and add $30 to a blue lamp with clamp",
+        "evidence": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 50 cm arm · Desk clamp",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-cobalt-long-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 50 cm arm · Desk clamp",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-poppy-long-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=poppy&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Poppy red · 50 cm arm · Desk base",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-poppy-long-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=poppy&arm=long&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 50 cm arm · Desk base",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-cobalt-long-base.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 55 mm thickness and 40 mm clearance",
+        "evidence": {
+         "recommended": "base",
+         "reason": "The desk edge is thicker than 50 mm. The clamp needs 60 mm of clear depth underneath. Try the base if you have an 18 cm circle free."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Both failed measurements are explained",
+        "evidence": "The desk edge is thicker than 50 mm. The clamp needs 60 mm of clear depth underneath. Try the base if you have an 18 cm circle free.",
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 15 mm thickness and 60 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 50 mm thickness and 60 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 50 mm thickness and 59 mm clearance",
+        "evidence": {
+         "recommended": "base",
+         "reason": "The clamp needs 60 mm of clear depth underneath. Try the base if you have an 18 cm circle free."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 25 mm thickness and 70 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 50 cm arm · Desk clamp",
+         "amount": "$180 USD",
+         "sample": {
+          "file": "lamp-cobalt-long-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Browser Back",
+        "evidence": {
+         "before": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+         "after": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+         "ok": true
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Fitting result for 25 mm thickness and 70 mm clearance",
+        "evidence": {
+         "recommended": "clamp",
+         "reason": "Choose a flat edge so both pads sit flush."
+        },
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base"
+       },
+       {
+        "action": "Bag line and total agree",
+        "evidence": {
+         "label": "Cobalt blue · 50 cm arm · Desk clamp",
+         "total": "$180 USD"
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Bag line and total agree",
+        "evidence": {
+         "label": "Cobalt blue · 50 cm arm · Desk clamp",
+         "total": "$360 USD"
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp"
+       },
+       {
+        "action": "Selected lamp, image file and total agree",
+        "evidence": {
+         "observed": "Cobalt blue · 35 cm arm · Desk clamp",
+         "amount": "$150 USD",
+         "sample": {
+          "file": "lamp-cobalt-short-clamp.webp",
+          "width": 1600
+         }
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp&edit=cobalt.long.clamp"
+       },
+       {
+        "action": "Bag line and total agree",
+        "evidence": {
+         "label": "Cobalt blue · 35 cm arm · Desk clamp",
+         "total": "$150 USD"
+        },
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       },
+       {
+        "action": "Updating the bag replaces the existing line",
+        "evidence": true,
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       },
+       {
+        "action": "Escape returns focus to the configurator",
+        "evidence": true,
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp"
+       }
+      ],
+      "pages": [
+       {
+        "label": "home",
+        "url": "/sites/20/index.html",
+        "title": "Contour Desk Lamp",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 4385,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.2,
+        "activeAnimations": 0
+       },
+       {
+        "label": "halfway",
+        "url": "/sites/20/index.html",
+        "title": "Contour Desk Lamp",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 2193,
+        "maxScroll": 4385,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.2,
+        "activeAnimations": 0
+       },
+       {
+        "label": "inside",
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base",
+        "title": "Configure your lamp · Contour",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 280,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.2,
+        "activeAnimations": 0
+       },
+       {
+        "label": "Fitting guide",
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+        "title": "Fitting guide · Contour",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 1599,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.2,
+        "activeAnimations": 0
+       },
+       {
+        "label": "task result",
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=clamp",
+        "title": "Configure your lamp · Contour",
+        "viewport": [
+         390,
+         844
+        ],
+        "scale": 1,
+        "reducedMotion": false,
+        "scrollY": 0,
+        "maxScroll": 280,
+        "overflowX": 0,
+        "bodyOverflow": 0,
+        "loadedFonts": "loaded",
+        "brokenImages": [],
+        "smallText": [],
+        "clippingCandidates": [],
+        "smallestSampledTextPx": 13.2,
+        "activeAnimations": 0
+       }
+      ],
+      "reduced": [
+       {
+        "url": "/sites/20/index.html",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/20/configure.html?finish=cobalt&arm=short&mount=base",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       },
+       {
+        "url": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+        "viewport": [
+         390,
+         844
+        ],
+        "deviceScaleFactor": 1,
+        "enabled": true,
+        "overflowX": 0,
+        "midpointOverflowX": 0,
+        "activeAnimationsAtRest": 0,
+        "scrollReturned": true,
+        "brokenImages": []
+       }
+      ],
+      "problems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "failed": [],
+      "reverseScroll": {
+       "from": "end via middle",
+       "backAtTop": true
+      },
+      "keyboardAction": {
+       "key": "Enter",
+       "after": "/sites/20/index.html"
+      },
+      "back": {
+       "before": "/sites/20/configure.html?finish=cobalt&arm=long&mount=clamp",
+       "after": "/sites/20/fitting-guide.html?finish=cobalt&arm=long&mount=base",
+       "ok": true
+      },
+      "changedChoice": {
+       "testedCombinations": 8,
+       "quantityTwo": 360,
+       "afterEdit": 150,
+       "onlyLongArmAddsUSD": 30
+      },
+      "reducedProblems": {
+       "failedRequests": [],
+       "pageErrors": [],
+       "blocked": []
+      },
+      "keyboard": {
+       "tab": [
+        {
+         "tag": "a",
+         "name": "Skip to content",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "a",
+         "name": "Contour home",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "button",
+         "name": "Bag (0)",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        },
+        {
+         "tag": "button",
+         "name": "Open menu",
+         "focusVisible": true,
+         "inView": true,
+         "outline": "solid 3px"
+        }
+       ],
+       "reverse": "Bag (0)"
+      }
+     }
+    ],
+    "exceptions": []
    },
    "errors": [
     "First style command specified --media model and --views 12 and failed. The builder removed --views and used a labels file in the same run."
@@ -21153,14 +22199,7 @@
    "withheld": [
     "Hidden .work directory omitted. Editable source, render scripts and labels are in source/20/source/."
    ],
-   "missingEvidence": [
-    "home",
-    "middle",
-    "end",
-    "phone",
-    "inside",
-    "interaction"
-   ],
+   "missingEvidence": [],
    "hashes": {
     "sites/20/assets/NOTICE.txt": "6386dc3d249392aba992feca9b59cbd9fa66b3dca8056cf032fdab0d8008e6f2",
     "sites/20/assets/body.css": "7591fe6196f4a856ca1c8c2b789006d54c6312933b9925a3eb9d7d6882c7347c",
@@ -21221,7 +22260,17 @@
     "source/20/source/render-set.sh": "a0672fcd02ff11b1b57df5e131b39a2731e4947dba7a197e902e3e0d5c35ddf3",
     "source/20/source/render.sh": "09ae4206834185fc58d1a16ce18d6ac84382c42c1b430a4975a0a07212b59ec4",
     "source/20/source/studio.py": "30a1988367f627756365fff68b566c589ab6c09acbb2476745fc4cf36711d111",
-    "source/20/source/ui.mjs": "16379822ee076cbec2f9eaf26f1c75d5483b291e07b039ea8d1770770bdb2a9e"
+    "source/20/source/ui.mjs": "16379822ee076cbec2f9eaf26f1c75d5483b291e07b039ea8d1770770bdb2a9e",
+    "proof/20/checks.json": "db895eaf2dda868225e9ac857356fa9330e2f1dcd5545deda6587bb129cec2a8",
+    "proof/20/end.jpg": "5917dadddbe2b1433f537ae769cdb07fc823818062552d1934fec91c2aacebae",
+    "proof/20/home.jpg": "152d6b5c6b774ee20410b5a6f7de2e43c8cb9dc578ec45f517c833e6b81268a8",
+    "proof/20/inside.jpg": "f8d02d424b01b8b8f2ed16199ff7463e7b60d4c2927fa3f1d6c5323ab5ea67dc",
+    "proof/20/interaction-1.jpg": "5029dadd4e48a3a7bd815792ee6f6d0fa33996c5ed12f99b84582fd036e8653a",
+    "proof/20/interaction-2.jpg": "fb7212a6ca6e3f0b6ec0f0d4a59f87efcb7421777e46c3cd5b8bb406525b467d",
+    "proof/20/interaction-3.jpg": "23cde0ab357e0a1afa51d7b5d8691ff1e769f6ea2b0df189ba7fc137692477a7",
+    "proof/20/middle.jpg": "1795b6d6cb39f5cabe6d8a60d6a8d6bf2861f64f7cfa75974cd9aaf74f431a10",
+    "proof/20/phone.jpg": "14ad2285b4b75ed048cac2806e2f9c935fed212767ee7f271d0d2f4fd80a0215",
+    "review/cases/20.mjs": "b39067d82e38bbd9f4d8ca38ed8946a63e7eaa3b3bd202ecb9b0ce1619928c85"
    },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T18:15:23+00:00",
@@ -21248,6 +22297,17 @@
    "drawNote": "The comparison used seed 41508326. The builder chose the second direction, Pairing, seed 2450597877, from Sentence, Pairing and Measure.",
    "rawHandoffFiles": 59,
    "siteBytesPreserved": true,
+   "validatorReplay": "review/style-options.json",
+   "reviewNotes": [
+    "The first rejected command is preserved with a separate argument validation record. Its option check produced no new files. The initial comparison and selected direction used different seeds. All eight configurations were checked from the original handoff.",
+    "No horizontal overflow or unreadable text observed. The browser close call timed out after the review contexts closed and the checks were saved."
+   ],
+   "measured": "On both screens all eight selections matched the product image file, description and price. Only the longer arm added $30. At a 50 mm edge the clamp passed with 60 mm clearance and failed with 59 mm. Two long lamps cost $360. Editing a single lamp back to short left one $150 line.",
+   "reviewerImpression": "The pencil and notebook give the opening a useful scale. The close-up leads into a helpful comparison of desk space. The final section repeats the current selection and gives a direct route back to the controls.",
+   "verifiedPages": [
+    "sites/20/configure.html",
+    "sites/20/fitting-guide.html"
+   ],
    "linkAudit": {
     "sourceFiles": 41,
     "htmlFiles": 3,
@@ -22537,11 +23597,12 @@
   }
  ],
  "reviewToolsSHA256": {
-  "review/README.md": "e1e64d9dcacc06e020c2a9e7295d3806d7c2ca4bc3f2b3816d091bc61af6e8cd",
+  "review/README.md": "ab2c0547bc6fc6bbcb8226b71de332f4e837624bd1599101bcc3b52635018e40",
   "review/audit.mjs": "a411a61c1f62fa8dcc45552b3844e9c3dd48a4725cbfc78e7b99283a85da0685",
   "review/browser.mjs": "7c6ecd42b0b36cfe5eb8cfac50e734f755b716f87df8969f4254d036e9ca1f7e",
   "review/check-categories.mjs": "46fcea285f8e4fdd8cbd7ef1bf9bb00aa2d289bb831cc05a91389a1b2675208e",
   "review/http.mjs": "7a53ab557001583dee44a4f2fa0d9eb570ef5f7623bace01c30ff0ca913b8e22",
-  "review/replay.mjs": "fc0fbc53f2641f6b0e8424dcffb57cd64eadd46bda84444938acdc61809ba5b5"
+  "review/replay.mjs": "fc0fbc53f2641f6b0e8424dcffb57cd64eadd46bda84444938acdc61809ba5b5",
+  "review/style-options.json": "781117ae572a8aad932b4a12672675e7453ce4916801e26f34232e8505ef83df"
  }
 }

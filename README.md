@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**20 of 25 complete** · 73 linked subpages in complete sites · 100 of 125 requested views.
+**21 of 25 complete** · 75 linked subpages in complete sites · 105 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -43,7 +43,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 17 | complete | [Open](sites/17/index.html) | [Source](source/17/) | [Evidence](proof/17/) |
 | 18 | complete | [Open](sites/18/index.html) | [Source](source/18/) | [Evidence](proof/18/) |
 | 19 | complete | [Open](sites/19/index.html) | [Source](source/19/) | [Evidence](proof/19/) |
-| 20 | incomplete | [Open](sites/20/index.html) | [Source](source/20/) | — |
+| 20 | complete | [Open](sites/20/index.html) | [Source](source/20/) | [Evidence](proof/20/) |
 | 21 | complete | [Open](sites/21/index.html) | [Source](source/21/) | [Evidence](proof/21/) |
 | 22 | incomplete | — | — | — |
 | 23 | incomplete | — | — | — |
@@ -75,7 +75,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 17 | Painting, Prints and Sculpture each changed the highlighted room, route line and instructions together. All six station states opened. At both widths the downloaded brief showed the revised Room 7 destination, visitor maps and both projects. | The red 2 connects the folded guide in the middle to the gallery wall on the museum page. Watching the line change from Painting to Prints explains the turn. The footer brings both case studies back within reach of the brief. |
 | 18 | A renewal moved one loan from 15 to 29 June. Overdue loans fell from two to one, then returned to two on undo. The hold and the renewal limit both prevented renewal. Counts derived from all twelve due dates matched the report, with seven loans in Mitte and five in Nordstadt. | Keeping each title, date, block reason and action together helps on a phone. The brief highlight after renewal points to the new due date. The final row still links to the branch report. |
 | 19 | All six artist previews played. The timetable warnings matched the two calculated overlaps of 20 and 30 minutes at both widths. Cancel restored both conflicts. The saved alternative retained four acts in chronological order after reload and undo. | The stage photographs and timings sit together in the middle. The three-minute walk helps plan a switch. The phone stacks the two stages, which makes clashes harder to spot before the warning. The footer links back to the saved plan. |
-| 20 | No task result recorded. | — |
+| 20 | On both screens all eight selections matched the product image file, description and price. Only the longer arm added $30. At a 50 mm edge the clamp passed with 60 mm clearance and failed with 59 mm. Two long lamps cost $360. Editing a single lamp back to short left one $150 line. | The pencil and notebook give the opening a useful scale. The close-up leads into a helpful comparison of desk space. The final section repeats the current selection and gives a direct route back to the controls. |
 | 21 | Changing the dish changed the image, recommendation and product link together. A mixed pair cost €58 delivered. A second mild bottle brought the total to €77 with free delivery. Two peppery bottles cost €63 after the fee. Reload, direct quantity entry and undo worked at both widths. | The dish selector makes the taste difference concrete. Both versions show the tomato recommendation in the middle, while the phone has scrolled past the switch. The delivery example immediately before the bag helps explain the total. |
 
 ## Method and rights

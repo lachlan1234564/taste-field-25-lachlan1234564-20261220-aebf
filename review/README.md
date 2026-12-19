@@ -21,6 +21,10 @@ The run used Node 24.16.0, Chrome 159 and fresh browser contexts at 1440 × 900 
 
 To exercise the three category links on 15 from the home page at both widths, run `node "$runner/check-categories.mjs"` after setup. Their URL fragments select products through JavaScript. The observed counts are in the manifest.
 
+## Reproducing the two rejected style commands
+
+[The validator log](style-options.json) records the initial commands for 03 and 20 and the successful commands from the same builder runs. Both initial commands exited with code 1. To check the errors, place the extracted skill under `.agents/skills/design-taste-frontend/` in a new empty folder and run each initial command from that folder. The check rejects the `--views` and `--media` combination before reading any labels or generating files. The coordinator repeated only the failing argument checks in disposable directories. Neither site was rebuilt.
+
 ## How to read a record
 
 - The five comparison views include the initial home, scroll midpoint, end, first linked detail and phone midpoint. For fixed-height apps the gallery uses the workflow. In 10 the document moves by just one CSS pixel. The extra scroll-middle, scroll-phone and scroll-end JPEGs record those positions too. The three interaction frames show the state before input, immediately after input and after settling. Instant changes can produce similar frames.
