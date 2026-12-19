@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 8,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 12
+    "complete": 13
   },
-  "completeSubpages": 43,
-  "views": 60,
+  "completeSubpages": 45,
+  "views": 65,
   "sites": [
     {
       "id": "01",
@@ -12780,7 +12780,7 @@
     },
     {
       "id": "13",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -12796,26 +12796,828 @@
       "links": {
         "sites": "sites/13/",
         "source": "source/13/",
+        "proof": "proof/13/",
+        "scenario": "review/cases/13.mjs",
         "website": "sites/13/index.html",
-        "brief": "source/13/brief.txt"
+        "brief": "source/13/brief.txt",
+        "home": "proof/13/home.jpg",
+        "middle": "proof/13/middle.jpg",
+        "end": "proof/13/end.jpg",
+        "phone": "proof/13/phone.jpg",
+        "inside": "proof/13/inside.jpg",
+        "interaction": [
+          "proof/13/interaction-1.jpg",
+          "proof/13/interaction-2.jpg",
+          "proof/13/interaction-3.jpg"
+        ]
       },
       "subpages": [
         "sites/13/team.html",
         "sites/13/termin.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "13",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T16:43:18.835Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/13/index.html",
+            "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 4229,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "aa929bcd3baffd5f95c877b8108b02760b21a76819028eee52cdefa72e251888"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/13/index.html",
+            "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 4229,
+            "maxScroll": 4229,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "db27c27a81ab8c86fc9c07dbda91b3f53380780af126b509d0d13a0d9d2d37ea"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/13/index.html",
+            "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2115,
+            "maxScroll": 4229,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "81bfffa7cf568d60e9013b230873dcf9bf8a04dba61666dc4f9f53d030122c9f"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/13/team.html",
+            "title": "Unsere Barbiere · Seitensprung Köln",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1479,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "8de16b0ee9356cf018a2c6684b15a3b4af8b2c11fa6863403509717726704e1c"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/13/index.html",
+            "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2062,
+            "maxScroll": 4123,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.76,
+            "activeAnimations": 0,
+            "sha256": "cf4dbdfbd945ffb7a298e6e513b72835071478aa3a4643a6b8b0835591142e1d"
+          }
+        },
+        "interaction": {
+          "label": "Change day with Malik selected and a time already chosen",
+          "from": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-22&zeit=11%3A30",
+          "to": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Read two distinct barber profiles",
+                "evidence": "/sites/13/team.html",
+                "url": "/sites/13/team.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/13/team.html",
+                  "after": "/sites/13/index.html",
+                  "ok": true
+                },
+                "url": "/sites/13/index.html"
+              },
+              {
+                "action": "Open haircut and beard trim from the price row",
+                "evidence": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22"
+              },
+              {
+                "action": "Change day with Malik selected and a time already chosen",
+                "evidence": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23"
+              },
+              {
+                "action": "Changing day retains service, price and barber while clearing the time",
+                "evidence": {
+                  "first": "11:30",
+                  "before": {
+                    "price": "48 €",
+                    "duration": "45 Min.",
+                    "name": "Haarschnitt + Bart",
+                    "who": "bei Malik",
+                    "time": "11:30 – 12:15 Uhr"
+                  },
+                  "after": {
+                    "price": "48 €",
+                    "duration": "45 Min.",
+                    "name": "Haarschnitt + Bart",
+                    "who": "bei Malik",
+                    "time": "Uhrzeit offen"
+                  },
+                  "cleared": true
+                },
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23"
+              },
+              {
+                "action": "Review the later date at the original rate",
+                "evidence": {
+                  "day": "2027-01-09",
+                  "review": {
+                    "price": "48 €",
+                    "duration": "45 Min.",
+                    "name": "Haarschnitt + Bart",
+                    "who": "bei Malik",
+                    "time": "15:00 – 15:45 Uhr"
+                  }
+                },
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2027-01-09&zeit=15%3A00&schritt=pruefen"
+              },
+              {
+                "action": "Escape restores focus to the chosen slot",
+                "evidence": true,
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2027-01-09&zeit=15%3A00"
+              },
+              {
+                "action": "Complete the first demonstration appointment",
+                "evidence": "Demo abgeschlossen",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2027-01-09&zeit=15%3A00&schritt=beispiel"
+              },
+              {
+                "action": "Change to Toni and a shorter service with the keyboard",
+                "evidence": {
+                  "price": "34 €",
+                  "duration": "30 Min.",
+                  "name": "Haarschnitt",
+                  "who": "bei Toni",
+                  "time": "12:30 – 13:00 Uhr"
+                },
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=pruefen"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=pruefen",
+                  "after": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30",
+                  "ok": true
+                },
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30"
+              },
+              {
+                "action": "Finish the second demonstration appointment",
+                "evidence": "Demo abgeschlossen",
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=beispiel"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/13/index.html",
+                "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4229,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/13/index.html",
+                "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2115,
+                "maxScroll": 4229,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/13/team.html",
+                "title": "Unsere Barbiere · Seitensprung Köln",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1479,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Choose a service",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22",
+                "title": "Termin buchen · Seitensprung Köln",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 498,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.36,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=beispiel",
+                "title": "Termin buchen · Seitensprung Köln",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 459,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/13/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/13/team.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=pruefen",
+              "after": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "ArrowUp",
+              "after": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-09"
+            },
+            "changedChoice": {
+              "before": {
+                "price": "48 €",
+                "duration": "45 Min.",
+                "name": "Haarschnitt + Bart",
+                "who": "bei Malik",
+                "time": "11:30 – 12:15 Uhr"
+              },
+              "after": {
+                "price": "48 €",
+                "duration": "45 Min.",
+                "name": "Haarschnitt + Bart",
+                "who": "bei Malik",
+                "time": "Uhrzeit offen"
+              },
+              "cleared": true,
+              "cut": {
+                "price": "34 €",
+                "duration": "30 Min.",
+                "name": "Haarschnitt",
+                "who": "bei Toni",
+                "time": "12:30 – 13:00 Uhr"
+              }
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Seitensprung, Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Preise",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Barbiere",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Preise"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Read two distinct barber profiles",
+                "evidence": "/sites/13/team.html",
+                "url": "/sites/13/team.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/13/team.html",
+                  "after": "/sites/13/index.html",
+                  "ok": true
+                },
+                "url": "/sites/13/index.html"
+              },
+              {
+                "action": "Open haircut and beard trim from the price row",
+                "evidence": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22"
+              },
+              {
+                "action": "Change day with Malik selected and a time already chosen",
+                "evidence": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23"
+              },
+              {
+                "action": "Changing day retains service, price and barber while clearing the time",
+                "evidence": {
+                  "first": "11:30",
+                  "before": {
+                    "price": "48 €",
+                    "duration": "45 Min.",
+                    "name": "Haarschnitt + Bart",
+                    "who": "bei Malik",
+                    "time": "11:30 – 12:15 Uhr"
+                  },
+                  "after": {
+                    "price": "48 €",
+                    "duration": "45 Min.",
+                    "name": "Haarschnitt + Bart",
+                    "who": "bei Malik",
+                    "time": "Uhrzeit offen"
+                  },
+                  "cleared": true
+                },
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2026-12-23"
+              },
+              {
+                "action": "Review the later date at the original rate",
+                "evidence": {
+                  "day": "2027-01-09",
+                  "review": {
+                    "price": "48 €",
+                    "duration": "45 Min.",
+                    "name": "Haarschnitt + Bart",
+                    "who": "bei Malik",
+                    "time": "15:00 – 15:45 Uhr"
+                  }
+                },
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2027-01-09&zeit=15%3A00&schritt=pruefen"
+              },
+              {
+                "action": "Escape restores focus to the chosen slot",
+                "evidence": true,
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2027-01-09&zeit=15%3A00"
+              },
+              {
+                "action": "Complete the first demonstration appointment",
+                "evidence": "Demo abgeschlossen",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=malik&tag=2027-01-09&zeit=15%3A00&schritt=beispiel"
+              },
+              {
+                "action": "Change to Toni and a shorter service with the keyboard",
+                "evidence": {
+                  "price": "34 €",
+                  "duration": "30 Min.",
+                  "name": "Haarschnitt",
+                  "who": "bei Toni",
+                  "time": "12:30 – 13:00 Uhr"
+                },
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=pruefen"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=pruefen",
+                  "after": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30",
+                  "ok": true
+                },
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30"
+              },
+              {
+                "action": "Finish the second demonstration appointment",
+                "evidence": "Demo abgeschlossen",
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=beispiel"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/13/index.html",
+                "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4123,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/13/index.html",
+                "title": "Seitensprung · Barbershop in Köln-Ehrenfeld",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2062,
+                "maxScroll": 4123,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/13/team.html",
+                "title": "Unsere Barbiere · Seitensprung Köln",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1579,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Choose a service",
+                "url": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22",
+                "title": "Termin buchen · Seitensprung Köln",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 603,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=beispiel",
+                "title": "Termin buchen · Seitensprung Köln",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 493,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.2,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/13/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/13/team.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/13/termin.html?leistung=bart&barbier=alle&tag=2026-12-22",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30&schritt=pruefen",
+              "after": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-08&zeit=12%3A30",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "ArrowUp",
+              "after": "/sites/13/termin.html?leistung=schnitt&barbier=toni&tag=2027-01-09"
+            },
+            "changedChoice": {
+              "before": {
+                "price": "48 €",
+                "duration": "45 Min.",
+                "name": "Haarschnitt + Bart",
+                "who": "bei Malik",
+                "time": "11:30 – 12:15 Uhr"
+              },
+              "after": {
+                "price": "48 €",
+                "duration": "45 Min.",
+                "name": "Haarschnitt + Bart",
+                "who": "bei Malik",
+                "time": "Uhrzeit offen"
+              },
+              "cleared": true,
+              "cut": {
+                "price": "34 €",
+                "duration": "30 Min.",
+                "name": "Haarschnitt",
+                "who": "bei Toni",
+                "time": "12:30 – 13:00 Uhr"
+              }
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Zum Inhalt",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Seitensprung, Startseite",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Menü öffnen",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Termin buchen",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Menü öffnen"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/13/assets/NOTICE.txt": "6c5bc9c4387480d04c88a3ac2c1a2eb9d5aa7bac0eaba5926bdebffab349227c",
         "sites/13/assets/css/appointment.css": "93c86720858227b478912dd72cde78b23434fdaac22ed13cd6f87eb81f0491c5",
@@ -12873,7 +13675,17 @@
         "source/13/src/home.mjs": "7d2af61e78bb09f9668975b5bbaff0021ab4ed41fa6209b77faff060d7d8e077",
         "source/13/src/team.mjs": "8d4654e782cdb65ac69930bfc841f24d050db4e81481a03b63b23c53362708ab",
         "source/13/src/termin.mjs": "092e77d78d1f8e6c28d9540f93981d52b1ce39303d26c7196bdec9e99ee89b51",
-        "source/13/src/ui.mjs": "f191137dd4f3e98b41bdb2a959e03fc9c03f4eb51aec0b22f4c5a3acfca2d364"
+        "source/13/src/ui.mjs": "f191137dd4f3e98b41bdb2a959e03fc9c03f4eb51aec0b22f4c5a3acfca2d364",
+        "proof/13/checks.json": "4597103fb7295ec967a79c29b60c0f2e2aee796ba49de8540b1901f7fbb6fd52",
+        "proof/13/end.jpg": "db27c27a81ab8c86fc9c07dbda91b3f53380780af126b509d0d13a0d9d2d37ea",
+        "proof/13/home.jpg": "aa929bcd3baffd5f95c877b8108b02760b21a76819028eee52cdefa72e251888",
+        "proof/13/inside.jpg": "8de16b0ee9356cf018a2c6684b15a3b4af8b2c11fa6863403509717726704e1c",
+        "proof/13/interaction-1.jpg": "bc7f67c1bca8501e1a8a9ced1b78ec42b14bfe8e85cd86c3986a84e75a6f0f5a",
+        "proof/13/interaction-2.jpg": "094b11736361cf84ab695ce92ef4227faf4cbb3ab5c5f3840d4b1ecef8fca7d9",
+        "proof/13/interaction-3.jpg": "e4b24e89a2f2f258bddd51f84f4abac2fb6669563e8ada4503aa5eb7d9a3cebb",
+        "proof/13/middle.jpg": "81bfffa7cf568d60e9013b230873dcf9bf8a04dba61666dc4f9f53d030122c9f",
+        "proof/13/phone.jpg": "cf4dbdfbd945ffb7a298e6e513b72835071478aa3a4643a6b8b0835591142e1d",
+        "review/cases/13.mjs": "c08eb2effe24eb35f07f549b129c05ecb4149d5bc07d035ce1fb97afd4aa21ad"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "workspaceNote": "The first immediate worktree file inventory did not match. The second inventory matched all 210 bundled files without edits or intervention. The parent material commit was verified before launch. No site retry.",
@@ -12884,6 +13696,15 @@
       "drawNotes": "The observed initial command used .work/labels.json. NOTES.md refers to the private copy under .taste-skill. Neither working directory is distributed.",
       "rawHandoffFiles": 56,
       "siteBytesPreserved": true,
+      "reviewNotes": [
+        "The initial workspace inventory was repeated and matched before any intervention. No site regeneration. The browser close call timed out after the review contexts closed and the checks were saved."
+      ],
+      "measured": "Changing the day cleared the time and disabled review while retaining Malik, 45 minutes and €48. Choosing Toni and switching by keyboard gave 30 minutes and €34. Escape returned focus to the slot, and Back reopened the choices at both widths.",
+      "reviewerImpression": "The captions connect each cut to the person who did it. The desktop midpoint crops most of the examples. The phone keeps the beard and its caption together. Hours and booking links are easy to find at the end.",
+      "verifiedPages": [
+        "sites/13/team.html",
+        "sites/13/termin.html"
+      ],
       "linkAudit": {
         "sourceFiles": 46,
         "htmlFiles": 3,

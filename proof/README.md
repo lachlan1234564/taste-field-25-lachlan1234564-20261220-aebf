@@ -74,11 +74,11 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 [Middle](12/middle.jpg) · [Home](12/home.jpg) · [End](12/end.jpg) · [Inside](12/inside.jpg) · [Phone](12/phone.jpg) · Frames [1](12/interaction-1.jpg) / [2](12/interaction-2.jpg) / [3](12/interaction-3.jpg) · [Checks](12/checks.json) · [Scenario](../review/cases/12.mjs) · [Files](../sites/12/) · [Brief](../source/12/brief.txt)
 
-## 13 · incomplete
+## 13 · complete
 
-Middle view unavailable.
+[![Site 13, middle section](13/middle.jpg)](13/middle.jpg)
 
-[Files](../sites/13/) · [Brief](../source/13/brief.txt)
+[Middle](13/middle.jpg) · [Home](13/home.jpg) · [End](13/end.jpg) · [Inside](13/inside.jpg) · [Phone](13/phone.jpg) · Frames [1](13/interaction-1.jpg) / [2](13/interaction-2.jpg) / [3](13/interaction-3.jpg) · [Checks](13/checks.json) · [Scenario](../review/cases/13.mjs) · [Files](../sites/13/) · [Brief](../source/13/brief.txt)
 
 ## 14 · incomplete
 
