@@ -1,0 +1,15 @@
+[
+  ["tap", "label:has([value='cobalt'])"],
+  ["tap", "label:has([value='long'])"],
+  ["tap", "label:has([value='clamp'])"],
+  ["see", "[data-summary]", "Cobalt blue · 50 cm arm · Desk clamp"],
+  ["see", "[data-total]", "$180 USD"],
+  ["tap", "[data-add]"],
+  ["see", "#bag[open] [data-line-options]", "Cobalt blue"],
+  ["tap", "[data-delta='1']"],
+  ["see", "[data-bag-total]", "$360 USD"],
+  ["tap", "[data-delta='-1']"],
+  ["see", "[data-bag-total]", "$180 USD"],
+  ["key", "Escape"],
+  ["see", "[data-add]:focus"]
+]

@@ -43,7 +43,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 17 | complete | [Open](sites/17/index.html) | [Source](source/17/) | [Evidence](proof/17/) |
 | 18 | complete | [Open](sites/18/index.html) | [Source](source/18/) | [Evidence](proof/18/) |
 | 19 | complete | [Open](sites/19/index.html) | [Source](source/19/) | [Evidence](proof/19/) |
-| 20 | incomplete | — | — | — |
+| 20 | incomplete | [Open](sites/20/index.html) | [Source](source/20/) | — |
 | 21 | complete | [Open](sites/21/index.html) | [Source](source/21/) | [Evidence](proof/21/) |
 | 22 | incomplete | — | — | — |
 | 23 | incomplete | — | — | — |

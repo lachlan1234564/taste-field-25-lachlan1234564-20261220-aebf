@@ -21131,11 +21131,21 @@
    "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"Configurable desk lamp. Adjustable arm, two enamel finishes, two arm lengths, table base or edge clamp. Compare the fit and configure a lamp from USD 150.\" --media model --single --from auto --start --type --story --views 12 --count 3 --sheet --title \"Contour\" --seed 41508326",
    "seed": 2450597877,
    "inputs": {},
-   "sources": [],
-   "links": {},
-   "subpages": [],
+   "sources": [
+    "source/20/CREDITS.md"
+   ],
+   "links": {
+    "sites": "sites/20/",
+    "source": "source/20/",
+    "website": "sites/20/index.html",
+    "brief": "source/20/brief.txt"
+   },
+   "subpages": [
+    "sites/20/configure.html",
+    "sites/20/fitting-guide.html"
+   ],
    "checks": {
-    "independentReview": "not performed yet"
+    "independentReview": "pending"
    },
    "errors": [
     "First style command specified --media model and --views 12 and failed. The builder removed --views and used a labels file in the same run."
@@ -21151,7 +21161,68 @@
     "inside",
     "interaction"
    ],
-   "hashes": {},
+   "hashes": {
+    "sites/20/assets/NOTICE.txt": "6386dc3d249392aba992feca9b59cbd9fa66b3dca8056cf032fdab0d8008e6f2",
+    "sites/20/assets/body.css": "7591fe6196f4a856ca1c8c2b789006d54c6312933b9925a3eb9d7d6882c7347c",
+    "sites/20/assets/chapter.css": "d43955defee8eb676328ddba9c6f2e512187b286377b0abb2f45d0ad5ed3f630",
+    "sites/20/assets/chapter.js": "50ab39c6b0ef4d4c15c3d1796c0252d70f267b98c508b385d4af47d9be58c390",
+    "sites/20/assets/configure.css": "cb87080934910c41e1828a719060b8159607518093ae531c8d78b5bc6c7355c8",
+    "sites/20/assets/guide.css": "14fa53be2d37ece188a81bed59aa9e99ef441250cb842b18730fd52f25666f82",
+    "sites/20/assets/home.css": "8ebbfb0ab5a36fcbfc39f4012552309d9455b258a8e566c80d0e358dd622262a",
+    "sites/20/assets/images/evening-cobalt.webp": "c2aa6722ad73206d2893cb66097ecae0d3051d722f1363879727e4866eaab992",
+    "sites/20/assets/images/evening-poppy.webp": "776e7eb70ad2b8ed7cb9b297fb925df23cff01837c1bc20a08eb48617576ad86",
+    "sites/20/assets/images/head-cobalt.webp": "b8394bf28c14a3211905fcc3f29b61685f55bc91fc1b4bcaa096e20474da628a",
+    "sites/20/assets/images/head-poppy.webp": "689814b6442d5358b938d84f2a00a4387aa5d778dea50d244ad1bb7ba53c95c0",
+    "sites/20/assets/images/hero-cobalt.webp": "0e33dc5f1f5200e3f12f80e781b0d0ea09c3be8599a6e352049342ca1adb0ea5",
+    "sites/20/assets/images/hero-poppy.webp": "0ecd27ed8f2dc696d6bc2fa2d69ca86b0d8e921c9debdd52fc36ba6bc20250c2",
+    "sites/20/assets/images/hinge-cobalt.webp": "16634a58a28ab78b95d900c1bafcaef3f16bd5779467fd0ee97e757924ebead9",
+    "sites/20/assets/images/hinge-poppy.webp": "d8dcad9864502a24db3fceec0a80b32dbd06b9022154141e1164eb5c5c5df505",
+    "sites/20/assets/images/lamp-cobalt-long-base.webp": "06002e5b14ac8618c7ae0ce995a7d13fcd75b6fb665415285712795bdc3a9edb",
+    "sites/20/assets/images/lamp-cobalt-long-clamp.webp": "cd220042f85cb2a0346ec3a866b6b9351f09ade2ed36fffe29a55f42df9b7b48",
+    "sites/20/assets/images/lamp-cobalt-short-base.webp": "71255545759954a72f4a8035045819860ebd2d5b73e7670258903b262690b46c",
+    "sites/20/assets/images/lamp-cobalt-short-clamp.webp": "ddc4eecad272c1aa228ae2738eff440e4fbbbfbf9d12d7c0525df95b5b60c69f",
+    "sites/20/assets/images/lamp-poppy-long-base.webp": "25a9883538720189ac907a996c09da36d9f6f4a549c7bd924f2bc32316fc15c2",
+    "sites/20/assets/images/lamp-poppy-long-clamp.webp": "879cd1663d6f2303aad9637c029f4bac5a211b248f8b84a8210246db5dad5101",
+    "sites/20/assets/images/lamp-poppy-short-base.webp": "81538c4378b241c1d8c4bc47e1f3b59df8d677fc6082b4fe4f3cda80de482513",
+    "sites/20/assets/images/lamp-poppy-short-clamp.webp": "41d8d5116e757a354257784a725e233b65d38c4a9f82d5ca36686a590e946c15",
+    "sites/20/assets/images/lit-cobalt.webp": "27a537fbba705fbf671cbaee17332a7b914994e872c17d61ba15e45a509c0f16",
+    "sites/20/assets/images/lit-poppy.webp": "5a2d82994489c72f0249c203dc0e2975bc688e993ba1795d78bce99a35b4b84e",
+    "sites/20/assets/images/mobile-cobalt.webp": "39c947422c58a999be91a9ffbacda714e1e5dc912481fa5a6418828226054856",
+    "sites/20/assets/images/mobile-poppy.webp": "57c68b8b6ba088205cfa5f6d3e7c0025b47741bdd4efe15dcbf693a4997fcb73",
+    "sites/20/assets/images/mount-cobalt-short-base.webp": "0947fcb2c135389089b5ebb2c6ff3fe4c299ad6ec75aeb2ebf75c6929fd89139",
+    "sites/20/assets/images/mount-cobalt-short-clamp.webp": "6f2fafefd676c1f6f1b40cfeade2a8b3a510f7afc32064303d643097b7b311c3",
+    "sites/20/assets/images/mount-poppy-short-base.webp": "9531579d99dd8d313e30db9f5acef220f8610a76d412044919eece7db1447194",
+    "sites/20/assets/images/mount-poppy-short-clamp.webp": "d19c5f0382f6f244a77833693dbadb896287d62db32a0e15b556fc533c38547b",
+    "sites/20/assets/images/room-cobalt.webp": "0efb5e0f78f8c57834aa90f80790ca300269d3d73025761d22605bfe4f1c5aec",
+    "sites/20/assets/images/room-poppy.webp": "b3f3cee3f096228f720eac5ba15f373e7ea58c0598dc02be5471d65b4b8c98ab",
+    "sites/20/assets/mark.svg": "af90f845af8e5a789f697fb7802ef1f201be30cc4ed21be98562d4e9f2c8cb0c",
+    "sites/20/assets/shop.js": "65b23e54c357eef68d7fa6dda1c7a22446a46db2b3a8440e86e0f7eb8158a744",
+    "sites/20/assets/type/OFL.txt": "c27a3c53c3beed7f5c26853afa15991478ff7145d3754a36b0382f84e10c0d03",
+    "sites/20/assets/type/font.css": "0ac6e7be26064d048dc610d16eb4931a5fc8729e588cf17924d950c669d7c78a",
+    "sites/20/assets/type/latin.woff2": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971",
+    "sites/20/configure.html": "c0e53ee0d573a90f51b36a7bb0e7e55ccb7f37c8a303b18bf7fa02f055322071",
+    "sites/20/fitting-guide.html": "59612b8ddebccfcd1c6bd33718fe67ccb52e66a134e988f900504ddbf52ed4dd",
+    "sites/20/index.html": "301e1d938533fdb8701cb6c468ab222d3acc9f2518da0e695956793e68b077bd",
+    "source/20/CREDITS.md": "3ad760e4aadd1ee3d7b06c81492b9337b30b08ad4701e6c72535b00cd65fd808",
+    "source/20/NOTES.md": "3d212308dfa94f852b7d9291d062afb447970497bfe7c6fd9b8f226b9287eaeb",
+    "source/20/brief.txt": "99debb8506140a0c15b5d6c7334bebac7159b11910f123d94026ce76a9ebde73",
+    "source/20/source/build.mjs": "04dd1698f5b3d7da1aa3c410eea9c8b48ca886283bf946249b8b98c959165186",
+    "source/20/source/check.mjs": "bbf3040aead23863f34ced30ec92fbeb39f4937ec391e333a53c78fd57ee9dd4",
+    "source/20/source/config-flow.json": "745bbb44a2ed5e2b8e8291c1ab54e9aedc4c29b32991890269f086c64c6d965f",
+    "source/20/source/configure.mjs": "bd94cb261516ea73e7842a93229fedb81077958be4230cfd5c9b0b3a0c5e435e",
+    "source/20/source/contrast-check.mjs": "6f54a030903b7d590f91074c3d15424c2fc806eb912fb361499b996e04de2399",
+    "source/20/source/drawings.mjs": "a8f273a6ef0916bc42b4e4760ecd8254b8eb23d1c7c904696396c62309512793",
+    "source/20/source/guide-flow.json": "86ec86dc31b8dda231e6d84a4fb5e2ca02cbc34528801b417e7ecd0436a840a2",
+    "source/20/source/guide.mjs": "25d90e62a2da2dc0aceb4dfdef6c104a6f72a8ec2f69402fe17f8ee134598d4d",
+    "source/20/source/home-flow.json": "0841091dc03406ce38e6c090cdbef1ae419f67dcc9dcf3dbb55ddca27c5ee63f",
+    "source/20/source/home.mjs": "ed7c8cc7dcb5013cd78033a3169df14ce457a4a526e8ec1940d1b1f6aafbe422",
+    "source/20/source/labels.json": "8d836d1d7baca333b2a95c9198aa00c8d6b59bec422ec2df6912c62e62c33526",
+    "source/20/source/layout-check.mjs": "49d7c8b9de2e4d9af50899585364da0d24fdec768c76fe2a30e52abf937f6f92",
+    "source/20/source/render-set.sh": "a0672fcd02ff11b1b57df5e131b39a2731e4947dba7a197e902e3e0d5c35ddf3",
+    "source/20/source/render.sh": "09ae4206834185fc58d1a16ce18d6ac84382c42c1b430a4975a0a07212b59ec4",
+    "source/20/source/studio.py": "30a1988367f627756365fff68b566c589ab6c09acbb2476745fc4cf36711d111",
+    "source/20/source/ui.mjs": "16379822ee076cbec2f9eaf26f1c75d5483b291e07b039ea8d1770770bdb2a9e"
+   },
    "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
    "frozenAt": "2026-12-19T18:15:23+00:00",
    "handoff": "first",
@@ -21174,7 +21245,17 @@
      "result": "completed"
     }
    ],
-   "drawNote": "The comparison used seed 41508326. The builder chose the second direction, Pairing, seed 2450597877, from Sentence, Pairing and Measure."
+   "drawNote": "The comparison used seed 41508326. The builder chose the second direction, Pairing, seed 2450597877, from Sentence, Pairing and Measure.",
+   "rawHandoffFiles": 59,
+   "siteBytesPreserved": true,
+   "linkAudit": {
+    "sourceFiles": 41,
+    "htmlFiles": 3,
+    "localReferences": 82,
+    "unresolvedLocalPaths": [],
+    "possibleMissingFragments": [],
+    "externalReferencesNotFollowed": 0
+   }
   },
   {
    "id": "21",

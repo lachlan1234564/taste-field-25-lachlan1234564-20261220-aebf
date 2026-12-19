@@ -120,6 +120,8 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 Middle view unavailable.
 
+[Files](../sites/20/) · [Brief](../source/20/brief.txt)
+
 ## 21 · complete
 
 [![Site 21, middle section](21/middle.jpg)](21/middle.jpg)

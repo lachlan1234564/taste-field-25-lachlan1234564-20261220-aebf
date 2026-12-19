@@ -1,0 +1,126 @@
+.guide-main {
+  margin: clamp(2.5rem,4.35vw,5.5rem) auto clamp(4rem,7vw,8rem);
+  padding-inline: var(--inset);
+  max-width: 1980px;
+}
+.guide-intro {
+  display: grid; grid-template-columns: minmax(0,1.12fr) minmax(0,1fr);
+  align-items: center; gap: clamp(2.4rem,7vw,8rem);
+  margin-bottom: clamp(2.65rem,4.7vw,6rem);
+}
+.guide-intro h1 {
+  font-size: clamp(3.2rem,6.8vw,7.15rem); line-height: 1.02;
+  letter-spacing: -.055em;
+}
+.guide-intro p, .guide-copy > p, .guide-review p {
+  font-size: var(--reading); line-height: 1.52; letter-spacing: -.012em;
+  color: #4d4c47; max-width: 41ch;
+}
+.guide-part {
+  display: grid;
+  grid-template-columns: minmax(0,1.12fr) minmax(0,1fr);
+  gap: clamp(2.4rem,7vw,8rem); align-items: center;
+  margin-bottom: clamp(4.5rem,8.6vw,10rem);
+  scroll-margin-top: 2rem;
+}
+.guide-part.reversed { grid-template-columns: minmax(0,2.3fr) minmax(0,4fr); gap: 5vw; }
+.base-views { grid-area: 1/2; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .85rem; align-items: stretch; }
+.base-views .diagram-plate { padding: .1rem; aspect-ratio: .91; }
+.base-views img { object-fit: cover; width: 100%; height: 100%; min-height: 0; aspect-ratio: .91; }
+.base-views .drawing text { font-size: 31px; }
+.guide-part.reach { margin-bottom: 0; }
+.reversed .guide-copy { grid-area: 1/1; }
+.diagram-plate { aspect-ratio: 1.14; padding-inline: 1.25vw; }
+.guide-part.reach .diagram-plate { aspect-ratio: 1.09; }
+.guide-main h2 { font-size: clamp(2.15rem,3.35vw,4.4rem); line-height: 1.1; }
+.guide-copy > p { margin-top: 1.1em; }
+.guide-copy > :is(a,.choices) { margin-top: 1.6rem; }
+.guide-copy > a { min-height: 44px; font-size: 1.0625rem; }
+.measuring { margin-top: clamp(1.6rem,2.2vw,2.5rem); }
+.units { display: flex; align-items: center; gap: .6rem; }
+.units legend { float: left; font-weight: 525; margin-right: .5rem; }
+.units label {
+  position: relative; width: 3.1rem; min-height: 36px; font-weight: 530; font-size: .965rem;
+  display: grid; place-items: center; border-radius: 2rem; border: 1px solid #b9b9b4;
+}
+.units label:has(:checked) { background: var(--ink); border-color: var(--ink); color: white; }
+.units label:hover { border-color: var(--ink); }
+.measurements { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.1rem; margin-block: 1.5rem 1.6rem; }
+.measurement label { display: flex; align-items: center; font-size: 1rem; font-weight: 515; gap: .54rem; }
+.measure-key {
+  display: grid; place-items: center; background: var(--key); color: #fff;
+  font-size: .825rem; width: 22px; height: 22px; flex: 0 0 auto; border-radius: 50%; font-weight: 590;
+}
+.number-field { position: relative; margin-top: .725rem; }
+.number-field input {
+  width: 100%; background: white; min-height: 3.45rem;
+  border: 1px solid #b7b5ad; border-radius: var(--radius); font-size: 1.1rem;
+  padding: .45rem 3.3rem .45rem .875rem;
+}
+.number-field input:focus { border-color: var(--ink); }
+.number-field span {
+  position: absolute; pointer-events: none; font-size: .96rem; color: var(--secondary);
+  inset: 50% 1rem auto auto; transform: translateY(-50%);
+}
+.field-error { color: #982e18; font-size: .93rem; margin-top: .675rem; }
+.number-field [aria-invalid="true"] { border-color: #982e18; }
+[data-check] { min-width: min(10rem,100%); }
+.fit-answer { margin-top: 1.6rem; border-top: 1px solid var(--rule); padding-top: 1.35rem; }
+.fit-answer h3 { font-size: 1.35rem; }
+.fit-answer p { margin-top: .5rem; max-width: 41ch; color: #4d4c47; }
+.fit-answer a { margin-top: .75rem; min-height: 38px; }
+.guide-review { margin-top: 1.65rem; }
+.guide-review p { font-size: 1rem; }
+.guide-review .end-price { font-size: 1.25rem; color: var(--ink); margin: .4rem 0 1.4rem; font-weight: 550; }
+.fit-answer { scroll-margin-bottom: 1.5rem; }
+@media (max-width:1100px) {
+  .guide-main { padding-inline: var(--gutter); }
+  .guide-intro, .guide-main .guide-part { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 5vw; }
+  .measurements { gap: .7rem; }
+  .measurement label { font-size: .935rem; gap: .4rem; }
+  .guide-part.check-fit { align-items: start; }
+  .guide-main .guide-part.reversed { grid-template-columns: minmax(0,1.3fr) minmax(0,2fr); gap: 4vw; }
+  .base-views .diagram-plate,.base-views img { aspect-ratio: .78; }
+  .guide-copy > p { margin-top: 1rem; }
+}
+@media (max-width:820px) {
+  .guide-main { max-width: 39rem; margin-top: 1.4rem; padding-inline: var(--inset); }
+  .guide-intro, .guide-main .guide-part { grid-template-columns: minmax(0,1fr); gap: 1.6rem; }
+  .guide-intro { gap: .9rem; margin-bottom: 1.9rem; }
+  .guide-intro h1 { font-size: clamp(2.9rem,11vw,4.8rem); }
+  .guide-main .guide-part.reversed { grid-template-columns: minmax(0,1fr); gap: 1.625rem; }
+  .base-views,.reversed .guide-copy { grid-area: auto; }
+  .base-views { gap: .5rem; }
+  .base-views .diagram-plate, .base-views img { aspect-ratio: .87; }
+  .base-views .drawing text { font-size: 42px; }
+  .reversed .guide-copy > a { margin-block-start: .8rem; }
+  .diagram-plate { aspect-ratio: 1.42; padding: .3rem; }
+  .diagram-plate .drawing { height: 100%; }
+  .guide-part { margin-bottom: 3.9rem; }
+  .guide-main h2 { font-size: 2rem; }
+  .guide-intro p, .guide-copy > p, .guide-review p { font-size: 1rem; line-height: 1.55; }
+  .measuring { margin-top: 1.4rem; }
+  .measurements { margin-block: 1.25rem; }
+  .units label { min-height: 38px; }
+  .number-field input { min-height: 50px; }
+  [data-check] { width: 100%; }
+  .guide-review { margin-top: 1.45rem; }
+  .guide-review .ts-button { width: 100%; justify-content: space-between; }
+}
+@media (max-width:380px) {
+  .measurement label { font-size: .86rem; gap: .35rem; }
+  .measure-key { font-size: .78rem; width: 20px; height: 20px; }
+  .number-field input { padding-left: .65rem; padding-right: 2.85rem; }
+  .number-field span { right: .7rem; }
+}
+
+@media (max-width: 18.5em) {
+  .guide-intro h1 { font-size: 2.2rem; }
+  .units { display: block; }
+  .units legend { float: none; margin-bottom: .5em; }
+  .units label { display: inline-grid; width: 38%; }
+  .measurements { grid-template-columns: minmax(0,1fr); gap: 1rem; }
+  .measure-key { width: 1.45rem; height: 1.45rem; }
+  .base-views { grid-template-columns: minmax(0,1fr); }
+  .base-views .diagram-plate, .base-views img { aspect-ratio: 1.12; }
+}

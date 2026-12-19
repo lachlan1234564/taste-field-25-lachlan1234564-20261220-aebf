@@ -1,0 +1,16 @@
+[
+  ["tap", "[data-light-switch]"],
+  ["see", "[data-light-state]", "on"],
+  ["tap", ".hero .swatch-option:has(input[value='cobalt'])"],
+  ["see", ".hero [data-finish]", "Cobalt blue"],
+  ["tap", "[data-light-switch]"],
+  ["see", "[data-light-state]", "off"],
+  ["scroll", ".tc-copy .choices"],
+  ["tap", "label:has([value='long'])"],
+  ["see", "[data-arm-note]", "adds $30"],
+  ["scroll", ".mount-comparison"],
+  ["tap", ".mount-choice:has([value='clamp'])"],
+  ["scroll", ".your-lamp"],
+  ["see", ".your-lamp [data-summary]", "Cobalt blue · 50 cm arm · Desk clamp"],
+  ["see", ".your-lamp [data-total]", "$180 USD"]
+]

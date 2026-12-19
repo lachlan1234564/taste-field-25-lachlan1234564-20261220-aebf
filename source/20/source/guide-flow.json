@@ -1,0 +1,14 @@
+[
+  ["tap", "#thickness"],
+  ["type", "25"],
+  ["tap", "#clearance"],
+  ["type", "70"],
+  ["tap", "[data-check]"],
+  ["see", "[data-verdict]", "fits these measurements"],
+  ["tap", "label:has([name='unit'][value='in'])"],
+  ["see", "[data-unit]", "in"],
+  ["scroll", "#arm"],
+  ["tap", "label:has([value='long'])"],
+  ["see", ".guide-review [data-summary]", "50 cm arm"],
+  ["see", ".guide-review [data-total]", "$180 USD"]
+]
