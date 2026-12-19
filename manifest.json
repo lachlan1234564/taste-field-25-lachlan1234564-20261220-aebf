@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 13,
-    "incomplete": 6,
+    "incomplete": 5,
     "failed": 0,
-    "complete": 6
+    "complete": 7
   },
-  "completeSubpages": 23,
-  "views": 30,
+  "completeSubpages": 26,
+  "views": 35,
   "sites": [
     {
       "id": "01",
@@ -5248,14 +5248,14 @@
     },
     {
       "id": "06",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
       "briefSHA256": "736ac6ee2869d6bb14a7c0e4ffaff3be9ea57a7c1a25c6ae90ea41da29996334",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": "node \".agents/skills/design-taste-frontend/scripts/style.mjs\" product \"independent publisher, a two colour book of tidal photographs, printed in cobalt ink, read a sample and choose an edition\" --media photo --single --seed 38164 --from auto --start --type --story --scene auto --views 10 --words checks/labels.json --count 3 --sheet",
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"independent publisher, a two colour book of tidal photographs, printed in cobalt ink, read a sample and choose an edition\" --media photo --single --seed 38164 --from auto --start --type --story --scene auto --views 10 --words .work/labels.json --count 3 --sheet",
       "seed": 38164,
       "inputs": {},
       "sources": [
@@ -5264,27 +5264,870 @@
       "links": {
         "sites": "sites/06/",
         "source": "source/06/",
+        "proof": "proof/06/",
         "website": "sites/06/index.html",
-        "brief": "source/06/brief.txt"
+        "brief": "source/06/brief.txt",
+        "home": "proof/06/home.jpg",
+        "middle": "proof/06/middle.jpg",
+        "end": "proof/06/end.jpg",
+        "phone": "proof/06/phone.jpg",
+        "inside": "proof/06/inside.jpg",
+        "interaction": [
+          "proof/06/interaction-1.jpg",
+          "proof/06/interaction-2.jpg",
+          "proof/06/interaction-3.jpg"
+        ]
       },
       "subpages": [
+        "sites/06/reader.html",
         "sites/06/editions.html",
-        "sites/06/order.html",
-        "sites/06/reader.html"
+        "sites/06/order.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "06",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T15:30:23.634Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/06/index.html",
+            "title": "Low Sun by Mara Ellis | Drift Press",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 5129,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "34183bd21d9bcdde7f0b984045a482b9532ef01e1b4a99cb6b5b9a0c19b27bfd"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/06/index.html",
+            "title": "Low Sun by Mara Ellis | Drift Press",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 5129,
+            "maxScroll": 5129,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "75ecfd827027a0a8e414562667356edd7a1a293eea239c334c23924834ea4c8a"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/06/index.html",
+            "title": "Low Sun by Mara Ellis | Drift Press",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2565,
+            "maxScroll": 5129,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "359d0348acf4f652f73db10fc74ac8ccbc572b34176bffb182618f5abfc384c7"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/06/reader.html",
+            "title": "Sea stacks · Low Sun reader | Drift Press",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 0,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 16,
+            "activeAnimations": 0,
+            "sha256": "e19979338155cf5ea019bd0cd0f8668013f0b15a3b3af3f5cd6479afef34571f"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/06/index.html",
+            "title": "Low Sun by Mara Ellis | Drift Press",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 2273,
+            "maxScroll": 4546,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 15.68,
+            "activeAnimations": 0,
+            "sha256": "c7ee16f3cbc07267b59eb72d3382fe4df61ff01f211caaa57e87bf04eb2e1788"
+          }
+        },
+        "interaction": {
+          "label": "Turn to the next spread",
+          "from": "/sites/06/reader.html",
+          "to": "/sites/06/reader.html?spread=2",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open directly on Sea stacks",
+                "evidence": "8–9",
+                "url": "/sites/06/reader.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/06/reader.html",
+                  "after": "/sites/06/index.html",
+                  "ok": true
+                },
+                "url": "/sites/06/index.html"
+              },
+              {
+                "action": "Turn to the next spread",
+                "evidence": "/sites/06/reader.html?spread=2",
+                "url": "/sites/06/reader.html?spread=2"
+              },
+              {
+                "action": "Advance a spread",
+                "evidence": "The strand",
+                "url": "/sites/06/reader.html?spread=2"
+              },
+              {
+                "action": "Turn back with the left arrow",
+                "evidence": "Sea stacks",
+                "url": "/sites/06/reader.html?spread=1"
+              },
+              {
+                "action": "Jump to Shingle",
+                "evidence": "54–55",
+                "url": "/sites/06/reader.html?spread=5"
+              },
+              {
+                "action": "Open enlarged view",
+                "evidence": true,
+                "url": "/sites/06/reader.html?spread=5"
+              },
+              {
+                "action": "Paperback initial amount",
+                "evidence": "$38",
+                "url": "/sites/06/editions.html"
+              },
+              {
+                "action": "Two paperbacks",
+                "evidence": "$76",
+                "url": "/sites/06/editions.html"
+              },
+              {
+                "action": "Add signed hardback",
+                "evidence": "$64",
+                "url": "/sites/06/editions.html?edition=hardback"
+              },
+              {
+                "action": "Two paperbacks and one hardback",
+                "evidence": "$140",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Increase paperback count to three",
+                "evidence": "$178",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Remove hardback",
+                "evidence": "$76",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Undo restores mixed order",
+                "evidence": "$140",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Finish local order review",
+                "evidence": "2 × paperback and 1 × signed hardback · $140 USD",
+                "url": "/sites/06/order.html"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/06/index.html",
+                "title": "Low Sun by Mara Ellis | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 5129,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/06/index.html",
+                "title": "Low Sun by Mara Ellis | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2565,
+                "maxScroll": 5129,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/06/reader.html",
+                "title": "Sea stacks · Low Sun reader | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 0,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Editions",
+                "url": "/sites/06/editions.html",
+                "title": "Low Sun · Editions | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 232,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Paperback order",
+                "url": "/sites/06/order.html",
+                "title": "Order review | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 203,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Mixed bag",
+                "url": "/sites/06/order.html",
+                "title": "Order review | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 371,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/06/order.html",
+                "title": "Order review | Drift Press",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 203,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 17.92,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/06/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/06/reader.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/06/editions.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/06/order.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/06/reader.html",
+              "after": "/sites/06/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "ArrowLeft",
+              "after": "/sites/06/reader.html?spread=1"
+            },
+            "changedChoice": {
+              "more": "$178",
+              "removed": "$76",
+              "restored": "$140"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to content",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Drift Press home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "The book",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Reader",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "The book"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "Open directly on Sea stacks",
+                "evidence": "8–9",
+                "url": "/sites/06/reader.html"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/06/reader.html",
+                  "after": "/sites/06/index.html",
+                  "ok": true
+                },
+                "url": "/sites/06/index.html"
+              },
+              {
+                "action": "Turn to the next spread",
+                "evidence": "/sites/06/reader.html?spread=2",
+                "url": "/sites/06/reader.html?spread=2"
+              },
+              {
+                "action": "Advance a spread",
+                "evidence": "The strand",
+                "url": "/sites/06/reader.html?spread=2"
+              },
+              {
+                "action": "Turn back with the left arrow",
+                "evidence": "Sea stacks",
+                "url": "/sites/06/reader.html?spread=1"
+              },
+              {
+                "action": "Jump to Shingle",
+                "evidence": "54–55",
+                "url": "/sites/06/reader.html?spread=5"
+              },
+              {
+                "action": "Open enlarged view",
+                "evidence": true,
+                "url": "/sites/06/reader.html?spread=5"
+              },
+              {
+                "action": "Paperback initial amount",
+                "evidence": "$38",
+                "url": "/sites/06/editions.html"
+              },
+              {
+                "action": "Two paperbacks",
+                "evidence": "$76",
+                "url": "/sites/06/editions.html"
+              },
+              {
+                "action": "Add signed hardback",
+                "evidence": "$64",
+                "url": "/sites/06/editions.html?edition=hardback"
+              },
+              {
+                "action": "Two paperbacks and one hardback",
+                "evidence": "$140",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Increase paperback count to three",
+                "evidence": "$178",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Remove hardback",
+                "evidence": "$76",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Undo restores mixed order",
+                "evidence": "$140",
+                "url": "/sites/06/order.html"
+              },
+              {
+                "action": "Finish local order review",
+                "evidence": "2 × paperback and 1 × signed hardback · $140 USD",
+                "url": "/sites/06/order.html"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/06/index.html",
+                "title": "Low Sun by Mara Ellis | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 4546,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.68,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/06/index.html",
+                "title": "Low Sun by Mara Ellis | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 2273,
+                "maxScroll": 4546,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.68,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/06/reader.html",
+                "title": "Sea stacks · Low Sun reader | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 0,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 16,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Editions",
+                "url": "/sites/06/editions.html",
+                "title": "Low Sun · Editions | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 294,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.312,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Paperback order",
+                "url": "/sites/06/order.html",
+                "title": "Order review | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 184,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.312,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Mixed bag",
+                "url": "/sites/06/order.html",
+                "title": "Order review | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 456,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.312,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/06/order.html",
+                "title": "Order review | Drift Press",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 160,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 17.92,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/06/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/06/reader.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/06/editions.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/06/order.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "back": {
+              "before": "/sites/06/reader.html",
+              "after": "/sites/06/index.html",
+              "ok": true
+            },
+            "keyboardAction": {
+              "key": "ArrowLeft",
+              "after": "/sites/06/reader.html?spread=1"
+            },
+            "changedChoice": {
+              "more": "$178",
+              "removed": "$76",
+              "restored": "$140"
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to content",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Drift Press home",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Bag (0)",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "button",
+                  "name": "Open menu",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Bag (0)"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/06/assets/books/arch-sm.webp": "bf559d3774fb50b336fb0c08b57649906b76fdef4f313e6ab3db3b44b8d51005",
         "sites/06/assets/books/arch.webp": "8f96641ecae02d0e5f0685ae6f16d4412e71b27ec0876d50f784598a5e34d240",
@@ -5355,7 +6198,16 @@
         "source/06/checks/home.json": "88e55bfcadfcc5a8440c82081181133ca84e9ab14d4994e819059880de07e0ae",
         "source/06/checks/labels.json": "c1711774194c0a1e517e3c67fe98bf33482f51c3ff2a5852f95d0e7c4ce65289",
         "source/06/checks/reader.json": "36599655c86dc4e2e74062ffe50ec459b5f5359e42e18c3f237c375af8e61878",
-        "source/06/checks/verify.mjs": "18bde8b7ca57dc70ea05b4a21b6b6c3a4ab2de3ea35deb8287be71597cb6bfeb"
+        "source/06/checks/verify.mjs": "18bde8b7ca57dc70ea05b4a21b6b6c3a4ab2de3ea35deb8287be71597cb6bfeb",
+        "proof/06/checks.json": "69ca9e4dfdb8376326ccb2681c0529cd1a8a99b332a27358e6851c360433f42a",
+        "proof/06/end.jpg": "75ecfd827027a0a8e414562667356edd7a1a293eea239c334c23924834ea4c8a",
+        "proof/06/home.jpg": "34183bd21d9bcdde7f0b984045a482b9532ef01e1b4a99cb6b5b9a0c19b27bfd",
+        "proof/06/inside.jpg": "e19979338155cf5ea019bd0cd0f8668013f0b15a3b3af3f5cd6479afef34571f",
+        "proof/06/interaction-1.jpg": "4ecb63901198ed227821d212e51d38547b9af499726556004cfdeae641b2e6c6",
+        "proof/06/interaction-2.jpg": "308302a6b5a252902aad19ef63d8d16d85f48f150b081259b6424db58d1a9b8a",
+        "proof/06/interaction-3.jpg": "552df0913070e19185df94c16472d548e1c639578f2956864b488736e62a4f73",
+        "proof/06/middle.jpg": "359d0348acf4f652f73db10fc74ac8ccbc572b34176bffb182618f5abfc384c7",
+        "proof/06/phone.jpg": "c7ee16f3cbc07267b59eb72d3382fe4df61ff01f211caaa57e87bf04eb2e1788"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T15:25:21+00:00",
@@ -5364,6 +6216,18 @@
       "rawHandoffFiles": 69,
       "siteBytesPreserved": true,
       "direction": "Light",
+      "styleListCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"independent publisher, a two colour book of tidal photographs, printed in cobalt ink, read a sample and choose an edition\" --media photo --single --seed 38164",
+      "reproductionCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs product \"independent publisher, a two colour book of tidal photographs, printed in cobalt ink, read a sample and choose an edition\" --media photo --single --seed 38164 --from auto --start --type --story --scene auto --views 10 --words checks/labels.json --count 3 --sheet",
+      "reviewNotes": [
+        "A coordinator locator initially matched a hidden caption too. The independent check was repeated against the visible caption on the same frozen site. No builder retry."
+      ],
+      "measured": "The reader opened on pages 8–9. Keyboard reversal and a jump to 54–55 worked. Removing the signed book cut the total from $140 to $76 and Undo restored $140 at both sizes.",
+      "reviewerImpression": "The middle links the miniature spreads to readable pages. The two inks carry through to the reader. The footer keeps order review accessible below the credits.",
+      "verifiedPages": [
+        "sites/06/reader.html",
+        "sites/06/editions.html",
+        "sites/06/order.html"
+      ],
       "linkAudit": {
         "sourceFiles": 58,
         "htmlFiles": 4,
@@ -6399,7 +7263,7 @@
       "briefSHA256": "906d87e928065c015cd2cad6ba6e21da8492a864f5028cf5ac257aaa3f151eaa",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": "node \".agents/skills/design-taste-frontend/scripts/style.mjs\" portfolio \"$brief\" --media photo --from auto --start --type --story --scene auto --views 11 --pool 3 --words .taste-skill/labels.json --count 3 --sheet",
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs portfolio \"Architekturbüro in Graz, gebaute Räume, Umbau einer Bibliothek, städtischer Innenhof und Holzhaus, großformatige Architekturfotografie, Grundrisse vergleichen, Projekt anfragen\" --media photo --from auto --start --type --story --scene auto --views 11 --pool 3 --words .taste-skill/labels.json --count 3 --sheet",
       "seed": 360702944,
       "inputs": {},
       "sources": [
@@ -6514,6 +7378,7 @@
       "direction": "Cameo",
       "rawHandoffFiles": 74,
       "siteBytesPreserved": true,
+      "drawNotes": "The initial draw was unseeded. The builder chose Cameo, recorded seed 360702944 and checked the pinned direction.",
       "linkAudit": {
         "sourceFiles": 58,
         "htmlFiles": 5,
