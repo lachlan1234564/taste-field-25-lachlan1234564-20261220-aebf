@@ -1,0 +1,9 @@
+[
+  ["tap", "#packing-list label:first-of-type"],
+  ["tap", "#packing-list label:nth-of-type(2)"],
+  ["scroll", "#count"],
+  ["see", "#count", "2 of 4 ticked"],
+  ["tap", "#reset-list"],
+  ["scroll", "#count"],
+  ["see", "#count", "0 of 4 ticked"]
+]

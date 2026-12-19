@@ -1,0 +1,23 @@
+[
+  ["tap", ".job:has([value='service'])"],
+  ["scroll", "#slot-info"],
+  ["see", "#slot-info", "90-minute slots"],
+  ["tap", "#slots label:first-child"],
+  ["scroll", "#chosen-item"],
+  ["see", "#chosen-item", "Service · £72"],
+  ["tap", "#review"],
+  ["see", "#review-duration", "90 minutes"],
+  ["tap", "#edit"],
+  ["scroll", "#review"],
+  ["see", "#review:enabled"],
+  ["tap", ".job:has([value='check'])"],
+  ["scroll", "#chosen-item"],
+  ["see", "#chosen-item", "Safety check · £25"],
+  ["tap", "#review"],
+  ["see", "#review-duration", "30 minutes"],
+  ["tap", "#confirm"],
+  ["see", "#booking-title", "Demo booking complete"],
+  ["tap", "#again"],
+  ["scroll", "#review"],
+  ["see", "#review:disabled"]
+]

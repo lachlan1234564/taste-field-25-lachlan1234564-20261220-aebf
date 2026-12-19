@@ -1,0 +1,14 @@
+[
+  ["tap", ".symptoms details:nth-child(2) summary"],
+  ["scroll", ".symptoms details:nth-child(2) p"],
+  ["see", ".symptoms details:nth-child(2) p", "check the chain"],
+  ["tap", ".symptoms details:last-child summary"],
+  ["scroll", ".symptoms details:last-child p"],
+  ["see", ".symptoms details:last-child p", "hooks"],
+  ["tap", ".repair-switch label:last-child"],
+  ["scroll", ".suggestions"],
+  ["see", ".suggestions a[href*='repair=service']"],
+  ["tap", ".repair-switch label:first-of-type"],
+  ["scroll", ".suggestions"],
+  ["see", ".suggestions a[href*='repair=check']"]
+]

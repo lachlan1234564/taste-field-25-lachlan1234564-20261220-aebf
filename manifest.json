@@ -29,13 +29,13 @@
   },
   "status": "Fieldwork is in progress.",
   "counts": {
-    "unstarted": 21,
-    "incomplete": 4,
+    "unstarted": 20,
+    "incomplete": 5,
     "failed": 0,
     "complete": 0
   },
   "completeSubpages": 0,
-  "views": 1,
+  "views": 0,
   "sites": [
     {
       "id": "01",
@@ -150,8 +150,8 @@
       "briefSHA256": "84f7606190d9dc267d10d6d14c121805899eef30cd534aef4f11a7d37547b06a",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": null,
-      "seed": null,
+      "startingCommand": "node \".agents/skills/design-taste-frontend/scripts/style.mjs\" site \"Independent touring bicycle repair workshop in Leeds, two ink illustration of loaded touring bike on a Yorkshire lane, safety checks, service prices and booking a repair time\" --media work --from stencil,feature,habitat --start --type --display condensed --story --scene auto --views 5 --pool 3 --words .taste-skill/labels.json --seed 1946 --count 3 --sheet",
+      "seed": 1946,
       "inputs": {},
       "sources": [
         "source/04/CREDITS.md"
@@ -159,7 +159,7 @@
       "links": {
         "sites": "sites/04/",
         "source": "source/04/",
-        "home": "sites/04/index.html",
+        "website": "sites/04/index.html",
         "brief": "source/04/brief.txt"
       },
       "subpages": [
@@ -171,9 +171,7 @@
         "independentReview": "pending"
       },
       "errors": [],
-      "withheld": [
-        "5 extra local working files outside site/ excluded."
-      ],
+      "withheld": [],
       "missingEvidence": [
         "home",
         "middle",
@@ -221,18 +219,24 @@
         "sites/04/workshop.html": "7539af76a851e64406283a6ed40000d357890343f406d35d4c4768be6189973b",
         "source/04/CREDITS.md": "4be4ed4c54a85ce6b5b0fa4e35fa2bcae489819fde45833e9d7c25078e07cef7",
         "source/04/NOTES.md": "efc6e71fd8e98bf00f7e9245051632587cc51e65ddd38a431b4d46fbe3b7d872",
-        "source/04/brief.txt": "84f7606190d9dc267d10d6d14c121805899eef30cd534aef4f11a7d37547b06a"
+        "source/04/brief.txt": "84f7606190d9dc267d10d6d14c121805899eef30cd534aef4f11a7d37547b06a",
+        "source/04/checks/booking-flow.json": "9eaff19a2e44d34ab1fe7c3c3059fcfcce0b1f2f8aa660e7caa03731906ce282",
+        "source/04/checks/calendar.test.mjs": "507f5d4dbba4fa93f9acc11c27f2a748ae74c5bf59aab07653e273d1419ec437",
+        "source/04/checks/home-flow.json": "8905316510833fd2e7711746af52df19c162d78c7ea2905bcba4f4c76e19c7c6",
+        "source/04/checks/static.test.mjs": "beeb90152345be1d64f8519779da509651ee2a2600f0fa04ebdb6c8222a8cf6e",
+        "source/04/checks/workshop-flow.json": "d03b99e581eac857a185f3c85d90003b063e5706509ad431434a1c030feb56f3"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256. T3 also mounted the clean upstream checkout and the initial empty gallery. Both were removed before handoff. No peer output was present. Exposure to the protocol was possible. The early log shows a directory listing of the extra folder. No direct read of the generator, plan or ratings was identified in those commands.",
-      "delivery": "The recorded task matches stdout apart from the final line feed removed by T3.",
+      "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
       "frozenAt": "2026-12-19T14:18:51+00:00",
       "handoff": "first",
       "rawHandoffFiles": 43,
-      "siteBytesPreserved": true
+      "siteBytesPreserved": true,
+      "direction": "Habitat"
     },
     {
       "id": "05",
-      "status": "unstarted",
+      "status": "incomplete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
@@ -241,12 +245,18 @@
       "prescribedSeed": 41603,
       "startingCommand": null,
       "seed": null,
-      "inputs": {},
+      "inputs": {
+        "CREDITS.md": "30ff9dfc74b01ea3a410da3f74596f3001d66130aa815d17e5ec8bc83f5ae186",
+        "exports.html": "f3b8367f3fee99e995a262458c25be0c4ceba59ced1fd97ec11158527097bfe7",
+        "roles.html": "b4dfd09b1ddace4e732ae14d7c9d4cff26c59af5eb13c4711ab9b98f4283e8df"
+      },
       "sources": [],
       "links": {},
       "subpages": [],
       "checks": {},
-      "errors": [],
+      "errors": [
+        "First handoff and independent verification pending."
+      ],
       "withheld": [],
       "missingEvidence": [
         "home",
@@ -256,7 +266,8 @@
         "inside",
         "interaction"
       ],
-      "hashes": {}
+      "hashes": {},
+      "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
     },
     {
       "id": "06",
