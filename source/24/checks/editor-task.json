@@ -1,0 +1,14 @@
+[
+  ["tap",".cue:first-child textarea"],
+  ["key","End"],
+  ["type"," I listen."],
+  ["see",".caption span","quiet. I listen."],
+  ["tap","#undo"],
+  ["see",".caption span","At first light, the coast is quiet."],
+  ["tap","#redo"],
+  ["see",".caption span","quiet. I listen."],
+  ["tap",".cue:first-child .row-options"],
+  ["see",".popover","Split caption"],
+  ["key","Escape"],
+  ["see",".cue:first-child .row-options:focus"]
+]

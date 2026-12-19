@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Make timed captions from an English transcript. Preview, edit and download a WebVTT file in your browser.">
+  <title>Caption editor · Passage</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/player.css">
+  <link rel="stylesheet" href="css/editor.css">
+  <script defer src="js/samples.js"></script>
+  <script defer src="js/captions.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/interface.js"></script>
+  <script defer src="js/levels.js"></script>
+  <script defer src="js/scenes.js"></script>
+  <script defer src="js/player.js"></script>
+  <script defer src="js/editor.js"></script>
+</head>
+<body data-page="editor">
+  <a class="skip" href="#main">Skip to editor</a>
+  <header class="appbar">
+    <a class="brand" href="index.html" aria-label="Passage projects"><img width="36" height="36" src="assets/mark.svg" alt="">Passage</a>
+    <nav aria-label="Workspace">
+      <a href="index.html" data-page-link="index"><i data-icon="folder"></i>Projects</a>
+      <a href="editor.html" data-page-link="editor" aria-current="page"><i data-icon="editor"></i>Editor</a>
+      <a href="export.html" data-page-link="export"><i data-icon="download"></i>Export</a>
+    </nav>
+    <div class="app-actions">
+      <button class="help" id="help" aria-label="Help and shortcuts"><i data-icon="help" data-size="21"></i><span>Help</span></button>
+      <button class="btn dark" id="new-project"><i data-icon="plus" data-size="19"></i>New project</button>
+    </div>
+  </header>
+  <noscript>Turn on JavaScript to preview and edit a transcript.</noscript>
+  <main id="main" class="editor-main" tabindex="-1">
+    <div class="editor-head">
+      <div class="project-name">
+        <div class="title-row"><h1 class="ts-title" id="project-title"></h1><button id="rename" class="icon-button" aria-label="Rename project" title="Rename project"><i data-icon="pencil" data-size="17"></i></button></div>
+        <p class="metadata"><span id="caption-count"></span><span class="sep">·</span><span class="editor-status" data-storage role="status">Saved in this browser</span></p>
+      </div>
+      <div class="actions hstack">
+        <div class="history hstack">
+          <button class="icon-button" id="undo" title="Undo" aria-label="Undo" disabled><i data-icon="undo"></i></button>
+          <button class="icon-button" id="redo" title="Redo" aria-label="Redo" disabled><i data-icon="redo"></i></button>
+        </div>
+        <a class="btn primary ts-button" id="export-link" href="export.html" data-page-link="export"><i data-icon="download" data-size="18"></i>Export<span class="wide-text"> captions</span></a>
+      </div>
+    </div>
+    <div class="editor-layout">
+      <section class="edit-preview" aria-label="Caption preview">
+        <div id="player" class="player"></div>
+        <div class="edit-play-tools">
+          <button id="previous" class="text-button" title="Go to previous caption"><i data-icon="left" data-size="17"></i>Previous</button>
+          <button id="play-cue" class="btn small outline"><i data-icon="play" data-size="15"></i>Play caption</button>
+          <button id="next" class="text-button" title="Go to next caption">Next<i data-icon="right" data-size="17"></i></button>
+        </div>
+        <div class="shortcut-tip"><i data-icon="keyboard" data-size="20"></i><span>Press <kbd>Space</kbd> to play or pause outside a text field.</span></div>
+      </section>
+      <section aria-labelledby="captions-heading" class="edit-list">
+        <div class="list-header">
+          <h2 id="captions-heading">Captions</h2>
+          <div class="mobile-history hstack"></div>
+          <button class="text-button" id="add"><i data-icon="plus" data-size="17"></i>Add caption</button>
+        </div>
+        <div id="issues" class="issues" role="status" hidden></div>
+        <ol id="cues" class="cues" aria-label="Timed captions"></ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

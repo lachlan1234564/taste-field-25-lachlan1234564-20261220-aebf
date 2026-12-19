@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Make timed captions from an English transcript. Preview, edit and download a WebVTT file in your browser.">
+  <title>Export captions · Passage</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/export.css">
+  <script defer src="js/samples.js"></script>
+  <script defer src="js/captions.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/interface.js"></script>
+  <script defer src="js/export.js"></script>
+</head>
+<body data-page="export">
+  <a class="skip" href="#main">Skip to export settings</a>
+  <header class="appbar">
+    <a class="brand" href="index.html" aria-label="Passage projects"><img width="36" height="36" src="assets/mark.svg" alt="">Passage</a>
+    <nav aria-label="Workspace">
+      <a href="index.html" data-page-link="index"><i data-icon="folder"></i>Projects</a>
+      <a href="editor.html" data-page-link="editor"><i data-icon="editor"></i>Editor</a>
+      <a href="export.html" data-page-link="export" aria-current="page"><i data-icon="download"></i>Export</a>
+    </nav>
+    <div class="app-actions">
+      <button class="help" id="help" aria-label="Help and shortcuts"><i data-icon="help" data-size="21"></i><span>Help</span></button>
+      <button class="btn dark" id="new-project"><i data-icon="plus" data-size="19"></i>New project</button>
+    </div>
+  </header>
+  <noscript>Turn on JavaScript to preview and edit a transcript.</noscript>
+  <main class="export-main" id="main" tabindex="-1">
+    <div class="export-heading">
+      <h1 class="ts-title">Export captions</h1>
+      <a href="editor.html" class="text-button" data-page-link="editor"><i data-icon="left" data-size="18"></i>Back to editor</a>
+    </div>
+    <div class="export-layout">
+      <section class="settings" aria-label="Download settings">
+        <div class="file-project">
+          <div id="file-art" class="file-art"></div>
+          <div><h2 id="file-title"></h2><p id="file-facts" class="metadata"></p></div>
+        </div>
+        <div id="issues" class="issues" role="alert" hidden></div>
+        <div id="options">
+          <label class="field-label" for="filename">File name</label>
+          <div class="filename input-shell"><input id="filename" autocomplete="off" spellcheck="false" autocapitalize="off" maxlength="70" aria-describedby="name-error"><span>.vtt</span></div>
+          <p id="name-error" class="error" role="status"></p>
+          <dl class="properties">
+            <div><dt>Format</dt><dd>WebVTT</dd></div>
+            <div><dt>Encoding</dt><dd>UTF-8</dd></div>
+            <div><dt>File size</dt><dd id="size"></dd></div>
+          </dl>
+          <label class="option"><input type="checkbox" id="numbers">Include caption numbers</label>
+          <button type="button" class="btn primary ts-button" id="download"><i data-icon="download"></i>Download VTT</button>
+          <p class="file-notice" id="file-notice" role="status">The file contains caption text and timing only.</p>
+        </div>
+      </section>
+      <section class="file-preview" aria-labelledby="preview-title">
+        <div class="file-preview-head">
+          <h2 id="preview-title">File preview</h2>
+          <button class="text-button" id="copy-file"><i data-icon="copy" data-size="17"></i>Copy VTT</button>
+        </div>
+        <pre id="code" tabindex="0" aria-label="WebVTT file contents"></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

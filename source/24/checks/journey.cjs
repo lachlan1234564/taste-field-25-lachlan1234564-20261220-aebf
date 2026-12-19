@@ -1,0 +1,114 @@
+'use strict';
+const {run,verifyFile}=require('./support.cjs');
+const assert=require('node:assert/strict');
+const samples=require('../site/js/samples.js');
+const {normalize}=require('../site/js/captions.js');
+
+run(async({make})=>{
+  for (const [width,height,file] of [[1365,820,false],[390,844,false],[320,720,false],[1440,900,true]]){
+    const touch=width<600,key=width+(file?'-file':'');
+    const {page,goto,shot,act,wait,fit,close}=await make(width,height,file);
+    const loc=sel=>page.locator(sel), txt=sel=>loc(sel).textContent(),input=sel=>loc(sel).inputValue();
+    const state=()=>page.evaluate(()=>({time:Passage.player.time,current:Passage.player.active,playing:Passage.player.playing,rate:Passage.player.speed,hasAudio:!!Passage.player.media}));
+    const choose=async id=>{
+      if(touch)await act('nav [data-page-link=index]');
+      await act('[data-id="'+id+'"] .project-choice');
+      await wait(id);
+      await page.waitForFunction(()=>!document.querySelector('dialog[open]'));
+    };
+    try {
+      console.log('Start',key);
+      await goto();await wait('coast');await fit();
+      assert.equal(await txt('#project-title'),'The Lighthouse');
+      assert.equal(await loc('.sentence').count(),8);
+      await shot('home-'+key);
+      await act('#help');await loc('.pop').waitFor({state:'visible'});await page.keyboard.press('Escape');
+      await loc('.pop').waitFor({state:'detached'});
+      await act('.play');
+      await page.waitForFunction(()=>Passage.player.time>190);
+      await act('.play');
+      const played=await state();
+      assert(played.time>150&&!played.playing && played.hasAudio,'Play/pause failed');
+      await act('.sound');assert.equal(await loc('.sound').getAttribute('aria-label'),'Unmute');await act('.sound');
+      await act('.cc');assert(await loc('.caption').isHidden());await act('.cc');
+      await act('.rate');await act(page.getByRole('button',{name:'1.5×',exact:true}));assert.equal((await state()).rate,1.5);
+      const box=await loc('.timeline input').boundingBox();
+      if(touch)await page.touchscreen.tap(box.x+box.width*.54,box.y+box.height*.5);
+      else await page.mouse.click(box.x+box.width*.54,box.y+box.height*.5);
+      assert([3,4,5].includes((await state()).current),'Waveform did not seek');
+      await act(loc('.sentence').last());assert.equal((await state()).current,7);
+      await act(loc('.sentence').first());assert.equal((await state()).current,0);
+      await act('.expand');await loc('.expanded').waitFor({state:'visible'});
+      await shot('full-'+key);
+      await act('.expand');await loc('.expanded').waitFor({state:'hidden'});
+      for(let id of ['dunes','train','forest','coast']){
+        await choose(id);
+        const s=samples.find(p=>p.id===id);
+        assert.equal(await txt('#project-title'),s.title);
+        assert.equal(await txt('.caption span'),s.cues[0].text);
+        assert.equal(await loc('.sentence').count(),s.cues.length);
+        if(width===1365||width===390)await shot(id+'-'+key);
+      }
+      console.log('  Playback, seeking, caption switch, volume, rate, full screen and project switching passed.');
+      await act('.project-heading [data-page-link=editor]');
+      await wait('coast');await fit();
+      assert(page.url().includes('editor.html'));
+      const line='.cue:nth-child(2) .cue-text',start='.cue:nth-child(2) [data-field=start]',end='.cue:nth-child(2) [data-field=end]';
+      const revision='A sign reads <North> & “Café”.\nWe take the trail.';
+      await act(line);await loc(line).fill(revision);
+      assert.equal(await txt('.caption span'),revision);
+      await shot('edit-'+key);
+      await act('#undo');assert.equal(await input(line),samples[0].cues[1].text);
+      await act('#redo');assert.equal(await input(line),revision);
+      await act(start);await loc(start).fill('00:03.715');
+      await act(end);await loc(end).fill('00:06.535');
+      assert(await loc('#issues').isHidden());
+      await page.reload();await wait('coast');
+      assert.equal(await input(line),revision);assert.equal(await input(start),'00:03.715');
+      assert.equal(await txt('.caption span'),revision);
+      await act('.cue:nth-child(2) .cue-play');
+      await page.waitForFunction(()=>Passage.player.time>3900 && Passage.player.playing);
+      assert.equal(await loc('.cue:nth-child(2) .cue-play').getAttribute('aria-label'),'Pause caption 2');
+      await act('.cue:nth-child(2) .cue-play svg');
+      assert.equal((await state()).current,1);
+      assert.equal((await state()).playing,false);
+      assert((await state()).time>3900);
+      assert.equal(await loc('.cue:nth-child(2) .cue-play').getAttribute('aria-label'),'Play caption 2');
+      await act('#export-link');
+      await loc('#code b').waitFor();await fit();
+      assert(page.url().includes('export.html'));
+      assert((await txt('#code')).includes('00:00:03.715 --> 00:00:06.535'));
+      assert((await txt('#code')).includes('&lt;North&gt; &amp;'));
+      await loc('#filename').fill('A trip to the coast.vtt');
+      await act('#numbers');
+      const {text,parsed}=await verifyFile(page,()=>act('#download'),'A trip to the coast.vtt');
+      assert.equal(await txt('#size'),Buffer.byteLength(text)+' bytes');
+      const expected=samples[0].cues.map((c,i)=>({...c,id:String(i+1)}));
+      expected[1]={id:'2',text:normalize(revision),start:3715,end:6535};
+      assert.deepEqual(parsed,expected);
+      await shot('export-'+key);
+      console.log('  Corrected text, undo/redo, timing, reload, WebVTT byte count and all '+parsed.length+' parsed cues passed.');
+      await act('.export-heading a');await wait('coast');
+      assert.equal(await input(line),revision);
+      await act('nav [data-page-link=index]');await wait('coast');
+      assert.equal(await txt('.sentence:nth-of-type(2)'),revision.replace('\n',' '));
+      await act('#new-project');await loc('.new-pop').waitFor({state:'visible'});
+      await loc('#project-name').fill('Fog on the landing');
+      const user='One wet step.\nThen two.\nAnd the harbor comes into view.';
+      const smallFile={name:'morning.txt',mimeType:'text/plain',buffer:Buffer.from(user)};
+      await loc('#text-file').setInputFiles(smallFile);
+      await page.waitForFunction(()=>document.querySelector('#source').value.length>0);
+      await loc('#length').fill('00:15');await shot('new-'+key);
+      await act('#make');await page.waitForURL(/editor\.html\?project=p-/);await wait();
+      assert.equal(await loc('.cue').count(),3);assert.equal(await txt('.total'),'00:15');
+      await act('.play');await page.waitForFunction(()=>Passage.player.time>100);await act('.play');
+      await act('#export-link');await loc('#code b').waitFor();
+      const userResult=await verifyFile(page,()=>act('#download'),'fog-on-the-landing.vtt');
+      assert.deepEqual(userResult.parsed.map(c=>c.text),user.split('\n'));assert.equal(userResult.parsed.at(-1).end,15000);
+      console.log('  TXT import, new project, silent timing and file transfer passed.');
+      await close();
+    } catch(e){
+      console.error('Failed',key,page.url());await shot('failed-'+key).catch(()=>{});throw e;
+    }
+  }
+}).catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Make timed captions from an English transcript. Preview, edit and download a WebVTT file in your browser.">
+  <title>Projects · Passage</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/font.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/player.css">
+  <script defer src="js/samples.js"></script>
+  <script defer src="js/captions.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/interface.js"></script>
+  <script defer src="js/levels.js"></script>
+  <script defer src="js/scenes.js"></script>
+  <script defer src="js/player.js"></script>
+  <script defer src="js/projects.js"></script>
+</head>
+<body data-page="index">
+  <a class="skip" href="#main">Skip to project</a>
+  <header class="appbar">
+    <a class="brand" href="index.html" aria-label="Passage projects"><img width="36" height="36" src="assets/mark.svg" alt="">Passage</a>
+    <nav aria-label="Workspace">
+      <a href="index.html" data-page-link="index" aria-current="page"><i data-icon="folder"></i>Projects<i class="mobile-only" data-icon="down" data-size="16"></i></a>
+      <a href="editor.html" data-page-link="editor"><i data-icon="editor"></i>Editor</a>
+      <a href="export.html" data-page-link="export"><i data-icon="download"></i>Export</a>
+    </nav>
+    <div class="app-actions">
+      <button class="help" id="help" aria-label="Help and shortcuts"><i data-icon="help" data-size="21"></i><span>Help</span></button>
+      <button class="btn dark" id="new-project"><i data-icon="plus" data-size="19"></i>New project</button>
+    </div>
+  </header>
+  <noscript>Turn on JavaScript to preview and edit a transcript.</noscript>
+  <div class="ts-directory library">
+    <aside id="shelf" class="tools" aria-labelledby="shelf-heading">
+      <div class="shelf-content" id="shelf-content">
+        <div class="shelf-title hstack">
+          <h2 id="shelf-heading">Projects</h2>
+          <div class="hstack">
+            <button class="icon-button" id="search-toggle" aria-label="Search projects" aria-expanded="false" aria-controls="filter-wrap" title="Search projects"><i data-icon="search"></i></button>
+            <button class="icon-button mobile-only" id="close-shelf" aria-label="Close projects"><i data-icon="close"></i></button>
+          </div>
+        </div>
+        <div class="filter" id="filter-wrap" hidden>
+          <i data-icon="search" data-size="18"></i>
+          <input id="filter" type="search" placeholder="Search projects" aria-label="Search by project name" autocomplete="off">
+        </div>
+        <div class="project-list" id="project-list"></div>
+        <div class="shelf-bottom">
+          <button class="text-button" data-help><i data-icon="keyboard"></i>Keyboard shortcuts</button>
+          <p class="saved-note"><i data-icon="lock" data-size="17"></i><span data-storage>Saved in this browser</span></p>
+        </div>
+      </div>
+    </aside>
+    <main class="project-main work" id="main" tabindex="-1">
+      <div class="project-detail">
+        <div class="project-heading">
+          <div class="project-name">
+            <div class="title-row"><h1 class="ts-title" id="project-title"></h1><button class="icon-button" id="project-options" title="Project options" aria-label="Project options" aria-expanded="false"><i data-icon="more"></i></button></div>
+            <p id="project-meta" class="metadata"></p>
+          </div>
+          <div class="actions"><a class="btn ts-button primary" href="editor.html" data-page-link="editor"><i data-icon="pencil" data-size="18"></i>Edit captions</a></div>
+        </div>
+        <div id="player" class="player"></div>
+        <section class="transcript" aria-labelledby="transcript-heading">
+          <div class="transcript-head hstack">
+            <h2 id="transcript-heading">Transcript</h2>
+            <button type="button" class="text-button" id="copy-text"><i data-icon="copy" data-size="17"></i>Copy text</button>
+          </div>
+          <p id="transcript-text" class="reading"></p>
+          <div class="issues" id="issues" hidden></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <dialog class="mobile-shelf" id="shelf-dialog" aria-labelledby="shelf-heading"></dialog>
+</body>
+</html>
