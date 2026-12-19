@@ -30,12 +30,12 @@
   "status": "Fieldwork is in progress.",
   "counts": {
     "unstarted": 12,
-    "incomplete": 5,
+    "incomplete": 4,
     "failed": 0,
-    "complete": 8
+    "complete": 9
   },
-  "completeSubpages": 30,
-  "views": 40,
+  "completeSubpages": 32,
+  "views": 45,
   "sites": [
     {
       "id": "01",
@@ -8351,14 +8351,14 @@
     },
     {
       "id": "10",
-      "status": "incomplete",
+      "status": "complete",
       "skillSHA": "c3f24d92206b4e84deb523789c72688c9a051e5c",
       "model": "gpt-6.3-astra",
       "reasoningEffort": "persistent",
       "briefSHA256": "703a5935eb979bbb145658b377eba79d8406a4bfa55ca96399c43607fe136e38",
       "prescribedCommand": null,
       "prescribedSeed": null,
-      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs dashboard \"Bike delivery dispatch queue, route map and detail, exception history, assign riders, resolve late deliveries and reconcile filtered totals\" --media data --from auto --count 3 --sheet --start --type --words .taste-skill/labels.json --story",
+      "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs dashboard \"Bike delivery dispatch queue, route map and detail, exception history, assign riders, resolve late deliveries and reconcile filtered totals\" --media data --from auto --start --type --count 3 --sheet --words .taste-skill/labels.json --story",
       "seed": 2733000185,
       "inputs": {},
       "sources": [
@@ -8367,26 +8367,1294 @@
       "links": {
         "sites": "sites/10/",
         "source": "source/10/",
+        "proof": "proof/10/",
+        "scenario": "review/cases/10.mjs",
         "website": "sites/10/index.html",
-        "brief": "source/10/brief.txt"
+        "brief": "source/10/brief.txt",
+        "home": "proof/10/home.jpg",
+        "middle": "proof/10/middle.jpg",
+        "end": "proof/10/end.jpg",
+        "phone": "proof/10/phone.jpg",
+        "inside": "proof/10/inside.jpg",
+        "interaction": [
+          "proof/10/interaction-1.jpg",
+          "proof/10/interaction-2.jpg",
+          "proof/10/interaction-3.jpg"
+        ]
       },
       "subpages": [
-        "sites/10/exceptions.html",
-        "sites/10/routes.html"
+        "sites/10/routes.html",
+        "sites/10/exceptions.html"
       ],
       "checks": {
-        "independentReview": "pending"
+        "id": "10",
+        "browser": "Chrome 159.0.8154.108",
+        "method": "Fresh temporary profile and new context for each viewport and motion preference. Subdirectory HTTP. Only local GET and HEAD requests allowed. Inputs use fictitious data.",
+        "date": "2026-12-19T16:05:11.182Z",
+        "views": {
+          "home": {
+            "path": "home.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.08,
+            "activeAnimations": 0,
+            "sha256": "6edb4531b832f97b6444a635b1b55fae6c752561a99bc90bf638954a0ec17b2d"
+          },
+          "scroll-end": {
+            "path": "scroll-end.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.08,
+            "activeAnimations": 0,
+            "sha256": "3d0d65f25b145d7ae5008399885a22d12f200a19c7d74c7d05ed0d504ead25c1"
+          },
+          "scroll-middle": {
+            "path": "scroll-middle.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.08,
+            "activeAnimations": 0,
+            "sha256": "3d0d65f25b145d7ae5008399885a22d12f200a19c7d74c7d05ed0d504ead25c1"
+          },
+          "middle": {
+            "path": "middle.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 13.76,
+            "activeAnimations": 0,
+            "sha256": "e524f638bd39ee9dc55eadf11feb33a93042f58c3eea5271f3ef9e549cb81496"
+          },
+          "inside": {
+            "path": "inside.jpg",
+            "url": "/sites/10/routes.html?id=SP-1049",
+            "title": "SP-1049 · Route details · Spindle",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.08,
+            "activeAnimations": 0,
+            "sha256": "881cce85bc9763daf4bd202ffe9c0fae0ee23f5a7a6e76d7492a10d7fd1f77f7"
+          },
+          "end": {
+            "path": "end.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              1440,
+              900
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 14.08,
+            "activeAnimations": 0,
+            "sha256": "d25d92e233f07da3ef23d0aaef908559e5727fe163d084c0bb37e76ac2ca0308"
+          },
+          "scroll-phone": {
+            "path": "scroll-phone.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 1,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [
+              [
+                "button",
+                "Priority",
+                0
+              ]
+            ],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 0,
+            "activeAnimations": 0,
+            "sha256": "b6e6d9f11c7fec2da05c9446359038a52ba1a27f7b8ad086679c6de4d6137030"
+          },
+          "phone": {
+            "path": "phone.jpg",
+            "url": "/sites/10/index.html",
+            "title": "Dispatch queue · Spindle",
+            "viewport": [
+              390,
+              844
+            ],
+            "scale": 1,
+            "reducedMotion": false,
+            "scrollY": 0,
+            "maxScroll": 1,
+            "overflowX": 0,
+            "bodyOverflow": 0,
+            "loadedFonts": "loaded",
+            "brokenImages": [],
+            "smallText": [
+              [
+                "button",
+                "Priority",
+                0
+              ]
+            ],
+            "clippingCandidates": [],
+            "smallestSampledTextPx": 0,
+            "activeAnimations": 0,
+            "sha256": "87bfb9c0f72757a3b4c0857b851b738e4b0fadafd99ac73ec37a6fbf4641f638"
+          }
+        },
+        "interaction": {
+          "label": "Assign SP-1049 to Leo Park in a filtered queue",
+          "from": "/sites/10/index.html",
+          "to": "/sites/10/index.html",
+          "frames": [
+            "interaction-1.jpg",
+            "interaction-2.jpg",
+            "interaction-3.jpg"
+          ],
+          "sequence": "Immediately before input, after the action, then after the view settles."
+        },
+        "checks": [
+          {
+            "width": 1440,
+            "height": 900,
+            "task": "passed",
+            "events": [
+              {
+                "action": "All initial deliveries and distinct IDs",
+                "evidence": {
+                  "count": 12,
+                  "sum": "31.9",
+                  "summary": "12 of 12 deliveries 31.9 km",
+                  "tabs": [
+                    12,
+                    3,
+                    5,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Unassigned only",
+                "evidence": {
+                  "count": 3,
+                  "sum": "7.0",
+                  "summary": "3 of 12 deliveries 7.0 km",
+                  "tabs": [
+                    12,
+                    3,
+                    5,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Intersect North End and unassigned",
+                "evidence": {
+                  "count": 1,
+                  "sum": "1.8",
+                  "summary": "1 of 12 deliveries 1.8 km",
+                  "tabs": [
+                    2,
+                    1,
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Assign SP-1049 to Leo Park in a filtered queue",
+                "evidence": "/sites/10/index.html",
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "No unassigned deliveries left in North End",
+                "evidence": {
+                  "count": 0,
+                  "sum": "0.0",
+                  "summary": "0 of 12 deliveries 0.0 km",
+                  "tabs": [
+                    2,
+                    0,
+                    2,
+                    0,
+                    0
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Undo restores the filtered delivery",
+                "evidence": {
+                  "count": 1,
+                  "sum": "1.8",
+                  "summary": "1 of 12 deliveries 1.8 km",
+                  "tabs": [
+                    2,
+                    1,
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Cleared filter after assignment",
+                "evidence": {
+                  "count": 12,
+                  "sum": "31.9",
+                  "summary": "12 of 12 deliveries 31.9 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Rider appears on the separate route",
+                "evidence": "Rider\nLeo Park\n\nAssigned at 10:42. Heading to pickup.",
+                "url": "/sites/10/routes.html?id=SP-1049"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/10/routes.html?id=SP-1049",
+                  "after": "/sites/10/index.html",
+                  "ok": true
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Browser Back retains the assignment",
+                "evidence": "SP-1049\nIn progress\nDue\n10:55\n76 Park Ave, North End\nLeo Park\n1.8 km",
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Open late delivery",
+                "evidence": {
+                  "count": 1,
+                  "sum": "3.2",
+                  "summary": "1 of 12 deliveries 3.2 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Resolved delivery drops out of Late",
+                "evidence": {
+                  "count": 0,
+                  "sum": "0.0",
+                  "summary": "0 of 12 deliveries 0.0 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final unassigned",
+                "evidence": {
+                  "count": 2,
+                  "sum": "5.2",
+                  "summary": "2 of 12 deliveries 5.2 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final active",
+                "evidence": {
+                  "count": 6,
+                  "sum": "16.7",
+                  "summary": "6 of 12 deliveries 16.7 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final delivered",
+                "evidence": {
+                  "count": 4,
+                  "sum": "10.0",
+                  "summary": "4 of 12 deliveries 10.0 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final all",
+                "evidence": {
+                  "count": 12,
+                  "sum": "31.9",
+                  "summary": "12 of 12 deliveries 31.9 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "History shows the resolution, time and note",
+                "evidence": "Roadworks on Crown Bridge pushed the arrival estimate to 10:52.\n\nResolved at 10:42\n\nDelivered at 10:42, 12 minutes after the original deadline.\n\nDispatch note Delivered to the sample reception desk.",
+                "url": "/sites/10/exceptions.html"
+              },
+              {
+                "action": "Summary table agrees with four independent row sums",
+                "evidence": [
+                  [
+                    "2",
+                    "5.2 km"
+                  ],
+                  [
+                    "6",
+                    "16.7 km"
+                  ],
+                  [
+                    "0",
+                    "0.0 km"
+                  ],
+                  [
+                    "4",
+                    "10.0 km"
+                  ]
+                ],
+                "url": "/sites/10/index.html"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.08,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.08,
+                "activeAnimations": 0
+              },
+              {
+                "label": "middle",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 13.76,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/10/routes.html?id=SP-1049",
+                "title": "SP-1049 · Route details · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.08,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Exception history",
+                "url": "/sites/10/exceptions.html",
+                "title": "Exception history · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 97,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 15.28,
+                "activeAnimations": 0
+              },
+              {
+                "label": "end",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.08,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.08,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/10/index.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/10/routes.html?id=SP-1049",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/10/exceptions.html",
+                "viewport": [
+                  1440,
+                  900
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "fixedWorkflow": true,
+            "captureNote": "The fixed dashboard has one pixel of document scroll. The gallery shows workflow states. Additional scroll-* files retain the literal scroll positions.",
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "selectableText": {
+              "characters": 68,
+              "userSelect": "auto"
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/10/index.html"
+            },
+            "back": {
+              "before": "/sites/10/routes.html?id=SP-1049",
+              "after": "/sites/10/index.html",
+              "ok": true
+            },
+            "changedChoice": {
+              "assignment": "Leo Park",
+              "undoCount": 1,
+              "lateBefore": 1,
+              "lateAfter": 0,
+              "resolved": 4
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to dispatch",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Spindle dispatch",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Dispatch",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Routes",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Dispatch"
+            }
+          },
+          {
+            "width": 390,
+            "height": 844,
+            "task": "passed",
+            "events": [
+              {
+                "action": "All initial deliveries and distinct IDs",
+                "evidence": {
+                  "count": 12,
+                  "sum": "31.9",
+                  "summary": "12 of 12 deliveries 31.9 km",
+                  "tabs": [
+                    12,
+                    3,
+                    5,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Unassigned only",
+                "evidence": {
+                  "count": 3,
+                  "sum": "7.0",
+                  "summary": "3 of 12 deliveries 7.0 km",
+                  "tabs": [
+                    12,
+                    3,
+                    5,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Intersect North End and unassigned",
+                "evidence": {
+                  "count": 1,
+                  "sum": "1.8",
+                  "summary": "1 of 12 deliveries 1.8 km",
+                  "tabs": [
+                    2,
+                    1,
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Assign SP-1049 to Leo Park in a filtered queue",
+                "evidence": "/sites/10/index.html",
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "No unassigned deliveries left in North End",
+                "evidence": {
+                  "count": 0,
+                  "sum": "0.0",
+                  "summary": "0 of 12 deliveries 0.0 km",
+                  "tabs": [
+                    2,
+                    0,
+                    2,
+                    0,
+                    0
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Undo restores the filtered delivery",
+                "evidence": {
+                  "count": 1,
+                  "sum": "1.8",
+                  "summary": "1 of 12 deliveries 1.8 km",
+                  "tabs": [
+                    2,
+                    1,
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Cleared filter after assignment",
+                "evidence": {
+                  "count": 12,
+                  "sum": "31.9",
+                  "summary": "12 of 12 deliveries 31.9 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Rider appears on the separate route",
+                "evidence": "Rider\nLeo Park\n\nAssigned at 10:42. Heading to pickup.",
+                "url": "/sites/10/routes.html?id=SP-1049"
+              },
+              {
+                "action": "Browser Back",
+                "evidence": {
+                  "before": "/sites/10/routes.html?id=SP-1049",
+                  "after": "/sites/10/index.html",
+                  "ok": true
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Browser Back retains the assignment",
+                "evidence": "SP-1049\nIn progress\nDue\n10:55\n76 Park Ave, North End\nLeo Park\n1.8 km",
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Open late delivery",
+                "evidence": {
+                  "count": 1,
+                  "sum": "3.2",
+                  "summary": "1 of 12 deliveries 3.2 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    1,
+                    3
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Resolved delivery drops out of Late",
+                "evidence": {
+                  "count": 0,
+                  "sum": "0.0",
+                  "summary": "0 of 12 deliveries 0.0 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final unassigned",
+                "evidence": {
+                  "count": 2,
+                  "sum": "5.2",
+                  "summary": "2 of 12 deliveries 5.2 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final active",
+                "evidence": {
+                  "count": 6,
+                  "sum": "16.7",
+                  "summary": "6 of 12 deliveries 16.7 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final delivered",
+                "evidence": {
+                  "count": 4,
+                  "sum": "10.0",
+                  "summary": "4 of 12 deliveries 10.0 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "Final all",
+                "evidence": {
+                  "count": 12,
+                  "sum": "31.9",
+                  "summary": "12 of 12 deliveries 31.9 km",
+                  "tabs": [
+                    12,
+                    2,
+                    6,
+                    0,
+                    4
+                  ]
+                },
+                "url": "/sites/10/index.html"
+              },
+              {
+                "action": "History shows the resolution, time and note",
+                "evidence": "Roadworks on Crown Bridge pushed the arrival estimate to 10:52.\n\nResolved at 10:42\n\nDelivered at 10:42, 12 minutes after the original deadline.\n\nDispatch note Delivered to the sample reception desk.",
+                "url": "/sites/10/exceptions.html"
+              },
+              {
+                "action": "Summary table agrees with four independent row sums",
+                "evidence": [
+                  [
+                    "2",
+                    "5.2 km"
+                  ],
+                  [
+                    "6",
+                    "16.7 km"
+                  ],
+                  [
+                    "0",
+                    "0.0 km"
+                  ],
+                  [
+                    "4",
+                    "10.0 km"
+                  ]
+                ],
+                "url": "/sites/10/index.html"
+              }
+            ],
+            "pages": [
+              {
+                "label": "home",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [
+                  [
+                    "button",
+                    "Priority",
+                    0
+                  ]
+                ],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 0,
+                "activeAnimations": 0
+              },
+              {
+                "label": "halfway",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 1,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [
+                  [
+                    "button",
+                    "Priority",
+                    0
+                  ]
+                ],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 0,
+                "activeAnimations": 0
+              },
+              {
+                "label": "middle",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [
+                  [
+                    "button",
+                    "Priority",
+                    0
+                  ]
+                ],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 0,
+                "activeAnimations": 0
+              },
+              {
+                "label": "inside",
+                "url": "/sites/10/routes.html?id=SP-1049",
+                "title": "SP-1049 · Route details · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 182,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.08,
+                "activeAnimations": 0
+              },
+              {
+                "label": "Exception history",
+                "url": "/sites/10/exceptions.html",
+                "title": "Exception history · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 199,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 14.4,
+                "activeAnimations": 0
+              },
+              {
+                "label": "end",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [
+                  [
+                    "button",
+                    "Priority",
+                    0
+                  ]
+                ],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 0,
+                "activeAnimations": 0
+              },
+              {
+                "label": "task result",
+                "url": "/sites/10/index.html",
+                "title": "Dispatch queue · Spindle",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "scale": 1,
+                "reducedMotion": false,
+                "scrollY": 0,
+                "maxScroll": 1,
+                "overflowX": 0,
+                "bodyOverflow": 0,
+                "loadedFonts": "loaded",
+                "brokenImages": [],
+                "smallText": [
+                  [
+                    "button",
+                    "Priority",
+                    0
+                  ]
+                ],
+                "clippingCandidates": [],
+                "smallestSampledTextPx": 0,
+                "activeAnimations": 0
+              }
+            ],
+            "reduced": [
+              {
+                "url": "/sites/10/index.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/10/routes.html?id=SP-1049",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              },
+              {
+                "url": "/sites/10/exceptions.html",
+                "viewport": [
+                  390,
+                  844
+                ],
+                "deviceScaleFactor": 1,
+                "enabled": true,
+                "overflowX": 0,
+                "midpointOverflowX": 0,
+                "activeAnimationsAtRest": 0,
+                "scrollReturned": true,
+                "brokenImages": []
+              }
+            ],
+            "problems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "failed": [],
+            "fixedWorkflow": true,
+            "captureNote": "The fixed dashboard has one pixel of document scroll. The gallery shows workflow states. Additional scroll-* files retain the literal scroll positions.",
+            "reverseScroll": {
+              "from": "end via middle",
+              "backAtTop": true
+            },
+            "selectableText": {
+              "characters": 68,
+              "userSelect": "auto"
+            },
+            "keyboardAction": {
+              "key": "Enter",
+              "after": "/sites/10/index.html"
+            },
+            "back": {
+              "before": "/sites/10/routes.html?id=SP-1049",
+              "after": "/sites/10/index.html",
+              "ok": true
+            },
+            "changedChoice": {
+              "assignment": "Leo Park",
+              "undoCount": 1,
+              "lateBefore": 1,
+              "lateAfter": 0,
+              "resolved": 4
+            },
+            "reducedProblems": {
+              "failedRequests": [],
+              "pageErrors": [],
+              "blocked": []
+            },
+            "keyboard": {
+              "tab": [
+                {
+                  "tag": "a",
+                  "name": "Skip to dispatch",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Spindle dispatch",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Dispatch",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                },
+                {
+                  "tag": "a",
+                  "name": "Routes",
+                  "focusVisible": true,
+                  "inView": true,
+                  "outline": "solid 3px"
+                }
+              ],
+              "reverse": "Dispatch"
+            }
+          }
+        ],
+        "exceptions": []
       },
       "errors": [],
       "withheld": [],
-      "missingEvidence": [
-        "home",
-        "middle",
-        "end",
-        "phone",
-        "inside",
-        "interaction"
-      ],
+      "missingEvidence": [],
       "hashes": {
         "sites/10/assets/font/OFL.txt": "ee23e6c84000126692e112ff067b456470493349f993ceaa8b4d3766dd6fad5d",
         "sites/10/assets/font/font.css": "096e4a673c359506ee98f958472254ca7885c380034bb72302ec300345573fd9",
@@ -8427,7 +9695,20 @@
         "source/10/checks/layout.mjs": "398aba8a9c7a287ecfc8d18536c0c046a0d6f9d2b9d1f4055c92c7f659f5b3ac",
         "source/10/checks/mobile-map.json": "e75d3d3086cf36f592de62c49628ee09d0d4096f5037a2384a84ba2fd974e973",
         "source/10/checks/session.mjs": "551facbe0291f82232c97289b03186a749da45f5f87ce110dd135997a48d9822",
-        "source/10/checks/workflow.mjs": "38e2cc87287c0985a3ab09c77a9913ab462be2044e72e30271b4729b16ad2b32"
+        "source/10/checks/workflow.mjs": "38e2cc87287c0985a3ab09c77a9913ab462be2044e72e30271b4729b16ad2b32",
+        "proof/10/checks.json": "7854634ad4dc926362a730d129515497a7f66b1adc2c3a52424875ca2b9c80b4",
+        "proof/10/end.jpg": "d25d92e233f07da3ef23d0aaef908559e5727fe163d084c0bb37e76ac2ca0308",
+        "proof/10/home.jpg": "6edb4531b832f97b6444a635b1b55fae6c752561a99bc90bf638954a0ec17b2d",
+        "proof/10/inside.jpg": "881cce85bc9763daf4bd202ffe9c0fae0ee23f5a7a6e76d7492a10d7fd1f77f7",
+        "proof/10/interaction-1.jpg": "e524f638bd39ee9dc55eadf11feb33a93042f58c3eea5271f3ef9e549cb81496",
+        "proof/10/interaction-2.jpg": "8d0aa76c48e63132be466185e8cae0a67ee8466ed7210ab2d74f1ec74885a04d",
+        "proof/10/interaction-3.jpg": "8ea495d1639e92874cc84ccaee68c0fc13288faa9fed78c633cad6f3b701a4a2",
+        "proof/10/middle.jpg": "e524f638bd39ee9dc55eadf11feb33a93042f58c3eea5271f3ef9e549cb81496",
+        "proof/10/phone.jpg": "87bfb9c0f72757a3b4c0857b851b738e4b0fadafd99ac73ec37a6fbf4641f638",
+        "proof/10/scroll-end.jpg": "3d0d65f25b145d7ae5008399885a22d12f200a19c7d74c7d05ed0d504ead25c1",
+        "proof/10/scroll-middle.jpg": "3d0d65f25b145d7ae5008399885a22d12f200a19c7d74c7d05ed0d504ead25c1",
+        "proof/10/scroll-phone.jpg": "b6e6d9f11c7fec2da05c9446359038a52ba1a27f7b8ad086679c6de4d6137030",
+        "review/cases/10.mjs": "d99e4ab4b114c2894434b66aac516bece6b471ad601927ac56828b5def53fb79"
       },
       "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
       "frozenAt": "2026-12-19T16:00:05+00:00",
@@ -8436,6 +9717,17 @@
       "direction": "Inspector",
       "rawHandoffFiles": 39,
       "siteBytesPreserved": true,
+      "reviewNotes": [
+        "The fixed work area leaves one pixel of vertical document scroll. The three additional scroll-* JPEGs preserve those literal positions. Rider selection and the reconciled totals supply the gallery workflow states.",
+        "The 0px Priority text belongs to an icon button with an accessible name. The dispatch text was selectable. No horizontal page overflow was observed.",
+        "The browser close call timed out after the review contexts closed and the checks were saved."
+      ],
+      "measured": "Assigning SP-1049 emptied the filtered queue. Undo returned its 1.8 km. Resolving SP-1048 left four resolved exceptions. Individual route distances summed to 31.9 km across 12 deliveries before and after both changes at each width.",
+      "reviewerImpression": "Seeing the outstanding delay beside the route makes the first action clear. The rider choice shows who is available. On the phone the sort control loses its written label, leaving its icon and accessible name.",
+      "verifiedPages": [
+        "sites/10/routes.html",
+        "sites/10/exceptions.html"
+      ],
       "linkAudit": {
         "sourceFiles": 31,
         "htmlFiles": 3,
@@ -8913,10 +10205,10 @@
     }
   ],
   "reviewToolsSHA256": {
-    "review/README.md": "dd4e5a9452bd2c2480e2ecf443c8ba81f8b9ed3846fc331314a9969f6fd985d6",
+    "review/README.md": "9014a569299f4784bf1015bcac9c7077de41c4bf9e5deb870d97acd11dc3eb60",
     "review/audit.mjs": "85cdd727a9535966ac7882bc8fec41727487e4543172afad9efbc5e9c547dfb1",
     "review/browser.mjs": "7c6ecd42b0b36cfe5eb8cfac50e734f755b716f87df8969f4254d036e9ca1f7e",
     "review/http.mjs": "7a53ab557001583dee44a4f2fa0d9eb570ef5f7623bace01c30ff0ca913b8e22",
-    "review/replay.mjs": "db7ed6a6ff5b271f1def0b9081c7db87edaeb0502ac57c73dc253c153041c963"
+    "review/replay.mjs": "fc0fbc53f2641f6b0e8424dcffb57cd64eadd46bda84444938acdc61809ba5b5"
   }
 }

@@ -1,6 +1,6 @@
 # Taste Skill field study
 
-**8 of 25 complete** · 30 linked subpages in complete sites · 40 of 125 requested views.
+**9 of 25 complete** · 32 linked subpages in complete sites · 45 of 125 requested views.
 
 Fieldwork is in progress.
 
@@ -33,7 +33,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 07 | complete | [Open](sites/07/index.html) | [Source](source/07/) | [Evidence](proof/07/) |
 | 08 | complete | [Open](sites/08/index.html) | [Source](source/08/) | [Evidence](proof/08/) |
 | 09 | incomplete | — | — | — |
-| 10 | incomplete | [Open](sites/10/index.html) | [Source](source/10/) | — |
+| 10 | complete | [Open](sites/10/index.html) | [Source](source/10/) | [Evidence](proof/10/) |
 | 11 | incomplete | — | — | — |
 | 12 | incomplete | — | — | — |
 | 13 | incomplete | — | — | — |
@@ -64,7 +64,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 06 | The reader opened on pages 8–9. Keyboard reversal and a jump to 54–55 worked. Removing the signed book cut the total from $140 to $76 and Undo restored $140 at both sizes. | The middle links the miniature spreads to readable pages. The two inks carry through to the reader. The footer keeps order review accessible below the credits. |
 | 07 | One bottle of each cost €58 delivered. Adding a second mild bottle raised the subtotal to €77 and removed the fee. Two peppery bottles alone cost €58 plus €5 delivery. Undo restored the correct total. | The same two label colours carry through the photos and bag. The focaccia pairing leads back to the matching mild bottle. |
 | 08 | Back restored the courtyard selection. ArrowRight changed the floor plan and caption together. The enquiry carried the library reference, and changing it to the timber house preserved the manually selected project type at both widths. | The bench detail makes the change from parking to a garden legible. Holding the walls still when the shelves move clarifies the library renovation. The last drawing leads back to an enquiry. |
-| 10 | No task result recorded. | — |
+| 10 | Assigning SP-1049 emptied the filtered queue. Undo returned its 1.8 km. Resolving SP-1048 left four resolved exceptions. Individual route distances summed to 31.9 km across 12 deliveries before and after both changes at each width. | Seeing the outstanding delay beside the route makes the first action clear. The rider choice shows who is available. On the phone the sort control loses its written label, leaving its icon and accessible name. |
 
 ## Method and rights
 

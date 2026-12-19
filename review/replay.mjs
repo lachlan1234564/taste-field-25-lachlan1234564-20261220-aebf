@@ -79,12 +79,16 @@ async function runSize(size){
   await c.go('index.html',quick?350:1100)
   const first=await mark('home')
   if(!phone)await shot(p,'home')
+  if(scenario.fixedShell&&first.maxScroll===1){
+   check.fixedWorkflow=true
+   check.captureNote='The fixed dashboard has one pixel of document scroll. The gallery shows workflow states. Additional scroll-* files retain the literal scroll positions.'
+  }
   if(!quick){
    await p.evaluate(async()=>{const max=document.documentElement.scrollHeight-innerHeight;for(let y=0;y<max;y+=Math.max(300,Math.floor(innerHeight*.8))){window.scrollTo({top:y,behavior:'instant'});await new Promise(r=>setTimeout(r,55))}})
    await scroll(p,1,620)
-   if(!phone&&first.maxScroll>0)await shot(p,'end')
+   if(!phone&&first.maxScroll>0)await shot(p,check.fixedWorkflow?'scroll-end':'end')
    await scroll(p,.5,850)
-   if(first.maxScroll>0)await shot(p,phone?'phone':'middle')
+   if(first.maxScroll>0)await shot(p,(check.fixedWorkflow?'scroll-':'')+(phone?'phone':'middle'))
    await mark('halfway')
    await scroll(p,0,450)
    check.reverseScroll={from:'end via middle',backAtTop:await p.evaluate(()=>scrollY<2)}

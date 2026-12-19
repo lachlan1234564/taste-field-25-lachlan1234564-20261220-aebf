@@ -54,11 +54,11 @@ The opening comparison from the [HTML gallery](../index.html), rendered here for
 
 Middle view unavailable.
 
-## 10 · incomplete
+## 10 · complete
 
-Middle view unavailable.
+[![Site 10, middle section](10/middle.jpg)](10/middle.jpg)
 
-[Files](../sites/10/) · [Brief](../source/10/brief.txt)
+[Middle](10/middle.jpg) · [Home](10/home.jpg) · [End](10/end.jpg) · [Inside](10/inside.jpg) · [Phone](10/phone.jpg) · Frames [1](10/interaction-1.jpg) / [2](10/interaction-2.jpg) / [3](10/interaction-3.jpg) · [Checks](10/checks.json) · [Scenario](../review/cases/10.mjs) · [Literal scroll-middle](10/scroll-middle.jpg) · [Literal scroll-end](10/scroll-end.jpg) · [Literal scroll-phone](10/scroll-phone.jpg) · [Files](../sites/10/) · [Brief](../source/10/brief.txt)
 
 ## 11 · incomplete
 

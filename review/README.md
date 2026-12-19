@@ -21,7 +21,7 @@ The run used Node 24.16.0, Chrome 159 and fresh browser contexts at 1440 × 900 
 
 ## How to read a record
 
-- The five comparison views include the initial home, scroll midpoint, end, first linked detail and phone midpoint. For a fixed-height app the workflow replaces the missing scroll positions. The three interaction frames show the state before input, immediately after input and after settling. Instant changes can produce similar frames.
+- The five comparison views include the initial home, scroll midpoint, end, first linked detail and phone midpoint. For fixed-height apps the gallery uses the workflow. In 10 the document moves by just one CSS pixel. The extra scroll-middle, scroll-phone and scroll-end JPEGs record those positions too. The three interaction frames show the state before input, immediately after input and after settling. Instant changes can produce similar frames.
 - Each check records route, viewport, fonts, image failures, page overflow, small text and possible local clipping. A clipping candidate can be intentional. The text scan samples common controls and text elements. It cannot establish full readability or accessibility.
 - The normal-motion visit exercises the task, changes a choice and uses browser history and a keyboard action. A separate reduced-motion visit checks the pages reached, scrolls and reverses, and records keyboard focus on the home page. These samples do not establish accessibility compliance.
 - Read the event list and recorded values for the scope of each assertion. A completed task can have a secondary issue. Gaps and exceptions remain in the manifest. Browser-runner corrections are separate from site defects. Builders never received our checks or feedback.
