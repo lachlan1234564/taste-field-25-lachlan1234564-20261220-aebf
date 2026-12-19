@@ -136,6 +136,8 @@ Middle view unavailable.
 
 Middle view unavailable.
 
+[Files](../sites/23/) · [Brief](../source/23/brief.txt)
+
 ## 24 · incomplete
 
 Middle view unavailable.

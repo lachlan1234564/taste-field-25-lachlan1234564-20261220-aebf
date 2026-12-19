@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="de-AT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alle Termine · Morgenrot</title>
+    <meta name="description" content="Vergleiche die Kurstermine in Wien. Wähle einen Kochkurs und die Anzahl der Plätze, um freie Termine und den Gesamtpreis zu sehen.">
+    <meta name="theme-color" content="#fff8e8">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+    <link rel="icon" href="assets/art/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/fonts/font.css">
+    <link rel="stylesheet" href="assets/css/body.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/booking.css">
+    <noscript><link rel="stylesheet" href="assets/css/static.css"></noscript>
+    <script src="assets/js/menu.js" defer></script>
+    <script src="assets/js/booking.js" defer></script>
+  </head>
+  <body class="calendar" id="anfang">
+    <a class="skip" href="#inhalt">Zum Inhalt</a>
+    <header class="masthead wrap"><nav class="menu" aria-label="Hauptmenü" data-ts-menu="Menü">
+        <a class="wordmark" href="index.html" rel="home" aria-label="Morgenrot, Startseite"><img src="assets/art/morgenrot.svg" alt="Morgenrot" width="218" height="40"></a>
+        <a href="index.html#kurse">Kochkurse</a>
+        <a href="termine.html" aria-current="page">Termine</a>
+        <a href="index.html#kochschule">Kochschule</a>
+      </nav></header>
+    <main id="inhalt">
+      <section class="schedule wrap" aria-labelledby="schedule-title" data-calendar>
+        <header class="schedule-heading">
+          <h1 class="ts-title" id="schedule-title">Alle Termine</h1>
+          <p>Wir kochen in kleinen Gruppen mit bis zu acht Personen in Wien-Neubau.</p>
+        </header>
+        <div class="filters">
+          <fieldset class="course-filter">
+            <legend class="sr">Kochkurs</legend>
+            <label><input type="radio" name="kurs" value="alle" checked><span>Alle Kurse</span></label>
+            <label><input type="radio" name="kurs" value="pasta"><span>Pasta von Hand</span></label>
+<label><input type="radio" name="kurs" value="wien"><span>Wiener Klassiker</span></label>
+          </fieldset>
+          <div class="people"><span>Plätze</span><div class="quantity" data-quantity data-max="8" role="group" aria-label="Anzahl der Plätze">
+          <button type="button" aria-label="Einen Platz weniger" data-delta="-1" disabled><svg class="icon icon-minus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16"/></svg></button>
+          <output data-count aria-live="polite" aria-atomic="true">1<span class="sr"> Platz</span></output>
+          <button type="button" aria-label="Einen Platz mehr" data-delta="1"><svg class="icon icon-plus" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-8-8v16"/></svg></button>
+        </div></div>
+        </div>
+        <p data-results aria-live="polite" aria-atomic="true">8 Termine für 1 Platz</p>
+        <noscript>Um die Anzeige nach Kurs und Plätzen zu filtern, aktiviere bitte JavaScript.</noscript>
+        <ul class="listings">
+          <li class="slot" data-course="pasta" data-free="6" data-unit="68">
+          <time datetime="2027-01-15T18:00">Fr., 15. Jänner 2027 <span>18:00–21:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/ravioli-960.webp"
+          srcset="assets/images/ravioli-560.webp 560w, assets/images/ravioli-960.webp 960w, assets/images/ravioli-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Pasta von Hand</strong>
+              <span>Vegetarisch · 68 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-pasta-2027-01-15">6 Plätze frei <span data-sum></span></div>
+          <a class="outline-button" href="pasta-von-hand.html?termin=2027-01-15&amp;plaetze=1" aria-label="Termin wählen, Pasta von Hand, Freitag, 15. Jänner 2027, 18:00–21:00 Uhr" aria-describedby="available-pasta-2027-01-15">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="wien" data-free="4" data-unit="82">
+          <time datetime="2027-01-16T11:00">Sa., 16. Jänner 2027 <span>11:00–15:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/schnitzel-960.webp"
+          srcset="assets/images/schnitzel-560.webp 560w, assets/images/schnitzel-960.webp 960w, assets/images/schnitzel-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Wiener Klassiker</strong>
+              <span>Mit Fleisch · 82 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-wien-2027-01-16">4 Plätze frei <span data-sum></span></div>
+          <a class="outline-button" href="wiener-klassiker.html?termin=2027-01-16&amp;plaetze=1" aria-label="Termin wählen, Wiener Klassiker, Samstag, 16. Jänner 2027, 11:00–15:00 Uhr" aria-describedby="available-wien-2027-01-16">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="pasta" data-free="2" data-unit="68">
+          <time datetime="2027-01-23T11:00">Sa., 23. Jänner 2027 <span>11:00–14:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/ravioli-960.webp"
+          srcset="assets/images/ravioli-560.webp 560w, assets/images/ravioli-960.webp 960w, assets/images/ravioli-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Pasta von Hand</strong>
+              <span>Vegetarisch · 68 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-pasta-2027-01-23">2 Plätze frei <span data-sum></span></div>
+          <a class="outline-button" href="pasta-von-hand.html?termin=2027-01-23&amp;plaetze=1" aria-label="Termin wählen, Pasta von Hand, Samstag, 23. Jänner 2027, 11:00–14:00 Uhr" aria-describedby="available-pasta-2027-01-23">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="wien" data-free="1" data-unit="82">
+          <time datetime="2027-01-28T17:00">Do., 28. Jänner 2027 <span>17:00–21:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/schnitzel-960.webp"
+          srcset="assets/images/schnitzel-560.webp 560w, assets/images/schnitzel-960.webp 960w, assets/images/schnitzel-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Wiener Klassiker</strong>
+              <span>Mit Fleisch · 82 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-wien-2027-01-28">1 Platz frei <span data-sum></span></div>
+          <a class="outline-button" href="wiener-klassiker.html?termin=2027-01-28&amp;plaetze=1" aria-label="Termin wählen, Wiener Klassiker, Donnerstag, 28. Jänner 2027, 17:00–21:00 Uhr" aria-describedby="available-wien-2027-01-28">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="pasta" data-free="1" data-unit="68">
+          <time datetime="2027-02-04T18:00">Do., 4. Februar 2027 <span>18:00–21:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/ravioli-960.webp"
+          srcset="assets/images/ravioli-560.webp 560w, assets/images/ravioli-960.webp 960w, assets/images/ravioli-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Pasta von Hand</strong>
+              <span>Vegetarisch · 68 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-pasta-2027-02-04">1 Platz frei <span data-sum></span></div>
+          <a class="outline-button" href="pasta-von-hand.html?termin=2027-02-04&amp;plaetze=1" aria-label="Termin wählen, Pasta von Hand, Donnerstag, 4. Februar 2027, 18:00–21:00 Uhr" aria-describedby="available-pasta-2027-02-04">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="wien" data-free="5" data-unit="82">
+          <time datetime="2027-02-06T11:00">Sa., 6. Februar 2027 <span>11:00–15:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/schnitzel-960.webp"
+          srcset="assets/images/schnitzel-560.webp 560w, assets/images/schnitzel-960.webp 960w, assets/images/schnitzel-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Wiener Klassiker</strong>
+              <span>Mit Fleisch · 82 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-wien-2027-02-06">5 Plätze frei <span data-sum></span></div>
+          <a class="outline-button" href="wiener-klassiker.html?termin=2027-02-06&amp;plaetze=1" aria-label="Termin wählen, Wiener Klassiker, Samstag, 6. Februar 2027, 11:00–15:00 Uhr" aria-describedby="available-wien-2027-02-06">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="wien" data-free="8" data-unit="82">
+          <time datetime="2027-02-19T17:00">Fr., 19. Februar 2027 <span>17:00–21:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/schnitzel-960.webp"
+          srcset="assets/images/schnitzel-560.webp 560w, assets/images/schnitzel-960.webp 960w, assets/images/schnitzel-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Wiener Klassiker</strong>
+              <span>Mit Fleisch · 82 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-wien-2027-02-19">8 Plätze frei <span data-sum></span></div>
+          <a class="outline-button" href="wiener-klassiker.html?termin=2027-02-19&amp;plaetze=1" aria-label="Termin wählen, Wiener Klassiker, Freitag, 19. Februar 2027, 17:00–21:00 Uhr" aria-describedby="available-wien-2027-02-19">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+<li class="slot" data-course="pasta" data-free="8" data-unit="68">
+          <time datetime="2027-02-20T11:00">Sa., 20. Februar 2027 <span>11:00–14:00 Uhr</span></time>
+          <div class="slot-course">
+            <img src="assets/images/ravioli-960.webp"
+          srcset="assets/images/ravioli-560.webp 560w, assets/images/ravioli-960.webp 960w, assets/images/ravioli-1536.webp 1536w"
+          sizes="100px" width="1536" height="1024"
+          alt="" loading="lazy" decoding="async">
+            <div><strong>Pasta von Hand</strong>
+              <span>Vegetarisch · 68 € pro Person</span>
+            </div>
+          </div>
+          <div class="remaining" id="available-pasta-2027-02-20">8 Plätze frei <span data-sum></span></div>
+          <a class="outline-button" href="pasta-von-hand.html?termin=2027-02-20&amp;plaetze=1" aria-label="Termin wählen, Pasta von Hand, Samstag, 20. Februar 2027, 11:00–14:00 Uhr" aria-describedby="available-pasta-2027-02-20">Termin wählen</a>
+          <span class="unavailable" hidden>Zu wenige Plätze</span>
+        </li>
+        </ul>
+        <p class="times-note">Alle Uhrzeiten gelten für Wien. Auf der Kursseite kannst du die Zutaten prüfen und deine Auswahl ändern.</p>
+      </section>
+    </main>
+    <footer class="ts-end">
+      <div class="footer-inner wrap">
+        <div class="ts-identity">
+          <a class="wordmark" href="index.html" aria-label="Morgenrot, Startseite"><img src="assets/art/morgenrot.svg" alt="Morgenrot" width="218" height="40"></a>
+          <p>Kochschule in Wien, Neubau</p>
+        </div>
+        <nav aria-label="Kochkurse" class="ts-routes">
+          <a href="index.html#kurse">Alle Kochkurse</a>
+          <a href="pasta-von-hand.html">Pasta von Hand</a>
+<a href="wiener-klassiker.html">Wiener Klassiker</a>
+        </nav>
+        <nav class="ts-service" aria-label="Rund um den Kurs">
+          <a href="termine.html">Alle Termine</a>
+          <a href="index.html#kochschule">Unsere Kochschule</a>
+          <a href="index.html#zutaten">Zutaten und Allergene</a>
+        </nav>
+        <a class="to-top" href="#anfang" aria-label="Nach oben"><svg class="icon icon-down" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
+        <p class="ts-terms">Demo mit erfundenen Kursdaten. Anfragen bleiben auf diesem Gerät.</p>
+      </div>
+    </footer>
+  </body>
+</html>

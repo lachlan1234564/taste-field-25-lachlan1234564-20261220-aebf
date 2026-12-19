@@ -46,7 +46,7 @@ The [independent review scripts](review/README.md) document the exact browser ac
 | 20 | complete | [Open](sites/20/index.html) | [Source](source/20/) | [Evidence](proof/20/) |
 | 21 | complete | [Open](sites/21/index.html) | [Source](source/21/) | [Evidence](proof/21/) |
 | 22 | incomplete | — | — | — |
-| 23 | incomplete | — | — | — |
+| 23 | incomplete | [Open](sites/23/index.html) | [Source](source/23/) | — |
 | 24 | incomplete | — | — | — |
 | 25 | incomplete | — | — | — |
 
@@ -77,6 +77,7 @@ The following findings come from the recorded checks. The final column is a revi
 | 19 | All six artist previews played. The timetable warnings matched the two calculated overlaps of 20 and 30 minutes at both widths. Cancel restored both conflicts. The saved alternative retained four acts in chronological order after reload and undo. | The stage photographs and timings sit together in the middle. The three-minute walk helps plan a switch. The phone stacks the two stages, which makes clashes harder to spot before the warning. The footer links back to the saved plan. |
 | 20 | On both screens all eight selections matched the product image file, description and price. Only the longer arm added $30. At a 50 mm edge the clamp passed with 60 mm clearance and failed with 59 mm. Two long lamps cost $360. Editing a single lamp back to short left one $150 line. | The pencil and notebook give the opening a useful scale. The close-up leads into a helpful comparison of desk space. The final section repeats the current selection and gives a direct route back to the controls. |
 | 21 | Changing the dish changed the image, recommendation and product link together. A mixed pair cost €58 delivered. A second mild bottle brought the total to €77 with free delivery. Two peppery bottles cost €63 after the fee. Reload, direct quantity entry and undo worked at both widths. | The dish selector makes the taste difference concrete. Both versions show the tomato recommendation in the middle, while the phone has scrolled past the switch. The delivery example immediately before the bag helps explain the total. |
+| 23 | No task result recorded. | — |
 
 ## Method and rights
 

@@ -1,0 +1,77 @@
+/* Courtyard, room in the centre, pictures turned toward each other. */
+.ts-courtyard {
+  display: grid; isolation: isolate; align-items: center;
+  min-block-size: clamp(42rem, 94svh, 72vw); text-align: center;
+  grid-template-columns: 30fr 40fr 30fr; grid-template-rows: auto 1fr;
+  grid-template-areas: "work menu other" "work intro other";
+}
+.ts-courtyard > * { min-width: 0; }
+.flank { align-self: stretch; position: relative; overflow: hidden; }
+.flank img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.flank.work { grid-area: work; }
+.flank.work img { object-position: 51% 38%; }
+.flank.other { grid-area: other; }
+.flank.other img { object-position: 59% 50%; }
+.flank::after {
+  content: ""; position: absolute; inset: 0 -2px 0 auto; width: clamp(16px,1.7vw,31px);
+  background: url('../art/rand.svg') right top / 100% clamp(54px, 5.4vw, 95px) repeat-y;
+}
+.flank.other::after { left: -2px; right: auto; transform: rotate(180deg); }
+.ts-courtyard .menu {
+  grid-area: menu; padding: clamp(1.7rem, 4.8svh, 4.25rem) 1rem 0; gap: clamp(.6rem,1.4svh,1.25rem) clamp(1.2rem,2.35vw,3rem);
+}
+.ts-courtyard .menu .wordmark img { width: clamp(11.5rem, 15.6vw, 16.75rem); }
+.intro {
+  grid-area: intro; padding: clamp(2.2rem,6svh,6.5rem) .8rem clamp(4.5rem,14svh,10rem);
+  display:flex; flex-direction: column; align-items: center;
+}
+.sun { width: clamp(6.4rem, min(9.6vw,16svh),10.2rem); margin-bottom: clamp(1.15rem, 2.8svh, 2.6rem); }
+.intro h1.title {
+  font-size: clamp(3.5rem, 6.1vw, 7.25rem); line-height: .98;
+  font-weight: 650; letter-spacing: var(--taste-gap-publicsans);
+}
+.intro .context { margin-top: clamp(1.25rem,3svh,2.4rem); font-size: clamp(1.05rem,1.38vw,1.55rem); line-height: 1.46; letter-spacing: -.018em; }
+.intro .action { margin-top: clamp(1.55rem,3.7svh,3rem); }
+.intro .ts-button { padding: 1em 1.65em; font-size: clamp(1rem,1.21vw,1.32rem); }
+.intro .icon { transition: transform .3s var(--ease); }
+.intro .ts-button:hover .icon { transform: translateY(3px); }
+@media (min-width:761px) and (max-width: 1040px) {
+  .ts-courtyard { grid-template-columns: 27fr 46fr 27fr; min-height: min(90svh, 86vw); }
+  .intro h1.title { font-size: 6.95vw; }
+  .ts-courtyard .menu { padding-inline: 4px; }
+  .intro .context { font-size: clamp(1rem,1.89vw,1.15rem); }
+  .intro { padding-bottom: 10svh; }
+}
+@media (max-width: 760px) {
+  .ts-courtyard {
+    display: grid; min-height: 0; grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "menu" "work" "intro" "other"; grid-template-rows: auto auto auto auto;
+  }
+  .ts-courtyard .menu { padding: .875rem var(--side); gap: .5rem 1.3rem; }
+  .ts-courtyard .menu .wordmark img { width: clamp(9.2rem,42vw,11.5rem); }
+  .flank { height: clamp(10rem, min(55vw,28svh), 17rem); }
+  .flank.work img { object-position: 50% 19%; }
+  .flank.other img { object-position: 50% 43%; }
+  .flank::after, .flank.other::after { inset: auto 0 -1px; height: 16px; width: auto; background: url('../art/rand-mobil.svg') left bottom / 52px 100% repeat-x; }
+  .flank.other::after { top: -1px; bottom: auto; }
+  .intro { padding: clamp(1.55rem,4.2svh,3rem) 1rem clamp(2.3rem,6svh,3.8rem); }
+  .sun { width: clamp(4.9rem, 21.5vw,6.2rem); margin-bottom: 1.125rem; }
+  .intro h1.title { font-size: clamp(3.35rem,13.7vw,5.1rem); line-height: .98; }
+  .intro .context { margin-top: 1.2rem; font-size: clamp(1rem,4.2vw,1.2rem); }
+  .intro .action { margin-top: 1.4rem; }
+}
+@media (max-width: 345px) {
+  .intro h1.title { font-size: 15vw; }
+  .intro .context br { display: none; }
+  .intro .context { max-width: 30ch; }
+}
+
+@media (max-width: 24em) {
+  .intro h1.title { font-size:min(16.5vw,3.35rem); }
+  .intro .action { min-width:0; }
+}
+@media (max-width:19.8em) {
+  .ts-courtyard .menu { gap:.5rem .6rem; }
+  .ts-courtyard .intro .ts-button { padding-inline:4vw; }
+  .ts-courtyard .intro { padding-inline:var(--side); }
+}

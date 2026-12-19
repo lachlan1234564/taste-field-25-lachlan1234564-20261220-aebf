@@ -1,0 +1,39 @@
+/* Photographs are always in the document. Only the selected view changes. */
+.scene-stage {
+  aspect-ratio: 1.17; width: 100%; position: relative; display:grid;
+  overflow:hidden; isolation:isolate; border-radius:var(--corner); background:var(--wash);
+  touch-action:pan-y pinch-zoom;
+}
+.scene-stage img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; pointer-events:none; user-select:none; }
+.scene-stage img:not(:first-child):not([data-active]):not([data-out]) { visibility:hidden; }
+.scene-stage img[aria-hidden=true]:not([data-out]) { visibility:hidden; }
+.scene-stage img[data-active] { z-index:2; }
+.scene-stage img[data-out] { z-index:1; }
+.scene-controls { display:none; gap:1.4rem; align-items:center; justify-content:center; margin-top:1rem; }
+[data-ready] .scene-controls { display:flex; }
+.scene-controls button {
+  display:inline-flex; align-items:center; gap:.6rem; font-size:.94rem; line-height:1.28;
+  font-weight:520; min-height:44px; padding:.15rem 0; color:var(--muted);
+  text-decoration:underline; text-underline-offset:.3em; text-decoration-color:transparent;
+}
+.scene-controls button[aria-pressed=true], .scene-controls button:hover { color:var(--mark-dark); text-decoration-color:currentColor; }
+.scene-controls button img { object-fit:cover; width:3.1rem; height:3.1rem; border-radius:.55rem; }
+.scene-controls button[aria-pressed=true] img { outline:2px solid var(--mark); outline-offset:2px; }
+.course-gallery .scene-controls { justify-content:start; gap:1.3rem; flex-wrap:wrap; margin-top:1.25rem; }
+.course-gallery button[aria-pressed=true] { text-decoration:none; font-weight:630; }
+@media (max-width:1100px) and (min-width:881px), (max-width:545px) {
+  .course-gallery .scene-controls { gap:.9rem; align-items: start; margin-top:.85rem; }
+  .course-gallery .scene-controls button { flex-direction:column; gap:.45rem; font-size:.84rem; }
+  .course-gallery .scene-controls button img { width:4.6rem; height:2.9rem; }
+}
+@media (max-width:880px) {
+  .course-gallery .scene-stage { aspect-ratio:1.65; }
+  .course-gallery .scene-controls { justify-content:center; }
+}
+@media (max-width:440px) {
+  .course-gallery .scene-stage { aspect-ratio:1.53; }
+}
+@media (max-width:345px) {
+  .course-gallery .scene-controls { gap: .7rem; }
+  .course-gallery .scene-controls button img { width:3.85rem; }
+}

@@ -23507,17 +23507,30 @@
    "briefSHA256": "af46d5506c7c87f8049ca9df717795c5e1676450f62c220cf49c443ff839b442",
    "prescribedCommand": null,
    "prescribedSeed": null,
-   "startingCommand": null,
-   "seed": null,
+   "startingCommand": "node .agents/skills/design-taste-frontend/scripts/style.mjs place \"Kochschule in Wien mit zwei Kochkursen, selbstgemachte vegetarische Pasta und Wiener Klassiker, Hände am Nudelteig und ein gemeinsamer gedeckter Tisch, Zutaten prüfen, Termin und Plätze wählen\" --from auto --start --type --media photo --story --scene auto --views 8 --pool 4 --words .taste-skill/labels.json --count 3 --sheet",
+   "seed": 2345202355,
    "inputs": {},
-   "sources": [],
-   "links": {},
-   "subpages": [],
-   "checks": {},
-   "errors": [
-    "First handoff and independent verification pending."
+   "sources": [
+    "source/23/CREDITS.md"
    ],
-   "withheld": [],
+   "links": {
+    "sites": "sites/23/",
+    "source": "source/23/",
+    "website": "sites/23/index.html",
+    "brief": "source/23/brief.txt"
+   },
+   "subpages": [
+    "sites/23/pasta-von-hand.html",
+    "sites/23/termine.html",
+    "sites/23/wiener-klassiker.html"
+   ],
+   "checks": {
+    "independentReview": "pending"
+   },
+   "errors": [],
+   "withheld": [
+    "The builder’s generated image masters were inside the excluded hidden skill working directory. All delivered WebP assets and the editable site source are preserved."
+   ],
    "missingEvidence": [
     "home",
     "middle",
@@ -23526,8 +23539,76 @@
     "inside",
     "interaction"
    ],
-   "hashes": {},
-   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256."
+   "hashes": {
+    "sites/23/assets/LICENSE.txt": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+    "sites/23/assets/art/favicon.svg": "3f228cd92efa41c3edec2056631d67ab5f92f1047a3cb42fc1e4ff2fae3dc4d2",
+    "sites/23/assets/art/morgenrot.svg": "1e256acb935b7a2c0277299ffb517766ecb60c19ddf464da9b8d1722d388a35c",
+    "sites/23/assets/art/rand-mobil.svg": "dde517d78a7395c0842d97df1741540f31f7057a08e7d26ca9e3177cfb58eda1",
+    "sites/23/assets/art/rand.svg": "b023dc7127bbec9edc83bcaf2043038338342ba67e2632eefb04b4079bee773b",
+    "sites/23/assets/art/sonnentopf.svg": "5b1f30e45dc5d9a374831359df0fe0f434af6a9ddaaeca620c7f794950e5aa66",
+    "sites/23/assets/art/tomaten.svg": "b4d26b957f57260fd8f1c1a7f017feeef52269bf678808a638afa7798f13b1df",
+    "sites/23/assets/css/body.css": "435939b6ff619af13b00709f5a3c427db928e55d04f0775b83601211268e4cb3",
+    "sites/23/assets/css/booking.css": "4881a87542d564361c9a69cf18176eb4939c30be4fb7b5e52b324d2e27974d7f",
+    "sites/23/assets/css/chapter.css": "ad66ef8edd4b4230e91a7363bbdfb2cfe189295a8ee778526a15c6365bc7dd8c",
+    "sites/23/assets/css/menu.css": "0c4b811c650c7351109f04e2eee8fbf704ab9434d9b7492e54269ab53c40abd9",
+    "sites/23/assets/css/opening.css": "39af77d221584da5b4249e840da29c41f3c0c9327107035808dd4497ce5b0a34",
+    "sites/23/assets/css/scene.css": "95c4ec360f813457aa09d535ed47056fd622dbdb348a179b97dfb2226c6a05c7",
+    "sites/23/assets/css/static.css": "b9d254af0ed7f63aff521631cc24c033a1ade4d919a184ac7151ae58a44d3280",
+    "sites/23/assets/fonts/OFL.txt": "705a497c781f6463ff819abb513bb495f3fb05256f1d20321e3275813c0bafa5",
+    "sites/23/assets/fonts/font.css": "6670959e671920dbb9c8ae4409cdec9163dc8d836ddcf9103503c136c40f4d9a",
+    "sites/23/assets/images/kueche-1536.webp": "d82f4685d7088c64816431fe2e3c7b9432c941d5579b0eddfcef485fa24cc921",
+    "sites/23/assets/images/kueche-560.webp": "babe781fe31701e9c0cd7f196379ba8e0f01fa6e374b7250a7063c7fe7c8c06c",
+    "sites/23/assets/images/kueche-960.webp": "9538fbef15cf00732eb4cd92d52c4426d423095e5de010a7edcca3cc85ffa075",
+    "sites/23/assets/images/kurs-1536.webp": "bab54df9fa75ec4edc4e07ee05094afaa6d3dadb5716cfb59ccbde67ae7ff87a",
+    "sites/23/assets/images/kurs-560.webp": "a8aeaab76e6a570b8cd0c1147e53b0b11338358273078412d7acef670317cab9",
+    "sites/23/assets/images/kurs-960.webp": "6578078d21c3e81786a86fe2d5abde7fa7f5405a10c811bfb58f831e9b7492ba",
+    "sites/23/assets/images/mittag-1536.webp": "f25736d6661a9041c52f4c027f59f9d0f9f12ccb5ea54cdc048bc1c598f31900",
+    "sites/23/assets/images/mittag-560.webp": "20d47daba1e4e9d35c60e10c7b75a13bc6ff991feef58c937095e50d86fcdb16",
+    "sites/23/assets/images/mittag-960.webp": "25e7c881eab6d746a65b9f1359decd092963fffd13ac7f888cd77daf5e247a67",
+    "sites/23/assets/images/ravioli-1536.webp": "5209191a9687ff8a3f9021507f2e541b139bfff16079240533d6275e1635872a",
+    "sites/23/assets/images/ravioli-560.webp": "767687ef6cc7c1484fa514b730d6d93adf96bfd67fe113c796cc73888a4cbb91",
+    "sites/23/assets/images/ravioli-960.webp": "a3a38a80eb7c1e9834041e87752769bb48c3bc34063e52b5ebfc9166ed9c08be",
+    "sites/23/assets/images/schnitzel-1536.webp": "b2a7692b66c8da028934422b61e7ae74637b79116d275680e03b736d8561c62a",
+    "sites/23/assets/images/schnitzel-560.webp": "285586f6c70c99a373ac651e50f2744d6d1e66449e693ac5b02f2d643ff72049",
+    "sites/23/assets/images/schnitzel-960.webp": "c4f2c0145017ba51056b4d805a458c1b1c34b9ea3467b43bdb7a1b4ccd0ef347",
+    "sites/23/assets/images/strudel-1536.webp": "1bef1115126109ae10f9fc4e7d758ce52519a59d843b9ff1991d0d9cbc3be39c",
+    "sites/23/assets/images/strudel-560.webp": "63f4d0c868ef7b38e248abb4869e8718a9a9711ab1c91574914a3cbbea49e3c5",
+    "sites/23/assets/images/strudel-960.webp": "f23bdcc9b7b499aca5466eb5c193a92b78e8f447c602eccde601bde0dbdda503",
+    "sites/23/assets/images/tisch-1024.webp": "94fdb6fd9893f8e7af5decd097559cd89808b2c8399efbc2eaf73e00287a4f71",
+    "sites/23/assets/images/tisch-560.webp": "f9b59bedf5e1e796135053effcbd180cf64b459db4b99a1b6baae771bb6f3be7",
+    "sites/23/assets/images/werkbank-1024.webp": "80a7b1c77d6e45cecf29de46d32e9e06bd5fba4d9d4cab0e2e1755e8860e9fb5",
+    "sites/23/assets/images/werkbank-560.webp": "c5e96c1a0d30673528e1468f3988d8ef4e815909642c6d4c70ffe97f7a6b2dab",
+    "sites/23/assets/js/booking.js": "d354bde4e91b7752a8fe5d0dc8d7bcd470f0e904faebc750a4c109e0d7706715",
+    "sites/23/assets/js/chapter.js": "97535c75a06c28d9de031cc1c5d0cb9e19d6160ab0bcbc9198fe079f09c65135",
+    "sites/23/assets/js/menu.js": "1cdaa6e96446476837ae0a223b4f8d5a78f0e39851681a8552f257dad82a8340",
+    "sites/23/assets/js/scene.js": "32764a826f205fb29b44955cc599a2139aa24478c02f206d9941a1b782eb6c2a",
+    "sites/23/index.html": "0bd0c6852507b9459d67df46e860c402946ef6e337bc413e13a11e5261c68c3d",
+    "sites/23/pasta-von-hand.html": "e97a37991e76b68afd942e6d00fcd12a83ef092429f7ce8a8a10de0f1cb5200b",
+    "sites/23/termine.html": "8aa0c7e9437319736bd3043e5997fd9e41b1bbf5471b28a588ad25a1327cecdd",
+    "sites/23/wiener-klassiker.html": "c276e1bacd59a7c4348936a4ffc72500ecf962b96da37e35986f6e8e3ec2abcf",
+    "source/23/CREDITS.md": "77c60a63e56997ca4905e5cee4114bfbb33a28e74d0c6e6b317bf2d02bc2b333",
+    "source/23/NOTES.md": "55dc503c28c18a4d941ac8bdb03f77855ee5704716759651491f4229ee7bb676",
+    "source/23/brief.txt": "af46d5506c7c87f8049ca9df717795c5e1676450f62c220cf49c443ff839b442",
+    "source/23/source/build.mjs": "2d40e5c9d335f35e0d047fa3b78fbe59c3e8add701ffc54eac9445ef63df9c8a",
+    "source/23/source/data.mjs": "5de72cbabb09540509131001e8337092ba1ef428668a2316e26441f41b4da7df",
+    "source/23/source/verify-webkit.mm": "835ba84fc69003fac045f3861f868dbc9e03c0f1cb7cda0f403c548062a398fe",
+    "source/23/source/verify.mjs": "9ab16a6809ae2561367b041ea22fee7b29a2195e248a9ab12d0e64231bc7025f"
+   },
+   "isolation": "Fresh T3 worktree and context. All 210 skill files and initial inputs verified by SHA-256.",
+   "frozenAt": "2026-12-19T18:41:05+00:00",
+   "handoff": "first",
+   "delivery": "Initial message matches the exact brief with the final line feed trimmed by T3.",
+   "direction": "Courtyard",
+   "rawHandoffFiles": 52,
+   "siteBytesPreserved": true,
+   "linkAudit": {
+    "sourceFiles": 46,
+    "htmlFiles": 4,
+    "localReferences": 233,
+    "unresolvedLocalPaths": [],
+    "possibleMissingFragments": [],
+    "externalReferencesNotFollowed": 0
+   }
   },
   {
    "id": "24",

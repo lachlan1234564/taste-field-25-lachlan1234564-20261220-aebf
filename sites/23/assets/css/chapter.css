@@ -1,0 +1,62 @@
+/* A shared wall of three kitchen photographs. Small screens keep the text order. */
+.school { margin-top:var(--space); }
+.school-step {
+  display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+  align-items:center; gap:clamp(2rem,6vw,7rem);
+}
+.school-step + .school-step { margin-top:clamp(3rem,6vw,7rem); }
+.school-step:nth-child(even) { grid-template-columns:minmax(0,1fr) minmax(0,1.25fr); }
+.school-step:nth-child(even) .tc-copy { order:-1; }
+.tc-art {
+  min-width:0; background:#fffefa; border:clamp(6px,.75vw,11px) solid #fffefa; border-radius:3px;
+  box-shadow:0 .15rem .55rem #54250623; transform:rotate(-1.7deg);
+}
+.school-step:nth-child(even) .tc-art { transform:rotate(1.8deg); }
+.tc-art img { object-fit:cover; width:100%; }
+.tc-copy { display:grid; grid-template-columns:minmax(0,1fr); justify-items:start; gap:1.3rem; }
+.tc-copy p { max-width:40ch; font-size:clamp(1rem,1.4vw,1.3rem); line-height:1.56; }
+.tc-copy .location { display:inline-flex; align-items:center; gap:.4rem; font-size:1rem; font-weight:570; color:var(--mark-dark); }
+.tc-copy h2 { font-size:clamp(2rem,3.55vw,4.1rem); }
+@media (min-width:901px) and (min-height:590px) and (prefers-reduced-motion: no-preference) {
+  .school {
+    --photo-height:min(60svh,37vw,31.5rem);
+    --stride:clamp(25rem,66svh,40rem);
+    --offset:clamp(0px,(100svh - var(--stride)) / 2,15rem);
+    margin-top:max(var(--space),var(--offset) + 1.5rem); scroll-margin-top:var(--offset);
+  }
+  .school[data-run] {
+    display:grid; position:relative; isolation:isolate;
+    width:min(var(--frame),100% - 2 * var(--side)); margin-inline:auto;
+    grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+    column-gap:clamp(4.5rem,8.5vw,9rem); grid-template-rows:repeat(3,auto);
+  }
+  .school[data-run] .school-step { display:contents; }
+  .school[data-run] .tc-art {
+    grid-area:1/1/4/2; position:sticky; align-self:start;
+    top:calc((100svh - var(--photo-height))/2);
+    height:var(--photo-height); pointer-events:none;
+    transform:rotate(-6deg) translate(-2%,1%) scale(.99);
+    transition:transform .62s var(--ease);
+  }
+  .school[data-run] .tc-art img { height:100%; }
+  .school[data-run] .school-step:nth-child(2) img { object-position:38% 50%; }
+  .school[data-run] .school-step:nth-child(2) .tc-art { transform:rotate(6.5deg) translate(2%,-1.5%) scale(.98); }
+  .school[data-run] .school-step:nth-child(3) .tc-art { transform:rotate(-9deg) translate(.2%,.5%) scale(.98); }
+  .school[data-run] .school-step[data-active] .tc-art { z-index:1; transform:rotate(-1.6deg); }
+  .school[data-run] .school-step:nth-child(2)[data-active] .tc-art { transform:rotate(1.4deg); }
+  .school[data-run] .tc-copy {
+    grid-column:2; min-height:var(--stride); order:0;
+    align-self:center; align-content:center; padding:2.25rem 0;
+  }
+}
+@media (max-width:760px) {
+  .school { scroll-margin-top:1.75rem; }
+  .school-step, .school-step:nth-child(even) { grid-template-columns:minmax(0,1fr); gap:1.8rem; }
+  .school-step:nth-child(even) .tc-copy { order:0; }
+  .school-step + .school-step { margin-top:3.4rem; }
+  .tc-copy { gap:.9rem; }
+  .tc-copy p { max-width:none; }
+  .tc-copy h2 { max-width:18ch; }
+  .tc-art img { aspect-ratio:1.48; }
+  .school-step:nth-child(2) img { aspect-ratio:1.22; object-position:40% 50%; }
+}

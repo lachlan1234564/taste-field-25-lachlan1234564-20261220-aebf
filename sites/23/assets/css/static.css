@@ -1,0 +1,13 @@
+/* With scripting off, show the timetable and ingredients as a read-only guide. */
+.interactive, .quantity, [data-plan-link], .schedule .filters, [data-results],
+.booking > .people h2, .booking > .total, .booking > .ts-button, .booking > .demo-message,
+.date-choice input { display:none; }
+.schedule noscript, .booking noscript { display:block; margin-block:1.25rem; }
+.booking legend noscript { margin:0; }
+.booking .people h2 + span { color:var(--ink); font-size:1.25rem; font-weight:610; }
+.date-choice, .date-choice:has(:checked), .date-choice:hover:not(:has(input:disabled)) {
+  cursor:default; grid-template-columns:minmax(0,1fr) auto;
+  border-color:var(--line); box-shadow:none; background:transparent;
+}
+.date-choice:has(:checked) .free { color:inherit; font-weight:inherit; }
+.scene-stage { touch-action:auto; }
